@@ -734,7 +734,7 @@ Some KEA/KSEAB pages timed out during this session; no facts were taken from uno
 ## Legacy data
 
 - All 8,507 legacy institutions and 1,218 cutoff records need individual provenance review. Existing values are retained solely for compatibility, not newly verified. Use existing sourceUrls/source references as leads; locate the official institution, regulator or counselling notice before assigning provenance.
-- Current KCET heuristics and quota multipliers are legacy estimates; do not describe them as verified admission guarantees.
+- KCET model: verify normalization, category-1 fallback, every score/rank band, horizontal quota multipliers, official rounds and tie-breakers at https://cetonline.karnataka.gov.in/kea/ (follow the current UGCET prospectus and cutoff notices). The legacy model remains pending/unverified; see docs/ADD_NEW_EXAM.md. Other exam configs and datasets remain empty until verified.
 
 ## National calendar and scholarships
 

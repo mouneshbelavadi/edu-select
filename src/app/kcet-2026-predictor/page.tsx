@@ -1,5 +1,7 @@
 'use client';
 
+import { ESTIMATE_NOTICE } from '@/lib/predictors/engine';
+import { KCET_CONFIG } from '@/lib/predictors/kcet';
 import { DataTrustBadge } from '@/components/features/DataTrustBadge';
 import { ReportWrongData } from '@/components/features/ReportWrongData';
 
@@ -18,6 +20,7 @@ import {
 } from '@/components/ui/Icons';
 import {
   calculateKCET2026Prediction,
+  predictionBand,
   KCETInput,
   PredictionResult,
 } from '@/lib/kcetPredictor';
@@ -87,7 +90,7 @@ export default function KCET2026PredictorPage() {
   }, [prediction.recommendations, selectedBranchFilter, selectedChanceFilter, searchQuery]);
 
   return (
-    <div className="min-h-screen bg-surface-50 py-10 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-surface-50 py-10 px-4 break-words sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto flex flex-col gap-8">
         {/* Header Section */}
         <div className="bg-gradient-to-r from-brand-900 via-brand-800 to-indigo-900 text-white rounded-3xl p-8 sm:p-10 shadow-xl relative overflow-hidden">
@@ -95,17 +98,23 @@ export default function KCET2026PredictorPage() {
           <div className="relative z-10 max-w-3xl flex flex-col gap-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-400/20 border border-brand-300/30 text-brand-200 text-xs font-semibold uppercase tracking-wider w-fit">
               <LightningIcon className="w-3.5 h-3.5 text-brand-200" />
-              <span>Official KEA 50:50 Normalization Model</span>
+              <span>KCET planning estimate</span>
             </div>
             <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
               KCET 2026 <span className="text-brand-300">Rank & College Predictor</span>
             </h1>
             <p className="text-surface-200 text-sm sm:text-base leading-relaxed">
-              Calculate your exact Karnataka CET 2026 estimated rank based on 50% KCET marks and 50% Class 12th / 2nd PUC Board PCM marks. Discover colleges and branches you qualify for with zero login required.
+              Explore possible colleges using the existing 50:50 KCET and Board PCM model. The model, quota adjustments and stored cutoffs have not yet been verified. This tool cannot establish eligibility or guarantee a seat.
             </p>
           </div>
         </div>
 
+        <section aria-label="Prediction limitations" className="rounded-xl border border-amber-300 bg-amber-50 p-5 space-y-3 text-sm text-amber-950">
+          <p>{ESTIMATE_NOTICE}</p>
+          <p>Safe means below the model’s cutoff threshold; Target means near it; Reach means above it. These bands are not measured probabilities.</p>
+          <DataTrustBadge data={KCET_CONFIG} />
+          <Link href="/predictors" className="font-semibold underline">Other state exams: data coming</Link>
+        </section>
         {/* Post-Engineering Careers Banner */}
         <div className="bg-gradient-to-r from-emerald-900/90 via-teal-900/80 to-slate-900 text-white rounded-2xl p-5 border border-emerald-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
           <div className="flex items-center gap-3">
@@ -123,7 +132,7 @@ export default function KCET2026PredictorPage() {
           </div>
           <Link
             href="/careers?level=UG_ENGG"
-            className="inline-flex items-center whitespace-nowrap gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition-all shadow-md shrink-0"
+            className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs transition-all shadow-md shrink-0"
           >
             Explore Careers After Engineering →
           </Link>
@@ -132,7 +141,7 @@ export default function KCET2026PredictorPage() {
         {/* Main Grid: Inputs (Left) & Results (Right) */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column: Input Form (5 Cols) */}
-          <div className="lg:col-span-5 flex flex-col gap-6">
+          <div className="lg:col-span-5 min-w-0 flex flex-col gap-6">
             <div className="bg-white rounded-2xl border border-surface-200 p-6 shadow-sm flex flex-col gap-6">
               <div className="flex items-center justify-between border-b border-surface-100 pb-4">
                 <h2 className="text-lg font-bold text-surface-900 flex items-center gap-2">
@@ -161,7 +170,7 @@ export default function KCET2026PredictorPage() {
 
               {/* KCET Marks Group (out of 180) */}
               <div className="flex flex-col gap-3">
-                <div className="flex justify-between items-center">
+                <div className="flex flex-wrap gap-2 justify-between items-center">
                   <label className="text-sm font-semibold text-surface-800">
                     1. KCET Marks (Total: {totalKCETMarks} / 180)
                   </label>
@@ -169,14 +178,14 @@ export default function KCET2026PredictorPage() {
                     {((totalKCETMarks / 180) * 100).toFixed(1)}%
                   </span>
                 </div>
-                <div className="grid grid-cols-3 gap-3">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div>
-                    <span className="text-xs text-surface-500 font-medium">Physics (/60)</span>
+                    <label htmlFor="physicsKCET" className="text-xs text-surface-500 font-medium">Physics (/60)</label>
                     <input
                       type="number"
                       min="0"
                       max="60"
-                      value={formData.physicsKCET}
+                      id="physicsKCET" value={formData.physicsKCET}
                       onChange={(e) =>
                         handleInputChange('physicsKCET', Math.min(60, Math.max(0, Number(e.target.value))))
                       }
@@ -184,12 +193,12 @@ export default function KCET2026PredictorPage() {
                     />
                   </div>
                   <div>
-                    <span className="text-xs text-surface-500 font-medium">Chemistry (/60)</span>
+                    <label htmlFor="chemistryKCET" className="text-xs text-surface-500 font-medium">Chemistry (/60)</label>
                     <input
                       type="number"
                       min="0"
                       max="60"
-                      value={formData.chemistryKCET}
+                      id="chemistryKCET" value={formData.chemistryKCET}
                       onChange={(e) =>
                         handleInputChange('chemistryKCET', Math.min(60, Math.max(0, Number(e.target.value))))
                       }
@@ -197,12 +206,12 @@ export default function KCET2026PredictorPage() {
                     />
                   </div>
                   <div>
-                    <span className="text-xs text-surface-500 font-medium">Maths (/60)</span>
+                    <label htmlFor="mathsKCET" className="text-xs text-surface-500 font-medium">Maths (/60)</label>
                     <input
                       type="number"
                       min="0"
                       max="60"
-                      value={formData.mathsKCET}
+                      id="mathsKCET" value={formData.mathsKCET}
                       onChange={(e) =>
                         handleInputChange('mathsKCET', Math.min(60, Math.max(0, Number(e.target.value))))
                       }
@@ -214,7 +223,7 @@ export default function KCET2026PredictorPage() {
 
               {/* Board PCM Marks Group (out of 300) */}
               <div className="flex flex-col gap-3">
-                <div className="flex justify-between items-center">
+                <div className="flex flex-wrap gap-2 justify-between items-center">
                   <label className="text-sm font-semibold text-surface-800">
                     2. Class 12 / 2nd PUC Board Marks (Total: {totalBoardMarks} / 300)
                   </label>
@@ -222,14 +231,14 @@ export default function KCET2026PredictorPage() {
                     {((totalBoardMarks / 300) * 100).toFixed(1)}%
                   </span>
                 </div>
-                <div className="grid grid-cols-3 gap-3">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   <div>
-                    <span className="text-xs text-surface-500 font-medium">Physics (/100)</span>
+                    <label htmlFor="physicsBoard" className="text-xs text-surface-500 font-medium">Physics (/100)</label>
                     <input
                       type="number"
                       min="0"
                       max="100"
-                      value={formData.physicsBoard}
+                      id="physicsBoard" value={formData.physicsBoard}
                       onChange={(e) =>
                         handleInputChange('physicsBoard', Math.min(100, Math.max(0, Number(e.target.value))))
                       }
@@ -237,12 +246,12 @@ export default function KCET2026PredictorPage() {
                     />
                   </div>
                   <div>
-                    <span className="text-xs text-surface-500 font-medium">Chemistry (/100)</span>
+                    <label htmlFor="chemistryBoard" className="text-xs text-surface-500 font-medium">Chemistry (/100)</label>
                     <input
                       type="number"
                       min="0"
                       max="100"
-                      value={formData.chemistryBoard}
+                      id="chemistryBoard" value={formData.chemistryBoard}
                       onChange={(e) =>
                         handleInputChange('chemistryBoard', Math.min(100, Math.max(0, Number(e.target.value))))
                       }
@@ -250,12 +259,12 @@ export default function KCET2026PredictorPage() {
                     />
                   </div>
                   <div>
-                    <span className="text-xs text-surface-500 font-medium">Maths (/100)</span>
+                    <label htmlFor="mathsBoard" className="text-xs text-surface-500 font-medium">Maths (/100)</label>
                     <input
                       type="number"
                       min="0"
                       max="100"
-                      value={formData.mathsBoard}
+                      id="mathsBoard" value={formData.mathsBoard}
                       onChange={(e) =>
                         handleInputChange('mathsBoard', Math.min(100, Math.max(0, Number(e.target.value))))
                       }
@@ -271,7 +280,7 @@ export default function KCET2026PredictorPage() {
                   3. Reservation Category
                 </label>
                 <div className="grid grid-cols-4 gap-2">
-                  {(['GM', '2A', '2B', '3A', '3B', 'SC', 'ST'] as const).map((cat) => (
+                  {(['GM', '1', '2A', '2B', '3A', '3B', 'SC', 'ST'] as const).map((cat) => (
                     <button
                       key={cat}
                       type="button"
@@ -293,7 +302,7 @@ export default function KCET2026PredictorPage() {
                 <label className="text-sm font-semibold text-surface-800">
                   4. Special Quota / Reservation
                 </label>
-                <div className="grid grid-cols-3 gap-2">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                   {[
                     { id: 'general', label: 'None (General)' },
                     { id: 'rural', label: 'Rural Quota' },
@@ -320,16 +329,16 @@ export default function KCET2026PredictorPage() {
             <div className="p-5 bg-brand-50/60 border border-brand-100 rounded-2xl flex flex-col gap-2 text-xs text-brand-900 leading-relaxed">
               <div className="font-bold flex items-center gap-1.5 text-brand-800">
                 <AlertCircleIcon className="w-4 h-4 text-brand-700 shrink-0" />
-                <span>How KEA Calculates Your Rank:</span>
+                <span>How this estimate is calculated:</span>
               </div>
               <p>
-                <strong>Composite Score = (KCET % × 0.50) + (Board PCM % × 0.50)</strong>. KEA ranks all candidates strictly based on this combined score out of 100.
+                <strong>Composite Score = (KCET % × 0.50) + (Board PCM % × 0.50)</strong>. The stored model maps this score to an estimated rank range; this is not an official rank calculation.
               </p>
             </div>
           </div>
 
           {/* Right Column: Prediction Results & College Matches (7 Cols) */}
-          <div className="lg:col-span-7 flex flex-col gap-6">
+          <div className="lg:col-span-7 min-w-0 flex flex-col gap-6">
             {/* Rank Card */}
             <div className="bg-white rounded-2xl border-2 border-brand-500/20 p-6 sm:p-8 shadow-sm flex flex-col gap-6">
               <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-surface-100 pb-6">
@@ -347,7 +356,7 @@ export default function KCET2026PredictorPage() {
                 </div>
 
                 <div className="flex flex-col items-end bg-surface-50 p-4 rounded-xl border border-surface-200">
-                  <span className="text-xs text-surface-500 font-medium">KEA Composite Score</span>
+                  <span className="text-xs text-surface-500 font-medium">Model Composite Score</span>
                   <span className="text-2xl font-black text-surface-900">
                     {prediction.compositeScore} <span className="text-sm font-normal text-surface-400">/ 100</span>
                   </span>
@@ -368,7 +377,7 @@ export default function KCET2026PredictorPage() {
                     </div>
                     <input
                       type="text"
-                      placeholder="Search 242 colleges by name, KEA code (e.g. E005), city, or branch..."
+                      aria-label="Search predicted colleges" placeholder="Search stored colleges by name, KEA code (e.g. E005), city, or branch..."
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
                       className="w-full pl-9 pr-8 py-2 text-xs sm:text-sm bg-white border border-surface-200 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 transition-all placeholder:text-surface-400 font-medium"
@@ -431,7 +440,7 @@ export default function KCET2026PredictorPage() {
                       }`}
                     >
                       <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block" />
-                      <span>High</span>
+                      <span>Safe</span>
                     </button>
                     <button
                       onClick={() => setSelectedChanceFilter('MODERATE')}
@@ -442,7 +451,7 @@ export default function KCET2026PredictorPage() {
                       }`}
                     >
                       <span className="w-2 h-2 rounded-full bg-amber-500 inline-block" />
-                      <span>Moderate</span>
+                      <span>Target</span>
                     </button>
                     <button
                       onClick={() => setSelectedChanceFilter('DREAM')}
@@ -453,7 +462,7 @@ export default function KCET2026PredictorPage() {
                       }`}
                     >
                       <span className="w-2 h-2 rounded-full bg-purple-500 inline-block" />
-                      <span>Dream</span>
+                      <span>Reach</span>
                     </button>
                   </div>
                 </div>
@@ -530,11 +539,7 @@ export default function KCET2026PredictorPage() {
                               }`}
                             />
                             <span>
-                              {item.chance === 'High Chance'
-                                ? 'High Chance'
-                                : item.chance === 'Moderate Chance'
-                                ? 'Moderate Chance'
-                                : 'Dream / Ambitious'}
+                              {predictionBand(item.chance)}
                             </span>
                           </span>
                         </div>
@@ -567,7 +572,7 @@ export default function KCET2026PredictorPage() {
                           </div>
                         </div>
 
-                        <p className="text-xs text-surface-600">{item.matchReason}</p>
+                        <p className="text-xs text-surface-600">{predictionBand(item.chance)} estimate compared with the stored cutoff. Confirm current category and quota rules on the official counselling portal.</p>
                         <DataTrustBadge data={item.college} />
                         <ReportWrongData entityType="cutoff" entityId={`${item.college.collegeSlug}:${item.college.branchCode}`} />
 
