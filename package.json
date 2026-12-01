@@ -14,6 +14,7 @@
     "data:kcet": "node scripts/build-kcet-cutoffs.cjs",
     "data:puc": "node scripts/build-puc-colleges.cjs",
     "data:medical": "python scripts/build-medical-colleges.py",
+    "data:sync": "node scripts/sync-institutions.cjs",
     "data:check": "node scripts/check-career-data.cjs",
     "verify:all": "node scripts/verify-all.cjs",
     "test:all": "node scripts/verify-all.cjs",

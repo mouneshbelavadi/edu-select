@@ -1,11 +1,11 @@
 const fs = require('fs');
 const path = require('path');
+const { loadCategoryInstitutions } = require('./lib/load-institutions.cjs');
 
 function checkCareerData() {
   console.log('--- Checking EduSelect Career Datasets Relational Integrity ---');
 
   const baseDir = path.join(process.cwd(), 'src', 'data', 'careers');
-  const collegesPath = path.join(process.cwd(), 'src', 'data', 'colleges.json');
 
   const taxonomy = JSON.parse(fs.readFileSync(path.join(baseDir, 'taxonomy.json'), 'utf-8'));
   const clusters = JSON.parse(fs.readFileSync(path.join(baseDir, 'careerClusters.json'), 'utf-8'));
@@ -14,7 +14,7 @@ function checkCareerData() {
   const branches = JSON.parse(fs.readFileSync(path.join(baseDir, 'engineeringBranches.json'), 'utf-8'));
   const graduates = JSON.parse(fs.readFileSync(path.join(baseDir, 'graduateCareers.json'), 'utf-8'));
   const govtJobs = JSON.parse(fs.readFileSync(path.join(baseDir, 'govtJobs.json'), 'utf-8'));
-  const colleges = JSON.parse(fs.readFileSync(collegesPath, 'utf-8'));
+  const colleges = loadCategoryInstitutions('engineering');
 
   console.log(`[Loaded] Taxonomy version: ${taxonomy.meta?.version || '1.0.0'}`);
   console.log(`[Count] Clusters: ${clusters.items.length}`);

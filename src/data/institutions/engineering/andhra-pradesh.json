@@ -1,0 +1,1329 @@
+{
+  "meta": {
+    "category": "engineering",
+    "label": "Engineering & Technology",
+    "state": "Andhra Pradesh",
+    "stateSlug": "andhra-pradesh",
+    "count": 15,
+    "updatedAt": "2026-12-01T12:37:05.225Z"
+  },
+  "items": [
+    {
+      "id": "rc-andhra-pradesh-1",
+      "name": "IIT Tirupati",
+      "slug": "iit-tirupati-andhra-pradesh",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "Indian Institute of Technology - Institute of National Importance",
+      "institutionCategory": "IIT",
+      "rating": 4.4,
+      "ratingDisplay": "NIRF 2025 #57",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 57,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 200000,
+      "feesMax": 220000,
+      "feesDisplay": "≈ ₹2 Lakh/year tuition (₹1 Lakh/semester); fee remission for SC/ST/PwD and by family income (est. 2026)",
+      "feesIsEstimate": true,
+      "overview": "IIT Tirupati is located in Tirupati, Andhra Pradesh. Category: Indian Institute of Technology - Institute of National Importance. B.Tech admission: JEE Advanced (JoSAA). NIRF 2025 Engineering rank 57.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Advanced (JoSAA)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JA"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-1-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-1-c2",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-1-c3",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-1-c4",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-1-c5",
+          "name": "B.Tech Chemical Engineering",
+          "branchCode": "CHE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-1"
+    },
+    {
+      "id": "rc-andhra-pradesh-2",
+      "name": "NIT Andhra Pradesh",
+      "slug": "nit-andhra-pradesh-andhra-pradesh",
+      "city": "Tadepalligudem",
+      "state": "Andhra Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "National Institute of Technology - Institute of National Importance",
+      "institutionCategory": "NIT_NEW",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 125000,
+      "feesMax": 140000,
+      "feesDisplay": "≈ ₹1.25 Lakh/year tuition (₹62,500/semester); waivers by category and family income (est. 2026-27)",
+      "feesIsEstimate": true,
+      "overview": "NIT Andhra Pradesh is located in Tadepalligudem, Andhra Pradesh. Category: National Institute of Technology - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-2-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-2-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-2-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-2-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-2-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-2"
+    },
+    {
+      "id": "rc-andhra-pradesh-3",
+      "name": "IIIT Sri City",
+      "slug": "iiit-sri-city-andhra-pradesh",
+      "city": "Sri City",
+      "state": "Andhra Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "IIIT (Public-Private Partnership) - Institute of National Importance",
+      "institutionCategory": "IIIT_PPP",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 300000,
+      "feesDisplay": "≈ ₹1.5-3 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "IIIT Sri City is located in Sri City, Andhra Pradesh. Category: IIIT (Public-Private Partnership) - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-3-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-3-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 2,
+      "affiliation": "Autonomous - Institute of National Importance (IIIT PPP Act 2017)",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-3"
+    },
+    {
+      "id": "rc-andhra-pradesh-4",
+      "name": "IIITDM Kurnool",
+      "slug": "iiitdm-kurnool-andhra-pradesh",
+      "city": "Kurnool",
+      "state": "Andhra Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "Centrally funded Institute of National Importance",
+      "institutionCategory": "INI_CENTRAL",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 125000,
+      "feesMax": 200000,
+      "feesDisplay": "≈ ₹1.25-2 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "IIITDM Kurnool is located in Kurnool, Andhra Pradesh. Category: Centrally funded Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-4-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-4-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-4-c3",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 3,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-4"
+    },
+    {
+      "id": "rc-andhra-pradesh-5",
+      "name": "Koneru Lakshmaiah Education Foundation (KL University)",
+      "slug": "koneru-lakshmaiah-education-foundation-kl-university-andhra-pradesh",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "type": "DEEMED",
+      "typeDetail": "Deemed-to-be University",
+      "institutionCategory": "DEEMED",
+      "rating": 4.6,
+      "ratingDisplay": "NIRF 2025 #35",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 35,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Koneru Lakshmaiah Education Foundation (KL University) is located in Guntur, Andhra Pradesh. Category: Deemed-to-be University. B.Tech admission: KLEEE, JEE Main (JoSAA / CSAB). NIRF 2025 Engineering rank 35.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "KLEEE",
+          "code": "Accepted"
+        },
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:KLEEE",
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-5-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-5-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-5-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-5-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-5-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-5-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-5-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "Deemed-to-be University (UGC)",
+      "approval": "UGC (Deemed-to-be University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-5"
+    },
+    {
+      "id": "rc-andhra-pradesh-6",
+      "name": "Vignan's Foundation for Science, Technology & Research",
+      "slug": "vignan-s-foundation-for-science-technology-and-research-andhra-pradesh",
+      "city": "Guntur",
+      "state": "Andhra Pradesh",
+      "type": "DEEMED",
+      "typeDetail": "Deemed-to-be University",
+      "institutionCategory": "DEEMED",
+      "rating": 4.3,
+      "ratingDisplay": "NIRF 2025 #80",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 80,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Vignan's Foundation for Science, Technology & Research is located in Guntur, Andhra Pradesh. Category: Deemed-to-be University. B.Tech admission: V-SAT. NIRF 2025 Engineering rank 80.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "V-SAT",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:V-SAT"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-6-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-6-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-6-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-6-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-6-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-6-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-6-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "Deemed-to-be University (UGC)",
+      "approval": "UGC (Deemed-to-be University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-6"
+    },
+    {
+      "id": "rc-andhra-pradesh-7",
+      "name": "Andhra University College of Engineering",
+      "slug": "andhra-university-college-of-engineering-andhra-pradesh",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": 4.3,
+      "ratingDisplay": "NIRF 2025 #88",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 88,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "Andhra University College of Engineering is located in Visakhapatnam, Andhra Pradesh. Category: State University / university engineering college. B.Tech admission: AP EAPCET. NIRF 2025 Engineering rank 88.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "AP EAPCET",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-7-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-7-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-7-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-7-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-7-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-7"
+    },
+    {
+      "id": "rc-andhra-pradesh-8",
+      "name": "JNTUK University College of Engineering, Kakinada",
+      "slug": "jntuk-university-college-of-engineering-kakinada-andhra-pradesh",
+      "city": "Kakinada",
+      "state": "Andhra Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "JNTUK University College of Engineering, Kakinada is located in Kakinada, Andhra Pradesh. Category: State University / university engineering college. B.Tech admission: AP EAPCET. Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "AP EAPCET",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-8-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-8-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-8-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-8-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-8-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-8"
+    },
+    {
+      "id": "rc-andhra-pradesh-9",
+      "name": "JNTUA College of Engineering, Anantapur",
+      "slug": "jntua-college-of-engineering-anantapur-andhra-pradesh",
+      "city": "Anantapur",
+      "state": "Andhra Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "JNTUA College of Engineering, Anantapur is located in Anantapur, Andhra Pradesh. Category: State University / university engineering college. B.Tech admission: AP EAPCET. Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "AP EAPCET",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-9-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-9-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-9-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-9-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-9-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-9"
+    },
+    {
+      "id": "rc-andhra-pradesh-10",
+      "name": "Sri Venkateswara University College of Engineering",
+      "slug": "sri-venkateswara-university-college-of-engineering-andhra-pradesh",
+      "city": "Tirupati",
+      "state": "Andhra Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "Sri Venkateswara University College of Engineering is located in Tirupati, Andhra Pradesh. Category: State University / university engineering college. B.Tech admission: AP EAPCET. Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "AP EAPCET",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-10-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-10-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-10-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-10-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-10-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-10"
+    },
+    {
+      "id": "rc-andhra-pradesh-11",
+      "name": "SRM University-AP",
+      "slug": "srm-university-ap-andhra-pradesh",
+      "city": "Amaravati",
+      "state": "Andhra Pradesh",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "SRM University-AP is located in Amaravati, Andhra Pradesh. Category: State Private University. B.Tech admission: SRMJEEE. Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "SRMJEEE",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:SRMJEEE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-11-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-11-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-11-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-11-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-11-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-11-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-11-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-11"
+    },
+    {
+      "id": "rc-andhra-pradesh-12",
+      "name": "VIT-AP University",
+      "slug": "vit-ap-university-andhra-pradesh",
+      "city": "Amaravati",
+      "state": "Andhra Pradesh",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "VIT-AP University is located in Amaravati, Andhra Pradesh. Category: State Private University. B.Tech admission: VITEEE. Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "VITEEE",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:VITEEE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-12-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-12-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-12-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-12-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-12-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-12-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-12-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-12"
+    },
+    {
+      "id": "rc-andhra-pradesh-13",
+      "name": "GITAM (Deemed to be University)",
+      "slug": "gitam-deemed-to-be-university-andhra-pradesh",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "type": "DEEMED",
+      "typeDetail": "Deemed-to-be University",
+      "institutionCategory": "DEEMED",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "GITAM (Deemed to be University) is located in Visakhapatnam, Andhra Pradesh. Category: Deemed-to-be University. B.Tech admission: GAT. Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "GAT",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:GAT"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-13-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-13-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-13-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-13-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-13-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-13-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-13-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "Deemed-to-be University (UGC)",
+      "approval": "UGC (Deemed-to-be University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-13"
+    },
+    {
+      "id": "rc-andhra-pradesh-14",
+      "name": "RGUKT IIIT Nuzvid",
+      "slug": "rgukt-iiit-nuzvid-andhra-pradesh",
+      "city": "Nuzvid",
+      "state": "Andhra Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "RGUKT IIIT Nuzvid is located in Nuzvid, Andhra Pradesh. Category: State University / university engineering college. B.Tech admission: Class 10 marks (RGUKT merit). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Class 10 marks (RGUKT merit)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "MERIT10"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-14-c1",
+          "name": "6-year Integrated B.Tech (2-yr PUC + 4-yr B.Tech) - Computer Science",
+          "branchCode": "CSE",
+          "duration": "6 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "RGUKT admits after Class 10 into a 6-year integrated programme; branches include CSE, ECE, EEE, ME, Civil, Chemical, MME (verify).",
+      "totalBranchesOffered": 1,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-14"
+    },
+    {
+      "id": "rc-andhra-pradesh-15",
+      "name": "Gayatri Vidya Parishad College of Engineering",
+      "slug": "gayatri-vidya-parishad-college-of-engineering-andhra-pradesh",
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "type": "PRIVATE",
+      "typeDetail": "Private engineering college (affiliated)",
+      "institutionCategory": "PRIVATE",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 100000,
+      "feesMax": 300000,
+      "feesDisplay": "≈ ₹1-3 Lakh/year; government-quota seats lower (est.)",
+      "feesIsEstimate": true,
+      "overview": "Gayatri Vidya Parishad College of Engineering is located in Visakhapatnam, Andhra Pradesh. Category: Private engineering college (affiliated). B.Tech admission: AP EAPCET. Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "AP EAPCET",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-andhra-pradesh-15-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-15-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-15-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-15-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-andhra-pradesh-15-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "JNTU Kakinada / JNTU-GV / JNTU Anantapur (by region)",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/andhra-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "andhra-pradesh",
+      "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-15"
+    }
+  ]
+}

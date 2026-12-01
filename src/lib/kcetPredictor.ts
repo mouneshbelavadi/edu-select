@@ -1,4 +1,4 @@
-import kcet2026CutoffsJson from '@/data/kcet2026Cutoffs.json';
+import kcet2026CutoffsJson from '@/data/cutoffs/karnataka-kcet-2026.json';
 
 export interface KCETInput {
   physicsKCET: number; // 0 - 60

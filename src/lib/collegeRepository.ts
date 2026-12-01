@@ -1,4 +1,4 @@
-import collegesData from '@/data/colleges.json';
+import { getInstitutionsByScope } from './institutions/repository';
 import { CollegeQueryInput } from './validation/college';
 import { db } from './db';
 import { PlacementStats } from '@/types/careerData';
@@ -92,7 +92,7 @@ async function getOverridesMap(): Promise<Map<string, Partial<CollegeDetail>>> {
 }
 
 async function getMergedDataset(): Promise<CollegeDetail[]> {
-  const staticDataset = collegesData as CollegeDetail[];
+  const staticDataset = getInstitutionsByScope('engineering') as unknown as CollegeDetail[];
   const overridesMap = await getOverridesMap();
   if (overridesMap.size === 0) {
     return staticDataset;
@@ -327,7 +327,7 @@ export async function getCollegeByIdOrSlug(identifier: string): Promise<CollegeD
 
 export async function updateCollege(identifier: string, updates: Partial<CollegeDetail>): Promise<CollegeDetail> {
   const cleanId = decodeURIComponent(identifier).trim().toLowerCase();
-  const staticDataset = collegesData as CollegeDetail[];
+  const staticDataset = getInstitutionsByScope('engineering') as unknown as CollegeDetail[];
 
   const existing = staticDataset.find(
     (c) =>

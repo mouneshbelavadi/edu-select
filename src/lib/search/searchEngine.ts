@@ -1,8 +1,6 @@
 import 'server-only';
 
-import collegesData from '@/data/colleges.json';
-import pucData from '@/data/pucColleges.json';
-import medicalData from '@/data/karnatakaMedicalSeats.json';
+import { getInstitutionsByScope } from '@/lib/institutions/repository';
 import pathwaysData from '@/data/careers/pathways.json';
 import examsData from '@/data/careers/exams.json';
 import branchesData from '@/data/careers/engineeringBranches.json';
@@ -34,8 +32,8 @@ class UniversalSearchEngine {
     if (this.isIndexed) return;
     const start = Date.now();
 
-    // 1. Index 455 Engineering Colleges
-    (collegesData as any[]).forEach((col) => {
+    // 1. Index Engineering Colleges (28 States)
+    getInstitutionsByScope('engineering').forEach((col) => {
       this.items.push({
         id: col.id,
         domain: 'colleges',
@@ -50,61 +48,87 @@ class UniversalSearchEngine {
         tags: [
           col.city,
           col.state,
+          'engineering',
           ...(col.courses || []).map((c: any) => c.name || c.branchCode),
           ...(col.entranceExams || []).map((e: any) => `${e.exam} ${e.code}`),
         ],
-        metadata: { slug: col.slug, established: col.established },
+        metadata: { slug: col.slug, established: col.established, category: 'engineering', state: col.state },
       });
     });
 
-    // 2. Index 6,417 Pre-University Colleges
-    (pucData.colleges as any[]).forEach((puc) => {
+    // 2. Index Pre-University Colleges (State-wise)
+    getInstitutionsByScope('puc').forEach((puc) => {
+      const mgmt = (puc.management || puc.managementType || '').toLowerCase();
       this.items.push({
         id: puc.id,
         domain: 'puc',
         title: puc.name,
         code: puc.code,
-        subtitle: `${puc.district}, Karnataka • ${puc.management}`,
-        location: `${puc.district} Karnataka ${puc.address}`,
+        subtitle: `${puc.district || puc.city}, ${puc.state} • ${puc.management || puc.managementType}`,
+        location: `${puc.district || puc.city} ${puc.state} ${puc.address || ''}`,
         category: (puc.streams || []).join(' '),
-        management: puc.management.toLowerCase().includes('government')
+        management: mgmt.includes('government')
           ? 'Government'
-          : puc.management.toLowerCase().includes('aided')
+          : mgmt.includes('aided')
           ? 'Aided'
           : 'Private',
-        tags: [puc.district, puc.code, ...(puc.streams || [])],
-        metadata: { district: puc.district, streams: puc.streams },
+        tags: [puc.district || puc.city, puc.state, puc.code || '', 'puc', ...(puc.streams || [])],
+        metadata: { district: puc.district, streams: puc.streams, category: 'puc', state: puc.state },
       });
     });
 
-    // 3. Index 788 Health Sciences Colleges
-    (medicalData.institutes as any[]).forEach((med) => {
+    // 3. Index Health Sciences & Allied Institutes (Medical, Architecture, Agriculture-Veterinary)
+    getInstitutionsByScope(['medical', 'architecture', 'agriculture-veterinary']).forEach((med) => {
+      const mgmt = (med.managementType || '').toLowerCase();
       this.items.push({
         id: med.id,
         domain: 'medical',
         title: med.name,
         code: med.code,
-        subtitle: `${med.discipline} • ${med.city} • ${med.managementType}`,
-        location: `${med.city} Karnataka ${med.address}`,
-        category: med.discipline,
-        management: med.managementType.toLowerCase().includes('government')
+        subtitle: `${med.discipline || med.category} • ${med.city}, ${med.state} • ${med.managementType || 'Institute'}`,
+        location: `${med.city} ${med.state} ${med.address || ''}`,
+        category: med.discipline || med.category,
+        management: mgmt.includes('government')
           ? 'Government'
-          : med.managementType.toLowerCase().includes('aided')
+          : mgmt.includes('aided')
           ? 'Aided'
           : 'Private',
         seats: med.totalApprovedSeats,
         tags: [
-          med.discipline,
-          med.course,
+          med.discipline || '',
+          med.category,
+          med.state,
+          med.course || '',
           med.city,
-          med.entranceExam,
+          med.entranceExam || '',
           ...(med.coursesOffered || []),
-        ],
+        ].filter(Boolean),
         metadata: {
           govQuotaSeats: med.govQuotaSeats,
           totalApprovedSeats: med.totalApprovedSeats,
           discipline: med.discipline,
+          category: med.category,
+          state: med.state,
         },
+      });
+    });
+
+    // 4. Index Upcoming State-Wise Categories (BBA, MBA, Arts/Science/Commerce, Polytechnic, Law)
+    getInstitutionsByScope(['bba', 'mba', 'arts-science-commerce', 'polytechnic', 'law']).forEach((inst) => {
+      const mgmt = (inst.managementType || inst.type || '').toLowerCase();
+      this.items.push({
+        id: inst.id,
+        domain: 'colleges',
+        title: inst.name,
+        code: inst.code || inst.id,
+        subtitle: `${inst.category.toUpperCase()} • ${inst.city}, ${inst.state}`,
+        location: `${inst.city} ${inst.state}`,
+        category: inst.category,
+        management: mgmt.includes('government') ? 'Government' : mgmt.includes('aided') ? 'Aided' : 'Private',
+        fee: inst.fees,
+        rank: inst.nirfRank2025 || null,
+        tags: [inst.category, inst.city, inst.state, ...(inst.coursesOffered || [])].filter(Boolean),
+        metadata: { slug: inst.slug, category: inst.category, state: inst.state },
       });
     });
 

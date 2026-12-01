@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Metadata } from 'next';
-import collegesData from '@/data/colleges.json';
+import { getInstitutionsByScope } from '@/lib/institutions/repository';
 import pathwaysData from '@/data/careers/pathways.json';
 import branchesData from '@/data/careers/engineeringBranches.json';
 import graduateCareersData from '@/data/careers/graduateCareers.json';
@@ -112,6 +112,7 @@ const HOW_IT_WORKS_STEPS = [
 
 export default function HomePage() {
   // Compute real data numbers dynamically at build time
+  const collegesData = getInstitutionsByScope('engineering');
   const totalColleges = collegesData.length;
   const totalCareerPaths = pathwaysData.items.length + branchesData.items.length + graduateCareersData.items.length;
   const govtExamsCount = examsData.items.filter(

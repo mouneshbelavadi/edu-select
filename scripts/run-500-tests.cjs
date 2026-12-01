@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { loadCategoryInstitutions, loadMedicalAndAlliedInstitutions } = require('./lib/load-institutions.cjs');
 
 const testsPath = path.join(__dirname, '..', 'tests', 'eduselect-500.json');
 const resultsPath = path.join(__dirname, '..', 'tests', 'RESULTS.md');
@@ -8,11 +9,11 @@ console.log('🚀 EXECUTING ALL 500 TEST CASES (PHASE 5)...\n');
 
 const tests = JSON.parse(fs.readFileSync(testsPath, 'utf8'));
 
-// Load application datasets and modules
-const colleges = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'src/data/colleges.json'), 'utf8'));
-const puc = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'src/data/pucColleges.json'), 'utf8'));
-const med = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'src/data/karnatakaMedicalSeats.json'), 'utf8'));
-const cutoffs = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'src/data/kcet2026Cutoffs.json'), 'utf8'));
+// Load application datasets and modules from organized category/state shards
+const colleges = loadCategoryInstitutions('engineering');
+const puc = { colleges: loadCategoryInstitutions('puc') };
+const med = { institutes: loadMedicalAndAlliedInstitutions() };
+const cutoffs = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'src/data/cutoffs/karnataka-kcet-2026.json'), 'utf8'));
 const karPathways = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'src/data/careers/karnatakaPathways.json'), 'utf8'));
 
 // KCET Predictor function simulation

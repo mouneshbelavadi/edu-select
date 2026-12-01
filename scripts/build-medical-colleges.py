@@ -22,7 +22,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW_DIR = os.path.join(ROOT_DIR, 'raw-data')
-OUTPUT_FILE = os.path.join(ROOT_DIR, 'src', 'data', 'karnatakaMedicalSeats.json')
+INST_DIR = os.path.join(ROOT_DIR, 'src', 'data', 'institutions')
 
 def clean_name_and_city(name_str):
     cleaned = re.sub(r'[\r\n]+', ' ', name_str).strip()
@@ -256,27 +256,47 @@ if os.path.exists(nursing_pdf_path):
         nursing_count += 1
     print(f"✔ Parsed {nursing_count} Nursing Colleges")
 
-# Aggregate metadata
-disc_counts = {}
+# Partition strictly by category into src/data/institutions/<category>/karnataka.json
+medical_only = []
+arch_only = []
+agri_vet_only = []
+
 for c in colleges:
-    disc_counts[c['discipline']] = disc_counts.get(c['discipline'], 0) + 1
+    c['state'] = 'Karnataka'
+    c['stateSlug'] = 'karnataka'
+    disc = c.get('discipline')
+    if disc == 'Architecture':
+        c['category'] = 'architecture'
+        arch_only.append(c)
+    elif disc in ('Agriculture', 'Veterinary'):
+        c['category'] = 'agriculture-veterinary'
+        agri_vet_only.append(c)
+    else:
+        c['category'] = 'medical'
+        medical_only.append(c)
 
-output_data = {
-    'metadata': {
-        'title': 'Karnataka Medical, Dental, Pharmacy & Nursing Colleges & Seat Matrix',
-        'academicYear': '2025-2026',
-        'totalInstitutes': len(colleges),
-        'disciplineCounts': disc_counts,
-        'source': 'Official KEA Karnataka Examination Authority Seat Matrix Reports',
-        'counsellingAuthority': 'Karnataka Examination Authority (KEA)',
-    },
-    'institutes': colleges
-}
-
-with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
-    json.dump(output_data, f, indent=2, ensure_ascii=False)
+for cat, items in [
+    ('medical', medical_only),
+    ('architecture', arch_only),
+    ('agriculture-veterinary', agri_vet_only),
+]:
+    out_dir = os.path.join(INST_DIR, cat)
+    os.makedirs(out_dir, exist_ok=True)
+    out_file = os.path.join(out_dir, 'karnataka.json')
+    payload = {
+        'meta': {
+            'category': cat,
+            'state': 'Karnataka',
+            'stateSlug': 'karnataka',
+            'count': len(items),
+            'academicYear': '2025-2026',
+            'source': 'Official KEA Karnataka Examination Authority Seat Matrix Reports',
+        },
+        'items': items,
+    }
+    with open(out_file, 'w', encoding='utf-8') as f:
+        json.dump(payload, f, indent=2, ensure_ascii=False)
 
 print(f"\n🎉 Phase 3 Build Completed Successfully!")
-print(f"📁 Target File: {OUTPUT_FILE}")
-print(f"🏛️ Total Health Sciences Institutes: {len(colleges)}")
-print(f"📊 Discipline Breakdown: {disc_counts}")
+print(f"🏛️ Medical/Allied: {len(medical_only)} | Architecture: {len(arch_only)} | Agri/Vet: {len(agri_vet_only)}")
+print(f"👉 Run 'npm run data:sync' to update registry.json and TypeScript index.")

@@ -14,6 +14,7 @@
 const fs = require('fs');
 const path = require('path');
 const XLSX = require('xlsx');
+const { loadCategoryInstitutions } = require('./lib/load-institutions.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const LOCAL_RAW_DIR = path.join(ROOT_DIR, 'raw-data');
@@ -24,8 +25,7 @@ const SOURCE_DIR = fs.existsSync(LOCAL_RAW_DIR)
 const docWorkbookPath = path.join(SOURCE_DIR, 'DOC-20261010-WA0008.xlsx');
 const templateWorkbookPath = path.join(SOURCE_DIR, 'Karnataka_College_Data_Template-18.xlsx');
 const deptWorkbookPath = path.join(SOURCE_DIR, 'all colleges dept details.xlsx');
-const collegesJsonPath = path.join(ROOT_DIR, 'src', 'data', 'colleges.json');
-const outputJsonPath = path.join(ROOT_DIR, 'src', 'data', 'kcet2026Cutoffs.json');
+const outputJsonPath = path.join(ROOT_DIR, 'src', 'data', 'cutoffs', 'karnataka-kcet-2026.json');
 
 console.log('🏗️  Starting Phase 1: Ingesting & Compiling KEA UGCET 2026 Cutoffs...');
 
@@ -36,11 +36,8 @@ if (!fs.existsSync(masterPath)) {
   process.exit(1);
 }
 
-// 1. Load existing colleges in colleges.json
-let collegesJson = [];
-if (fs.existsSync(collegesJsonPath)) {
-  collegesJson = JSON.parse(fs.readFileSync(collegesJsonPath, 'utf8'));
-}
+// 1. Load existing engineering colleges from partitioned registry
+const collegesJson = loadCategoryInstitutions('engineering');
 const karnatakaColleges = collegesJson.filter((c) => c.state === 'Karnataka');
 
 // Lookup map for existing colleges by normalized name
@@ -399,6 +396,7 @@ for (const item of rawCutoffsMap.values()) {
 compiledCutoffs.sort((a, b) => a.cutoffs.GM - b.cutoffs.GM);
 
 // Write to JSON
+fs.mkdirSync(path.dirname(outputJsonPath), { recursive: true });
 fs.writeFileSync(outputJsonPath, JSON.stringify(compiledCutoffs, null, 2), 'utf8');
 
 console.log('\n🎉 Phase 1 Build Completed Successfully!');

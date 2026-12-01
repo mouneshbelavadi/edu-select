@@ -1,0 +1,1105 @@
+{
+  "meta": {
+    "category": "engineering",
+    "label": "Engineering & Technology",
+    "state": "Haryana",
+    "stateSlug": "haryana",
+    "count": 12,
+    "updatedAt": "2026-12-01T12:37:05.230Z"
+  },
+  "items": [
+    {
+      "id": "rc-haryana-1",
+      "name": "NIT Kurukshetra",
+      "slug": "nit-kurukshetra-haryana",
+      "city": "Kurukshetra",
+      "state": "Haryana",
+      "type": "GOVERNMENT",
+      "typeDetail": "National Institute of Technology - Institute of National Importance",
+      "institutionCategory": "NIT_NEW",
+      "rating": 4.3,
+      "ratingDisplay": "NIRF 2025 #85",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 85,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 125000,
+      "feesMax": 140000,
+      "feesDisplay": "≈ ₹1.25 Lakh/year tuition (₹62,500/semester); waivers by category and family income (est. 2026-27)",
+      "feesIsEstimate": true,
+      "overview": "NIT Kurukshetra is located in Kurukshetra, Haryana. Category: National Institute of Technology - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). NIRF 2025 Engineering rank 85.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-1-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-1-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-1-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-1-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-1-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-1"
+    },
+    {
+      "id": "rc-haryana-2",
+      "name": "IIIT Sonepat",
+      "slug": "iiit-sonepat-haryana",
+      "city": "Sonepat",
+      "state": "Haryana",
+      "type": "GOVERNMENT",
+      "typeDetail": "IIIT (Public-Private Partnership) - Institute of National Importance",
+      "institutionCategory": "IIIT_PPP",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 300000,
+      "feesDisplay": "≈ ₹1.5-3 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "IIIT Sonepat is located in Sonepat, Haryana. Category: IIIT (Public-Private Partnership) - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-2-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-2-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 2,
+      "affiliation": "Autonomous - Institute of National Importance (IIIT PPP Act 2017)",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-2"
+    },
+    {
+      "id": "rc-haryana-3",
+      "name": "J.C. Bose University of Science & Technology, YMCA",
+      "slug": "j-c-bose-university-of-science-and-technology-ymca-haryana",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "J.C. Bose University of Science & Technology, YMCA is located in Faridabad, Haryana. Category: State University / university engineering college. B.Tech admission: HSTES counselling (JEE Main). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "HSTES counselling (JEE Main)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-3-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-3-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-3-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-3-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-3-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-3"
+    },
+    {
+      "id": "rc-haryana-4",
+      "name": "Deenbandhu Chhotu Ram University of Science & Technology (DCRUST)",
+      "slug": "deenbandhu-chhotu-ram-university-of-science-and-technology-dcrust-haryana",
+      "city": "Murthal",
+      "state": "Haryana",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "Deenbandhu Chhotu Ram University of Science & Technology (DCRUST) is located in Murthal, Haryana. Category: State University / university engineering college. B.Tech admission: HSTES counselling (JEE Main). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "HSTES counselling (JEE Main)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-4-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-4-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-4-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-4-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-4-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-4"
+    },
+    {
+      "id": "rc-haryana-5",
+      "name": "Guru Jambheshwar University of Science & Technology",
+      "slug": "guru-jambheshwar-university-of-science-and-technology-haryana",
+      "city": "Hisar",
+      "state": "Haryana",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "Guru Jambheshwar University of Science & Technology is located in Hisar, Haryana. Category: State University / university engineering college. B.Tech admission: HSTES counselling (JEE Main). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "HSTES counselling (JEE Main)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-5-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-5-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-5-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-5-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-5-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-5"
+    },
+    {
+      "id": "rc-haryana-6",
+      "name": "University Institute of Engineering & Technology, Kurukshetra University",
+      "slug": "university-institute-of-engineering-and-technology-kurukshetra-university-haryana",
+      "city": "Kurukshetra",
+      "state": "Haryana",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "University Institute of Engineering & Technology, Kurukshetra University is located in Kurukshetra, Haryana. Category: State University / university engineering college. B.Tech admission: HSTES counselling (JEE Main). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "HSTES counselling (JEE Main)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-6-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-6-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-6-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-6-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-6-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-6"
+    },
+    {
+      "id": "rc-haryana-7",
+      "name": "University Institute of Engineering & Technology, MDU",
+      "slug": "university-institute-of-engineering-and-technology-mdu-haryana",
+      "city": "Rohtak",
+      "state": "Haryana",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "University Institute of Engineering & Technology, MDU is located in Rohtak, Haryana. Category: State University / university engineering college. B.Tech admission: HSTES counselling (JEE Main). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "HSTES counselling (JEE Main)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-7-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-7-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-7-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-7-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-7-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-7"
+    },
+    {
+      "id": "rc-haryana-8",
+      "name": "Amity University Gurugram",
+      "slug": "amity-university-gurugram-haryana",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Amity University Gurugram is located in Gurugram, Haryana. Category: State Private University. B.Tech admission: Own admission (verify). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Own admission (verify)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:Own admission (verify)"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-8-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-8-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-8-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-8-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-8-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-8-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-8-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-8"
+    },
+    {
+      "id": "rc-haryana-9",
+      "name": "Manav Rachna International Institute of Research & Studies (MRIIRS)",
+      "slug": "manav-rachna-international-institute-of-research-and-studies-mriirs-haryana",
+      "city": "Faridabad",
+      "state": "Haryana",
+      "type": "DEEMED",
+      "typeDetail": "Deemed-to-be University",
+      "institutionCategory": "DEEMED",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Manav Rachna International Institute of Research & Studies (MRIIRS) is located in Faridabad, Haryana. Category: Deemed-to-be University. B.Tech admission: Own admission (verify). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Own admission (verify)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:Own admission (verify)"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-9-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-9-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-9-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-9-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-9-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-9-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-9-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "Deemed-to-be University (UGC)",
+      "approval": "UGC (Deemed-to-be University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-9"
+    },
+    {
+      "id": "rc-haryana-10",
+      "name": "BML Munjal University",
+      "slug": "bml-munjal-university-haryana",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "BML Munjal University is located in Gurugram, Haryana. Category: State Private University. B.Tech admission: Own admission (verify). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Own admission (verify)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:Own admission (verify)"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-10-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-10-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-10-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-10-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-10-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-10-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-10-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-10"
+    },
+    {
+      "id": "rc-haryana-11",
+      "name": "The NorthCap University",
+      "slug": "the-northcap-university-haryana",
+      "city": "Gurugram",
+      "state": "Haryana",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "The NorthCap University is located in Gurugram, Haryana. Category: State Private University. B.Tech admission: Own admission (verify). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Own admission (verify)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:Own admission (verify)"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-11-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-11-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-11-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-11-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-11-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-11-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-11-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-11"
+    },
+    {
+      "id": "rc-haryana-12",
+      "name": "SRM University Delhi-NCR, Sonepat",
+      "slug": "srm-university-delhi-ncr-sonepat-haryana",
+      "city": "Sonepat",
+      "state": "Haryana",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "SRM University Delhi-NCR, Sonepat is located in Sonepat, Haryana. Category: State Private University. B.Tech admission: SRMJEEE. Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "SRMJEEE",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:SRMJEEE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-haryana-12-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-12-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-12-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-12-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-12-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-12-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-haryana-12-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/haryana.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "haryana",
+      "uid": "engineering:haryana:rc-haryana-12"
+    }
+  ]
+}

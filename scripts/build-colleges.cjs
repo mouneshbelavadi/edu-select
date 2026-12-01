@@ -1,11 +1,12 @@
 const fs = require('fs');
 const path = require('path');
+const { syncInstitutions, slugify } = require('./sync-institutions.cjs');
 
-const colleges28Path = path.join(__dirname, '..', 'src', 'data', 'colleges28States.json');
-const karnatakaPatchPath = path.join(__dirname, '..', 'src', 'data', 'colleges', 'karnatakaPatch.json');
-const karnatakaAdditionsPath = path.join(__dirname, '..', 'src', 'data', 'colleges', 'karnatakaAdditions.json');
-const realColleges27Path = path.join(__dirname, '..', 'src', 'data', 'colleges', 'realColleges27States.json');
-const outputPath = path.join(__dirname, '..', 'src', 'data', 'colleges.json');
+const colleges28Path = path.join(__dirname, '..', 'src', 'data', 'sources', 'engineering-raw-28states.json');
+const karnatakaPatchPath = path.join(__dirname, '..', 'src', 'data', 'sources', 'engineering-karnataka-patch.json');
+const karnatakaAdditionsPath = path.join(__dirname, '..', 'src', 'data', 'sources', 'engineering-karnataka-additions.json');
+const realColleges27Path = path.join(__dirname, '..', 'src', 'data', 'sources', 'engineering-27states-real.json');
+const engOutDir = path.join(__dirname, '..', 'src', 'data', 'institutions', 'engineering');
 
 console.log('🏗️ Building unified colleges.json dataset...');
 
@@ -151,6 +152,24 @@ sortedStates.forEach((state) => {
   console.log(`  - ${state}: ${countsByState[state]}`);
 });
 
-// 6. Write output to src/data/colleges.json
-fs.writeFileSync(outputPath, JSON.stringify(allColleges, null, 2), 'utf-8');
-console.log(`\n✅ Successfully generated ${outputPath} with ${allColleges.length} institutions.`);
+// 6. Write per-state shards to src/data/institutions/engineering/<state>.json and sync registry
+if (!fs.existsSync(engOutDir)) {
+  fs.mkdirSync(engOutDir, { recursive: true });
+}
+const groupedByState = {};
+allColleges.forEach((c) => {
+  const st = c.state;
+  if (!groupedByState[st]) groupedByState[st] = [];
+  groupedByState[st].push({ ...c, category: 'engineering', stateSlug: slugify(st) });
+});
+Object.entries(groupedByState).forEach(([state, items]) => {
+  const stateSlug = slugify(state);
+  const shardPath = path.join(engOutDir, `${stateSlug}.json`);
+  fs.writeFileSync(
+    shardPath,
+    JSON.stringify({ meta: { category: 'engineering', state, stateSlug, count: items.length }, items }, null, 2),
+    'utf-8'
+  );
+});
+syncInstitutions({ writeNormalizedShards: true });
+console.log(`\n✅ Successfully generated ${Object.keys(groupedByState).length} state shards in ${engOutDir} (${allColleges.length} institutions).`);

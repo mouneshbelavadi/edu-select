@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "category": "mba",
+    "state": "<State Name>",
+    "stateSlug": "<state-slug>",
+    "note": "Save state files as <state-slug>.json inside src/data/institutions/mba/ and run npm run data:sync."
+  },
+  "items": [
+    {
+      "id": "mba-ka-example-1",
+      "name": "Example Business School",
+      "city": "Bengaluru",
+      "managementType": "Private",
+      "fees": 450000,
+      "coursesOffered": [
+        "MBA Finance",
+        "MBA Marketing",
+        "PGDM"
+      ],
+      "entranceExam": "CAT / PGCET / CMAT",
+      "affiliation": "VTU / AICTE",
+      "approval": "AICTE"
+    }
+  ]
+}

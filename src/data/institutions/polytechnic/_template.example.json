@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "category": "polytechnic",
+    "state": "<State Name>",
+    "stateSlug": "<state-slug>",
+    "note": "Save state files as <state-slug>.json inside src/data/institutions/polytechnic/ and run npm run data:sync."
+  },
+  "items": []
+}

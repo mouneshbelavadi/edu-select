@@ -6,7 +6,7 @@ import useSWR from 'swr';
 import { ALL_INDIAN_STATES } from '@/lib/constants';
 import { StateCardImage } from '@/components/features/StateCardImage';
 import { MapPinIcon } from '@/components/ui/Icons';
-import collegesData from '@/data/colleges.json';
+import registryData from '@/data/institutions/registry.json';
 
 const fetcher = (url: string) => fetch(url).then((res) => res.json());
 
@@ -26,16 +26,9 @@ export default function ExploreStatesPage() {
 
   const topCollegesByState = useMemo(() => {
     const map: Record<string, string[]> = {};
-    const sorted = [...(collegesData as any[])].sort((a, b) => {
-      const aRank = a.nirfRank2025 || 9999;
-      const bRank = b.nirfRank2025 || 9999;
-      return aRank - bRank;
-    });
-    sorted.forEach((col) => {
-      if (!map[col.state]) map[col.state] = [];
-      if (map[col.state].length < 3) {
-        map[col.state].push(col.name);
-      }
+    const engStates = (registryData as any)?.categories?.engineering?.states || {};
+    Object.entries(engStates).forEach(([stateName, info]: [string, any]) => {
+      map[stateName] = (info.topInstitutes || []).map((t: any) => t.name);
     });
     return map;
   }, []);

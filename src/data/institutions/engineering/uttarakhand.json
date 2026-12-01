@@ -1,0 +1,872 @@
+{
+  "meta": {
+    "category": "engineering",
+    "label": "Engineering & Technology",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "count": 9,
+    "updatedAt": "2026-12-01T12:37:05.239Z"
+  },
+  "items": [
+    {
+      "id": "rc-uttarakhand-1",
+      "name": "IIT Roorkee",
+      "slug": "iit-roorkee-uttarakhand",
+      "city": "Roorkee",
+      "state": "Uttarakhand",
+      "type": "GOVERNMENT",
+      "typeDetail": "Indian Institute of Technology - Institute of National Importance",
+      "institutionCategory": "IIT",
+      "rating": 4.9,
+      "ratingDisplay": "NIRF 2025 #6",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 6,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 200000,
+      "feesMax": 220000,
+      "feesDisplay": "≈ ₹2 Lakh/year tuition (₹1 Lakh/semester); fee remission for SC/ST/PwD and by family income (est. 2026)",
+      "feesIsEstimate": true,
+      "overview": "IIT Roorkee is located in Roorkee, Uttarakhand. Category: Indian Institute of Technology - Institute of National Importance. B.Tech admission: JEE Advanced (JoSAA). NIRF 2025 Engineering rank 6.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Advanced (JoSAA)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JA"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-uttarakhand-1-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-1-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-1-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-1-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-1-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-1-c6",
+          "name": "B.Tech Chemical Engineering",
+          "branchCode": "CHE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-1-c7",
+          "name": "B.Tech Metallurgical and Materials Engineering",
+          "branchCode": "MME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/uttarakhand.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "uttarakhand",
+      "uid": "engineering:uttarakhand:rc-uttarakhand-1"
+    },
+    {
+      "id": "rc-uttarakhand-2",
+      "name": "UPES",
+      "slug": "upes-uttarakhand",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": 4.6,
+      "ratingDisplay": "NIRF 2025 #43",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 43,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "UPES is located in Dehradun, Uttarakhand. Category: State Private University. B.Tech admission: UPESEAT / JEE Main. NIRF 2025 Engineering rank 43.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "UPESEAT / JEE Main",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:UPESEAT / JEE Main"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-uttarakhand-2-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-2-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-2-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-2-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-2-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-2-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-2-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/uttarakhand.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "uttarakhand",
+      "uid": "engineering:uttarakhand:rc-uttarakhand-2"
+    },
+    {
+      "id": "rc-uttarakhand-3",
+      "name": "Graphic Era (Deemed to be University)",
+      "slug": "graphic-era-deemed-to-be-university-uttarakhand",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "type": "DEEMED",
+      "typeDetail": "Deemed-to-be University",
+      "institutionCategory": "DEEMED",
+      "rating": 4.4,
+      "ratingDisplay": "NIRF 2025 #52",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 52,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Graphic Era (Deemed to be University) is located in Dehradun, Uttarakhand. Category: Deemed-to-be University. B.Tech admission: Own admission (verify). NIRF 2025 Engineering rank 52.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Own admission (verify)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:Own admission (verify)"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-uttarakhand-3-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-3-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-3-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-3-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-3-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-3-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-3-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "Deemed-to-be University (UGC)",
+      "approval": "UGC (Deemed-to-be University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/uttarakhand.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "uttarakhand",
+      "uid": "engineering:uttarakhand:rc-uttarakhand-3"
+    },
+    {
+      "id": "rc-uttarakhand-4",
+      "name": "NIT Uttarakhand",
+      "slug": "nit-uttarakhand-uttarakhand",
+      "city": "Srinagar (Garhwal)",
+      "state": "Uttarakhand",
+      "type": "GOVERNMENT",
+      "typeDetail": "National Institute of Technology - Institute of National Importance",
+      "institutionCategory": "NIT_NEW",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 125000,
+      "feesMax": 140000,
+      "feesDisplay": "≈ ₹1.25 Lakh/year tuition (₹62,500/semester); waivers by category and family income (est. 2026-27)",
+      "feesIsEstimate": true,
+      "overview": "NIT Uttarakhand is located in Srinagar (Garhwal), Uttarakhand. Category: National Institute of Technology - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-uttarakhand-4-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-4-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-4-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-4-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-4-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/uttarakhand.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "uttarakhand",
+      "uid": "engineering:uttarakhand:rc-uttarakhand-4"
+    },
+    {
+      "id": "rc-uttarakhand-5",
+      "name": "G.B. Pant University of Agriculture & Technology - College of Technology",
+      "slug": "g-b-pant-university-of-agriculture-and-technology-college-of-technology-uttarakhand",
+      "city": "Pantnagar",
+      "state": "Uttarakhand",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "G.B. Pant University of Agriculture & Technology - College of Technology is located in Pantnagar, Uttarakhand. Category: State University / university engineering college. B.Tech admission: Uttarakhand state counselling (JEE Main; verify 2026). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Uttarakhand state counselling (JEE Main; verify 2026)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-uttarakhand-5-c1",
+          "name": "B.Tech Agricultural Engineering",
+          "branchCode": "AGRI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-5-c2",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-5-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-5-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-5-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-5-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 6,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/uttarakhand.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "uttarakhand",
+      "uid": "engineering:uttarakhand:rc-uttarakhand-5"
+    },
+    {
+      "id": "rc-uttarakhand-6",
+      "name": "G.B. Pant Institute of Engineering & Technology",
+      "slug": "g-b-pant-institute-of-engineering-and-technology-uttarakhand",
+      "city": "Pauri",
+      "state": "Uttarakhand",
+      "type": "GOVERNMENT",
+      "typeDetail": "State Government engineering college",
+      "institutionCategory": "STATE",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "G.B. Pant Institute of Engineering & Technology is located in Pauri, Uttarakhand. Category: State Government engineering college. B.Tech admission: Uttarakhand state counselling (JEE Main; verify 2026). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Uttarakhand state counselling (JEE Main; verify 2026)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-uttarakhand-6-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-6-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-6-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-6-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-6-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Veer Madho Singh Bhandari Uttarakhand Technical University",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/uttarakhand.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "uttarakhand",
+      "uid": "engineering:uttarakhand:rc-uttarakhand-6"
+    },
+    {
+      "id": "rc-uttarakhand-7",
+      "name": "THDC Institute of Hydropower Engineering & Technology",
+      "slug": "thdc-institute-of-hydropower-engineering-and-technology-uttarakhand",
+      "city": "Tehri",
+      "state": "Uttarakhand",
+      "type": "GOVERNMENT",
+      "typeDetail": "State Government engineering college",
+      "institutionCategory": "STATE",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "THDC Institute of Hydropower Engineering & Technology is located in Tehri, Uttarakhand. Category: State Government engineering college. B.Tech admission: Uttarakhand state counselling (JEE Main; verify 2026). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Uttarakhand state counselling (JEE Main; verify 2026)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-uttarakhand-7-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-7-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-7-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-7-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-7-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Veer Madho Singh Bhandari Uttarakhand Technical University",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/uttarakhand.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "uttarakhand",
+      "uid": "engineering:uttarakhand:rc-uttarakhand-7"
+    },
+    {
+      "id": "rc-uttarakhand-8",
+      "name": "DIT University",
+      "slug": "dit-university-uttarakhand",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "DIT University is located in Dehradun, Uttarakhand. Category: State Private University. B.Tech admission: Own admission (verify). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Own admission (verify)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:Own admission (verify)"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-uttarakhand-8-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-8-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-8-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-8-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-8-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-8-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-8-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/uttarakhand.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "uttarakhand",
+      "uid": "engineering:uttarakhand:rc-uttarakhand-8"
+    },
+    {
+      "id": "rc-uttarakhand-9",
+      "name": "Graphic Era Hill University",
+      "slug": "graphic-era-hill-university-uttarakhand",
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Graphic Era Hill University is located in Dehradun, Uttarakhand. Category: State Private University. B.Tech admission: Own admission (verify). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Own admission (verify)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:Own admission (verify)"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-uttarakhand-9-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-9-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-9-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-9-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-9-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-9-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-uttarakhand-9-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/uttarakhand.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "uttarakhand",
+      "uid": "engineering:uttarakhand:rc-uttarakhand-9"
+    }
+  ]
+}

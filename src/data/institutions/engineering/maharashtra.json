@@ -1,0 +1,1267 @@
+{
+  "meta": {
+    "category": "engineering",
+    "label": "Engineering & Technology",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "count": 15,
+    "updatedAt": "2026-12-01T12:37:05.233Z"
+  },
+  "items": [
+    {
+      "id": "rc-maharashtra-1",
+      "name": "IIT Bombay",
+      "slug": "iit-bombay-maharashtra",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "type": "GOVERNMENT",
+      "typeDetail": "Indian Institute of Technology - Institute of National Importance",
+      "institutionCategory": "IIT",
+      "rating": 4.9,
+      "ratingDisplay": "NIRF 2025 #3",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 3,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 200000,
+      "feesMax": 220000,
+      "feesDisplay": "≈ ₹2 Lakh/year tuition (₹1 Lakh/semester); fee remission for SC/ST/PwD and by family income (est. 2026)",
+      "feesIsEstimate": true,
+      "overview": "IIT Bombay is located in Mumbai, Maharashtra. Category: Indian Institute of Technology - Institute of National Importance. B.Tech admission: JEE Advanced (JoSAA). NIRF 2025 Engineering rank 3.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Advanced (JoSAA)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JA"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-1-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-1-c2",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-1-c3",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-1-c4",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-1-c5",
+          "name": "B.Tech Chemical Engineering",
+          "branchCode": "CHE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-1-c6",
+          "name": "B.Tech Aerospace Engineering",
+          "branchCode": "AERO",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-1-c7",
+          "name": "B.Tech Metallurgical and Materials Engineering",
+          "branchCode": "MME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-1"
+    },
+    {
+      "id": "rc-maharashtra-2",
+      "name": "Institute of Chemical Technology (ICT)",
+      "slug": "institute-of-chemical-technology-ict-maharashtra",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "type": "DEEMED",
+      "typeDetail": "State-funded Deemed-to-be University",
+      "institutionCategory": "STATE_DEEMED",
+      "rating": 4.6,
+      "ratingDisplay": "NIRF 2025 #41",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 41,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 50000,
+      "feesMax": 150000,
+      "feesDisplay": "≈ ₹50,000-1.5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Institute of Chemical Technology (ICT) is located in Mumbai, Maharashtra. Category: State-funded Deemed-to-be University. B.Tech admission: MHT CET / JEE Main (CAP). NIRF 2025 Engineering rank 41.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "MHT CET / JEE Main (CAP)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-2-c1",
+          "name": "B.Tech Chemical Engineering",
+          "branchCode": "CHE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-2-c2",
+          "name": "B.Tech Food Technology",
+          "branchCode": "FT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 2,
+      "affiliation": "Deemed-to-be University (state-funded)",
+      "approval": "UGC",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-2"
+    },
+    {
+      "id": "rc-maharashtra-3",
+      "name": "Visvesvaraya NIT (VNIT) Nagpur",
+      "slug": "visvesvaraya-nit-vnit-nagpur-maharashtra",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "type": "GOVERNMENT",
+      "typeDetail": "National Institute of Technology - Institute of National Importance",
+      "institutionCategory": "NIT",
+      "rating": 4.6,
+      "ratingDisplay": "NIRF 2025 #44",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 44,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 125000,
+      "feesMax": 140000,
+      "feesDisplay": "≈ ₹1.25 Lakh/year tuition (₹62,500/semester); waivers by category and family income (est. 2026-27)",
+      "feesIsEstimate": true,
+      "overview": "Visvesvaraya NIT (VNIT) Nagpur is located in Nagpur, Maharashtra. Category: National Institute of Technology - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). NIRF 2025 Engineering rank 44.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-3-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-3-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-3-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-3-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-3-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-3-c6",
+          "name": "B.Tech Chemical Engineering",
+          "branchCode": "CHE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-3-c7",
+          "name": "B.Tech Metallurgical and Materials Engineering",
+          "branchCode": "MME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-3"
+    },
+    {
+      "id": "rc-maharashtra-4",
+      "name": "Symbiosis Institute of Technology, Symbiosis International",
+      "slug": "symbiosis-institute-of-technology-symbiosis-international-maharashtra",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "type": "DEEMED",
+      "typeDetail": "Deemed-to-be University",
+      "institutionCategory": "DEEMED",
+      "rating": 4.6,
+      "ratingDisplay": "NIRF 2025 #46",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 46,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Symbiosis Institute of Technology, Symbiosis International is located in Pune, Maharashtra. Category: Deemed-to-be University. B.Tech admission: SET / JEE Main (verify). NIRF 2025 Engineering rank 46.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "SET / JEE Main (verify)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:SET / JEE Main (verify)"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-4-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-4-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-4-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-4-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-4-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-4-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-4-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "Deemed-to-be University (UGC)",
+      "approval": "UGC (Deemed-to-be University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-4"
+    },
+    {
+      "id": "rc-maharashtra-5",
+      "name": "COEP Technological University",
+      "slug": "coep-technological-university-maharashtra",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": 4.3,
+      "ratingDisplay": "NIRF 2025 #90",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 90,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "COEP Technological University is located in Pune, Maharashtra. Category: State University / university engineering college. B.Tech admission: MHT CET / JEE Main (CAP). NIRF 2025 Engineering rank 90.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "MHT CET / JEE Main (CAP)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-5-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-5-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-5-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-5-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-5-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-5-c6",
+          "name": "B.Tech Metallurgical and Materials Engineering",
+          "branchCode": "MME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-5-c7",
+          "name": "B.Tech Industrial / Production Engineering",
+          "branchCode": "IPE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-5"
+    },
+    {
+      "id": "rc-maharashtra-6",
+      "name": "Defence Institute of Advanced Technology (DIAT)",
+      "slug": "defence-institute-of-advanced-technology-diat-maharashtra",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "type": "GOVERNMENT",
+      "typeDetail": "Deemed university funded by DRDO",
+      "institutionCategory": "CENTRAL_DEEMED",
+      "rating": 4.3,
+      "ratingDisplay": "NIRF 2025 #92",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 92,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 20000,
+      "feesMax": 125000,
+      "feesDisplay": "≈ ₹20,000-1.25 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Defence Institute of Advanced Technology (DIAT) is located in Pune, Maharashtra. Category: Deemed university funded by DRDO. B.Tech admission: GATE (PG). NIRF 2025 Engineering rank 92.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "GATE (PG)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:GATE (PG)"
+      ],
+      "routeNote": null,
+      "courses": [],
+      "coursesNote": "DIAT mainly offers M.Tech and PhD - no regular B.Tech intake (verify).",
+      "totalBranchesOffered": 0,
+      "affiliation": "Deemed-to-be University (centrally funded)",
+      "approval": "UGC / Ministry of Education",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-6"
+    },
+    {
+      "id": "rc-maharashtra-7",
+      "name": "Veermata Jijabai Technological Institute (VJTI)",
+      "slug": "veermata-jijabai-technological-institute-vjti-maharashtra",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "type": "GOVERNMENT",
+      "typeDetail": "State Government engineering college",
+      "institutionCategory": "STATE",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "Veermata Jijabai Technological Institute (VJTI) is located in Mumbai, Maharashtra. Category: State Government engineering college. B.Tech admission: MHT CET / JEE Main (CAP). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "MHT CET / JEE Main (CAP)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-7-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-7-c2",
+          "name": "B.Tech Information Technology",
+          "branchCode": "IT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-7-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-7-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-7-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-7-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-7-c7",
+          "name": "B.Tech Textile Technology",
+          "branchCode": "TEX",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-7-c8",
+          "name": "B.Tech Industrial / Production Engineering",
+          "branchCode": "IPE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 8,
+      "affiliation": "State university (autonomous college)",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-7"
+    },
+    {
+      "id": "rc-maharashtra-8",
+      "name": "IIIT Nagpur",
+      "slug": "iiit-nagpur-maharashtra",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "type": "GOVERNMENT",
+      "typeDetail": "IIIT (Public-Private Partnership) - Institute of National Importance",
+      "institutionCategory": "IIIT_PPP",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 300000,
+      "feesDisplay": "≈ ₹1.5-3 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "IIIT Nagpur is located in Nagpur, Maharashtra. Category: IIIT (Public-Private Partnership) - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-8-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-8-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 2,
+      "affiliation": "Autonomous - Institute of National Importance (IIIT PPP Act 2017)",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-8"
+    },
+    {
+      "id": "rc-maharashtra-9",
+      "name": "IIIT Pune",
+      "slug": "iiit-pune-maharashtra",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "type": "GOVERNMENT",
+      "typeDetail": "IIIT (Public-Private Partnership) - Institute of National Importance",
+      "institutionCategory": "IIIT_PPP",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 300000,
+      "feesDisplay": "≈ ₹1.5-3 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "IIIT Pune is located in Pune, Maharashtra. Category: IIIT (Public-Private Partnership) - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-9-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-9-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 2,
+      "affiliation": "Autonomous - Institute of National Importance (IIIT PPP Act 2017)",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-9"
+    },
+    {
+      "id": "rc-maharashtra-10",
+      "name": "Sardar Patel Institute of Technology (SPIT)",
+      "slug": "sardar-patel-institute-of-technology-spit-maharashtra",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "type": "PRIVATE",
+      "typeDetail": "Private engineering college (affiliated)",
+      "institutionCategory": "PRIVATE",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 100000,
+      "feesMax": 300000,
+      "feesDisplay": "≈ ₹1-3 Lakh/year; government-quota seats lower (est.)",
+      "feesIsEstimate": true,
+      "overview": "Sardar Patel Institute of Technology (SPIT) is located in Mumbai, Maharashtra. Category: Private engineering college (affiliated). B.Tech admission: MHT CET / JEE Main (CAP). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "MHT CET / JEE Main (CAP)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-10-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-10-c2",
+          "name": "B.Tech Information Technology",
+          "branchCode": "IT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-10-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 3,
+      "affiliation": "State university (autonomous college)",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-10"
+    },
+    {
+      "id": "rc-maharashtra-11",
+      "name": "Walchand College of Engineering",
+      "slug": "walchand-college-of-engineering-maharashtra",
+      "city": "Sangli",
+      "state": "Maharashtra",
+      "type": "PRIVATE",
+      "typeDetail": "Government-aided private college (autonomous)",
+      "institutionCategory": "AIDED",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 50000,
+      "feesMax": 150000,
+      "feesDisplay": "≈ ₹50,000-1.5 Lakh/year; government-quota seats lower (est.)",
+      "feesIsEstimate": true,
+      "overview": "Walchand College of Engineering is located in Sangli, Maharashtra. Category: Government-aided private college (autonomous). B.Tech admission: MHT CET / JEE Main (CAP). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "MHT CET / JEE Main (CAP)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-11-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-11-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-11-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-11-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-11-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State university (autonomous college)",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-11"
+    },
+    {
+      "id": "rc-maharashtra-12",
+      "name": "Government College of Engineering, Chhatrapati Sambhajinagar",
+      "slug": "government-college-of-engineering-chhatrapati-sambhajinagar-maharashtra",
+      "city": "Chhatrapati Sambhajinagar",
+      "state": "Maharashtra",
+      "type": "GOVERNMENT",
+      "typeDetail": "State Government engineering college",
+      "institutionCategory": "STATE",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "Government College of Engineering, Chhatrapati Sambhajinagar is located in Chhatrapati Sambhajinagar, Maharashtra. Category: State Government engineering college. B.Tech admission: MHT CET / JEE Main (CAP). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "MHT CET / JEE Main (CAP)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-12-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-12-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-12-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-12-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-12-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State university (autonomous college)",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-12"
+    },
+    {
+      "id": "rc-maharashtra-13",
+      "name": "Pune Institute of Computer Technology (PICT)",
+      "slug": "pune-institute-of-computer-technology-pict-maharashtra",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "type": "PRIVATE",
+      "typeDetail": "Private engineering college (affiliated)",
+      "institutionCategory": "PRIVATE",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 100000,
+      "feesMax": 300000,
+      "feesDisplay": "≈ ₹1-3 Lakh/year; government-quota seats lower (est.)",
+      "feesIsEstimate": true,
+      "overview": "Pune Institute of Computer Technology (PICT) is located in Pune, Maharashtra. Category: Private engineering college (affiliated). B.Tech admission: MHT CET / JEE Main (CAP). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "MHT CET / JEE Main (CAP)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-13-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-13-c2",
+          "name": "B.Tech Information Technology",
+          "branchCode": "IT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-13-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 3,
+      "affiliation": "State university (autonomous college)",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-13"
+    },
+    {
+      "id": "rc-maharashtra-14",
+      "name": "Vishwakarma Institute of Technology (VIT Pune)",
+      "slug": "vishwakarma-institute-of-technology-vit-pune-maharashtra",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "type": "PRIVATE",
+      "typeDetail": "Private engineering college (affiliated)",
+      "institutionCategory": "PRIVATE",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 100000,
+      "feesMax": 300000,
+      "feesDisplay": "≈ ₹1-3 Lakh/year; government-quota seats lower (est.)",
+      "feesIsEstimate": true,
+      "overview": "Vishwakarma Institute of Technology (VIT Pune) is located in Pune, Maharashtra. Category: Private engineering college (affiliated). B.Tech admission: MHT CET / JEE Main (CAP). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "MHT CET / JEE Main (CAP)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-14-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-14-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-14-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-14-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-14-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State university (autonomous college)",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-14"
+    },
+    {
+      "id": "rc-maharashtra-15",
+      "name": "Dr. Babasaheb Ambedkar Technological University (DBATU)",
+      "slug": "dr-babasaheb-ambedkar-technological-university-dbatu-maharashtra",
+      "city": "Lonere",
+      "state": "Maharashtra",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "Dr. Babasaheb Ambedkar Technological University (DBATU) is located in Lonere, Maharashtra. Category: State University / university engineering college. B.Tech admission: MHT CET / JEE Main (CAP). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "MHT CET / JEE Main (CAP)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-maharashtra-15-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-15-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-15-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-15-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-maharashtra-15-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/maharashtra.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "maharashtra",
+      "uid": "engineering:maharashtra:rc-maharashtra-15"
+    }
+  ]
+}

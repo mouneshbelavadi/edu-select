@@ -8,14 +8,14 @@
 const fs = require('fs');
 const path = require('path');
 
+const { loadCategoryInstitutions } = require('./lib/load-institutions.cjs');
+
 // 1. Load Data
 const pathways = require('../src/data/careers/pathways.json').items;
 const branches = require('../src/data/careers/engineeringBranches.json').items;
 const grad = require('../src/data/careers/graduateCareers.json').items;
 const govt = require('../src/data/careers/govtJobs.json').items;
-const colleges = Array.isArray(require('../src/data/colleges.json'))
-  ? require('../src/data/colleges.json')
-  : require('../src/data/colleges.json').colleges;
+const colleges = loadCategoryInstitutions('engineering');
 const clusters = require('../src/data/careers/careerClusters.json').items;
 const exams = require('../src/data/careers/exams.json').items;
 

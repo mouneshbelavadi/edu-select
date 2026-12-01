@@ -9,11 +9,12 @@
 const fs = require('fs');
 const path = require('path');
 const XLSX = require('xlsx');
+const { syncInstitutions } = require('./sync-institutions.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const LOCAL_RAW_DIR = path.join(ROOT_DIR, 'raw-data');
 const SOURCE_FILE = path.join(LOCAL_RAW_DIR, 'dpue_colleges.xlsx');
-const OUTPUT_FILE = path.join(ROOT_DIR, 'src', 'data', 'pucColleges.json');
+const OUTPUT_FILE = path.join(ROOT_DIR, 'src', 'data', 'institutions', 'puc', 'karnataka.json');
 
 console.log('🏗️  Starting Phase 2: Ingesting & Compiling Karnataka DPUE PU Colleges...');
 
@@ -100,29 +101,38 @@ rawRows.forEach((r, idx) => {
     id: `puc-${collegeCode.toLowerCase()}-${idx}`,
     code: collegeCode,
     name: collegeName,
+    category: 'puc',
     district,
+    city: district,
     management,
+    managementType: management,
     address,
     year: rawYear || undefined,
     streams,
     state: 'Karnataka',
+    stateSlug: 'karnataka',
   });
 });
 
 const output = {
-  metadata: {
+  meta: {
+    category: 'puc',
+    state: 'Karnataka',
+    stateSlug: 'karnataka',
+    count: colleges.length,
     title: 'Karnataka Department of Pre-University Education (DPUE) Colleges Directory',
     academicYear: '2025-2026',
-    totalColleges: colleges.length,
     districtsCount: Object.keys(districtCounts).length,
     districtBreakdown: districtCounts,
     managementBreakdown: typeCounts,
-    generatedAt: new Date().toISOString(),
+    updatedAt: new Date().toISOString(),
   },
-  colleges,
+  items: colleges,
 };
 
+fs.mkdirSync(path.dirname(OUTPUT_FILE), { recursive: true });
 fs.writeFileSync(OUTPUT_FILE, JSON.stringify(output, null, 2), 'utf8');
+syncInstitutions({ writeNormalizedShards: true });
 
 console.log(`\n🎉 Phase 2 Build Completed Successfully!`);
 console.log(`📁 Target File: ${OUTPUT_FILE}`);

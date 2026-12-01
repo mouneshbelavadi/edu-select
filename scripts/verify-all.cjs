@@ -19,6 +19,11 @@
 const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
+const {
+  loadCategoryInstitutions,
+  loadMedicalAndAlliedInstitutions,
+  loadRegistry,
+} = require('./lib/load-institutions.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const skipBuild = process.argv.includes('--skip-build');
@@ -57,25 +62,24 @@ function fail(msg) {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// 1. Colleges Dataset Verification
+// 1. Colleges Dataset Verification (Partitioned Engineering Shards)
 // ─────────────────────────────────────────────────────────────────────────────
 function verifyColleges() {
   header('SUITE 1: 455 Engineering Colleges Dataset Verification');
   let suiteFailed = false;
 
-  const collegesPath = path.join(ROOT_DIR, 'src', 'data', 'colleges.json');
-  if (!fs.existsSync(collegesPath)) {
-    fail('src/data/colleges.json does not exist. Run "npm run data:colleges" first.');
+  const registry = loadRegistry();
+  if (!registry) {
+    fail('src/data/institutions/registry.json does not exist. Run "npm run data:sync" first.');
     failedSuites.push('Colleges Dataset');
     return;
   }
 
-  const raw = fs.readFileSync(collegesPath, 'utf8');
   let colleges;
   try {
-    colleges = JSON.parse(raw);
+    colleges = loadCategoryInstitutions('engineering');
   } catch (err) {
-    fail(`JSON parse error in colleges.json: ${err.message}`);
+    fail(`Error reading engineering shards: ${err.message}`);
     failedSuites.push('Colleges Dataset');
     return;
   }
@@ -137,9 +141,9 @@ function verifyKCETCutoffs() {
   header('SUITE 1B: KEA UGCET 2026 Cutoff Matrix & Predictor Dataset');
   let suiteFailed = false;
 
-  const kcetPath = path.join(ROOT_DIR, 'src', 'data', 'kcet2026Cutoffs.json');
+  const kcetPath = path.join(ROOT_DIR, 'src', 'data', 'cutoffs', 'karnataka-kcet-2026.json');
   if (!fs.existsSync(kcetPath)) {
-    fail('src/data/kcet2026Cutoffs.json does not exist. Run "npm run data:kcet" first.');
+    fail('src/data/cutoffs/karnataka-kcet-2026.json does not exist. Run "npm run data:kcet" first.');
     failedSuites.push('KCET 2026 Cutoffs');
     return;
   }
@@ -206,23 +210,15 @@ function verifyPUCColleges() {
   header('SUITE 1C: Karnataka DPUE Pre-University Colleges (Phase 2)');
   let suiteFailed = false;
 
-  const pucPath = path.join(ROOT_DIR, 'src', 'data', 'pucColleges.json');
-  if (!fs.existsSync(pucPath)) {
-    fail('src/data/pucColleges.json does not exist. Run "npm run data:puc" first.');
-    failedSuites.push('Karnataka PUC Colleges');
-    return;
-  }
-
-  let pucData;
+  let colleges;
   try {
-    pucData = JSON.parse(fs.readFileSync(pucPath, 'utf8'));
+    colleges = loadCategoryInstitutions('puc');
   } catch (err) {
-    fail(`JSON parse error in pucColleges.json: ${err.message}`);
+    fail(`Error reading PUC shards: ${err.message}`);
     failedSuites.push('Karnataka PUC Colleges');
     return;
   }
 
-  const colleges = pucData.colleges || [];
   if (colleges.length >= 6000) {
     success(`Total Karnataka PU colleges: ${colleges.length} institutes (target: >= 6,000)`);
   } else {
@@ -266,23 +262,15 @@ function verifyMedicalSeats() {
   header('SUITE 1D: Karnataka Medical & Allied Health Seats (Phase 3)');
   let suiteFailed = false;
 
-  const medPath = path.join(ROOT_DIR, 'src', 'data', 'karnatakaMedicalSeats.json');
-  if (!fs.existsSync(medPath)) {
-    fail('src/data/karnatakaMedicalSeats.json does not exist. Run "npm run data:medical" first.');
-    failedSuites.push('Medical & Allied Seats');
-    return;
-  }
-
-  let medData;
+  let institutes;
   try {
-    medData = JSON.parse(fs.readFileSync(medPath, 'utf8'));
+    institutes = loadMedicalAndAlliedInstitutions();
   } catch (err) {
-    fail(`JSON parse error in karnatakaMedicalSeats.json: ${err.message}`);
+    fail(`Error reading medical & allied shards: ${err.message}`);
     failedSuites.push('Medical & Allied Seats');
     return;
   }
 
-  const institutes = medData.institutes || [];
   if (institutes.length >= 700) {
     success(`Total health sciences institutes: ${institutes.length} colleges (target: >= 700)`);
   } else {
@@ -705,6 +693,57 @@ function verifyBuild() {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
+// 1F. Partitioned Institution Registry & Zero-Clash Integrity
+// ─────────────────────────────────────────────────────────────────────────────
+function verifyInstitutionRegistry() {
+  header('SUITE 1F: Category/State Isolation & Zero-Clash Integrity');
+  let suiteFailed = false;
+
+  const registry = loadRegistry();
+  if (!registry || !registry.categories) {
+    fail('Missing or invalid src/data/institutions/registry.json');
+    failedSuites.push('Institution Registry');
+    return;
+  }
+
+  const allIds = new Set();
+  const allSlugs = new Set();
+  let totalChecked = 0;
+
+  for (const [cat, info] of Object.entries(registry.categories)) {
+    const items = loadCategoryInstitutions(cat);
+    for (const item of items) {
+      totalChecked++;
+      if (item.category !== cat) {
+        fail(`Category mismatch: ${item.id} has category="${item.category}" inside "${cat}"`);
+        suiteFailed = true;
+      }
+      if (!item.state || !item.stateSlug) {
+        fail(`Missing state/stateSlug on ${item.id} in category "${cat}"`);
+        suiteFailed = true;
+      }
+      if (allIds.has(item.id)) {
+        fail(`Global ID collision detected: "${item.id}"`);
+        suiteFailed = true;
+      }
+      if (allSlugs.has(item.slug)) {
+        fail(`Global slug collision detected: "${item.slug}"`);
+        suiteFailed = true;
+      }
+      allIds.add(item.id);
+      allSlugs.add(item.slug);
+    }
+  }
+
+  if (!suiteFailed) {
+    success(`Verified ${totalChecked} institutions across all categories: 0 ID clashes, 0 slug clashes, 100% category/state isolated`);
+    passedSuites.push('Institution Registry');
+  } else {
+    failedSuites.push('Institution Registry');
+  }
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
 // Master Runner & Summary
 // ─────────────────────────────────────────────────────────────────────────────
 function main() {
@@ -717,6 +756,7 @@ function main() {
   verifyPUCColleges();
   verifyMedicalSeats();
   verifyKarnatakaPathways();
+  verifyInstitutionRegistry();
   verifyCareers();
   verifyInfrastructure();
   verifySecurity();

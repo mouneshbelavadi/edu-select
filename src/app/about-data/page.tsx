@@ -10,7 +10,7 @@ import examsData from '@/data/careers/exams.json';
 import engineeringBranchesData from '@/data/careers/engineeringBranches.json';
 import graduateCareersData from '@/data/careers/graduateCareers.json';
 import govtJobsData from '@/data/careers/govtJobs.json';
-import colleges27States from '@/data/colleges/realColleges27States.json';
+import { getInstitutionRegistry } from '@/lib/institutions/repository';
 
 export const metadata: Metadata = {
   title: 'Data Sources & Methodology — EduSelect',
@@ -19,13 +19,19 @@ export const metadata: Metadata = {
 };
 
 export default function AboutDataPage() {
+  const registry = getInstitutionRegistry();
+  const engTotal = registry.categories.engineering?.totalCount || 455;
+  const engStates = registry.categories.engineering?.statesCount || 28;
+  const medTotal = registry.categories.medical?.totalCount || 1548;
+  const pucTotal = registry.categories.puc?.totalCount || 6417;
+
   const datasets = [
     {
-      name: '28-State Real Colleges Database',
-      meta: (colleges27States as any).meta || {
-        dataset: 'realColleges27States',
-        description: '455 engineering institutions across all 28 Indian states with NIRF 2025 rankings, verified VTU colleges, and state quota admission paths.',
-        compiledOn: '2026-10-04',
+      name: `${engStates}-State Real Engineering Colleges Database`,
+      meta: {
+        dataset: 'institutions/engineering/*',
+        description: `${engTotal} engineering institutions across ${engStates} Indian states with NIRF 2025 rankings, verified VTU colleges, and state quota admission paths.`,
+        compiledOn: registry.generatedAt?.slice(0, 10) || '2026-12-01',
         sources: [
           { title: 'National Institutional Ranking Framework (NIRF)', url: 'https://www.nirfindia.org' },
           { title: 'Karnataka Examination Authority (KEA / KCET)', url: 'https://cetsonline.karnataka.gov.in/kea/' },
@@ -33,7 +39,31 @@ export default function AboutDataPage() {
           { title: 'Joint Seat Allocation Authority (JoSAA)', url: 'https://josaa.nic.in' },
         ],
       },
-      count: '455 Colleges',
+      count: `${engTotal} Colleges`,
+    },
+    {
+      name: 'Medical, Dental & Allied Health Institutions',
+      meta: {
+        dataset: 'institutions/medical/*',
+        description: `${medTotal} Health Sciences seats (MBBS, BDS, Pharmacy, Nursing, Physiotherapy, AYUSH, Allied Health, BNYS) cleanly separated from Architecture and Agriculture.`,
+        compiledOn: registry.generatedAt?.slice(0, 10) || '2026-12-01',
+        sources: [
+          { title: 'Karnataka Examination Authority (KEA)', url: 'https://cetsonline.karnataka.gov.in/kea/' },
+        ],
+      },
+      count: `${medTotal} Institutes`,
+    },
+    {
+      name: 'Pre-University (PU) Colleges Directory',
+      meta: {
+        dataset: 'institutions/puc/*',
+        description: `${pucTotal} DPUE Pre-University colleges across 32 Karnataka districts covering Science, Commerce, and Arts streams.`,
+        compiledOn: registry.generatedAt?.slice(0, 10) || '2026-12-01',
+        sources: [
+          { title: 'Dept. of Pre-University Education (DPUE Karnataka)', url: 'https://pue.karnataka.gov.in' },
+        ],
+      },
+      count: `${pucTotal} PU Colleges`,
     },
     {
       name: 'Career Pathways & Qualification Matrix',

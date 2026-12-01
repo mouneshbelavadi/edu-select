@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import medicalData from '@/data/karnatakaMedicalSeats.json';
+import { getInstitutionsByScope } from '@/lib/institutions/repository';
 
 export const dynamic = 'force-dynamic';
 
@@ -10,26 +10,40 @@ export async function GET(request: NextRequest) {
     const discipline = (searchParams.get('discipline') || '').trim();
     const management = (searchParams.get('management') || '').trim();
     const city = (searchParams.get('city') || '').trim();
+    const state = (searchParams.get('state') || '').trim();
     const page = Math.max(1, parseInt(searchParams.get('page') || '1', 10));
     const limit = Math.min(100, Math.max(10, parseInt(searchParams.get('limit') || '30', 10)));
 
-    let filtered = medicalData.institutes;
+    // Load from clean partitioned shards: medical + separated allied categories (architecture, agriculture-veterinary)
+    const allInstitutes = getInstitutionsByScope(
+      ['medical', 'agriculture-veterinary', 'architecture'],
+      state && state !== 'All' ? state : undefined
+    );
+
+    const disciplineCounts: Record<string, number> = {};
+    allInstitutes.forEach((inst) => {
+      if (inst.discipline) {
+        disciplineCounts[inst.discipline] = (disciplineCounts[inst.discipline] || 0) + 1;
+      }
+    });
+
+    let filtered = allInstitutes;
 
     if (discipline && discipline !== 'All') {
       filtered = filtered.filter(
-        (c) => c.discipline.toLowerCase() === discipline.toLowerCase()
+        (c) => (c.discipline || '').toLowerCase() === discipline.toLowerCase()
       );
     }
 
     if (management && management !== 'All') {
       filtered = filtered.filter((c) =>
-        c.managementType.toLowerCase().includes(management.toLowerCase())
+        (c.managementType || '').toLowerCase().includes(management.toLowerCase())
       );
     }
 
     if (city && city !== 'All') {
       filtered = filtered.filter((c) =>
-        c.city.toLowerCase() === city.toLowerCase()
+        (c.city || '').toLowerCase() === city.toLowerCase()
       );
     }
 
@@ -37,9 +51,10 @@ export async function GET(request: NextRequest) {
       filtered = filtered.filter(
         (c) =>
           c.name.toLowerCase().includes(search) ||
-          c.code.toLowerCase().includes(search) ||
-          c.city.toLowerCase().includes(search) ||
-          c.course.toLowerCase().includes(search)
+          (c.code || '').toLowerCase().includes(search) ||
+          (c.city || '').toLowerCase().includes(search) ||
+          (c.state || '').toLowerCase().includes(search) ||
+          (c.course || '').toLowerCase().includes(search)
       );
     }
 
@@ -56,7 +71,12 @@ export async function GET(request: NextRequest) {
         total,
         totalPages,
       },
-      metadata: medicalData.metadata,
+      metadata: {
+        title: 'Medical, Dental, Pharmacy, Nursing & Allied Health Colleges',
+        academicYear: '2025-2026',
+        totalInstitutes: allInstitutes.length,
+        disciplineCounts,
+      },
     });
   } catch (error) {
     console.error('Error fetching medical colleges:', error);

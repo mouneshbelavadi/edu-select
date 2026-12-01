@@ -1,0 +1,902 @@
+{
+  "version": "2.0.0",
+  "generatedAt": "2026-12-01T12:44:53.731Z",
+  "totalInstitutions": 8507,
+  "categories": {
+    "engineering": {
+      "category": "engineering",
+      "label": "Engineering & Technology",
+      "totalCount": 455,
+      "statesCount": 28,
+      "states": {
+        "Andhra Pradesh": {
+          "state": "Andhra Pradesh",
+          "stateSlug": "andhra-pradesh",
+          "count": 15,
+          "file": "src/data/institutions/engineering/andhra-pradesh.json",
+          "topInstitutes": [
+            {
+              "id": "rc-andhra-pradesh-5",
+              "name": "Koneru Lakshmaiah Education Foundation (KL University)",
+              "city": "Guntur",
+              "nirfRank2025": 35
+            },
+            {
+              "id": "rc-andhra-pradesh-1",
+              "name": "IIT Tirupati",
+              "city": "Tirupati",
+              "nirfRank2025": 57
+            },
+            {
+              "id": "rc-andhra-pradesh-6",
+              "name": "Vignan's Foundation for Science, Technology & Research",
+              "city": "Guntur",
+              "nirfRank2025": 80
+            }
+          ]
+        },
+        "Arunachal Pradesh": {
+          "state": "Arunachal Pradesh",
+          "stateSlug": "arunachal-pradesh",
+          "count": 2,
+          "file": "src/data/institutions/engineering/arunachal-pradesh.json",
+          "topInstitutes": [
+            {
+              "id": "rc-arunachal-pradesh-1",
+              "name": "NIT Arunachal Pradesh",
+              "city": "Jote",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-arunachal-pradesh-2",
+              "name": "North Eastern Regional Institute of Science & Technology (NERIST)",
+              "city": "Nirjuli, Itanagar",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Assam": {
+          "state": "Assam",
+          "stateSlug": "assam",
+          "count": 14,
+          "file": "src/data/institutions/engineering/assam.json",
+          "topInstitutes": [
+            {
+              "id": "rc-assam-1",
+              "name": "IIT Guwahati",
+              "city": "Guwahati",
+              "nirfRank2025": 8
+            },
+            {
+              "id": "rc-assam-2",
+              "name": "NIT Silchar",
+              "city": "Silchar",
+              "nirfRank2025": 50
+            },
+            {
+              "id": "rc-assam-3",
+              "name": "IIIT Guwahati",
+              "city": "Guwahati",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Bihar": {
+          "state": "Bihar",
+          "stateSlug": "bihar",
+          "count": 12,
+          "file": "src/data/institutions/engineering/bihar.json",
+          "topInstitutes": [
+            {
+              "id": "rc-bihar-1",
+              "name": "IIT Patna",
+              "city": "Patna",
+              "nirfRank2025": 19
+            },
+            {
+              "id": "rc-bihar-2",
+              "name": "NIT Patna",
+              "city": "Patna",
+              "nirfRank2025": 53
+            },
+            {
+              "id": "rc-bihar-3",
+              "name": "IIIT Bhagalpur",
+              "city": "Bhagalpur",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Chhattisgarh": {
+          "state": "Chhattisgarh",
+          "stateSlug": "chhattisgarh",
+          "count": 11,
+          "file": "src/data/institutions/engineering/chhattisgarh.json",
+          "topInstitutes": [
+            {
+              "id": "rc-chhattisgarh-1",
+              "name": "IIT Bhilai",
+              "city": "Bhilai",
+              "nirfRank2025": 72
+            },
+            {
+              "id": "rc-chhattisgarh-2",
+              "name": "NIT Raipur",
+              "city": "Raipur",
+              "nirfRank2025": 86
+            },
+            {
+              "id": "rc-chhattisgarh-3",
+              "name": "Dr. SPM IIIT Naya Raipur",
+              "city": "Naya Raipur",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Goa": {
+          "state": "Goa",
+          "stateSlug": "goa",
+          "count": 8,
+          "file": "src/data/institutions/engineering/goa.json",
+          "topInstitutes": [
+            {
+              "id": "rc-goa-1",
+              "name": "IIT Goa",
+              "city": "Ponda",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-goa-2",
+              "name": "NIT Goa",
+              "city": "Ponda",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-goa-3",
+              "name": "BITS Pilani - K K Birla Goa Campus",
+              "city": "Zuarinagar",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Gujarat": {
+          "state": "Gujarat",
+          "stateSlug": "gujarat",
+          "count": 13,
+          "file": "src/data/institutions/engineering/gujarat.json",
+          "topInstitutes": [
+            {
+              "id": "rc-gujarat-1",
+              "name": "IIT Gandhinagar",
+              "city": "Gandhinagar",
+              "nirfRank2025": 25
+            },
+            {
+              "id": "rc-gujarat-2",
+              "name": "Sardar Vallabhbhai NIT (SVNIT) Surat",
+              "city": "Surat",
+              "nirfRank2025": 66
+            },
+            {
+              "id": "rc-gujarat-3",
+              "name": "Pandit Deendayal Energy University (PDEU)",
+              "city": "Gandhinagar",
+              "nirfRank2025": 98
+            }
+          ]
+        },
+        "Haryana": {
+          "state": "Haryana",
+          "stateSlug": "haryana",
+          "count": 12,
+          "file": "src/data/institutions/engineering/haryana.json",
+          "topInstitutes": [
+            {
+              "id": "rc-haryana-1",
+              "name": "NIT Kurukshetra",
+              "city": "Kurukshetra",
+              "nirfRank2025": 85
+            },
+            {
+              "id": "rc-haryana-2",
+              "name": "IIIT Sonepat",
+              "city": "Sonepat",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-haryana-3",
+              "name": "J.C. Bose University of Science & Technology, YMCA",
+              "city": "Faridabad",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Himachal Pradesh": {
+          "state": "Himachal Pradesh",
+          "stateSlug": "himachal-pradesh",
+          "count": 9,
+          "file": "src/data/institutions/engineering/himachal-pradesh.json",
+          "topInstitutes": [
+            {
+              "id": "rc-himachal-pradesh-1",
+              "name": "IIT Mandi",
+              "city": "Mandi",
+              "nirfRank2025": 26
+            },
+            {
+              "id": "rc-himachal-pradesh-2",
+              "name": "NIT Hamirpur",
+              "city": "Hamirpur",
+              "nirfRank2025": 97
+            },
+            {
+              "id": "rc-himachal-pradesh-3",
+              "name": "IIIT Una",
+              "city": "Una",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Jharkhand": {
+          "state": "Jharkhand",
+          "stateSlug": "jharkhand",
+          "count": 10,
+          "file": "src/data/institutions/engineering/jharkhand.json",
+          "topInstitutes": [
+            {
+              "id": "rc-jharkhand-1",
+              "name": "IIT (ISM) Dhanbad",
+              "city": "Dhanbad",
+              "nirfRank2025": 15
+            },
+            {
+              "id": "rc-jharkhand-2",
+              "name": "Birla Institute of Technology (BIT) Mesra",
+              "city": "Ranchi",
+              "nirfRank2025": 51
+            },
+            {
+              "id": "rc-jharkhand-3",
+              "name": "NIT Jamshedpur",
+              "city": "Jamshedpur",
+              "nirfRank2025": 82
+            }
+          ]
+        },
+        "Karnataka": {
+          "state": "Karnataka",
+          "stateSlug": "karnataka",
+          "count": 185,
+          "file": "src/data/institutions/engineering/karnataka.json",
+          "topInstitutes": [
+            {
+              "id": "rc-karnataka-1",
+              "name": "NIT Karnataka, Surathkal",
+              "city": "Surathkal (Mangalore)",
+              "nirfRank2025": 17
+            },
+            {
+              "id": "rc-karnataka-2",
+              "name": "Manipal Institute of Technology (MAHE)",
+              "city": "Manipal",
+              "nirfRank2025": 59
+            },
+            {
+              "id": "rc-karnataka-3",
+              "name": "IIIT Bangalore",
+              "city": "Bangalore",
+              "nirfRank2025": 69
+            }
+          ]
+        },
+        "Kerala": {
+          "state": "Kerala",
+          "stateSlug": "kerala",
+          "count": 14,
+          "file": "src/data/institutions/engineering/kerala.json",
+          "topInstitutes": [
+            {
+              "id": "rc-kerala-1",
+              "name": "NIT Calicut",
+              "city": "Kozhikode",
+              "nirfRank2025": 21
+            },
+            {
+              "id": "rc-kerala-2",
+              "name": "Amrita Vishwa Vidyapeetham - Amritapuri",
+              "city": "Kollam",
+              "nirfRank2025": 23
+            },
+            {
+              "id": "rc-kerala-3",
+              "name": "Indian Institute of Space Science & Technology (IIST)",
+              "city": "Thiruvananthapuram",
+              "nirfRank2025": 61
+            }
+          ]
+        },
+        "Madhya Pradesh": {
+          "state": "Madhya Pradesh",
+          "stateSlug": "madhya-pradesh",
+          "count": 13,
+          "file": "src/data/institutions/engineering/madhya-pradesh.json",
+          "topInstitutes": [
+            {
+              "id": "rc-madhya-pradesh-1",
+              "name": "IIT Indore",
+              "city": "Indore",
+              "nirfRank2025": 12
+            },
+            {
+              "id": "rc-madhya-pradesh-2",
+              "name": "Maulana Azad NIT (MANIT) Bhopal",
+              "city": "Bhopal",
+              "nirfRank2025": 81
+            },
+            {
+              "id": "rc-madhya-pradesh-3",
+              "name": "ABV-IIITM Gwalior",
+              "city": "Gwalior",
+              "nirfRank2025": 96
+            }
+          ]
+        },
+        "Maharashtra": {
+          "state": "Maharashtra",
+          "stateSlug": "maharashtra",
+          "count": 15,
+          "file": "src/data/institutions/engineering/maharashtra.json",
+          "topInstitutes": [
+            {
+              "id": "rc-maharashtra-1",
+              "name": "IIT Bombay",
+              "city": "Mumbai",
+              "nirfRank2025": 3
+            },
+            {
+              "id": "rc-maharashtra-2",
+              "name": "Institute of Chemical Technology (ICT)",
+              "city": "Mumbai",
+              "nirfRank2025": 41
+            },
+            {
+              "id": "rc-maharashtra-3",
+              "name": "Visvesvaraya NIT (VNIT) Nagpur",
+              "city": "Nagpur",
+              "nirfRank2025": 44
+            }
+          ]
+        },
+        "Manipur": {
+          "state": "Manipur",
+          "stateSlug": "manipur",
+          "count": 4,
+          "file": "src/data/institutions/engineering/manipur.json",
+          "topInstitutes": [
+            {
+              "id": "rc-manipur-1",
+              "name": "NIT Manipur",
+              "city": "Imphal",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-manipur-2",
+              "name": "IIIT Manipur",
+              "city": "Imphal",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-manipur-3",
+              "name": "Manipur Institute of Technology",
+              "city": "Imphal",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Meghalaya": {
+          "state": "Meghalaya",
+          "stateSlug": "meghalaya",
+          "count": 3,
+          "file": "src/data/institutions/engineering/meghalaya.json",
+          "topInstitutes": [
+            {
+              "id": "rc-meghalaya-1",
+              "name": "NIT Meghalaya",
+              "city": "Shillong (Sohra campus)",
+              "nirfRank2025": 83
+            },
+            {
+              "id": "rc-meghalaya-2",
+              "name": "NEHU School of Technology",
+              "city": "Shillong",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-meghalaya-3",
+              "name": "University of Science & Technology Meghalaya (USTM)",
+              "city": "Baridua (Ri-Bhoi)",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Mizoram": {
+          "state": "Mizoram",
+          "stateSlug": "mizoram",
+          "count": 2,
+          "file": "src/data/institutions/engineering/mizoram.json",
+          "topInstitutes": [
+            {
+              "id": "rc-mizoram-1",
+              "name": "NIT Mizoram",
+              "city": "Aizawl",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-mizoram-2",
+              "name": "Mizoram University - School of Engineering & Technology",
+              "city": "Aizawl",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Nagaland": {
+          "state": "Nagaland",
+          "stateSlug": "nagaland",
+          "count": 3,
+          "file": "src/data/institutions/engineering/nagaland.json",
+          "topInstitutes": [
+            {
+              "id": "rc-nagaland-1",
+              "name": "NIT Nagaland",
+              "city": "Chumukedima",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-nagaland-2",
+              "name": "Nagaland University - School of Engineering & Technology",
+              "city": "Dimapur",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-nagaland-3",
+              "name": "St. Joseph University",
+              "city": "Chümoukedima",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Odisha": {
+          "state": "Odisha",
+          "stateSlug": "odisha",
+          "count": 13,
+          "file": "src/data/institutions/engineering/odisha.json",
+          "topInstitutes": [
+            {
+              "id": "rc-odisha-1",
+              "name": "NIT Rourkela",
+              "city": "Rourkela",
+              "nirfRank2025": 13
+            },
+            {
+              "id": "rc-odisha-2",
+              "name": "Siksha 'O' Anusandhan (SOA)",
+              "city": "Bhubaneswar",
+              "nirfRank2025": 22
+            },
+            {
+              "id": "rc-odisha-3",
+              "name": "Kalinga Institute of Industrial Technology (KIIT)",
+              "city": "Bhubaneswar",
+              "nirfRank2025": 36
+            }
+          ]
+        },
+        "Punjab": {
+          "state": "Punjab",
+          "stateSlug": "punjab",
+          "count": 12,
+          "file": "src/data/institutions/engineering/punjab.json",
+          "topInstitutes": [
+            {
+              "id": "rc-punjab-1",
+              "name": "Thapar Institute of Engineering & Technology",
+              "city": "Patiala",
+              "nirfRank2025": 29
+            },
+            {
+              "id": "rc-punjab-2",
+              "name": "Chandigarh University",
+              "city": "Mohali",
+              "nirfRank2025": 31
+            },
+            {
+              "id": "rc-punjab-3",
+              "name": "IIT Ropar",
+              "city": "Rupnagar",
+              "nirfRank2025": 32
+            }
+          ]
+        },
+        "Rajasthan": {
+          "state": "Rajasthan",
+          "stateSlug": "rajasthan",
+          "count": 13,
+          "file": "src/data/institutions/engineering/rajasthan.json",
+          "topInstitutes": [
+            {
+              "id": "rc-rajasthan-1",
+              "name": "BITS Pilani",
+              "city": "Pilani",
+              "nirfRank2025": 11
+            },
+            {
+              "id": "rc-rajasthan-2",
+              "name": "IIT Jodhpur",
+              "city": "Jodhpur",
+              "nirfRank2025": 27
+            },
+            {
+              "id": "rc-rajasthan-3",
+              "name": "Malaviya NIT (MNIT) Jaipur",
+              "city": "Jaipur",
+              "nirfRank2025": 42
+            }
+          ]
+        },
+        "Sikkim": {
+          "state": "Sikkim",
+          "stateSlug": "sikkim",
+          "count": 3,
+          "file": "src/data/institutions/engineering/sikkim.json",
+          "topInstitutes": [
+            {
+              "id": "rc-sikkim-1",
+              "name": "NIT Sikkim",
+              "city": "Ravangla",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-sikkim-2",
+              "name": "Sikkim Manipal Institute of Technology (SMIT)",
+              "city": "Majitar",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-sikkim-3",
+              "name": "College of Agricultural Engineering & Post-Harvest Technology (CAU)",
+              "city": "Ranipool",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Tamil Nadu": {
+          "state": "Tamil Nadu",
+          "stateSlug": "tamil-nadu",
+          "count": 15,
+          "file": "src/data/institutions/engineering/tamil-nadu.json",
+          "topInstitutes": [
+            {
+              "id": "rc-tamil-nadu-1",
+              "name": "IIT Madras",
+              "city": "Chennai",
+              "nirfRank2025": 1
+            },
+            {
+              "id": "rc-tamil-nadu-2",
+              "name": "NIT Tiruchirappalli",
+              "city": "Tiruchirappalli",
+              "nirfRank2025": 9
+            },
+            {
+              "id": "rc-tamil-nadu-3",
+              "name": "SRM Institute of Science & Technology",
+              "city": "Chennai",
+              "nirfRank2025": 14
+            }
+          ]
+        },
+        "Telangana": {
+          "state": "Telangana",
+          "stateSlug": "telangana",
+          "count": 12,
+          "file": "src/data/institutions/engineering/telangana.json",
+          "topInstitutes": [
+            {
+              "id": "rc-telangana-1",
+              "name": "IIT Hyderabad",
+              "city": "Sangareddy (Hyderabad)",
+              "nirfRank2025": 7
+            },
+            {
+              "id": "rc-telangana-2",
+              "name": "NIT Warangal",
+              "city": "Warangal",
+              "nirfRank2025": 28
+            },
+            {
+              "id": "rc-telangana-3",
+              "name": "IIIT Hyderabad",
+              "city": "Hyderabad",
+              "nirfRank2025": 38
+            }
+          ]
+        },
+        "Tripura": {
+          "state": "Tripura",
+          "stateSlug": "tripura",
+          "count": 4,
+          "file": "src/data/institutions/engineering/tripura.json",
+          "topInstitutes": [
+            {
+              "id": "rc-tripura-1",
+              "name": "NIT Agartala",
+              "city": "Jirania (Agartala)",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-tripura-2",
+              "name": "IIIT Agartala",
+              "city": "Agartala",
+              "nirfRank2025": null
+            },
+            {
+              "id": "rc-tripura-3",
+              "name": "Tripura Institute of Technology",
+              "city": "Narsingarh (Agartala)",
+              "nirfRank2025": null
+            }
+          ]
+        },
+        "Uttar Pradesh": {
+          "state": "Uttar Pradesh",
+          "stateSlug": "uttar-pradesh",
+          "count": 15,
+          "file": "src/data/institutions/engineering/uttar-pradesh.json",
+          "topInstitutes": [
+            {
+              "id": "rc-uttar-pradesh-1",
+              "name": "IIT Kanpur",
+              "city": "Kanpur",
+              "nirfRank2025": 4
+            },
+            {
+              "id": "rc-uttar-pradesh-2",
+              "name": "IIT (BHU) Varanasi",
+              "city": "Varanasi",
+              "nirfRank2025": 10
+            },
+            {
+              "id": "rc-uttar-pradesh-3",
+              "name": "Aligarh Muslim University - Z.H. College of Engineering & Technology",
+              "city": "Aligarh",
+              "nirfRank2025": 34
+            }
+          ]
+        },
+        "Uttarakhand": {
+          "state": "Uttarakhand",
+          "stateSlug": "uttarakhand",
+          "count": 9,
+          "file": "src/data/institutions/engineering/uttarakhand.json",
+          "topInstitutes": [
+            {
+              "id": "rc-uttarakhand-1",
+              "name": "IIT Roorkee",
+              "city": "Roorkee",
+              "nirfRank2025": 6
+            },
+            {
+              "id": "rc-uttarakhand-2",
+              "name": "UPES",
+              "city": "Dehradun",
+              "nirfRank2025": 43
+            },
+            {
+              "id": "rc-uttarakhand-3",
+              "name": "Graphic Era (Deemed to be University)",
+              "city": "Dehradun",
+              "nirfRank2025": 52
+            }
+          ]
+        },
+        "West Bengal": {
+          "state": "West Bengal",
+          "stateSlug": "west-bengal",
+          "count": 14,
+          "file": "src/data/institutions/engineering/west-bengal.json",
+          "topInstitutes": [
+            {
+              "id": "rc-west-bengal-1",
+              "name": "IIT Kharagpur",
+              "city": "Kharagpur",
+              "nirfRank2025": 5
+            },
+            {
+              "id": "rc-west-bengal-2",
+              "name": "Jadavpur University - Faculty of Engineering & Technology",
+              "city": "Kolkata",
+              "nirfRank2025": 18
+            },
+            {
+              "id": "rc-west-bengal-3",
+              "name": "NIT Durgapur",
+              "city": "Durgapur",
+              "nirfRank2025": 49
+            }
+          ]
+        }
+      }
+    },
+    "medical": {
+      "category": "medical",
+      "label": "Medical & Allied Health",
+      "totalCount": 1548,
+      "statesCount": 1,
+      "states": {
+        "Karnataka": {
+          "state": "Karnataka",
+          "stateSlug": "karnataka",
+          "count": 1548,
+          "file": "src/data/institutions/medical/karnataka.json",
+          "topInstitutes": [
+            {
+              "id": "med-m001-mbbs",
+              "name": "Bangalore Medical College and Research Institute, Bangalore",
+              "city": "Bengaluru",
+              "nirfRank2025": null
+            },
+            {
+              "id": "med-m002-mbbs",
+              "name": "Dr BR Ambedkar Medical College, Bangalore",
+              "city": "Bengaluru",
+              "nirfRank2025": null
+            },
+            {
+              "id": "med-m003-mbbs",
+              "name": "Kempegowda Institute of Medical Sciences, Bangalore",
+              "city": "Bengaluru",
+              "nirfRank2025": null
+            }
+          ]
+        }
+      }
+    },
+    "puc": {
+      "category": "puc",
+      "label": "Pre-University (PU / 11th-12th)",
+      "totalCount": 6417,
+      "statesCount": 1,
+      "states": {
+        "Karnataka": {
+          "state": "Karnataka",
+          "stateSlug": "karnataka",
+          "count": 6417,
+          "file": "src/data/institutions/puc/karnataka.json",
+          "topInstitutes": [
+            {
+              "id": "puc-eb0006-0",
+              "name": "Basaveshwar Arts Pu Col",
+              "city": "Bagalkote",
+              "nirfRank2025": null
+            },
+            {
+              "id": "puc-eb0007-1",
+              "name": "Basaveshwar Pu College",
+              "city": "Bagalkote",
+              "nirfRank2025": null
+            },
+            {
+              "id": "puc-eb0008-2",
+              "name": "Govt Pu College For Girls",
+              "city": "Bagalkote",
+              "nirfRank2025": null
+            }
+          ]
+        }
+      }
+    },
+    "bba": {
+      "category": "bba",
+      "label": "BBA & Undergraduate Management",
+      "totalCount": 0,
+      "statesCount": 0,
+      "states": {}
+    },
+    "mba": {
+      "category": "mba",
+      "label": "MBA & PG Management",
+      "totalCount": 0,
+      "statesCount": 0,
+      "states": {}
+    },
+    "architecture": {
+      "category": "architecture",
+      "label": "Architecture & Planning",
+      "totalCount": 34,
+      "statesCount": 1,
+      "states": {
+        "Karnataka": {
+          "state": "Karnataka",
+          "stateSlug": "karnataka",
+          "count": 34,
+          "file": "src/data/institutions/architecture/karnataka.json",
+          "topInstitutes": [
+            {
+              "id": "arch-ka-e190-architecture",
+              "name": "Acharya N R V School of Architecture",
+              "city": "Karnataka",
+              "nirfRank2025": null
+            },
+            {
+              "id": "arch-ka-e243-architecture",
+              "name": "Adithya Academy of Architecture and Design",
+              "city": "Bengaluru",
+              "nirfRank2025": null
+            },
+            {
+              "id": "arch-ka-e261-architecture",
+              "name": "Angadi School of Architecture",
+              "city": "Belagavi",
+              "nirfRank2025": null
+            }
+          ]
+        }
+      }
+    },
+    "agriculture-veterinary": {
+      "category": "agriculture-veterinary",
+      "label": "Agriculture & Veterinary Sciences",
+      "totalCount": 53,
+      "statesCount": 1,
+      "states": {
+        "Karnataka": {
+          "state": "Karnataka",
+          "stateSlug": "karnataka",
+          "count": 53,
+          "file": "src/data/institutions/agriculture-veterinary/karnataka.json",
+          "topInstitutes": [
+            {
+              "id": "agri-ka-n035-b-sc--hons--agriculture",
+              "name": "Adichunchanagiri College of Agricultural Sciences",
+              "city": "Tumakuru",
+              "nirfRank2025": null
+            },
+            {
+              "id": "agri-ka-n038-b-sc--hons--agriculture",
+              "name": "Alva's Institute Of Agricultural Sciences and Technology",
+              "city": "Karnataka",
+              "nirfRank2025": null
+            },
+            {
+              "id": "agri-ka-n031-b-sc--hons--agriculture",
+              "name": "College of Agriculture",
+              "city": "Karnataka",
+              "nirfRank2025": null
+            }
+          ]
+        }
+      }
+    },
+    "arts-science-commerce": {
+      "category": "arts-science-commerce",
+      "label": "Arts, Science & Commerce Degrees",
+      "totalCount": 0,
+      "statesCount": 0,
+      "states": {}
+    },
+    "polytechnic": {
+      "category": "polytechnic",
+      "label": "Polytechnic & Diploma Institutes",
+      "totalCount": 0,
+      "statesCount": 0,
+      "states": {}
+    },
+    "law": {
+      "category": "law",
+      "label": "Law & Legal Studies",
+      "totalCount": 0,
+      "statesCount": 0,
+      "states": {}
+    }
+  }
+}

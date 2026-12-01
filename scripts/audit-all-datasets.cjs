@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { loadCategoryInstitutions, loadMedicalAndAlliedInstitutions } = require('./lib/load-institutions.cjs');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 
@@ -35,9 +36,9 @@ const auditResults = {
   careers: { totalPathways: 0, brokenLinks: [], schemaErrors: [] }
 };
 
-// 1. Audit colleges.json
+// 1. Audit engineering colleges
 try {
-  const colleges = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'src/data/colleges.json'), 'utf8'));
+  const colleges = loadCategoryInstitutions('engineering');
   auditResults.colleges.total = colleges.length;
   const seenIds = new Set();
   const seenNameCity = new Set();
@@ -82,10 +83,9 @@ try {
   console.error('Error auditing colleges:', e);
 }
 
-// 2. Audit pucColleges.json
+// 2. Audit PUC colleges
 try {
-  const pucData = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'src/data/pucColleges.json'), 'utf8'));
-  const colleges = pucData.colleges || [];
+  const colleges = loadCategoryInstitutions('puc');
   auditResults.puc.total = colleges.length;
   const seenCodes = new Set();
 
@@ -108,10 +108,9 @@ try {
   console.error('Error auditing puc:', e);
 }
 
-// 3. Audit karnatakaMedicalSeats.json
+// 3. Audit medical & allied seats
 try {
-  const medData = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'src/data/karnatakaMedicalSeats.json'), 'utf8'));
-  const institutes = medData.institutes || [];
+  const institutes = loadMedicalAndAlliedInstitutions();
   auditResults.medical.total = institutes.length;
 
   institutes.forEach((inst, idx) => {
@@ -145,11 +144,11 @@ try {
   console.error('Error auditing medical:', e);
 }
 
-// 4. Audit kcet2026Cutoffs.json
+// 4. Audit cutoffs/karnataka-kcet-2026.json
 try {
-  const cutoffs = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'src/data/kcet2026Cutoffs.json'), 'utf8'));
+  const cutoffs = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'src/data/cutoffs/karnataka-kcet-2026.json'), 'utf8'));
   auditResults.kcet.total = cutoffs.length;
-  const colleges = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'src/data/colleges.json'), 'utf8'));
+  const colleges = loadCategoryInstitutions('engineering');
   const collegeSlugs = new Set(colleges.map(c => c.slug));
   const collegeNames = new Set(colleges.map(c => c.name.toLowerCase().trim()));
 

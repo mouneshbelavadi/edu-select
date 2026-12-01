@@ -10,7 +10,7 @@ import engineeringBranchesData from '@/data/careers/engineeringBranches.json';
 import examsData from '@/data/careers/exams.json';
 import govtJobsData from '@/data/careers/govtJobs.json';
 import graduateCareersData from '@/data/careers/graduateCareers.json';
-import collegesData from '@/data/colleges.json';
+import { getInstitutionsByScope } from '@/lib/institutions/repository';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -20,7 +20,7 @@ const branches = (engineeringBranchesData as any).items || [];
 const exams = (examsData as any).items || [];
 const govtJobs = (govtJobsData as any).items || [];
 const graduateCareers = (graduateCareersData as any).items || [];
-const colleges = Array.isArray(collegesData) ? collegesData : (collegesData as any).colleges || [];
+const colleges = getInstitutionsByScope('engineering');
 
 interface ChatMessage {
   role: 'user' | 'assistant';

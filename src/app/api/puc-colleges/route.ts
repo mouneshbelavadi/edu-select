@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import pucData from '@/data/pucColleges.json';
+import { getInstitutionsByScope } from '@/lib/institutions/repository';
 
 export const dynamic = 'force-dynamic';
 
@@ -10,26 +10,32 @@ export async function GET(request: NextRequest) {
     const district = (searchParams.get('district') || '').trim();
     const management = (searchParams.get('management') || '').trim();
     const stream = (searchParams.get('stream') || '').trim();
+    const state = (searchParams.get('state') || '').trim();
     const page = Math.max(1, parseInt(searchParams.get('page') || '1', 10));
     const limit = Math.min(100, Math.max(10, parseInt(searchParams.get('limit') || '30', 10)));
 
-    let filtered = pucData.colleges;
+    const allPuc = getInstitutionsByScope('puc', state && state !== 'All' ? state : undefined);
+    const districtsSet = new Set(allPuc.map((c) => c.district).filter(Boolean));
+
+    let filtered = allPuc;
 
     if (district && district !== 'All') {
       filtered = filtered.filter(
-        (c) => c.district.toLowerCase() === district.toLowerCase()
+        (c) => (c.district || '').toLowerCase() === district.toLowerCase()
       );
     }
 
     if (management && management !== 'All') {
       filtered = filtered.filter((c) =>
-        c.management.toLowerCase().includes(management.toLowerCase())
+        (c.management || c.managementType || '').toLowerCase().includes(management.toLowerCase())
       );
     }
 
     if (stream && stream !== 'All') {
-      filtered = filtered.filter((c) =>
-        c.streams.some((s) => s.toLowerCase() === stream.toLowerCase())
+      filtered = filtered.filter(
+        (c) =>
+          Array.isArray(c.streams) &&
+          c.streams.some((s: string) => s.toLowerCase() === stream.toLowerCase())
       );
     }
 
@@ -37,9 +43,10 @@ export async function GET(request: NextRequest) {
       filtered = filtered.filter(
         (c) =>
           c.name.toLowerCase().includes(search) ||
-          c.code.toLowerCase().includes(search) ||
-          c.address.toLowerCase().includes(search) ||
-          c.district.toLowerCase().includes(search)
+          (c.code || '').toLowerCase().includes(search) ||
+          (c.address || '').toLowerCase().includes(search) ||
+          (c.district || '').toLowerCase().includes(search) ||
+          (c.state || '').toLowerCase().includes(search)
       );
     }
 
@@ -56,7 +63,12 @@ export async function GET(request: NextRequest) {
         total,
         totalPages,
       },
-      metadata: pucData.metadata,
+      metadata: {
+        title: 'Pre-University (PU) Colleges Directory',
+        academicYear: '2025-2026',
+        totalColleges: allPuc.length,
+        districtsCount: districtsSet.size,
+      },
     });
   } catch (error) {
     console.error('Error fetching PUC colleges:', error);
