@@ -1,5 +1,7 @@
 'use client';
 
+import { StateListingStatus } from '@/components/features/StateListingStatus';
+
 import React, { useState, Suspense, useEffect } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
@@ -51,6 +53,7 @@ const CITIES = [
 
 function MedicalSeatsContent() {
   const searchParams = useSearchParams();
+  const stateScope = searchParams.get('state') || 'Karnataka';
   const [search, setSearch] = useState('');
   const [selectedDiscipline, setSelectedDiscipline] = useState(searchParams?.get('discipline') || 'All');
   const [selectedManagement, setSelectedManagement] = useState('All');
@@ -140,15 +143,16 @@ function MedicalSeatsContent() {
     page: page.toString(),
     limit: limit.toString(),
   });
+  queryParams.set('state', stateScope);
   if (search) queryParams.set('search', search);
   if (selectedDiscipline !== 'All') queryParams.set('discipline', selectedDiscipline);
   if (selectedManagement !== 'All') queryParams.set('management', selectedManagement);
   if (selectedCity !== 'All') queryParams.set('city', selectedCity);
 
-  const { data, isLoading } = useSWR(
+  const { data, isLoading, error } = useSWR(
     `/api/medical-colleges?${queryParams.toString()}`,
     fetcher,
-    { keepPreviousData: true }
+    { keepPreviousData: false }
   );
 
   const colleges = data?.data || [];
@@ -177,6 +181,8 @@ function MedicalSeatsContent() {
     setSearch(e.target.value);
     setPage(1);
   };
+
+  if (stateScope !== 'Karnataka') return <StateListingStatus state={stateScope} title="Medical and allied health colleges" loading={isLoading} error={Boolean(error)} colleges={colleges} />;
 
   return (
     <div className="min-h-screen bg-surface-50 py-10 px-4 sm:px-6 lg:px-8">

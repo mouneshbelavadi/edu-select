@@ -1,5 +1,7 @@
 'use client';
 
+import { StateListingStatus } from '@/components/features/StateListingStatus';
+
 import React, { useState, useMemo, Suspense, useEffect } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
@@ -49,6 +51,7 @@ const STREAM_OPTIONS = [
 
 function PUCDirectoryContent() {
   const searchParams = useSearchParams();
+  const stateScope = searchParams.get('state') || 'Karnataka';
   const paramStream = searchParams.get('stream') || 'All';
   const paramDistrict = searchParams.get('district') || 'All';
   const paramManagement = searchParams.get('management') || 'All';
@@ -83,15 +86,16 @@ function PUCDirectoryContent() {
     page: page.toString(),
     limit: limit.toString(),
   });
+  queryParams.set('state', stateScope);
   if (search) queryParams.set('search', search);
   if (selectedDistrict !== 'All') queryParams.set('district', selectedDistrict);
   if (selectedManagement !== 'All') queryParams.set('management', selectedManagement);
   if (selectedStream !== 'All') queryParams.set('stream', selectedStream);
 
-  const { data, isLoading } = useSWR(
+  const { data, isLoading, error } = useSWR(
     `/api/puc-colleges?${queryParams.toString()}`,
     fetcher,
-    { keepPreviousData: true }
+    { keepPreviousData: false }
   );
 
   const colleges = data?.data || [];
@@ -117,6 +121,8 @@ function PUCDirectoryContent() {
     setSearch(e.target.value);
     setPage(1);
   };
+
+  if (stateScope !== 'Karnataka') return <StateListingStatus state={stateScope} title="PU / Class 11–12 colleges" loading={isLoading} error={Boolean(error)} colleges={colleges} />;
 
   return (
     <div className="min-h-screen bg-surface-50 py-10 px-4 sm:px-6 lg:px-8">
