@@ -1,0 +1,96 @@
+[
+  {
+    "source_url": "https://scholarships.gov.in/All-Scholarships",
+    "data_year": 2026,
+    "last_verified_at": "2026-12-01",
+    "confidence": "official",
+    "status": "verified",
+    "id": "aicte-pragati-degree",
+    "name": "AICTE Pragati Scholarship for Girl Students — Technical Degree",
+    "summary": "Support for girls pursuing technical degree courses in AICTE-approved institutions.",
+    "apply_url": "https://scholarships.gov.in/home",
+    "states": [
+      "all"
+    ],
+    "deadline": {
+      "source_url": "https://scholarships.gov.in/All-Scholarships",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-01",
+      "confidence": "official",
+      "status": "verified",
+      "value": "2026-12-31"
+    },
+    "amount": {
+      "source_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+      "data_year": null,
+      "last_verified_at": null,
+      "confidence": "unverified",
+      "status": "pending_verification",
+      "value": null
+    },
+    "eligibility": {
+      "source_url": "https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf",
+      "data_year": 2020,
+      "last_verified_at": "2026-12-01",
+      "confidence": "official",
+      "status": "verified",
+      "categories": [
+        "all"
+      ],
+      "genders": [
+        "female"
+      ],
+      "courses": [
+        "engineering"
+      ],
+      "income_max": 800000,
+      "notes": "The linked 2020 guidelines cover first-year technical-degree admission or second-year lateral entry at AICTE-approved institutions, up to two girls per family and annual family income up to ₹8,00,000. Merit, study-gap and other-aid conditions also apply. Verify current rules before applying."
+    }
+  },
+  {
+    "source_url": "https://scholarships.gov.in/All-Scholarships",
+    "data_year": 2026,
+    "last_verified_at": "2026-12-01",
+    "confidence": "official",
+    "status": "verified",
+    "id": "top-class-sc",
+    "name": "Top Class Scholarship for SC Students",
+    "summary": "Scholarship for SC students at notified institutions, subject to merit and available scheme slots.",
+    "apply_url": "https://scholarships.gov.in/home",
+    "states": [
+      "all"
+    ],
+    "deadline": {
+      "source_url": "https://scholarships.gov.in/All-Scholarships",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-01",
+      "confidence": "official",
+      "status": "verified",
+      "value": "2026-12-31"
+    },
+    "amount": {
+      "source_url": "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf",
+      "data_year": null,
+      "last_verified_at": null,
+      "confidence": "unverified",
+      "status": "pending_verification",
+      "value": null
+    },
+    "eligibility": {
+      "source_url": "https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-01",
+      "confidence": "official",
+      "status": "verified",
+      "categories": [
+        "SC"
+      ],
+      "genders": [
+        "all"
+      ],
+      "courses": null,
+      "income_max": 800000,
+      "notes": "The 2025–26 guidelines require SC status, annual family income up to ₹8,00,000 and first-year admission to a prescribed full-time course at a notified institution. Merit, sibling and institutional-slot conditions also apply. Confirm the current notified course list."
+    }
+  }
+]

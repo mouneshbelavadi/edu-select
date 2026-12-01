@@ -16,7 +16,7 @@ const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine(value => {
 }, 'Use a real ISO calendar date');
 export const officialUrl = z.string().url().refine(value => {
   const url = new URL(value);
-  return ['https:', 'http:'].includes(url.protocol) && /(^|\.)(gov\.in|nic\.in)$/.test(url.hostname) && !url.username && !url.password;
+  return ['https:', 'http:'].includes(url.protocol) && (/((^|\.)(gov\.in|nic\.in))$/.test(url.hostname) || ['nta.ac.in', 'www.nta.ac.in'].includes(url.hostname)) && !url.username && !url.password;
 }, 'Use a public government source');
 export const provenanceShape = {
   source_url: officialUrl.nullable(), data_year: z.number().int().min(1900).max(2100).nullable(),

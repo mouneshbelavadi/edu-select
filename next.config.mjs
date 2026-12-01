@@ -26,4 +26,7 @@ const nextConfig = {
   },
 };
 
-export default nextConfig;
+export default function config(phase) {
+  return { ...nextConfig, distDir: phase === 'phase-development-server' ? '.next-dev' : '.next' };
+}
+

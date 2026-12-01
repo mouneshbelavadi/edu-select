@@ -735,3 +735,19 @@ Some KEA/KSEAB pages timed out during this session; no facts were taken from uno
 
 - All 8,507 legacy institutions and 1,218 cutoff records need individual provenance review. Existing values are retained solely for compatibility, not newly verified. Use existing sourceUrls/source references as leads; locate the official institution, regulator or counselling notice before assigning provenance.
 - Current KCET heuristics and quota multipliers are legacy estimates; do not describe them as verified admission guarantees.
+
+## National calendar and scholarships
+
+- JoSAA: next admissions schedule: date remains null; check https://josaa.nic.in/.
+- NEET-UG: next admissions schedule: date remains null; check https://nta.ac.in/.
+- MCC: next admissions schedule: date remains null; check https://mcc.nic.in/ug-medical-counselling/.
+- CUET: next admissions schedule: date remains null; check https://nta.ac.in/.
+- AICTE Pragati Scholarship for Girl Students — Technical Degree: award amount remains null; check https://scholarships.gov.in/public/schemeGuidelines/AICTE/AICTE_2010_G.pdf.
+- AICTE Pragati Scholarship for Girl Students — Technical Degree: confirm the listed eligibility source year (2020) still applies for the intended application year at https://scholarships.gov.in/home.
+- Top Class Scholarship for SC Students: award amount remains null; check https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf.
+- Top Class Scholarship for SC Students: verify courses at https://scholarships.gov.in/public/schemeGuidelines/Top_Class_Education_Scheme_2018.pdf.
+- Top Class Scholarship for SC Students: confirm the listed eligibility source year (2025) still applies for the intended application year at https://scholarships.gov.in/home.
+- Mukhyamantri Raitha Vidya Nidhi: verify deadline at https://kodagu.nic.in/en/department-of-agriculture/.
+- Mukhyamantri Raitha Vidya Nidhi: award amount remains null; check https://kodagu.nic.in/en/department-of-agriculture/.
+- Mukhyamantri Raitha Vidya Nidhi: verify categories, genders, courses, income_max, notes at https://kodagu.nic.in/en/department-of-agriculture/.
+- Mukhyamantri Raitha Vidya Nidhi: confirm the listed eligibility source year (unknown) still applies for the intended application year at http://ssp.postmatric.karnataka.gov.in.

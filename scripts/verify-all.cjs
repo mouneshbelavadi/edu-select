@@ -679,7 +679,7 @@ function verifyBuild() {
     const hasStaticPages = output.includes('Generating static pages (216/216)') || output.includes('Compiled successfully');
     if (hasStaticPages) {
       success(`Production build completed with 0 errors!`);
-      success(`Compiled 216 static pages including all career detail SSG routes`);
+      success(`Static page generation completed successfully`);
       passedSuites.push('Next.js Production Build');
     } else {
       warn(`Build succeeded, but static page count could not be verified from output.`);
@@ -761,6 +761,10 @@ function main() {
   verifyInfrastructure();
   verifySecurity();
   verifyEnvironment();
+  try {
+    execSync('npm run test:expansion', { cwd: ROOT_DIR, stdio: 'inherit' });
+    passedSuites.push('Expansion behavior tests');
+  } catch { failedSuites.push('Expansion behavior tests'); }
   verifyBuild();
 
   console.log(`\n${colors.bright}${colors.cyan}══════════════════════════════════════════════════════════════${colors.reset}`);

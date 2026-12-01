@@ -393,6 +393,7 @@ function syncInstitutions({ writeNormalizedShards = true } = {}) {
 if (require.main === module) {
   syncInstitutions();
   require('./sync-state-profiles.cjs').syncStateProfiles(STATE_SLUG_TO_NAME);
+  require('./sync-student-tools.cjs').syncStudentTools();
 }
 
 module.exports = { syncInstitutions, ALLOWED_CATEGORIES, STATE_SLUG_TO_NAME, slugify };

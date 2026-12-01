@@ -80,7 +80,11 @@ export const Navbar: React.FC = () => {
     { href: '/medical-allied-health', label: 'Medical & Allied Seats', pill: 'NEET' },
     { href: '/careers', label: 'Careers' },
     { href: '/pathways', label: 'Pathways' },
-    { href: '/states', label: 'Engineering Colleges by State' },
+    { href: '/states', label: 'State admissions guides' },
+    { href: '/calendar', label: 'Admissions calendar' },
+    { href: '/documents', label: 'Document checklist' },
+    { href: '/cost-calculator', label: 'Cost calculator' },
+    { href: '/scholarships', label: 'Scholarships' },
     { href: '/compare', label: 'Compare', count: selectedColleges.length },
     { href: '/kcet-2026-predictor', label: 'KCET Predictor', highlight: true },
     { href: '/ai-counsellor', label: 'AI Counsellor', pill: 'AI' },
@@ -99,7 +103,7 @@ export const Navbar: React.FC = () => {
   return (
     <>
       <header className="sticky top-0 z-40 w-full bg-white border-b border-[#E2E8F0]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-16 py-2 flex flex-wrap items-center justify-between gap-2">
           {/* Left: Brand Logo */}
           <Link
             href="/"
@@ -201,8 +205,9 @@ export const Navbar: React.FC = () => {
                           : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
                       }`}
                     >
-                      Engineering Colleges by State
+                      State admissions guides
                     </Link>
+                    {[["Admissions calendar", "/calendar"], ["Document checklist", "/documents"], ["Cost calculator", "/cost-calculator"], ["Scholarships", "/scholarships"]].map(([label, href]) => <Link key={href} href={href} onClick={() => setIsExploreOpen(false)} className="block px-4 py-3 text-sm text-slate-700 hover:bg-slate-50">{label}</Link>)}
                     <Link
                       href="/puc-colleges"
                       onClick={() => setIsExploreOpen(false)}

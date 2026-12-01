@@ -219,3 +219,7 @@ Pending: Boards; Grading and equivalence; Entrance exams; Counselling authority;
 0/18 sections verified; 0 checklist records; 0 verified calendar dates.
 
 Pending: Boards; Grading and equivalence; Entrance exams; Counselling authority; Counselling rounds; Reservation categories; Domicile and local-area rules; Fee regulation; Documents and issuing offices; Affiliating universities; Scholarship portal and schemes; PSC and government exams; Polytechnic, ITI and lateral entry; Medical counselling; Official helplines; Grievance links; Scam warnings; Admissions calendar.
+
+## Student tools
+
+8/12 national calendar records verified; 3 scholarship records with official application portals. Unknown eligibility and award amounts remain explicitly pending.

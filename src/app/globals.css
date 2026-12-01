@@ -2,6 +2,33 @@
 @import "tailwindcss/components";
 @import "tailwindcss/utilities";
 
+.tool-input {
+  display: block;
+  width: 100%;
+  min-height: 3rem;
+  margin-top: 0.5rem;
+  border: 1px solid #64748b;
+  border-radius: 0.5rem;
+  padding: 0.65rem 0.75rem;
+  font-size: 1rem;
+  background: white;
+  color: #0f172a;
+}
+.student-tools :focus-visible { outline: 3px solid #1d4ed8; outline-offset: 3px; }
+.student-tools { overflow-wrap: anywhere; }
+@media print {
+  body:has(.print-checklist) { background: white !important; display: block; }
+  body:has(.print-checklist) nav,
+  body:has(.print-checklist) header,
+  body:has(.print-checklist) footer,
+  body:has(.print-checklist) button,
+  body:has(.print-checklist) [class*="fixed"],
+  body:has(.print-checklist) > div[style*="position: fixed"] { display: none !important; }
+  .print-checklist { max-width: none; padding: 0; color: black; }
+  .print-checklist li, .print-checklist aside { break-inside: avoid; }
+  .print-checklist a::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }
+}
+
 :root {
   --background: #f8fafc;
   --foreground: #0f172a;

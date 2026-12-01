@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { StudentToolsNav } from '@/components/features/StudentToolsNav';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { STATE_PROFILES } from '@/lib/stateProfiles';
@@ -16,6 +17,7 @@ export default function StatePage({ params }: { params: { slug: string } }) {
   const profile = STATE_PROFILES.find(p => p.slug === params.slug);
   if (!profile) notFound();
   return <article className="mx-auto max-w-screen-2xl px-4 py-8 sm:px-8">
+    <StudentToolsNav />
     <Link href="/states" className="inline-block py-3 text-blue-800 underline">All states and UTs</Link>
     <h1 className="text-3xl font-bold">Plan your next step in {profile.name}</h1>
     <p className="my-4 text-slate-700">{completeness(profile)}/18 sections verified. Read the source and its year before acting; missing information is shown explicitly.</p>
