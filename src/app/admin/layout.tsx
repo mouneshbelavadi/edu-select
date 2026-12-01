@@ -32,6 +32,7 @@ export default function AdminLayout({
 
   const navItems = [
     { href: '/admin', label: 'Dashboard Overview', icon: BuildingLibraryIcon, exact: true },
+    { href: '/admin/reports', label: 'Data reports', icon: BuildingLibraryIcon, exact: false },
     { href: '/admin/users', label: 'Registered Users (Live)', icon: UsersIcon, exact: false },
     { href: '/admin/states', label: '28 States Dataset', icon: MapPinIcon, exact: false },
   ];

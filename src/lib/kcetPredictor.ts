@@ -12,7 +12,9 @@ export interface KCETInput {
   preferredBranches?: string[];
 }
 
-export interface CollegeCutoff {
+import type { Provenance } from '@/types/provenance';
+
+export interface CollegeCutoff extends Partial<Provenance> {
   collegeCode?: string;
   vtuCode?: string;
   collegeName: string;

@@ -1,5 +1,8 @@
 'use client';
 
+import { DataTrustBadge } from '@/components/features/DataTrustBadge';
+import { ReportWrongData } from '@/components/features/ReportWrongData';
+
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
@@ -182,6 +185,8 @@ export default function CollegeDetailPage() {
                   <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight leading-snug">
                     {college.name}
                   </h1>
+                  <DataTrustBadge data={college} />
+                  <ReportWrongData entityType="institution" entityId={college.id} />
                 </div>
 
                 {/* Subtitle with location and NIRF badge */}

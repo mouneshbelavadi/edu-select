@@ -94,7 +94,9 @@ export const CATEGORY_DEFINITIONS: Record<InstitutionCategory, InstitutionCatego
   },
 };
 
-export interface BaseInstitutionRecord {
+import type { Provenance } from './provenance';
+
+export interface BaseInstitutionRecord extends Partial<Provenance> {
   id: string;
   uid?: string;
   slug: string;

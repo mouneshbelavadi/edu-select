@@ -1,5 +1,8 @@
 'use client';
 
+import { DataTrustBadge } from '@/components/features/DataTrustBadge';
+import { ReportWrongData } from '@/components/features/ReportWrongData';
+
 import React, { useState, useMemo } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/Button';
@@ -565,6 +568,8 @@ export default function KCET2026PredictorPage() {
                         </div>
 
                         <p className="text-xs text-surface-600">{item.matchReason}</p>
+                        <DataTrustBadge data={item.college} />
+                        <ReportWrongData entityType="cutoff" entityId={`${item.college.collegeSlug}:${item.college.branchCode}`} />
 
                         {/* Action Links */}
                         <div className="flex items-center justify-between pt-1 border-t border-surface-100">

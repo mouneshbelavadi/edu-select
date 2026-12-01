@@ -3,7 +3,9 @@ import { CollegeQueryInput } from './validation/college';
 import { db } from './db';
 import { PlacementStats } from '@/types/careerData';
 
-export interface CollegeDetail {
+import type { Provenance } from '@/types/provenance';
+
+export interface CollegeDetail extends Partial<Provenance> {
   id: string;
   name: string;
   slug: string;

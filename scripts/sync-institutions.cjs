@@ -135,6 +135,7 @@ function syncInstitutions({ writeNormalizedShards = true } = {}) {
     throw new Error(`Institutions directory not found: ${INSTITUTIONS_DIR}`);
   }
 
+  const provenanceRecords = [];
   const globalIds = new Set();
   const globalUids = new Set();
   const globalSlugs = new Set();
@@ -270,6 +271,7 @@ function syncInstitutions({ writeNormalizedShards = true } = {}) {
         };
 
         normalizedItems.push(normalized);
+        provenanceRecords.push(normalized);
       });
 
       const normalizedPayload = {
@@ -331,6 +333,8 @@ function syncInstitutions({ writeNormalizedShards = true } = {}) {
     }
     process.exit(1);
   }
+
+  require('./lib/provenance.cjs').reportProvenance(ROOT_DIR, provenanceRecords);
 
   fs.writeFileSync(REGISTRY_PATH, JSON.stringify(registry, null, 2), 'utf8');
 

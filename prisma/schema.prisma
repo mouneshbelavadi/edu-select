@@ -118,3 +118,23 @@ model CollegeOverride {
   data      Json
   updatedAt DateTime @updatedAt
 }
+
+model DataReport {
+  id             String   @id @default(cuid())
+  entityType     String
+  entityId       String
+  field          String
+  suggestedValue String   @db.Text
+  contact        String?
+  status         String   @default("pending")
+  consentAt      DateTime
+  createdAt      DateTime @default(now())
+  @@index([status, createdAt])
+}
+
+model ReportRateLimit {
+  key         String   @id
+  count       Int
+  windowStart DateTime
+  @@index([windowStart])
+}
