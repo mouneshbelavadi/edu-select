@@ -138,3 +138,8 @@ model ReportRateLimit {
   windowStart DateTime
   @@index([windowStart])
 }
+
+model AiDailyBudget {
+  day String @id
+  reservedMicros Int
+}

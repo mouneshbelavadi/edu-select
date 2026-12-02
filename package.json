@@ -19,8 +19,9 @@
     "verify:all": "node scripts/verify-all.cjs",
     "test:all": "node scripts/verify-all.cjs",
     "test:500": "node scripts/run-500-tests.cjs",
-    "test:expansion": "node --test tests/trust.test.cjs tests/state-profiles.test.cjs tests/student-tools.test.cjs tests/predictors.test.cjs tests/reach.test.cjs",
-    "data:coverage": "npm run data:sync"
+    "test:expansion": "node --test tests/trust.test.cjs tests/state-profiles.test.cjs tests/student-tools.test.cjs tests/predictors.test.cjs tests/reach.test.cjs tests/ai-eval/eval.test.cjs",
+    "data:coverage": "npm run data:sync",
+    "test:ai-eval": "node --test tests/ai-eval/eval.test.cjs"
   },
   "prisma": {
     "seed": "ts-node --compiler-options {\"module\":\"CommonJS\"} prisma/seed.ts"

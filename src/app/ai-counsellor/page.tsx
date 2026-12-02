@@ -463,7 +463,7 @@ function AiCounsellorChat() {
         const res = await fetch('/api/ai/chat', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ message: text, history }),
+          body: JSON.stringify({ message: text, history: history.slice(-6).map(h => ({ role: h.role, content: h.content.slice(0, 2000) })) }),
         });
 
         const data = await res.json();
