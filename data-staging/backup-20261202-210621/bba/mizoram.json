@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Mizoram",
+    "stateSlug": "mizoram",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "bba-mz-1-mzu-bba",
+      "name": "Mizoram University - Department of Management",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Central Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "CUET UG",
+      "affiliation": "Mizoram University (Central University)",
+      "approval": "UGC",
+      "address": "Tanhril, Aizawl, Mizoram",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "overview": "Central university management department offering undergraduate BBA admissions via CUET UG.",
+      "category": "bba",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "bba:mizoram:bba-mz-1-mzu-bba",
+      "slug": "bba-mz-mizoram-university-department-of-management-aizawl",
+      "source_url": "https://mzu.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-mz-2-icfai-bba-mz",
+      "name": "The ICFAI University, Mizoram - Faculty of Management Studies",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "Merit & Personal Interview",
+      "affiliation": "The ICFAI University, Mizoram",
+      "approval": "UGC",
+      "address": "Durtlang North, Aizawl, Mizoram",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Hospitality & Tourism)"
+      ],
+      "overview": "Private university in Aizawl offering industry-oriented BBA programs including Hospitality & Tourism.",
+      "category": "bba",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "bba:mizoram:bba-mz-2-icfai-bba-mz",
+      "slug": "bba-mz-the-icfai-university-mizoram-faculty-of-management-studies-aizawl",
+      "source_url": "https://iumizoram.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

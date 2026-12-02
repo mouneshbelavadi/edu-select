@@ -1,0 +1,578 @@
+{
+  "meta": {
+    "category": "arts-science-commerce",
+    "label": "Arts, Science & Commerce Degrees",
+    "state": "Kerala",
+    "stateSlug": "kerala",
+    "count": 28,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "asc-kl-001-maharajas",
+      "code": "KL-ASC-001",
+      "name": "Maharaja's College (Autonomous), Ernakulam",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://www.maharajas.ac.in",
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-001-maharajas",
+      "slug": "maharaja-s-college-autonomous-ernakulam-kochi"
+    },
+    {
+      "id": "asc-kl-002-univcollege",
+      "code": "KL-ASC-002",
+      "name": "University College, Thiruvananthapuram",
+      "city": "Thiruvananthapuram",
+      "district": "Thiruvananthapuram",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "M.A.",
+        "M.Sc."
+      ],
+      "entranceExam": "Kerala University FYUGP Merit",
+      "officialWebsite": "http://universitycollege.ac.in",
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-002-univcollege",
+      "slug": "university-college-thiruvananthapuram-thiruvananthapuram"
+    },
+    {
+      "id": "asc-kl-003-victoria",
+      "code": "KL-ASC-003",
+      "name": "Government Victoria College, Palakkad",
+      "city": "Palakkad",
+      "district": "Palakkad",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Calicut University CAP Merit",
+      "officialWebsite": "https://victoriacollege.ac.in",
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-003-victoria",
+      "slug": "arts-science-commerce-kl-government-victoria-college-palakkad-palakkad"
+    },
+    {
+      "id": "asc-kl-004-brennen",
+      "code": "KL-ASC-004",
+      "name": "Government Brennen College, Thalassery",
+      "city": "Thalassery",
+      "district": "Kannur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Kannur University CAP Merit",
+      "officialWebsite": "https://brennencollege.ac.in",
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-004-brennen",
+      "slug": "arts-science-commerce-kl-government-brennen-college-thalassery-thalassery"
+    },
+    {
+      "id": "asc-kl-005-farook",
+      "code": "KL-ASC-005",
+      "name": "Farook College (Autonomous), Kozhikode",
+      "city": "Kozhikode",
+      "district": "Kozhikode",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://farookcollege.ac.in",
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-005-farook",
+      "slug": "arts-science-commerce-kl-farook-college-autonomous-kozhikode-kozhikode"
+    },
+    {
+      "id": "asc-kl-006-cms",
+      "code": "KL-ASC-006",
+      "name": "CMS College (Autonomous), Kottayam",
+      "city": "Kottayam",
+      "district": "Kottayam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://cmscollege.ac.in",
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-006-cms",
+      "slug": "cms-college-autonomous-kottayam-kottayam"
+    },
+    {
+      "id": "asc-kl-007-marivanios",
+      "code": "KL-ASC-007",
+      "name": "Mar Ivanios College (Autonomous), Thiruvananthapuram",
+      "city": "Thiruvananthapuram",
+      "district": "Thiruvananthapuram",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://marivanioscollege.com",
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-007-marivanios",
+      "slug": "mar-ivanios-college-autonomous-thiruvananthapuram-thiruvananthapuram"
+    },
+    {
+      "id": "asc-kl-008-sacredheart",
+      "code": "KL-ASC-008",
+      "name": "Sacred Heart College (Autonomous), Thevara",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://www.shcollege.ac.in",
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-008-sacredheart",
+      "slug": "arts-science-commerce-kl-sacred-heart-college-autonomous-thevara-kochi"
+    },
+    {
+      "id": "asc-kl-009-st-teresas",
+      "code": "KL-ASC-009",
+      "name": "St. Teresa's College (Autonomous), Ernakulam",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-009-st-teresas",
+      "slug": "st-teresa-s-college-autonomous-ernakulam"
+    },
+    {
+      "id": "asc-kl-010-st-alberts",
+      "code": "KL-ASC-010",
+      "name": "St. Albert's College (Autonomous), Ernakulam",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com.",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-010-st-alberts",
+      "slug": "st-albert-s-college-autonomous-ernakulam"
+    },
+    {
+      "id": "asc-kl-011-mar-athanasius",
+      "code": "KL-ASC-011",
+      "name": "Mar Athanasius College (Autonomous), Kothamangalam",
+      "city": "Kothamangalam",
+      "district": "Ernakulam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-011-mar-athanasius",
+      "slug": "mar-athanasius-college-autonomous-kothamangalam"
+    },
+    {
+      "id": "asc-kl-012-st-thomas-thrissur",
+      "code": "KL-ASC-012",
+      "name": "St. Thomas College (Autonomous), Thrissur",
+      "city": "Thrissur",
+      "district": "Thrissur",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com.",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-012-st-thomas-thrissur",
+      "slug": "st-thomas-college-autonomous-thrissur"
+    },
+    {
+      "id": "asc-kl-013-vimala-thrissur",
+      "code": "KL-ASC-013",
+      "name": "Vimala College (Autonomous), Thrissur",
+      "city": "Thrissur",
+      "district": "Thrissur",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-013-vimala-thrissur",
+      "slug": "vimala-college-autonomous-thrissur"
+    },
+    {
+      "id": "asc-kl-014-christ-irinjalakuda",
+      "code": "KL-ASC-014",
+      "name": "Christ College (Autonomous), Irinjalakuda",
+      "city": "Irinjalakuda",
+      "district": "Thrissur",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com.",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-014-christ-irinjalakuda",
+      "slug": "christ-college-autonomous-irinjalakuda"
+    },
+    {
+      "id": "asc-kl-015-devagiri-kozhikode",
+      "code": "KL-ASC-015",
+      "name": "St. Joseph's College (Autonomous), Devagiri",
+      "city": "Kozhikode",
+      "district": "Kozhikode",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com.",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-015-devagiri-kozhikode",
+      "slug": "st-joseph-s-college-autonomous-devagiri"
+    },
+    {
+      "id": "asc-kl-016-govt-asc-kozhikode",
+      "code": "KL-ASC-016",
+      "name": "Government Arts and Science College, Kozhikode",
+      "city": "Kozhikode",
+      "district": "Kozhikode",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Calicut University CAP Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-016-govt-asc-kozhikode",
+      "slug": "government-arts-and-science-college-kozhikode"
+    },
+    {
+      "id": "asc-kl-017-govt-women-tvm",
+      "code": "KL-ASC-017",
+      "name": "Government College for Women, Thiruvananthapuram",
+      "city": "Thiruvananthapuram",
+      "district": "Thiruvananthapuram",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Kerala University FYUGP Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-017-govt-women-tvm",
+      "slug": "government-college-for-women-thiruvananthapuram"
+    },
+    {
+      "id": "asc-kl-018-govt-arts-tvm",
+      "code": "KL-ASC-018",
+      "name": "Government Arts College, Thiruvananthapuram",
+      "city": "Thiruvananthapuram",
+      "district": "Thiruvananthapuram",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Kerala University FYUGP Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-018-govt-arts-tvm",
+      "slug": "government-arts-college-thiruvananthapuram"
+    },
+    {
+      "id": "asc-kl-019-st-berchmans-changanassery",
+      "code": "KL-ASC-019",
+      "name": "St. Berchmans College (Autonomous), Changanassery",
+      "city": "Changanassery",
+      "district": "Kottayam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-019-st-berchmans-changanassery",
+      "slug": "st-berchmans-college-autonomous-changanassery"
+    },
+    {
+      "id": "asc-kl-020-fatima-mata-kollam",
+      "code": "KL-ASC-020",
+      "name": "Fatima Mata National College (Autonomous), Kollam",
+      "city": "Kollam",
+      "district": "Kollam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-020-fatima-mata-kollam",
+      "slug": "fatima-mata-national-college-autonomous-kollam"
+    },
+    {
+      "id": "asc-kl-021-tkm-asc-kollam",
+      "code": "KL-ASC-021",
+      "name": "T.K.M. College of Arts and Science, Kollam",
+      "city": "Kollam",
+      "district": "Kollam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Kerala University FYUGP Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-021-tkm-asc-kollam",
+      "slug": "t-k-m-college-of-arts-and-science-kollam"
+    },
+    {
+      "id": "asc-kl-022-govt-chittur",
+      "code": "KL-ASC-022",
+      "name": "Government College, Chittur",
+      "city": "Chittur",
+      "district": "Palakkad",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Calicut University CAP Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-022-govt-chittur",
+      "slug": "government-college-chittur"
+    },
+    {
+      "id": "asc-kl-023-mes-mampad",
+      "code": "KL-ASC-023",
+      "name": "M.E.S. Mampad College (Autonomous), Mampad",
+      "city": "Mampad",
+      "district": "Malappuram",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com.",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-023-mes-mampad",
+      "slug": "m-e-s-mampad-college-autonomous-mampad"
+    },
+    {
+      "id": "asc-kl-024-govt-malappuram",
+      "code": "KL-ASC-024",
+      "name": "Government College, Malappuram",
+      "city": "Malappuram",
+      "district": "Malappuram",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Calicut University CAP Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-024-govt-malappuram",
+      "slug": "government-college-malappuram"
+    },
+    {
+      "id": "asc-kl-025-sd-college-alappuzha",
+      "code": "KL-ASC-025",
+      "name": "Sanatana Dharma College (S.D. College), Alappuzha",
+      "city": "Alappuzha",
+      "district": "Alappuzha",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Kerala University FYUGP Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-025-sd-college-alappuzha",
+      "slug": "sanatana-dharma-college-alappuzha"
+    },
+    {
+      "id": "asc-kl-026-catholicate-pathanamthitta",
+      "code": "KL-ASC-026",
+      "name": "Catholicate College, Pathanamthitta",
+      "city": "Pathanamthitta",
+      "district": "Pathanamthitta",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-026-catholicate-pathanamthitta",
+      "slug": "catholicate-college-pathanamthitta"
+    },
+    {
+      "id": "asc-kl-027-govt-kattappana",
+      "code": "KL-ASC-027",
+      "name": "Government College, Kattappana",
+      "city": "Kattappana",
+      "district": "Idukki",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-027-govt-kattappana",
+      "slug": "government-college-kattappana"
+    },
+    {
+      "id": "asc-kl-028-govt-kasaragod",
+      "code": "KL-ASC-028",
+      "name": "Government College, Kasaragod",
+      "city": "Kasaragod",
+      "district": "Kasaragod",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com."
+      ],
+      "entranceExam": "Kannur University CAP Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "arts-science-commerce:kerala:asc-kl-028-govt-kasaragod",
+      "slug": "government-college-kasaragod"
+    }
+  ]
+}

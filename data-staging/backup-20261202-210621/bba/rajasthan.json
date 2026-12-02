@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Rajasthan",
+    "stateSlug": "rajasthan",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:44:57.604Z"
+  },
+  "items": [
+    {
+      "id": "bba-rj-01-banasthali-vidyapith",
+      "uid": "bba:rajasthan:bba-rj-01-banasthali-vidyapith",
+      "slug": "banasthali-vidyapith-banasthali",
+      "code": "BBA-RJ-01",
+      "name": "Banasthali Vidyapith",
+      "city": "Banasthali",
+      "district": "Tonk",
+      "managementType": "Deemed / Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Institutional / Merit",
+      "officialWebsite": "https://www.banasthali.org",
+      "category": "bba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://www.banasthali.org",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-rj-02-st-xaviers-jaipur",
+      "uid": "bba:rajasthan:bba-rj-02-st-xaviers-jaipur",
+      "slug": "st-xavier-s-college-jaipur-jaipur",
+      "code": "BBA-RJ-02",
+      "name": "St. Xavier's College, Jaipur",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Merit / Institutional",
+      "officialWebsite": "https://sxcjpr.edu.in",
+      "category": "bba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://sxcjpr.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-rj-03-muj-jaipur",
+      "uid": "bba:rajasthan:bba-rj-03-muj-jaipur",
+      "slug": "manipal-university-jaipur-muj-jaipur",
+      "code": "BBA-RJ-03",
+      "name": "Manipal University Jaipur (MUJ)",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA",
+        "BBA Hospitality & Tourism"
+      ],
+      "entranceExam": "Merit / CUET UG",
+      "officialWebsite": "https://jaipur.manipal.edu",
+      "category": "bba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://jaipur.manipal.edu",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-rj-04-jecrc-jaipur",
+      "uid": "bba:rajasthan:bba-rj-04-jecrc-jaipur",
+      "slug": "jecrc-university-jaipur-jaipur",
+      "code": "BBA-RJ-04",
+      "name": "JECRC University, Jaipur",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA",
+        "BBA Banking & Finance",
+        "BBA Data Analytics"
+      ],
+      "entranceExam": "Merit / Institutional",
+      "officialWebsite": "https://jecrcuniversity.edu.in",
+      "category": "bba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://jecrcuniversity.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-rj-05-iis-jaipur",
+      "uid": "bba:rajasthan:bba-rj-05-iis-jaipur",
+      "slug": "iis-deemed-to-be-university-jaipur-jaipur",
+      "code": "BBA-RJ-05",
+      "name": "IIS (Deemed to be University), Jaipur",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Deemed / Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Institutional / Merit",
+      "officialWebsite": "https://www.iisuniv.ac.in",
+      "category": "bba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://www.iisuniv.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-rj-06-icfai-jaipur",
+      "uid": "bba:rajasthan:bba-rj-06-icfai-jaipur",
+      "slug": "the-icfai-university-jaipur-jaipur",
+      "code": "BBA-RJ-06",
+      "name": "The ICFAI University, Jaipur",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Institutional / Merit",
+      "officialWebsite": "https://www.iujaipur.edu.in",
+      "category": "bba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://www.iujaipur.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

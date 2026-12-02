@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Madhya Pradesh",
+    "stateSlug": "madhya-pradesh",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:44:57.604Z"
+  },
+  "items": [
+    {
+      "id": "bba-mp-01-iim-indore-ipm",
+      "uid": "bba:madhya-pradesh:bba-mp-01-iim-indore-ipm",
+      "slug": "indian-institute-of-management-iim-indore-integrated-programme-in-management-indore",
+      "code": "BBA-MP-01",
+      "name": "Indian Institute of Management (IIM) Indore - Integrated Programme in Management",
+      "city": "Indore",
+      "district": "Indore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "IPM (5-Year Integrated BBA + MBA)"
+      ],
+      "entranceExam": "IPMAT Indore",
+      "officialWebsite": "https://www.iimidr.ac.in",
+      "category": "bba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://www.iimidr.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-mp-02-davv-indore",
+      "uid": "bba:madhya-pradesh:bba-mp-02-davv-indore",
+      "slug": "devi-ahilya-vishwavidyalaya-davv-indore-indore",
+      "code": "BBA-MP-02",
+      "name": "Devi Ahilya Vishwavidyalaya (DAVV), Indore",
+      "city": "Indore",
+      "district": "Indore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "CUET UG",
+      "officialWebsite": "https://www.dauniv.ac.in",
+      "category": "bba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://www.dauniv.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-mp-03-iips-davv-indore",
+      "uid": "bba:madhya-pradesh:bba-mp-03-iips-davv-indore",
+      "slug": "international-institute-of-professional-studies-iips-davv-indore-indore",
+      "code": "BBA-MP-03",
+      "name": "International Institute of Professional Studies (IIPS), DAVV Indore",
+      "city": "Indore",
+      "district": "Indore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA (MBA Integrated)"
+      ],
+      "entranceExam": "CUET UG",
+      "officialWebsite": "https://iips.edu.in",
+      "category": "bba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://iips.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-mp-04-pimr-indore",
+      "uid": "bba:madhya-pradesh:bba-mp-04-pimr-indore",
+      "slug": "prestige-institute-of-management-and-research-pimr-indore-indore",
+      "code": "BBA-MP-04",
+      "name": "Prestige Institute of Management and Research (PIMR), Indore",
+      "city": "Indore",
+      "district": "Indore",
+      "managementType": "Deemed / Private University",
+      "coursesOffered": [
+        "BBA",
+        "BBA Honours"
+      ],
+      "entranceExam": "Merit / Institutional",
+      "officialWebsite": "https://pimrindore.ac.in",
+      "category": "bba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://pimrindore.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-mp-05-pimg-gwalior",
+      "uid": "bba:madhya-pradesh:bba-mp-05-pimg-gwalior",
+      "slug": "prestige-institute-of-management-and-research-pimg-gwalior-gwalior",
+      "code": "BBA-MP-05",
+      "name": "Prestige Institute of Management & Research (PIMG), Gwalior",
+      "city": "Gwalior",
+      "district": "Gwalior",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Merit / Institutional",
+      "officialWebsite": "https://www.prestigegwl.org",
+      "category": "bba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://www.prestigegwl.org",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-mp-06-amity-gwalior",
+      "uid": "bba:madhya-pradesh:bba-mp-06-amity-gwalior",
+      "slug": "amity-university-gwalior-gwalior",
+      "code": "BBA-MP-06",
+      "name": "Amity University, Gwalior",
+      "city": "Gwalior",
+      "district": "Gwalior",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Amity Entrance / Merit",
+      "officialWebsite": "https://www.amity.edu/gwalior",
+      "category": "bba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://www.amity.edu/gwalior",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

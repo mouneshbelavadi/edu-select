@@ -4,7 +4,7 @@
     "label": "Engineering & Technology",
     "state": "Meghalaya",
     "stateSlug": "meghalaya",
-    "count": 3,
+    "count": 6,
     "updatedAt": "2026-12-01T12:37:05.234Z"
   },
   "items": [
@@ -93,7 +93,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "meghalaya",
-      "uid": "engineering:meghalaya:rc-meghalaya-1"
+      "uid": "engineering:meghalaya:rc-meghalaya-1",
+      "needsReview": true
     },
     {
       "id": "rc-meghalaya-2",
@@ -180,7 +181,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "meghalaya",
-      "uid": "engineering:meghalaya:rc-meghalaya-2"
+      "uid": "engineering:meghalaya:rc-meghalaya-2",
+      "needsReview": true
     },
     {
       "id": "rc-meghalaya-3",
@@ -281,7 +283,138 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "meghalaya",
-      "uid": "engineering:meghalaya:rc-meghalaya-3"
+      "uid": "engineering:meghalaya:rc-meghalaya-3",
+      "needsReview": true
+    },
+    {
+      "id": "eng-ml-stg-0001-jowai-polytechnic",
+      "name": "Jowai Polytechnic",
+      "category": "engineering",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "jowai-polytechnic-meghalaya",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Jowai Polytechnic in Meghalaya, Meghalaya. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:meghalaya:eng-ml-stg-0001-jowai-polytechnic"
+    },
+    {
+      "id": "eng-ml-stg-0002-national-institute-of-technology-meghalaya",
+      "name": "National Institute of Technology, Meghalaya",
+      "category": "engineering",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "national-institute-of-technology-meghalaya-meghalaya",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "National Institute of Technology, Meghalaya in Meghalaya, Meghalaya. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:meghalaya:eng-ml-stg-0002-national-institute-of-technology-meghalaya",
+      "nirfRank2025": 83,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0619.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
+        }
+      }
+    },
+    {
+      "id": "eng-ml-stg-0003-mit-university-meghalaya",
+      "name": "MIT University, Meghalaya",
+      "category": "engineering",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "mit-university-meghalaya-meghalaya",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "MIT University, Meghalaya in Meghalaya, Meghalaya. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:meghalaya:eng-ml-stg-0003-mit-university-meghalaya"
     }
   ]
 }

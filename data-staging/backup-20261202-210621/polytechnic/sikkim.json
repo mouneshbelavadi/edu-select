@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "category": "polytechnic",
+    "label": "Polytechnic & Diploma Institutes",
+    "state": "Sikkim",
+    "stateSlug": "sikkim",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "poly-sk-1-ccct-chisopani",
+      "name": "Centre for Computers and Communication Technology (CCCT)",
+      "city": "Chisopani",
+      "district": "Namchi",
+      "managementType": "Government",
+      "totalApprovedSeats": 255,
+      "entranceExam": "DTE Sikkim Polytechnic Merit / Entrance",
+      "affiliation": "State Board of Technical Education (SBTE), Sikkim",
+      "approval": "AICTE / NBA Accredited",
+      "address": "Chisopani, Namchi District, Sikkim",
+      "coursesOffered": [
+        "Diploma in Computer Science & Technology",
+        "Diploma in Electrical & Electronics Engineering",
+        "Diploma in Electronics & Communication Engineering",
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering"
+      ],
+      "overview": "Autonomous government polytechnic in Chisopani with NBA-accredited engineering diploma programs and ~255 seats.",
+      "category": "polytechnic",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "polytechnic:sikkim:poly-sk-1-ccct-chisopani",
+      "slug": "poly-sk-centre-for-computers-and-communication-technology-ccct-chisopani",
+      "source_url": "https://sikkim.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "poly-sk-2-attc-bardang",
+      "name": "Advanced Technical Training Centre (ATTC)",
+      "city": "Bardang",
+      "district": "Pakyong",
+      "managementType": "Government",
+      "totalApprovedSeats": 270,
+      "entranceExam": "DTE Sikkim Polytechnic Merit / Entrance",
+      "affiliation": "State Board of Technical Education (SBTE), Sikkim",
+      "approval": "AICTE",
+      "address": "Bardang, Singtam, Pakyong District, Sikkim",
+      "coursesOffered": [
+        "Diploma in Mechanical Engineering (60)",
+        "Diploma in Civil Engineering (60)",
+        "Diploma in Mechatronics Engineering (60)",
+        "Diploma in Computer Engineering (45)",
+        "Diploma in Manufacturing Technology (45)"
+      ],
+      "overview": "Premier government polytechnic at Bardang offering AICTE-approved 3-year diplomas in Mechanical, Civil, Mechatronics, Computer, and Manufacturing.",
+      "category": "polytechnic",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "polytechnic:sikkim:poly-sk-2-attc-bardang",
+      "slug": "poly-sk-advanced-technical-training-centre-attc-bardang",
+      "source_url": "https://skmpoly.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

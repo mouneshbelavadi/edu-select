@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:45:40.098Z"
+  },
+  "items": [
+    {
+      "id": "bba-wb-001-st-xaviers-kolkata-bba",
+      "uid": "bba:west-bengal:bba-wb-001-st-xaviers-kolkata-bba",
+      "slug": "st-xavier-s-college-autonomous-kolkata-kolkata",
+      "code": "WB-BBA-001",
+      "name": "St. Xavier's College (Autonomous), Kolkata",
+      "city": "Kolkata",
+      "managementType": "Private Autonomous (Minority)",
+      "coursesOffered": [
+        "BMS (Hons)",
+        "B.Com (Hons)",
+        "BBA / Management"
+      ],
+      "entranceExam": "XAT (SXC Entrance) / Merit",
+      "affiliation": "University of Calcutta (Autonomous)",
+      "approval": "UGC",
+      "officialWebsite": "https://sxccal.edu/",
+      "category": "bba",
+      "state": "West Bengal",
+      "stateSlug": "west-bengal",
+      "source_url": "https://sxccal.edu/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-wb-002-bhawanipur-kolkata-bba",
+      "uid": "bba:west-bengal:bba-wb-002-bhawanipur-kolkata-bba",
+      "slug": "the-bhawanipur-education-society-college-kolkata-kolkata",
+      "code": "WB-BBA-002",
+      "name": "The Bhawanipur Education Society College, Kolkata",
+      "city": "Kolkata",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA (Hons)",
+        "B.Com (Hons)"
+      ],
+      "entranceExam": "CUET / Institutional Merit",
+      "affiliation": "University of Calcutta",
+      "approval": "UGC",
+      "officialWebsite": "https://www.thebges.edu.in/",
+      "category": "bba",
+      "state": "West Bengal",
+      "stateSlug": "west-bengal",
+      "source_url": "https://www.thebges.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-wb-003-jd-birla-kolkata-bba",
+      "uid": "bba:west-bengal:bba-wb-003-jd-birla-kolkata-bba",
+      "slug": "j-d-birla-institute-management-department-kolkata-kolkata",
+      "code": "WB-BBA-003",
+      "name": "J. D. Birla Institute (Management Department), Kolkata",
+      "city": "Kolkata",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "BBA (Hons)"
+      ],
+      "entranceExam": "Institutional Entrance / Merit",
+      "affiliation": "Jadavpur University",
+      "approval": "UGC",
+      "officialWebsite": "https://jadavpuruniversity.in/",
+      "category": "bba",
+      "state": "West Bengal",
+      "stateSlug": "west-bengal",
+      "source_url": "https://jadavpuruniversity.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-wb-004-iem-kolkata-bba",
+      "uid": "bba:west-bengal:bba-wb-004-iem-kolkata-bba",
+      "slug": "institute-of-engineering-and-management-iem-kolkata-kolkata",
+      "code": "WB-BBA-004",
+      "name": "Institute of Engineering and Management (IEM), Kolkata",
+      "city": "Kolkata",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "BBA",
+        "BBA Analytics"
+      ],
+      "entranceExam": "MAKAUT CET / IEMJEE",
+      "affiliation": "MAKAUT / UEM",
+      "approval": "AICTE / UGC",
+      "officialWebsite": "https://iem.edu.in/",
+      "category": "bba",
+      "state": "West Bengal",
+      "stateSlug": "west-bengal",
+      "source_url": "https://iem.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-wb-005-techno-india-bba",
+      "uid": "bba:west-bengal:bba-wb-005-techno-india-bba",
+      "slug": "techno-india-university-kolkata-kolkata",
+      "code": "WB-BBA-005",
+      "name": "Techno India University, Kolkata",
+      "city": "Kolkata",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Hons)"
+      ],
+      "entranceExam": "TNJEE / Merit",
+      "affiliation": "Techno India University",
+      "approval": "UGC",
+      "officialWebsite": "https://www.technoindiauniversity.ac.in/",
+      "category": "bba",
+      "state": "West Bengal",
+      "stateSlug": "west-bengal",
+      "source_url": "https://www.technoindiauniversity.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-wb-006-amity-kolkata-bba",
+      "uid": "bba:west-bengal:bba-wb-006-amity-kolkata-bba",
+      "slug": "amity-university-kolkata-kolkata",
+      "code": "WB-BBA-006",
+      "name": "Amity University, Kolkata",
+      "city": "Kolkata",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA",
+        "BBA (International Business)"
+      ],
+      "entranceExam": "CUET / Institutional",
+      "affiliation": "Amity University Kolkata",
+      "approval": "UGC",
+      "officialWebsite": "https://www.amity.edu/kolkata",
+      "category": "bba",
+      "state": "West Bengal",
+      "stateSlug": "west-bengal",
+      "source_url": "https://www.amity.edu/kolkata",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

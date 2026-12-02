@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Uttar Pradesh",
+    "stateSlug": "uttar-pradesh",
+    "count": 7,
+    "updatedAt": "2026-12-02T12:44:57.604Z"
+  },
+  "items": [
+    {
+      "id": "mba-up-01-iim-lucknow",
+      "uid": "mba:uttar-pradesh:mba-up-01-iim-lucknow",
+      "slug": "indian-institute-of-management-iim-lucknow-lucknow",
+      "code": "MBA-UP-01",
+      "name": "Indian Institute of Management (IIM) Lucknow",
+      "city": "Lucknow",
+      "district": "Lucknow",
+      "managementType": "Government",
+      "coursesOffered": [
+        "PGP (MBA)",
+        "PGP-ABM",
+        "PGP-SM"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://www.iiml.ac.in",
+      "category": "mba",
+      "state": "Uttar Pradesh",
+      "stateSlug": "uttar-pradesh",
+      "source_url": "https://www.iiml.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-up-02-iit-kanpur-doms",
+      "uid": "mba:uttar-pradesh:mba-up-02-iit-kanpur-doms",
+      "slug": "iit-kanpur-department-of-management-sciences-doms-kanpur",
+      "code": "MBA-UP-02",
+      "name": "IIT Kanpur - Department of Management Sciences (DoMS)",
+      "city": "Kanpur",
+      "district": "Kanpur Nagar",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://iitk.ac.in/doms",
+      "category": "mba",
+      "state": "Uttar Pradesh",
+      "stateSlug": "uttar-pradesh",
+      "source_url": "https://iitk.ac.in/doms",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-up-03-ims-bhu-varanasi",
+      "uid": "mba:uttar-pradesh:mba-up-03-ims-bhu-varanasi",
+      "slug": "institute-of-management-studies-ims-banaras-hindu-university-bhu-varanasi",
+      "code": "MBA-UP-03",
+      "name": "Institute of Management Studies (IMS), Banaras Hindu University (BHU)",
+      "city": "Varanasi",
+      "district": "Varanasi",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA",
+        "MBA International Business"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://www.bhu.ac.in",
+      "category": "mba",
+      "state": "Uttar Pradesh",
+      "stateSlug": "uttar-pradesh",
+      "source_url": "https://www.bhu.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-up-04-imt-ghaziabad",
+      "uid": "mba:uttar-pradesh:mba-up-04-imt-ghaziabad",
+      "slug": "institute-of-management-technology-imt-ghaziabad-ghaziabad",
+      "code": "MBA-UP-04",
+      "name": "Institute of Management Technology (IMT), Ghaziabad",
+      "city": "Ghaziabad",
+      "district": "Ghaziabad",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "PGDM",
+        "PGDM Marketing",
+        "PGDM Finance"
+      ],
+      "entranceExam": "CAT / XAT / GMAT",
+      "officialWebsite": "https://www.imt.edu",
+      "category": "mba",
+      "state": "Uttar Pradesh",
+      "stateSlug": "uttar-pradesh",
+      "source_url": "https://www.imt.edu",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-up-05-bimtech-greater-noida",
+      "uid": "mba:uttar-pradesh:mba-up-05-bimtech-greater-noida",
+      "slug": "birla-institute-of-management-technology-bimtech-greater-noida-greater-noida",
+      "code": "MBA-UP-05",
+      "name": "Birla Institute of Management Technology (BIMTECH), Greater Noida",
+      "city": "Greater Noida",
+      "district": "Gautam Buddha Nagar",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "PGDM",
+        "PGDM International Business",
+        "PGDM Insurance"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT",
+      "officialWebsite": "https://www.bimtech.ac.in",
+      "category": "mba",
+      "state": "Uttar Pradesh",
+      "stateSlug": "uttar-pradesh",
+      "source_url": "https://www.bimtech.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-up-06-jaipuria-lucknow",
+      "uid": "mba:uttar-pradesh:mba-up-06-jaipuria-lucknow",
+      "slug": "mba-up-jaipuria-institute-of-management-lucknow-lucknow",
+      "code": "MBA-UP-06",
+      "name": "Jaipuria Institute of Management, Lucknow",
+      "city": "Lucknow",
+      "district": "Lucknow",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "PGDM",
+        "PGDM Financial Services",
+        "PGDM Retail Management"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT",
+      "officialWebsite": "https://www.jaipuria.ac.in",
+      "category": "mba",
+      "state": "Uttar Pradesh",
+      "stateSlug": "uttar-pradesh",
+      "source_url": "https://www.jaipuria.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-up-07-sharda-greater-noida",
+      "uid": "mba:uttar-pradesh:mba-up-07-sharda-greater-noida",
+      "slug": "sharda-university-school-of-business-studies-greater-noida-greater-noida",
+      "code": "MBA-UP-07",
+      "name": "Sharda University - School of Business Studies, Greater Noida",
+      "city": "Greater Noida",
+      "district": "Gautam Buddha Nagar",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / SUAT",
+      "officialWebsite": "https://www.sharda.ac.in/",
+      "category": "mba",
+      "state": "Uttar Pradesh",
+      "stateSlug": "uttar-pradesh",
+      "source_url": "https://www.sharda.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

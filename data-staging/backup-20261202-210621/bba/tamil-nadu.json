@@ -1,0 +1,601 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Tamil Nadu",
+    "stateSlug": "tamil-nadu",
+    "count": 32,
+    "updatedAt": "2026-12-02T14:20:00.000Z"
+  },
+  "items": [
+    {
+      "id": "bba-tn-001-loyola-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-001-loyola-chennai",
+      "slug": "bba-tn-loyola-college-autonomous-chennai",
+      "code": "BBA-TN-01",
+      "name": "Loyola College (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit / Institutional Selection",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-002-mcc-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-002-mcc-chennai",
+      "slug": "bba-tn-madras-christian-college-mcc-tambaram-chennai",
+      "code": "BBA-TN-02",
+      "name": "Madras Christian College (MCC), Tambaram, Chennai",
+      "city": "Chennai",
+      "district": "Chengalpattu",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-003-psg-cas-coimbatore",
+      "uid": "bba:tamil-nadu:bba-tn-003-psg-cas-coimbatore",
+      "slug": "bba-tn-psg-college-of-arts-and-science-psgcas-coimbatore",
+      "code": "BBA-TN-03",
+      "name": "PSG College of Arts and Science (PSGCAS), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA Information Systems",
+        "BBA Retail Management"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://psgcas.ac.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-004-st-josephs-trichy",
+      "uid": "bba:tamil-nadu:bba-tn-004-st-josephs-trichy",
+      "slug": "bba-tn-st-joseph-s-college-autonomous-tiruchirappalli",
+      "code": "BBA-TN-04",
+      "name": "St. Joseph's College (Autonomous), Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-005-presidency-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-005-presidency-chennai",
+      "slug": "bba-tn-presidency-college-autonomous-chennai",
+      "code": "BBA-TN-05",
+      "name": "Presidency College (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA",
+        "B.Com"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-006-govt-arts-coimbatore",
+      "uid": "bba:tamil-nadu:bba-tn-006-govt-arts-coimbatore",
+      "slug": "bba-tn-government-arts-college-autonomous-coimbatore",
+      "code": "BBA-TN-06",
+      "name": "Government Arts College (Autonomous), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-007-stella-maris-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-007-stella-maris-chennai",
+      "slug": "bba-tn-stella-maris-college-autonomous-chennai",
+      "code": "BBA-TN-07",
+      "name": "Stella Maris College (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit / Institutional Selection",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-008-ethiraj-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-008-ethiraj-chennai",
+      "slug": "bba-tn-ethiraj-college-for-women-autonomous-chennai",
+      "code": "BBA-TN-08",
+      "name": "Ethiraj College for Women (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-009-mop-vaishnav-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-009-mop-vaishnav-chennai",
+      "slug": "bba-tn-mop-vaishnav-college-for-women-autonomous-chennai",
+      "code": "BBA-TN-09",
+      "name": "M.O.P. Vaishnav College for Women (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit / Institutional Selection",
+      "officialWebsite": "https://mopvc.edu.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-010-dg-vaishnav-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-010-dg-vaishnav-chennai",
+      "slug": "bba-tn-dwaraka-doss-goverdhan-doss-vaishnav-college-chennai",
+      "code": "BBA-TN-10",
+      "name": "Dwaraka Doss Goverdhan Doss Vaishnav College (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://www.dgvaishnavcollege.edu.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-011-guru-nanak-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-011-guru-nanak-chennai",
+      "slug": "bba-tn-guru-nanak-college-autonomous-chennai",
+      "code": "BBA-TN-11",
+      "name": "Guru Nanak College (Autonomous), Velachery, Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://gurunanakcollege.edu.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-012-pachaiyappas-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-012-pachaiyappas-chennai",
+      "slug": "bba-tn-pachaiyappas-college-chennai",
+      "code": "BBA-TN-12",
+      "name": "Pachaiyappa's College, Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://pachaiyappascollege.edu.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-013-wcc-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-013-wcc-chennai",
+      "slug": "bba-tn-womens-christian-college-wcc-chennai",
+      "code": "BBA-TN-13",
+      "name": "Women's Christian College (WCC) (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://wcc.edu.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-014-queen-marys-chennai",
+      "uid": "bba:tamil-nadu:bba-tn-014-queen-marys-chennai",
+      "slug": "bba-tn-queen-marys-college-autonomous-chennai",
+      "code": "BBA-TN-14",
+      "name": "Queen Mary's College (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": "https://queenmaryscollege.edu.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-015-grd-cas-coimbatore",
+      "uid": "bba:tamil-nadu:bba-tn-015-grd-cas-coimbatore",
+      "slug": "bba-tn-dr-gr-damodaran-college-of-science-coimbatore",
+      "code": "BBA-TN-15",
+      "name": "Dr. G.R. Damodaran College of Science (Autonomous), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-016-kongunadu-coimbatore",
+      "uid": "bba:tamil-nadu:bba-tn-016-kongunadu-coimbatore",
+      "slug": "bba-tn-kongunadu-arts-and-science-college-coimbatore",
+      "code": "BBA-TN-16",
+      "name": "Kongunadu Arts and Science College (Autonomous), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA Computer Applications"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://kongunaducollege.ac.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-017-skasc-coimbatore",
+      "uid": "bba:tamil-nadu:bba-tn-017-skasc-coimbatore",
+      "slug": "bba-tn-sri-krishna-arts-and-science-college-coimbatore",
+      "code": "BBA-TN-17",
+      "name": "Sri Krishna Arts and Science College (Autonomous), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Computer Applications"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-018-psgr-krishnammal-coimbatore",
+      "uid": "bba:tamil-nadu:bba-tn-018-psgr-krishnammal-coimbatore",
+      "slug": "bba-tn-psgr-krishnammal-college-for-women-coimbatore",
+      "code": "BBA-TN-18",
+      "name": "PSGR Krishnammal College for Women (Autonomous), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA International Business",
+        "BBA Business Process Management"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://psgrkcw.ac.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-019-avinashilingam-coimbatore",
+      "uid": "bba:tamil-nadu:bba-tn-019-avinashilingam-coimbatore",
+      "slug": "bba-tn-avinashilingam-institute-for-home-science-and-higher-education-for-women-coimbatore",
+      "code": "BBA-TN-19",
+      "name": "Avinashilingam Institute for Home Science and Higher Education for Women, Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Retail Management",
+        "BBA Tourism Management"
+      ],
+      "entranceExam": "CUET UG / Class 12 Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-020-thiagarajar-madurai",
+      "uid": "bba:tamil-nadu:bba-tn-020-thiagarajar-madurai",
+      "slug": "bba-tn-thiagarajar-college-autonomous-madurai",
+      "code": "BBA-TN-20",
+      "name": "Thiagarajar College (Autonomous), Madurai",
+      "city": "Madurai",
+      "district": "Madurai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://tcarts.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-021-american-college-madurai",
+      "uid": "bba:tamil-nadu:bba-tn-021-american-college-madurai",
+      "slug": "bba-tn-the-american-college-autonomous-madurai",
+      "code": "BBA-TN-21",
+      "name": "The American College (Autonomous), Madurai",
+      "city": "Madurai",
+      "district": "Madurai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-022-fatima-college-madurai",
+      "uid": "bba:tamil-nadu:bba-tn-022-fatima-college-madurai",
+      "slug": "bba-tn-fatima-college-autonomous-madurai",
+      "code": "BBA-TN-22",
+      "name": "Fatima College (Autonomous), Madurai",
+      "city": "Madurai",
+      "district": "Madurai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://fatimacollegemdu.org",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-023-bishop-heber-trichy",
+      "uid": "bba:tamil-nadu:bba-tn-023-bishop-heber-trichy",
+      "slug": "bba-tn-bishop-heber-college-autonomous-tiruchirappalli",
+      "code": "BBA-TN-23",
+      "name": "Bishop Heber College (Autonomous), Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA Aviation Management"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://bhc.edu.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-024-holy-cross-trichy",
+      "uid": "bba:tamil-nadu:bba-tn-024-holy-cross-trichy",
+      "slug": "bba-tn-holy-cross-college-autonomous-tiruchirappalli",
+      "code": "BBA-TN-24",
+      "name": "Holy Cross College (Autonomous), Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://hcctrichy.ac.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-025-jamal-mohamed-trichy",
+      "uid": "bba:tamil-nadu:bba-tn-025-jamal-mohamed-trichy",
+      "slug": "bba-tn-jamal-mohamed-college-autonomous-tiruchirappalli",
+      "code": "BBA-TN-25",
+      "name": "Jamal Mohamed College (Autonomous), Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA Aviation Management"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://jmc.edu",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-026-sacred-heart-tirupattur",
+      "uid": "bba:tamil-nadu:bba-tn-026-sacred-heart-tirupattur",
+      "slug": "bba-tn-sacred-heart-college-autonomous-tirupattur",
+      "code": "BBA-TN-26",
+      "name": "Sacred Heart College (Autonomous), Tirupattur",
+      "city": "Tirupattur",
+      "district": "Tirupattur",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://shctpt.edu",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-027-vit-vellore-bba",
+      "uid": "bba:tamil-nadu:bba-tn-027-vit-vellore-bba",
+      "slug": "bba-tn-vit-business-school-vellore-institute-of-technology-vellore",
+      "code": "BBA-TN-27",
+      "name": "VIT Business School, Vellore Institute of Technology, Vellore",
+      "city": "Vellore",
+      "district": "Vellore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Hons)"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://vit.ac.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-028-srmist-kattankulathur-bba",
+      "uid": "bba:tamil-nadu:bba-tn-028-srmist-kattankulathur-bba",
+      "slug": "bba-tn-srm-institute-of-science-and-technology-kattankulathur-bba",
+      "code": "BBA-TN-28",
+      "name": "SRM Institute of Science and Technology (SRMIST), Kattankulathur",
+      "city": "Chennai",
+      "district": "Chengalpattu",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit / Institutional Selection",
+      "officialWebsite": "https://www.srmist.edu.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-029-sastra-thanjavur-bba",
+      "uid": "bba:tamil-nadu:bba-tn-029-sastra-thanjavur-bba",
+      "slug": "bba-tn-sastra-deemed-university-thanjavur-bba",
+      "code": "BBA-TN-29",
+      "name": "SASTRA Deemed University, Thanjavur",
+      "city": "Thanjavur",
+      "district": "Thanjavur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://sastra.edu",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-030-hindustan-hits-bba",
+      "uid": "bba:tamil-nadu:bba-tn-030-hindustan-hits-bba",
+      "slug": "bba-tn-hindustan-institute-of-technology-and-science-chennai-bba",
+      "code": "BBA-TN-30",
+      "name": "Hindustan Institute of Technology and Science (HITS), Chennai",
+      "city": "Chennai",
+      "district": "Chengalpattu",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Logistics and Supply Chain Management"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-031-karunya-coimbatore-bba",
+      "uid": "bba:tamil-nadu:bba-tn-031-karunya-coimbatore-bba",
+      "slug": "bba-tn-karunya-institute-of-technology-and-sciences-coimbatore-bba",
+      "code": "BBA-TN-31",
+      "name": "Karunya Institute of Technology and Sciences, Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://www.karunya.edu",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "bba-tn-032-sathyabama-chennai-bba",
+      "uid": "bba:tamil-nadu:bba-tn-032-sathyabama-chennai-bba",
+      "slug": "bba-tn-sathyabama-institute-of-science-and-technology-chennai-bba",
+      "code": "BBA-TN-32",
+      "name": "Sathyabama Institute of Science and Technology, Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://www.sathyabama.ac.in",
+      "category": "bba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    }
+  ]
+}

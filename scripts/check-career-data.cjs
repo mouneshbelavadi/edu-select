@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { loadCategoryInstitutions } = require('./lib/load-institutions.cjs');
+const { BRANCH_CODE_MAP, resolveBranchCode } = require('../src/lib/careers/branchCodeMap.cjs');
 
 function checkCareerData() {
   console.log('--- Checking EduSelect Career Datasets Relational Integrity ---');
@@ -85,14 +86,87 @@ function checkCareerData() {
     });
   });
 
-  // 6. Colleges branchCodes match engineeringBranches
+  // 5b. branchCodeMap single-source-of-truth synchronization checks
+  const mapCanonical = new Set(BRANCH_CODE_MAP.canonicalCodes || []);
+  for (const code of branchCodes) {
+    if (!mapCanonical.has(code)) {
+      errors.push(`branchCodeMap.json missing canonical branch code from engineeringBranches.json: ${code}`);
+    }
+  }
+  for (const code of mapCanonical) {
+    if (!branchCodes.has(code)) {
+      errors.push(`branchCodeMap.json lists canonical code missing from engineeringBranches.json: ${code}`);
+    }
+  }
+
+  const aliasCodes = Object.keys(BRANCH_CODE_MAP.engineeringAliases || {});
+  const nonEngCodes = Object.keys(BRANCH_CODE_MAP.nonEngineeringPrograms || {});
+  const shiftedCodes = Object.keys(BRANCH_CODE_MAP.shiftedCollegePrefixes || {});
+
+  for (const code of aliasCodes) {
+    if (branchCodes.has(code)) errors.push(`branchCodeMap.json alias overlaps canonical code: ${code}`);
+    if (Object.hasOwn(BRANCH_CODE_MAP.nonEngineeringPrograms || {}, code)) {
+      errors.push(`branchCodeMap.json alias overlaps non-engineering code: ${code}`);
+    }
+    if (Object.hasOwn(BRANCH_CODE_MAP.shiftedCollegePrefixes || {}, code)) {
+      errors.push(`branchCodeMap.json alias overlaps shifted prefix: ${code}`);
+    }
+    const target = BRANCH_CODE_MAP.engineeringAliases[code]?.canonicalCode;
+    if (!branchCodes.has(target)) {
+      errors.push(`branchCodeMap.json alias ${code} maps to unknown canonicalCode: ${target}`);
+    }
+  }
+  for (const code of nonEngCodes) {
+    if (branchCodes.has(code)) errors.push(`branchCodeMap.json non-engineering code overlaps canonical code: ${code}`);
+    if (Object.hasOwn(BRANCH_CODE_MAP.shiftedCollegePrefixes || {}, code)) {
+      errors.push(`branchCodeMap.json non-engineering code overlaps shifted prefix: ${code}`);
+    }
+  }
+  for (const prefix of shiftedCodes) {
+    if (branchCodes.has(prefix)) errors.push(`branchCodeMap.json shifted prefix overlaps canonical code: ${prefix}`);
+    const exactMap = BRANCH_CODE_MAP.shiftedCollegePrefixes[prefix]?.exactCourseMappings || {};
+    for (const [courseName, mapping] of Object.entries(exactMap)) {
+      if (mapping.kind === 'canonical' && !branchCodes.has(mapping.canonicalCode)) {
+        errors.push(`branchCodeMap.json shifted rule (${prefix} + "${courseName}") maps to unknown canonicalCode: ${mapping.canonicalCode}`);
+      }
+    }
+  }
+
+  // 6. Colleges branchCodes resolve cleanly via canonical codes + branchCodeMap
+  const resolutionStats = {
+    canonical: 0,
+    alias: 0,
+    nonEngineering: 0,
+    shifted: 0,
+    missingBranchCode: 0,
+  };
+
   colleges.forEach((c) => {
     (c.courses || []).forEach((crs) => {
-      if (crs.branchCode && !branchCodes.has(crs.branchCode)) {
-        errors.push(`College ${c.id} course ${crs.id} has unknown branchCode: ${crs.branchCode}`);
+      if (!crs.branchCode) {
+        resolutionStats.missingBranchCode++;
+        return;
+      }
+      const resolved = resolveBranchCode(crs.branchCode, crs.name, branchCodes);
+      if (resolved.status === 'unknown') {
+        errors.push(
+          `College ${c.id} course ${crs.id} has unknown branchCode: ${crs.branchCode} (${resolved.reason})`
+        );
+      } else if (resolved.status === 'canonical') {
+        resolutionStats.canonical++;
+      } else if (resolved.status === 'alias') {
+        resolutionStats.alias++;
+      } else if (resolved.status === 'non-engineering') {
+        resolutionStats.nonEngineering++;
+      } else if (resolved.status === 'shifted') {
+        resolutionStats.shifted++;
       }
     });
   });
+
+  console.log(
+    `[Branch Resolution] canonical=${resolutionStats.canonical}, alias=${resolutionStats.alias}, nonEngineering=${resolutionStats.nonEngineering}, shifted=${resolutionStats.shifted}, missingBranchCode=${resolutionStats.missingBranchCode}`
+  );
 
   if (errors.length > 0) {
     console.error(`\n❌ Found ${errors.length} relational errors in career datasets:`);
@@ -104,4 +178,8 @@ function checkCareerData() {
   console.log('\n✅ All career and college relational links verified successfully! 0 errors.\n');
 }
 
-checkCareerData();
+if (require.main === module) {
+  checkCareerData();
+}
+
+module.exports = { checkCareerData };

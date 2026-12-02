@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Gujarat",
+    "stateSlug": "gujarat",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:45:40.113Z"
+  },
+  "items": [
+    {
+      "id": "arch-gj-001-cept",
+      "code": "GJ-ARCH-001",
+      "name": "CEPT University (Faculty of Architecture), Ahmedabad",
+      "city": "Ahmedabad",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided (University)",
+      "totalApprovedSeats": 120,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://cept.ac.in",
+      "category": "architecture",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "architecture:gujarat:arch-gj-001-cept",
+      "slug": "cept-university-faculty-of-architecture-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "arch-gj-002-msubaroda",
+      "code": "GJ-ARCH-002",
+      "name": "The Maharaja Sayajirao University of Baroda (Dept. of Architecture)",
+      "city": "Vadodara",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government",
+      "totalApprovedSeats": 50,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.msubaroda.ac.in",
+      "category": "architecture",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "architecture:gujarat:arch-gj-002-msubaroda",
+      "slug": "the-maharaja-sayajirao-university-of-baroda-dept-of-architecture-vadodara"
+    },
+    {
+      "id": "arch-gj-003-svnit",
+      "code": "GJ-ARCH-003",
+      "name": "Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
+      "city": "Surat",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government (INI)",
+      "totalApprovedSeats": null,
+      "entranceExam": "JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.svnit.ac.in",
+      "category": "architecture",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "architecture:gujarat:arch-gj-003-svnit",
+      "slug": "sardar-vallabhbhai-national-institute-of-technology-svnit-surat-surat"
+    },
+    {
+      "id": "arch-gj-004-anant",
+      "code": "GJ-ARCH-004",
+      "name": "Anant National University (School of Architecture), Ahmedabad",
+      "city": "Ahmedabad",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 120,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.anu.edu.in",
+      "category": "architecture",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "architecture:gujarat:arch-gj-004-anant",
+      "slug": "anant-national-university-school-of-architecture-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "arch-gj-005-scet",
+      "code": "GJ-ARCH-005",
+      "name": "Sarvajanik College of Engineering and Technology (SCET - Faculty of Architecture), Surat",
+      "city": "Surat",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": null,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://scet.ac.in",
+      "category": "architecture",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "architecture:gujarat:arch-gj-005-scet",
+      "slug": "sarvajanik-college-of-engineering-and-technology-scet-faculty-of-architecture-surat-surat"
+    },
+    {
+      "id": "arch-gj-006-parul",
+      "code": "GJ-ARCH-006",
+      "name": "Parul Institute of Architecture and Research (Parul University), Vadodara",
+      "city": "Vadodara",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": null,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.paruluniversity.ac.in",
+      "category": "architecture",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "architecture:gujarat:arch-gj-006-parul",
+      "slug": "parul-institute-of-architecture-and-research-parul-university-vadodara-vadodara"
+    }
+  ]
+}

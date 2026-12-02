@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useStudentProfile } from '@/lib/store/useStudentProfile';
 import { StudentLevel, StudentStream } from '@/types/studentProfile';
 import { isMedicalEligible, isEngineeringEligible } from '@/lib/journey/journeyEngine';
+import { ALL_INDIAN_STATES } from '@/lib/constants';
 import {
   GraduationCapIcon,
   CheckIcon,
@@ -180,12 +181,12 @@ export default function JourneyProfileBanner({ currentPage }: JourneyProfileBann
                 onChange={(e) => updateProfile({ state: e.target.value }, true)}
                 className="w-full text-xs rounded-lg border border-slate-300 p-2 bg-white text-slate-800 font-medium"
               >
-                <option value="Karnataka">Karnataka (KEA State Quota)</option>
-                <option value="Maharashtra">Maharashtra</option>
-                <option value="Tamil Nadu">Tamil Nadu</option>
-                <option value="Telangana">Telangana</option>
-                <option value="Andhra Pradesh">Andhra Pradesh</option>
                 <option value="All-India">All-India (AIQ / National)</option>
+                {ALL_INDIAN_STATES.map((st) => (
+                  <option key={st} value={st}>
+                    {st}
+                  </option>
+                ))}
               </select>
             </div>
           </div>
@@ -213,7 +214,7 @@ export default function JourneyProfileBanner({ currentPage }: JourneyProfileBann
                     href="/colleges"
                     className="inline-flex items-center gap-1 font-bold text-blue-700 hover:underline"
                   >
-                    <span>Switch to Engineering Colleges (455 Options)</span>
+                    <span>Browse Engineering Colleges Directory</span>
                     <ArrowRightIcon className="w-3 h-3" />
                   </Link>
                 </div>

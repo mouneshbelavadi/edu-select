@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Himachal Pradesh",
+    "stateSlug": "himachal-pradesh",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:30:00.000Z"
+  },
+  "items": [
+    {
+      "id": "arch-hp-01-nit-hamirpur",
+      "uid": "architecture:himachal-pradesh:arch-hp-01-nit-hamirpur",
+      "slug": "department-of-architecture-national-institute-of-technology-nit-hamirpur-hamirpur",
+      "code": "ARCH-HP-01",
+      "name": "Department of Architecture, National Institute of Technology (NIT), Hamirpur",
+      "city": "Hamirpur",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Central Government",
+      "totalApprovedSeats": 58,
+      "entranceExam": "JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch",
+        "M.Arch"
+      ],
+      "officialWebsite": "https://nith.ac.in",
+      "category": "architecture",
+      "state": "Himachal Pradesh",
+      "stateSlug": "himachal-pradesh",
+      "source_url": "https://nith.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-hp-02-apg-shimla",
+      "uid": "architecture:himachal-pradesh:arch-hp-02-apg-shimla",
+      "slug": "apg-school-of-architecture-a-p-goyal-shimla-university-shimla-shimla",
+      "code": "ARCH-HP-02",
+      "name": "APG School of Architecture, A.P. Goyal Shimla University, Shimla",
+      "city": "Shimla",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private University",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://agu.edu.in",
+      "category": "architecture",
+      "state": "Himachal Pradesh",
+      "stateSlug": "himachal-pradesh",
+      "source_url": "https://agu.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-hp-03-chitkara-hp",
+      "uid": "architecture:himachal-pradesh:arch-hp-03-chitkara-hp",
+      "slug": "chitkara-school-of-planning-and-architecture-chitkara-university-himachal-pradesh-solan",
+      "code": "ARCH-HP-03",
+      "name": "Chitkara School of Planning & Architecture, Chitkara University, Himachal Pradesh",
+      "city": "Solan",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.chitkarauniversity.edu.in",
+      "category": "architecture",
+      "state": "Himachal Pradesh",
+      "stateSlug": "himachal-pradesh",
+      "source_url": "https://www.chitkarauniversity.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

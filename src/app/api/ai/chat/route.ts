@@ -4,6 +4,7 @@ import { z } from 'zod';
 import { db } from '@/lib/db';
 import { retrieveEvidence, renderEvidence } from '@/lib/ai/grounding';
 import { selectEvidence } from '@/lib/ai/chatSelector';
+import { parseChatMessage } from '@/lib/ai/chatParser';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -29,11 +30,34 @@ export async function POST(request: NextRequest) {
     if (bucket.count > 20) return respond({ success: false, error: 'Too many messages. Try again in ten minutes.' }, 429);
     await db.reportRateLimit.deleteMany({ where: { windowStart: { lt: new Date(Date.now() - 86400000) } } });
   } catch { return respond({ success: false, error: 'Chat is temporarily unavailable. Please use the state guides and official portals.' }, 503); }
-  const evidence = retrieveEvidence(input.data.message);
+  const parsed = parseChatMessage(input.data.message);
+  if (parsed.kind === 'small_talk' && parsed.smallTalkReply) {
+    return respond({
+      success: true,
+      reply: parsed.smallTalkReply,
+      sources: [],
+      model: 'intent-parser',
+      intent: parsed.smallTalkIntent,
+    });
+  }
+  const retrievalQuery =
+    parsed.kind === 'blocked_adversarial'
+      ? input.data.message
+      : parsed.cleanedQuery || input.data.message;
+  const evidence = retrieveEvidence(retrievalQuery);
   try {
-    const selected = await selectEvidence(input.data.message, evidence);
-    return respond({ success: true, ...renderEvidence(evidence, selected), model: selected === undefined ? 'verified-records' : 'gemini-evidence-selector' });
+    const selected = await selectEvidence(retrievalQuery, evidence);
+    return respond({
+      success: true,
+      ...renderEvidence(evidence, selected),
+      model: selected === undefined ? 'verified-records' : 'gemini-evidence-selector',
+    });
   } catch {
-    return respond({ success: true, ...renderEvidence(evidence), model: 'verified-records', notice: 'AI selection is unavailable. Showing retrieved official records only.' });
+    return respond({
+      success: true,
+      ...renderEvidence(evidence),
+      model: 'verified-records',
+      notice: 'AI selection is unavailable. Showing retrieved platform records only.',
+    });
   }
 }

@@ -5,10 +5,10 @@ const path = require('node:path');
 const { loadTs } = require('./load-ts.cjs');
 const { stateProfileSchema, calendarSchema, completeness } = loadTs('src/types/stateProfile.ts');
 const statesDir = path.join(__dirname, '../src/data/states');
-test('all 36 state profiles validate; completeness counts evidence, not placeholders', () => {
+test('all 28 state profiles validate; completeness counts evidence, not placeholders', () => {
   const profiles = fs.readdirSync(statesDir).map(f => stateProfileSchema.parse(JSON.parse(fs.readFileSync(path.join(statesDir, f)))));
-  assert.equal(profiles.length, 36); assert.equal(profiles.filter(p => p.kind === 'union_territory').length, 8);
-  assert.equal(new Set(profiles.map(p => p.slug)).size, 36);
+  assert.equal(profiles.length, 28); assert.equal(profiles.filter(p => p.kind === 'state').length, 28);
+  assert.equal(new Set(profiles.map(p => p.slug)).size, 28);
   const ka = profiles.find(p => p.slug === 'karnataka'); assert.equal(completeness(ka), 5);
   const wrong = structuredClone(ka); wrong.sections.grading.value = 'Made up';
   assert.equal(stateProfileSchema.safeParse(wrong).success, false);

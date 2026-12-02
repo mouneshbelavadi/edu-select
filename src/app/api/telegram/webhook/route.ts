@@ -1,4 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { getServerSession } from 'next-auth';
+import { authOptions } from '@/lib/auth';
 import {
   getBotToken,
   setTelegramWebhook,
@@ -12,6 +14,14 @@ export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
   try {
+    const webhookSecret = process.env.TELEGRAM_WEBHOOK_SECRET;
+    if (webhookSecret) {
+      const incomingSecret = req.headers.get('x-telegram-bot-api-secret-token');
+      if (incomingSecret !== webhookSecret) {
+        return NextResponse.json({ ok: false, error: 'Unauthorized webhook caller' }, { status: 401 });
+      }
+    }
+
     const body = await req.json();
     const result = await processTelegramWebhookUpdate(body);
 
@@ -36,41 +46,47 @@ export async function GET(req: NextRequest) {
   const simulateQuery = searchParams.get('simulate');
   const webhookUrl = searchParams.get('url');
 
-  // 1. Simulate command without needing live Telegram connection
+  // 1. Admin-only bot configuration & inspection actions
+  if (action === 'setWebhook' || action === 'getInfo') {
+    const session = await getServerSession(authOptions);
+    if (!session?.user || session.user.role !== 'ADMIN') {
+      return NextResponse.json(
+        { error: { message: 'Unauthorized. Admin privileges required.' } },
+        { status: 403 }
+      );
+    }
+
+    if (action === 'setWebhook' && webhookUrl) {
+      if (!webhookUrl.startsWith('https://')) {
+        return NextResponse.json({ error: { message: 'Webhook URL must use HTTPS.' } }, { status: 400 });
+      }
+      const res = await setTelegramWebhook(webhookUrl);
+      return NextResponse.json(res);
+    }
+
+    if (action === 'getInfo' && isConfigured) {
+      const info = await getTelegramWebhookInfo();
+      return NextResponse.json({ success: true, webhookInfo: info });
+    }
+  }
+
+  // 2. Simulate command without needing live Telegram connection (bounded input)
   if (simulateQuery) {
-    const simResult = await generateBotResponse(simulateQuery, 'Student');
+    const simResult = await generateBotResponse(simulateQuery.slice(0, 200), 'Student');
     return NextResponse.json({
       success: true,
       simulation: {
-        input: simulateQuery,
+        input: simulateQuery.slice(0, 200),
         response: simResult.text,
         options: simResult.options,
       },
     });
   }
 
-  // 2. Set Webhook action
-  if (action === 'setWebhook' && webhookUrl) {
-    const res = await setTelegramWebhook(webhookUrl);
-    return NextResponse.json(res);
-  }
-
-  // 3. Get Webhook info from Telegram
-  if (action === 'getInfo' && isConfigured) {
-    const info = await getTelegramWebhookInfo();
-    return NextResponse.json({ success: true, webhookInfo: info });
-  }
-
-  // Default Status Check
+  // Default Status Check (never expose secret tokens or partial characters)
   return NextResponse.json({
     status: 'online',
     service: 'EduSelect Telegram Bot Integration Service',
     tokenConfigured: isConfigured,
-    maskedToken: isConfigured && token ? `${token.substring(0, 6)}...${token.slice(-4)}` : null,
-    instructions: {
-      step1: 'Create bot with @BotFather on Telegram',
-      step2: 'Add TELEGRAM_BOT_TOKEN to .env.local',
-      step3: 'Call this endpoint with ?action=setWebhook&url=https://your-domain/api/telegram/webhook',
-    },
   });
 }

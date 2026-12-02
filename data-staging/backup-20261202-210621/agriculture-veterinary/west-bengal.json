@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "West Bengal",
+    "stateSlug": "west-bengal",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:45:40.132Z"
+  },
+  "items": [
+    {
+      "id": "agri-wb-001-bckv-mohanpur",
+      "uid": "agriculture-veterinary:west-bengal:agri-wb-001-bckv-mohanpur",
+      "slug": "bidhan-chandra-krishi-viswavidyalaya-bckv-mohanpur-mohanpur",
+      "code": "WB-AGRI-001",
+      "name": "Bidhan Chandra Krishi Viswavidyalaya (BCKV), Mohanpur",
+      "city": "Mohanpur",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "WBJEE / CUET (ICAR-UG)",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture",
+        "B.Tech Agricultural Engineering",
+        "M.Sc. / Ph.D."
+      ],
+      "officialWebsite": "https://www.bckv.edu.in/",
+      "category": "agriculture-veterinary",
+      "state": "West Bengal",
+      "stateSlug": "west-bengal",
+      "source_url": "https://www.bckv.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-wb-002-wbuafs-kolkata",
+      "uid": "agriculture-veterinary:west-bengal:agri-wb-002-wbuafs-kolkata",
+      "slug": "west-bengal-university-of-animal-and-fishery-sciences-wbuafs-kolkata-kolkata",
+      "code": "WB-AGRI-002",
+      "name": "West Bengal University of Animal and Fishery Sciences (WBUAFS), Kolkata",
+      "city": "Kolkata",
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary & Fishery Sciences",
+      "managementType": "Government (State University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG (VCI) / WBJEE / CUET (ICAR-UG)",
+      "coursesOffered": [
+        "B.V.Sc. & A.H.",
+        "B.F.Sc. (Fisheries Science)",
+        "B.Tech (Dairy Technology)",
+        "M.V.Sc. / Ph.D."
+      ],
+      "officialWebsite": "https://wbuafscl.ac.in/",
+      "category": "agriculture-veterinary",
+      "state": "West Bengal",
+      "stateSlug": "west-bengal",
+      "source_url": "https://wbuafscl.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-wb-003-visva-bharati-psb",
+      "uid": "agriculture-veterinary:west-bengal:agri-wb-003-visva-bharati-psb",
+      "slug": "palli-siksha-bhavana-institute-of-agriculture-visva-bharati-university-sriniketan-santiniketan",
+      "code": "WB-AGRI-003",
+      "name": "Palli Siksha Bhavana (Institute of Agriculture), Visva-Bharati University, Sriniketan",
+      "city": "Santiniketan",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Central Government (Central University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "CUET (UG) / ICAR-UG",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "M.Sc. Agriculture",
+        "Ph.D."
+      ],
+      "officialWebsite": "https://www.visvabharati.ac.in/",
+      "category": "agriculture-veterinary",
+      "state": "West Bengal",
+      "stateSlug": "west-bengal",
+      "source_url": "https://www.visvabharati.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

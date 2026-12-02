@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/' },
   title: 'EduSelect — Educational Guidance & Career Roadmaps for Indian Students',
   description:
-    'Start from where you are — 10th, 12th/PU, ITI, diploma, engineering or any degree — and see every path, entrance exam and job it leads to. Built on NIRF 2025, JoSAA and official notices.',
+    'Start from where you are — 10th, 12th/PU, ITI, diploma, engineering or any degree — and see every path, entrance exam and job it leads to. Check source labels and confirm official notices.',
   openGraph: {
     title: 'EduSelect — Educational Guidance & Career Roadmaps for Indian Students',
     description:
@@ -108,7 +108,7 @@ const HOW_IT_WORKS_STEPS = [
   {
     step: '4',
     title: 'Shortlist colleges',
-    description: 'Filter accredited institutions by NIRF 2025 ranking, estimated fees, and available branches.',
+    description: 'Filter institutions by NIRF 2025 standing where ranked, listed fees where available, and branches.',
   },
 ];
 
@@ -267,7 +267,7 @@ export default function HomePage() {
                   href="/puc-colleges"
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-bold border border-blue-200 transition-colors shadow-2xs"
                 >
-                  <span><T>{"Karnataka PUC Colleges"}</T> ({totalPucColleges.toLocaleString('en-IN')})</span>
+                  <span><T>{"Pan India PU Colleges"}</T> ({totalPucColleges.toLocaleString('en-IN')})</span>
                 </Link>
                 <Link
                   href="/kcet-2026-predictor"
@@ -282,9 +282,10 @@ export default function HomePage() {
                   <span><T>{"Medical & Allied Seats"}</T> ({totalMedicalAllied.toLocaleString('en-IN')})</span>
                 </Link>
                 {[
-                  { href: '/states', label: '36 State & UT Guides' },
+                  { href: '/institutions', label: 'All Institutions Explorer' },
+                  { href: '/states', label: '28 State Guides' },
                   { href: '/predictors', label: 'Exam Predictors' },
-                  { href: '/exams', label: 'Entrance Exams (98)' },
+                  { href: '/exams', label: 'Entrance Exams' },
                   { href: '/calendar', label: 'Admissions Calendar' },
                   { href: '/documents', label: 'Document Checklist' },
                   { href: '/cost-calculator', label: 'Cost Calculator' },
@@ -385,7 +386,7 @@ export default function HomePage() {
 
                 {/* Card Footer */}
                 <div className="mt-3 pt-2.5 border-t border-[#E2E8F0] text-center">
-                  <span className="text-[11px] text-[#475569]"> <T>{"Built from NIRF 2025, JoSAA and official exam notices"}</T> </span>
+                  <span className="text-[11px] text-[#475569]"> <T>{"Uses NIRF 2025, official portals & curated guides (verify notices)"}</T> </span>
                 </div>
               </div>
             </div>
@@ -764,7 +765,7 @@ export default function HomePage() {
       <section className="bg-paper py-8 sm:py-10 border-t border-[#E2E8F0]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-sm sm:text-base text-slate">
-            <T>{"Built on NIRF 2025, JoSAA, NTA, UPSC and SSC information."}</T>
+            <T>{"Combines NIRF 2025 rankings, official state portals, regulatory directories, and reference estimates — confirm current rules on official sites."}</T>
           </p>
           <div className="mt-2.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-sm">
             <Link

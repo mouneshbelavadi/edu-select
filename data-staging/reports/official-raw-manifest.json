@@ -1,0 +1,592 @@
+[
+  {
+    "path": "data-staging/medical/raw/dci-list-extracted.json",
+    "sha256": "83ba8e019843687300d0a99a798acdf25b56f931754c2351176f7f9dcdc0adde",
+    "bytes": 444
+  },
+  {
+    "path": "data-staging/medical/raw/dci-list.html",
+    "sha256": "bcf45bee416ebfa580246edb6b7044dcdba8adf48584f0d6560cd2aae9cb16a3",
+    "bytes": 2364
+  },
+  {
+    "path": "data-staging/medical/raw/dci-search-links.json",
+    "sha256": "3738fd36f9444925f1ba72498519cc9154618b54d51443e4dcd2bb181c962142",
+    "bytes": 10181
+  },
+  {
+    "path": "data-staging/medical/raw/dci-search.html",
+    "sha256": "770d4c0a722f0cb93acab5c28dc5feb7dd2f03614d5e7f1f5ca2cadb1804c8ea",
+    "bytes": 1260163
+  },
+  {
+    "path": "data-staging/medical/raw/dci-seats.html",
+    "sha256": "477aac7a509f51b00d1d4018ebf263028a2c6829322a5c7c8c55ceccf1b0748f",
+    "bytes": 114465
+  },
+  {
+    "path": "data-staging/medical/raw/nch.pdf",
+    "sha256": "6089fe7706b1a57e666091b7d653318667723c87b6aca81404af34d0fba1bf4d",
+    "bytes": 260656
+  },
+  {
+    "path": "data-staging/medical/raw/nch.source.json",
+    "sha256": "71fc4b3dbbf0d3719ab46fcdd2e15097c6e2964cc373f571477a1b9d773bd80c",
+    "bytes": 130
+  },
+  {
+    "path": "data-staging/medical/raw/ncism-ayurveda-november.pdf",
+    "sha256": "33e0ce098aeceb4c327598f45b41ecbc519e33ac95bd3bfe2e7f49dbb749dc42",
+    "bytes": 1186830
+  },
+  {
+    "path": "data-staging/medical/raw/ncism-ayurveda-november.source.json",
+    "sha256": "e7171b041c6a6e84b25bb266821ebfb6c70104f365c7e4fae8008c3e10d05570",
+    "bytes": 225
+  },
+  {
+    "path": "data-staging/medical/raw/ncism-ayurveda.pdf",
+    "sha256": "7f6b5fae2f84d5b890e84432bd3f4268373f6311b4428f218c82634fbaaaa5a9",
+    "bytes": 400606
+  },
+  {
+    "path": "data-staging/medical/raw/ncism-ayurveda.source.json",
+    "sha256": "12a602a91f516213a14269e2c8aeef67754338349370a1c2e47a05c9d08586da",
+    "bytes": 171
+  },
+  {
+    "path": "data-staging/medical/raw/ncism-siddha.pdf",
+    "sha256": "6de3d70dce0a127e5f698268ae2a36fca6d5517f52535e14a640f5a4e34335fa",
+    "bytes": 529066
+  },
+  {
+    "path": "data-staging/medical/raw/ncism-siddha.source.json",
+    "sha256": "467c3a434eefb65bcba44a4dcb8734be9c0097c8697284d931753e578374bdb1",
+    "bytes": 164
+  },
+  {
+    "path": "data-staging/medical/raw/ncism-unani.pdf",
+    "sha256": "1e7d8ece1cecced6edc3a1ab4f634d8ca0e7ad165bc2afb71660857fd138e4c9",
+    "bytes": 625841
+  },
+  {
+    "path": "data-staging/medical/raw/ncism-unani.source.json",
+    "sha256": "65a1d7f55bee055bdba6c7a7f24cdd2f9e26398fb26ec0ce7d684156908bdd1a",
+    "bytes": 163
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-2025-DentalRanking.html",
+    "sha256": "ff1cc3a94362b9face734054308c34b67fdcd3c625cd4b38eb28ab6c10a6c798",
+    "bytes": 52368
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-2025-DentalRanking.source.json",
+    "sha256": "3a26870b28951563238f2a1ad47b20ba61b76b5aa32be53bf3abafb0fec124e1",
+    "bytes": 145
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-2025-MedicalRanking.html",
+    "sha256": "6bd52a294dadc583de360308c3a2a37ffbf77c23c09c07a00f13ad6827a28aee",
+    "bytes": 185957
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-2025-MedicalRanking.source.json",
+    "sha256": "c704c72dceaab77b607b07f8637e0dbd6bd212b3a903e36480ceb059c89b64d7",
+    "bytes": 146
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-2025-PharmacyRanking.html",
+    "sha256": "e5d9a4e50286000ec8a4cbb293d201cc321bf657ac6b6befe63bdd252ea33c84",
+    "bytes": 336069
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-2025-PharmacyRanking.source.json",
+    "sha256": "352e411bec668d9f603384b8680b88c3bc88a392af550a0d179c1b699361fa84",
+    "bytes": 147
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-2025-PharmacyRanking150.html",
+    "sha256": "7a0a3cc8e38ce209bc04da0917f62026d837f2900c3eec8494d5830508b1814f",
+    "bytes": 16311
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-2025-PharmacyRanking150.source.json",
+    "sha256": "5bcee9c47da80691fefbbcd82970ae630474777224aead79397d795372042a69",
+    "bytes": 150
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-agriculture-extracted.json",
+    "sha256": "faed3a934b532c6d3350d04cd45c61b8f8c9e055769e2f0fb091ba3f1b6c8b27",
+    "bytes": 153
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-agriculture.html",
+    "sha256": "82d3edd2b884067e419a2caab78b38d42a8785821b77aa10064a0044d23d3f0a",
+    "bytes": 117
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-engineering-extracted.json",
+    "sha256": "49c7f7b2c47816f5cf264d1be9b1207c74ed7740b63505f0475e692b1ddaf336",
+    "bytes": 153
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-engineering.html",
+    "sha256": "82d3edd2b884067e419a2caab78b38d42a8785821b77aa10064a0044d23d3f0a",
+    "bytes": 117
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-law-extracted.json",
+    "sha256": "90fab7d4eebae6f7ac194894cc55b98cfdaa1c8dc521b94be3853e1c21f2fda3",
+    "bytes": 145
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-law.html",
+    "sha256": "82d3edd2b884067e419a2caab78b38d42a8785821b77aa10064a0044d23d3f0a",
+    "bytes": 117
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-management-extracted.json",
+    "sha256": "ce5cef6c5b306f2ecbd65a307ff5573e9c6a5460db8e8d0b982dd12bc3e911f1",
+    "bytes": 152
+  },
+  {
+    "path": "data-staging/medical/raw/nirf-management.html",
+    "sha256": "82d3edd2b884067e419a2caab78b38d42a8785821b77aa10064a0044d23d3f0a",
+    "bytes": 117
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-api-1.json",
+    "sha256": "96a7c9e5ac824c6cafd671e14619d5df6d9fadd8269f3d72c62675b4273f1811",
+    "bytes": 182964
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-api-2.json",
+    "sha256": "e0fddc334d29e726f76a1d38de19cb232b35b0b5b24e459d4c159ad62c9f82ec",
+    "bytes": 169367
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-api-3.json",
+    "sha256": "8de964ba0d7621b504de64a59e8f61d02768763862a470cbdd010633759e0f62",
+    "bytes": 173686
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-api-4.json",
+    "sha256": "444d3f296fd442fd23aa5e75ac4973d79f4c20752fb016ac6de7a5ca6c04de04",
+    "bytes": 171864
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-api-5.json",
+    "sha256": "6dfe05f9617f312af14e8a1607e0607196319396d8303e1112a5a0b91d7dff0e",
+    "bytes": 160864
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-api-6.json",
+    "sha256": "c8235261d0ae7eabaa359978abeffb1ba0147237d7514ebed493092217925d09",
+    "bytes": 175675
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-api-7.json",
+    "sha256": "6b9dfe156003b9bddb019f5ecb9c5d6d4f75817421985706f6e9bc29f3d238ef",
+    "bytes": 165510
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-api-8.json",
+    "sha256": "edda698b31b333e9d118c414db93e7edb9232d605fa333d85cebe98c5b572843",
+    "bytes": 168591
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-api-9.json",
+    "sha256": "4bbcc49c7692f8ed2d95d6c3bd2cbcfbd952ffd8f6d271086e1e488ef822a553",
+    "bytes": 67012
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-list-extracted.json",
+    "sha256": "7c24832217a8b311eaf96f71f02a040e0426fd869c2ee2e611d70305700872b4",
+    "bytes": 20585
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-list.html",
+    "sha256": "841cee2960c6e56d439fb71437f12e6f8ccd756ee7d0ebc5bcc5b7419dad7db0",
+    "bytes": 507859
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-seats.pdf",
+    "sha256": "46d8b688fc3d38fe65a21d7f21e0133db78db1f95619f910d3d08dd66d4e4425",
+    "bytes": 457967
+  },
+  {
+    "path": "data-staging/medical/raw/nmc-seats.source.json",
+    "sha256": "f24224980a1840d768000f1b84ea5c058b928fedcbb8e7c427fbe3c9fa8f8923",
+    "bytes": 104
+  },
+  {
+    "path": "data-staging/medical/raw/official-records.json",
+    "sha256": "f4858b94683c31c6f738f5d3e02a97713cced122f8fbfcfb73b24fad8cd8461e",
+    "bytes": 1906230
+  },
+  {
+    "path": "data-staging/medical/raw/probe-bci.html",
+    "sha256": "77f98ad521060e07bb2aa31995e9782382c452df7a2a16c5f1a5c508c6c61b01",
+    "bytes": 3250
+  },
+  {
+    "path": "data-staging/medical/raw/probe-dci.html",
+    "sha256": "96d5ac4b42f2ae84b8d988c588d48b55b6d0e1d5539f5646b28f42d1b0b6edcc",
+    "bytes": 183789
+  },
+  {
+    "path": "data-staging/medical/raw/probe-nch.html",
+    "sha256": "ccd0363025d3e8832e814e0cfbbcb0a72c641fd662d31176f13fb012950fc1e7",
+    "bytes": 182302
+  },
+  {
+    "path": "data-staging/medical/raw/probe-ncism.html",
+    "sha256": "54fdfd8bd1aab3de7235a48bd865fe18e10a9bc57d59a5638fae5ea293504372",
+    "bytes": 448380
+  },
+  {
+    "path": "data-staging/medical/raw/probe-nmc.html",
+    "sha256": "ff1dd114e4cd88e3e1423a17d48ceabfdd783d1d62ce3fd6bc46db6aa46ca37e",
+    "bytes": 70435
+  },
+  {
+    "path": "data-staging/medical/raw/wikipedia_medical_colleges.json",
+    "sha256": "f9572fc2db0a221846f1e8d161954ad6d8addb2023c763ef24e55399799fc506",
+    "bytes": 474956
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/checkpoint.json",
+    "sha256": "33cf05d72dd2bff992180038cf64586749618f2cd8b5fd1b9467a420c857f770",
+    "bytes": 102
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/icar_universities.html",
+    "sha256": "b6091e6fa9a94cd086746b34799cc846a6c2450f414814b4669c8bd2d69bb221",
+    "bytes": 41464
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/nirf-2025-AgricultureRanking.html",
+    "sha256": "f05649f181a3187820e98aa168b6b3bfed0802d4c4c4e91d3067607e5d67f986",
+    "bytes": 48465
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/nirf-2025-AgricultureRanking.source.json",
+    "sha256": "5ece715acda026340f535ada59d3365683c651ca67a1a237e7d4c7b76ceed069",
+    "bytes": 150
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/official-records.json",
+    "sha256": "2c4db84a23fbe36496249ac4d23403c6140f81b66fbf94dfe84def48c170d286",
+    "bytes": 57242
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/openalex_agri_vet.json",
+    "sha256": "424008b6ee44aba2e24ec761ab15321f7c00967bbcdbd41846dfed61db3b7aed",
+    "bytes": 1021187
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/vci-0.pdf",
+    "sha256": "8fb053ed597f29bb44f20ca8c21c29760b09fe53226c12bb78f479ef47619e9f",
+    "bytes": 154604
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/vci-0.source.json",
+    "sha256": "ae3e0a2c7ddf6b9f5a94efdc7956135f6e27c75b353facc3ca221892714dc6e9",
+    "bytes": 212
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/vci-1.pdf",
+    "sha256": "7032cf191e28885da8f083557ed539b1cfb383d89f02e37cda18f683ff05d835",
+    "bytes": 296539
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/vci-1.source.json",
+    "sha256": "91f5f5b05f14caffc46b8e36a3956e2271bd1681ae79e06bcd260c5102232f93",
+    "bytes": 200
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/vci-links.json",
+    "sha256": "5842ea93ea01d06dc91f68a70c68f4906a3b53ae0c0b1e26bb0cca65c88eaa19",
+    "bytes": 1492
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/vci.html",
+    "sha256": "197f4d05b9ee4e743fb5e08e2cdc42c7559f25aa8f2e5379431a8cbf40baf678",
+    "bytes": 115671
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/wiki_agri.json",
+    "sha256": "977dfc0c8320bae3b385e7022bcb5e73e839bf85a7cd9d7d05fe067579d8b5cf",
+    "bytes": 2952
+  },
+  {
+    "path": "data-staging/agriculture-veterinary/raw/wiki_vet.json",
+    "sha256": "b855771d8d64a3d69bf108c604e21b0f83986ace1c64d27222e3c0de2bb39889",
+    "bytes": 2563
+  },
+  {
+    "path": "data-staging/puc/raw/andaman-and-nicobar-islands.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/andhra-pradesh.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/arunachal-pradesh.json",
+    "sha256": "a37dee7d5ac5cdc0a80b689fa8160bf8aaab5bc1a72cf56ee753e5158a820117",
+    "bytes": 293
+  },
+  {
+    "path": "data-staging/puc/raw/assam.json",
+    "sha256": "a16894295d09c7c21b3da68fe21df291b8a210f886c5a1114a145f6092aa4e3f",
+    "bytes": 1170
+  },
+  {
+    "path": "data-staging/puc/raw/bihar.json",
+    "sha256": "d846d44f620374beb6952d03b83e1e94572ffdf1507ff91b2d819cf4c3d0972d",
+    "bytes": 243
+  },
+  {
+    "path": "data-staging/puc/raw/chandigarh.json",
+    "sha256": "c2dfe6de71cbb94c79a3a9683f86961cb39d3ad1d638efdaf441fbcc2d29456c",
+    "bytes": 271
+  },
+  {
+    "path": "data-staging/puc/raw/chhattisgarh.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/dadra-and-nagar-haveli-and-daman-and-diu.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/delhi.json",
+    "sha256": "5ccfd52b081ab1d87a19e8d9c94d902f53a75ecef4b0160cc642c859b18c7631",
+    "bytes": 1429
+  },
+  {
+    "path": "data-staging/puc/raw/goa.json",
+    "sha256": "c0c63bba4ec120e72964c69919c051626cd9f2c10808df27d5ce581e11eb9455",
+    "bytes": 230
+  },
+  {
+    "path": "data-staging/puc/raw/gujarat.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/haryana.json",
+    "sha256": "d1623858a3b499a51276db6fb7ca95f04974070b2d750937ea414181a3df93cd",
+    "bytes": 483
+  },
+  {
+    "path": "data-staging/puc/raw/himachal-pradesh.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-1.html",
+    "sha256": "2e51ee6abff19b1c043f5217db46f39a8406b0131163e571638a71de066a6b8f",
+    "bytes": 217999
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-10.html",
+    "sha256": "a62a6d16f90cbadc96a779958c875edab354842a0c26b020dd37cc814313c7b8",
+    "bytes": 226645
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-11.html",
+    "sha256": "10f2b884034b986729afc2b546bb982dfd7adab10297b9c1bde5879e9771c05a",
+    "bytes": 316756
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-12.html",
+    "sha256": "e250cebded893cb7014fedaa1c19e8dc10bef6c9138ba75e7be85c10524748ad",
+    "bytes": 76676
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-13.html",
+    "sha256": "cdc5c35e30cbac033bd334f3f6ffd45cf957bf86989bf58040888173df69029c",
+    "bytes": 199464
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-14.html",
+    "sha256": "b1bed06515017739ab7e0a09aa42e765e4c732fcbb0f6b5f1a7a0db65dc0e3de",
+    "bytes": 129376
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-2.html",
+    "sha256": "58f98776cfad518176d0f160511edf6c8fed1fe6166418520bff2ef666a3aa3d",
+    "bytes": 170270
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-3.html",
+    "sha256": "12b307586109caac42a92b5f61ccf1ac712674fa4e46e4614463d8d5616cd936",
+    "bytes": 114180
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-4.html",
+    "sha256": "9b62c9b0881aa793c8cd4f173d80e116e7de0c3baada366d430a56d310ed0ba0",
+    "bytes": 154382
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-5.html",
+    "sha256": "f33768645b97e9c688170f0381d42f3847aebc056e8395fb432d6c7a8f8f20aa",
+    "bytes": 162505
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-6.html",
+    "sha256": "ed37c260c7e70185884b46ce52a108d9ea50053729b993ca5cdd6d5c8dc33ed3",
+    "bytes": 100463
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-7.html",
+    "sha256": "5f728000d032a5d6dcdfd9a92d720c16547192efc6296f2ead4d8f9f671429f1",
+    "bytes": 253411
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-8.html",
+    "sha256": "f344827fd3f26b03a4f4450556be75f80d684fcaff4fe4793aed122dd8950e5e",
+    "bytes": 248007
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-district-9.html",
+    "sha256": "5fce58d729073ee2c081979ecb00b261c383a159f559f347c27e29d5a134f3c7",
+    "bytes": 196771
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-links.json",
+    "sha256": "50c59108f9b40a3f6408b3280a3ecb1c0d7b26ed1e831eddc4ee464fbb2cffc8",
+    "bytes": 2014
+  },
+  {
+    "path": "data-staging/puc/raw/hscap-school.html",
+    "sha256": "35e36bf1088bfcf048eda46a87aba4e33ec0ef1f4100f7c707936dd80e0f18c6",
+    "bytes": 2219
+  },
+  {
+    "path": "data-staging/puc/raw/hscap.html",
+    "sha256": "c9be1a2a2ccf307e1bcc832c1182c9378bf90e56d75c7c8edccab9c40b40afac",
+    "bytes": 58473
+  },
+  {
+    "path": "data-staging/puc/raw/jammu-and-kashmir.json",
+    "sha256": "12dfcec21e352f3ebbcf18dff78a96c7468e15e623436add18a905c32562f9e7",
+    "bytes": 526
+  },
+  {
+    "path": "data-staging/puc/raw/jharkhand.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/kerala.json",
+    "sha256": "3cf449cc659dc39f44b0caae0e85c42f97daeada06eae0a0927f2ec1ef34db23",
+    "bytes": 5437
+  },
+  {
+    "path": "data-staging/puc/raw/ladakh.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/lakshadweep.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/madhya-pradesh.json",
+    "sha256": "1796b110593588155812541dc76e12c6f5afc4c46077186f1f10c5475bf8f0bc",
+    "bytes": 772
+  },
+  {
+    "path": "data-staging/puc/raw/maharashtra.json",
+    "sha256": "fe2b9b545afc4915c2503b2fd7382c8db5960059cb7167376184335da56a8e3a",
+    "bytes": 929
+  },
+  {
+    "path": "data-staging/puc/raw/manipur.json",
+    "sha256": "a869b9cbbaf07428dba225ae53a0b9482427354db3366f49500f0fa1791db235",
+    "bytes": 243
+  },
+  {
+    "path": "data-staging/puc/raw/meghalaya.json",
+    "sha256": "5de5e6489cebd438b32efd31f011706dcc062f0b0de53d4d3aac1f50fa3dfc69",
+    "bytes": 253
+  },
+  {
+    "path": "data-staging/puc/raw/mizoram.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/nagaland.json",
+    "sha256": "4d6d32e9537f55af0e1d2d4e23ad08cad3242c5d1ae3fbc0fb34f91d2bb09e87",
+    "bytes": 969
+  },
+  {
+    "path": "data-staging/puc/raw/odisha.json",
+    "sha256": "bc66eedb52f2463be91b250e7d565a4b53cad582feaf3fbbb0f5943a567d2cb5",
+    "bytes": 246
+  },
+  {
+    "path": "data-staging/puc/raw/official-records.json",
+    "sha256": "bf6d5cee3317417479a2e3899cfcea13e980d7829ba0f9e94105bfe1eb04dcc5",
+    "bytes": 1192088
+  },
+  {
+    "path": "data-staging/puc/raw/puducherry.json",
+    "sha256": "958c854ada5aaf1ac8a4a859204e6f4a4c8a198ab3af768b052d31384007d711",
+    "bytes": 247
+  },
+  {
+    "path": "data-staging/puc/raw/punjab.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/rajasthan.json",
+    "sha256": "145c829354fc2448e12f3add0001410eade52e5254ea1d9a125b07a6fd443237",
+    "bytes": 254
+  },
+  {
+    "path": "data-staging/puc/raw/sikkim.json",
+    "sha256": "9e4e4201ce90dc61e29a003faaa61d22607474e77eb0e104d4e727323628a7be",
+    "bytes": 249
+  },
+  {
+    "path": "data-staging/puc/raw/tamil-nadu.json",
+    "sha256": "0a0acb5146a0aa54c8dbc760f41c9af44f115f1f3cb3050f0527f08e98e8ef4a",
+    "bytes": 5716
+  },
+  {
+    "path": "data-staging/puc/raw/telangana.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/tripura.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/uttar-pradesh.json",
+    "sha256": "1e9bf25bc6e06827d70b48ebc2a300046eeb78eefc866f3c07d5f710ceed93a0",
+    "bytes": 1474
+  },
+  {
+    "path": "data-staging/puc/raw/uttarakhand.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "bytes": 2
+  },
+  {
+    "path": "data-staging/puc/raw/west-bengal.json",
+    "sha256": "1f20a67deab8d7d38cc7c86adb34df5d5c6b682610e0db15173e77bff745c401",
+    "bytes": 1510
+  }
+]

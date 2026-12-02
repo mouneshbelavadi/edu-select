@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "category": "polytechnic",
+    "label": "Polytechnic & Diploma Institutes",
+    "state": "Goa",
+    "stateSlug": "goa",
+    "count": 5,
+    "updatedAt": "2026-12-02T12:45:40.151Z"
+  },
+  "items": [
+    {
+      "id": "poly-ga-001-panaji",
+      "code": "GA-POLY-001",
+      "name": "Government Polytechnic, Panaji",
+      "city": "Panaji",
+      "district": "North Goa",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Electrical Engineering",
+        "Diploma in Computer Engineering",
+        "Diploma in Electronics"
+      ],
+      "entranceExam": "SSC Merit (DTE Goa)",
+      "officialWebsite": "https://www.gpp.goa.gov.in",
+      "category": "polytechnic",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "polytechnic:goa:poly-ga-001-panaji",
+      "slug": "government-polytechnic-panaji-panaji"
+    },
+    {
+      "id": "poly-ga-002-bicholim",
+      "code": "GA-POLY-002",
+      "name": "Government Polytechnic, Bicholim",
+      "city": "Bicholim",
+      "district": "North Goa",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Mining Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Civil Engineering",
+        "Diploma in Electrical Engineering",
+        "Diploma in ECE"
+      ],
+      "entranceExam": "SSC Merit (DTE Goa)",
+      "officialWebsite": "https://gpb.goa.gov.in",
+      "category": "polytechnic",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "polytechnic:goa:poly-ga-002-bicholim",
+      "slug": "government-polytechnic-bicholim-bicholim"
+    },
+    {
+      "id": "poly-ga-003-curchorem",
+      "code": "GA-POLY-003",
+      "name": "Government Polytechnic, Curchorem",
+      "city": "Curchorem",
+      "district": "South Goa",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Mechanical Engineering",
+        "Diploma in Computer Engineering",
+        "Diploma in Electrical & Electronics Engineering"
+      ],
+      "entranceExam": "SSC Merit (DTE Goa)",
+      "officialWebsite": "https://gpc.nic.in",
+      "category": "polytechnic",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "polytechnic:goa:poly-ga-003-curchorem",
+      "slug": "government-polytechnic-curchorem-curchorem"
+    },
+    {
+      "id": "poly-ga-004-agnel",
+      "code": "GA-POLY-004",
+      "name": "Agnel Polytechnic, Verna",
+      "city": "Verna",
+      "district": "South Goa",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "Diploma in Computer Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Automobile Engineering",
+        "Diploma in Electronics"
+      ],
+      "entranceExam": "SSC Merit (DTE Goa)",
+      "officialWebsite": "https://agnelpolytechnic.ac.in",
+      "category": "polytechnic",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "polytechnic:goa:poly-ga-004-agnel",
+      "slug": "agnel-polytechnic-verna-verna"
+    },
+    {
+      "id": "poly-ga-005-isbt",
+      "code": "GA-POLY-005",
+      "name": "Institute of Shipbuilding Technology (ISBT), Vasco da Gama",
+      "city": "Vasco da Gama",
+      "district": "South Goa",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "Diploma in Shipbuilding Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Electronics & Communication"
+      ],
+      "entranceExam": "SSC Merit (DTE Goa)",
+      "officialWebsite": "https://www.isbt.ac.in",
+      "category": "polytechnic",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "polytechnic:goa:poly-ga-005-isbt",
+      "slug": "institute-of-shipbuilding-technology-isbt-vasco-da-gama-vasco-da-gama"
+    }
+  ]
+}

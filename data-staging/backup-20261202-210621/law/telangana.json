@@ -1,0 +1,527 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Telangana",
+    "stateSlug": "telangana",
+    "count": 27,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "law-ts-001-nalsar-hyderabad",
+      "uid": "law:telangana:law-ts-001-nalsar-hyderabad",
+      "slug": "law-ts-nalsar-university-of-law-hyderabad",
+      "code": "LAW-TS-01",
+      "name": "NALSAR University of Law, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Medchal-Malkajgiri",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BA LLB (Hons)",
+        "LLM"
+      ],
+      "entranceExam": "CLAT",
+      "officialWebsite": "https://www.nalsar.ac.in",
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-002-ou-college-of-law",
+      "uid": "law:telangana:law-ts-002-ou-college-of-law",
+      "slug": "law-ts-university-college-of-law-osmania-university-hyderabad",
+      "code": "LAW-TS-02",
+      "name": "University College of Law, Osmania University, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "TG LAWCET / TG PGLCET",
+      "officialWebsite": "https://osmania.ac.in",
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-003-ku-college-of-law",
+      "uid": "law:telangana:law-ts-003-ku-college-of-law",
+      "slug": "law-ts-university-college-of-law-kakatiya-university-warangal",
+      "code": "LAW-TS-03",
+      "name": "University College of Law, Kakatiya University, Warangal",
+      "city": "Warangal",
+      "district": "Hanumakonda",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "TG LAWCET / TG PGLCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-004-pendekanti-law",
+      "uid": "law:telangana:law-ts-004-pendekanti-law",
+      "slug": "law-ts-pendekanti-law-college-hyderabad",
+      "code": "LAW-TS-04",
+      "name": "Pendekanti Law College, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "BBA LLB",
+        "LLM"
+      ],
+      "entranceExam": "TG LAWCET / TG PGLCET",
+      "officialWebsite": "https://plchyd.ac.in",
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-005-symbiosis-law-hyd",
+      "uid": "law:telangana:law-ts-005-symbiosis-law-hyd",
+      "slug": "law-ts-symbiosis-law-school-sls-hyderabad",
+      "code": "LAW-TS-05",
+      "name": "Symbiosis Law School (SLS), Hyderabad",
+      "city": "Hyderabad",
+      "district": "Rangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB",
+        "BBA LLB",
+        "LLM"
+      ],
+      "entranceExam": "SLAT",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-006-icfai-law-hyd",
+      "uid": "law:telangana:law-ts-006-icfai-law-hyd",
+      "slug": "law-ts-icfai-law-school-ifhe-hyderabad",
+      "code": "LAW-TS-06",
+      "name": "ICFAI Law School, IFHE Hyderabad",
+      "city": "Hyderabad",
+      "district": "Rangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB (Hons)",
+        "BBA LLB (Hons)",
+        "LLM"
+      ],
+      "entranceExam": "ILSAT / CLAT / TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-007-pg-law-basheerbagh",
+      "uid": "law:telangana:law-ts-007-pg-law-basheerbagh",
+      "slug": "law-ts-post-graduate-college-of-law-osmania-university-basheerbagh-hyderabad",
+      "code": "LAW-TS-07",
+      "name": "Post Graduate College of Law, Osmania University, Basheerbagh, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "TG LAWCET / TG PGLCET",
+      "officialWebsite": "https://osmania.ac.in",
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-008-mgu-law-nalgonda",
+      "uid": "law:telangana:law-ts-008-mgu-law-nalgonda",
+      "slug": "law-ts-university-college-of-law-mahatma-gandhi-university-nalgonda",
+      "code": "LAW-TS-08",
+      "name": "University College of Law, Mahatma Gandhi University, Nalgonda",
+      "city": "Nalgonda",
+      "district": "Nalgonda",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-009-tu-law-nizamabad",
+      "uid": "law:telangana:law-ts-009-tu-law-nizamabad",
+      "slug": "law-ts-university-college-of-law-telangana-university-nizamabad",
+      "code": "LAW-TS-09",
+      "name": "University College of Law, Telangana University, Dichpally, Nizamabad",
+      "city": "Nizamabad",
+      "district": "Nizamabad",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-010-su-law-karimnagar",
+      "uid": "law:telangana:law-ts-010-su-law-karimnagar",
+      "slug": "law-ts-university-college-of-law-satavahana-university-karimnagar",
+      "code": "LAW-TS-10",
+      "name": "University College of Law, Satavahana University, Karimnagar",
+      "city": "Karimnagar",
+      "district": "Karimnagar",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-011-pu-law-mahabubnagar",
+      "uid": "law:telangana:law-ts-011-pu-law-mahabubnagar",
+      "slug": "law-ts-university-college-of-law-palamuru-university-mahabubnagar",
+      "code": "LAW-TS-11",
+      "name": "University College of Law, Palamuru University, Mahabubnagar",
+      "city": "Mahabubnagar",
+      "district": "Mahabubnagar",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-012-mahindra-law-hyd",
+      "uid": "law:telangana:law-ts-012-mahindra-law-hyd",
+      "slug": "law-ts-mahindra-university-school-of-law-hyderabad",
+      "code": "LAW-TS-12",
+      "name": "Mahindra University (School of Law), Bahadurpally, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Medchal-Malkajgiri",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB (Hons)",
+        "BBA LLB (Hons)"
+      ],
+      "entranceExam": "CLAT / LSAT / MU Entrance",
+      "officialWebsite": "https://www.mahindrauniversity.edu.in",
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-013-woxsen-law-sadashivpet",
+      "uid": "law:telangana:law-ts-013-woxsen-law-sadashivpet",
+      "slug": "law-ts-woxsen-university-school-of-law-sadashivpet",
+      "code": "LAW-TS-13",
+      "name": "Woxsen University (School of Law), Sadashivpet",
+      "city": "Sadashivpet",
+      "district": "Sangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB (Hons)",
+        "BBA LLB (Hons)"
+      ],
+      "entranceExam": "CLAT / LSAT / W-LAT",
+      "officialWebsite": "https://www.woxsen.edu.in",
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-014-sultan-ul-uloom-law",
+      "uid": "law:telangana:law-ts-014-sultan-ul-uloom-law",
+      "slug": "law-ts-sultan-ul-uloom-college-of-law-banjara-hills-hyderabad",
+      "code": "LAW-TS-14",
+      "name": "Sultan-ul-Uloom College of Law, Banjara Hills, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-015-prr-law-ameerpet",
+      "uid": "law:telangana:law-ts-015-prr-law-ameerpet",
+      "slug": "law-ts-padala-rama-reddy-prr-law-college-ameerpet-hyderabad",
+      "code": "LAW-TS-15",
+      "name": "Padala Rama Reddy (PRR) Law College, Ameerpet, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-016-anantha-law-kukatpally",
+      "uid": "law:telangana:law-ts-016-anantha-law-kukatpally",
+      "slug": "law-ts-anantha-law-college-kukatpally-hyderabad",
+      "code": "LAW-TS-16",
+      "name": "Anantha Law College, Kukatpally, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Medchal-Malkajgiri",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-017-kvrr-law-hyderabad",
+      "uid": "law:telangana:law-ts-017-kvrr-law-hyderabad",
+      "slug": "law-ts-k-v-ranga-reddy-law-college-gagan-mahal-hyderabad",
+      "code": "LAW-TS-17",
+      "name": "K.V. Ranga Reddy Law College, Gagan Mahal, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-018-mahatma-gandhi-law-hyderabad",
+      "uid": "law:telangana:law-ts-018-mahatma-gandhi-law-hyderabad",
+      "slug": "law-ts-mahatma-gandhi-law-college-lb-nagar-hyderabad",
+      "code": "LAW-TS-18",
+      "name": "Mahatma Gandhi Law College, L.B. Nagar, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Rangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "BBA LLB",
+        "B.Com LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-019-adarsha-law-warangal",
+      "uid": "law:telangana:law-ts-019-adarsha-law-warangal",
+      "slug": "law-ts-adarsha-law-college-hanamkonda-warangal",
+      "code": "LAW-TS-19",
+      "name": "Adarsha Law College, Hanamkonda, Warangal",
+      "city": "Warangal",
+      "district": "Hanumakonda",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-020-justice-kumarayya-karimnagar",
+      "uid": "law:telangana:law-ts-020-justice-kumarayya-karimnagar",
+      "slug": "law-ts-justice-kumarayya-college-of-law-karimnagar",
+      "code": "LAW-TS-20",
+      "name": "Justice Kumarayya College of Law, Karimnagar",
+      "city": "Karimnagar",
+      "district": "Karimnagar",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "LLM"
+      ],
+      "entranceExam": "TG LAWCET / TG PGLCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-021-bhaskar-law-moinabad",
+      "uid": "law:telangana:law-ts-021-bhaskar-law-moinabad",
+      "slug": "law-ts-bhaskar-law-college-moinabad",
+      "code": "LAW-TS-21",
+      "name": "Bhaskar Law College, Moinabad",
+      "city": "Moinabad",
+      "district": "Rangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-022-kims-law-karimnagar",
+      "uid": "law:telangana:law-ts-022-kims-law-karimnagar",
+      "slug": "law-ts-kims-college-of-law-ramadugu-karimnagar",
+      "code": "LAW-TS-22",
+      "name": "KIMS College of Law, Ramadugu, Karimnagar",
+      "city": "Karimnagar",
+      "district": "Karimnagar",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-023-ambedkar-law-baghlingampally",
+      "uid": "law:telangana:law-ts-023-ambedkar-law-baghlingampally",
+      "slug": "law-ts-dr-b-r-ambedkar-college-of-law-baghlingampally-hyderabad",
+      "code": "LAW-TS-23",
+      "name": "Dr. B.R. Ambedkar College of Law, Baghlingampally, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "BBA LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-024-keshav-memorial-law",
+      "uid": "law:telangana:law-ts-024-keshav-memorial-law",
+      "slug": "law-ts-keshav-memorial-college-of-law-narayanaguda-hyderabad",
+      "code": "LAW-TS-24",
+      "name": "Keshav Memorial College of Law, Narayanaguda, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-025-auroras-legal-sciences",
+      "uid": "law:telangana:law-ts-025-auroras-legal-sciences",
+      "slug": "law-ts-auroras-legal-sciences-academy-bandlaguda-hyderabad",
+      "code": "LAW-TS-25",
+      "name": "Aurora's Legal Sciences Academy, Bandlaguda, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-026-pmr-law-lb-nagar",
+      "uid": "law:telangana:law-ts-026-pmr-law-lb-nagar",
+      "slug": "law-ts-ponugoti-madhava-rao-college-of-law-lb-nagar-hyderabad",
+      "code": "LAW-TS-26",
+      "name": "Ponugoti Madhava Rao College of Law, L.B. Nagar, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Rangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": "https://pmrlawcollege.in",
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "law-ts-027-mss-law-barkatpura",
+      "uid": "law:telangana:law-ts-027-mss-law-barkatpura",
+      "slug": "law-ts-marwadi-siksha-samithi-mss-law-college-barkatpura-hyderabad",
+      "code": "LAW-TS-27",
+      "name": "Marwadi Siksha Samithi (MSS) Law College, Barkatpura, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB"
+      ],
+      "entranceExam": "TG LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    }
+  ]
+}

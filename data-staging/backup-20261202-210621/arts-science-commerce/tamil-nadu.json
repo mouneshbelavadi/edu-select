@@ -1,0 +1,599 @@
+{
+  "meta": {
+    "category": "arts-science-commerce",
+    "label": "Arts, Science & Commerce Degrees",
+    "state": "Tamil Nadu",
+    "stateSlug": "tamil-nadu",
+    "count": 28,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "deg-tn-001-loyola-chennai",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-001-loyola-chennai",
+      "slug": "deg-tn-loyola-college-autonomous-chennai",
+      "code": "DEG-TN-01",
+      "name": "Loyola College (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-002-mcc-chennai",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-002-mcc-chennai",
+      "slug": "deg-tn-madras-christian-college-mcc-tambaram-chennai",
+      "code": "DEG-TN-02",
+      "name": "Madras Christian College (MCC), Tambaram, Chennai",
+      "city": "Chennai",
+      "district": "Chengalpattu",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-003-presidency-chennai",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-003-presidency-chennai",
+      "slug": "deg-tn-presidency-college-autonomous-chennai",
+      "code": "DEG-TN-03",
+      "name": "Presidency College (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-004-psg-cas-coimbatore",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-004-psg-cas-coimbatore",
+      "slug": "deg-tn-psg-college-of-arts-and-science-psgcas-coimbatore",
+      "code": "DEG-TN-04",
+      "name": "PSG College of Arts and Science (PSGCAS), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://psgcas.ac.in",
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-005-st-josephs-trichy",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-005-st-josephs-trichy",
+      "slug": "deg-tn-st-joseph-s-college-autonomous-tiruchirappalli",
+      "code": "DEG-TN-05",
+      "name": "St. Joseph's College (Autonomous), Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-006-govt-arts-coimbatore",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-006-govt-arts-coimbatore",
+      "slug": "deg-tn-government-arts-college-autonomous-coimbatore",
+      "code": "DEG-TN-06",
+      "name": "Government Arts College (Autonomous), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-007-queen-marys-chennai",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-007-queen-marys-chennai",
+      "slug": "deg-tn-queen-mary-s-college-autonomous-chennai",
+      "code": "DEG-TN-07",
+      "name": "Queen Mary's College (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-008-stella-maris-chennai",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-008-stella-maris-chennai",
+      "slug": "deg-tn-stella-maris-college-autonomous-chennai",
+      "code": "DEG-TN-08",
+      "name": "Stella Maris College (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-009-ethiraj-chennai",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-009-ethiraj-chennai",
+      "slug": "deg-tn-ethiraj-college-for-women-autonomous-chennai",
+      "code": "DEG-TN-09",
+      "name": "Ethiraj College for Women (Autonomous), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-010-psgr-krishnammal-coimbatore",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-010-psgr-krishnammal-coimbatore",
+      "slug": "deg-tn-psgr-krishnammal-college-for-women-autonomous-coimbatore",
+      "code": "DEG-TN-10",
+      "name": "PSGR Krishnammal College for Women (Autonomous), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-011-sri-krishna-asc-coimbatore",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-011-sri-krishna-asc-coimbatore",
+      "slug": "deg-tn-sri-krishna-arts-and-science-college-autonomous-coimbatore",
+      "code": "DEG-TN-11",
+      "name": "Sri Krishna Arts and Science College (Autonomous), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA",
+        "BCA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-012-thiagarajar-madurai",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-012-thiagarajar-madurai",
+      "slug": "deg-tn-thiagarajar-college-autonomous-madurai",
+      "code": "DEG-TN-12",
+      "name": "Thiagarajar College (Autonomous), Madurai",
+      "city": "Madurai",
+      "district": "Madurai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-013-american-college-madurai",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-013-american-college-madurai",
+      "slug": "deg-tn-the-american-college-autonomous-madurai",
+      "code": "DEG-TN-13",
+      "name": "The American College (Autonomous), Madurai",
+      "city": "Madurai",
+      "district": "Madurai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-014-fatima-madurai",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-014-fatima-madurai",
+      "slug": "deg-tn-fatima-college-autonomous-madurai",
+      "code": "DEG-TN-14",
+      "name": "Fatima College (Autonomous), Madurai",
+      "city": "Madurai",
+      "district": "Madurai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-015-bishop-heber-trichy",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-015-bishop-heber-trichy",
+      "slug": "deg-tn-bishop-heber-college-autonomous-tiruchirappalli",
+      "code": "DEG-TN-15",
+      "name": "Bishop Heber College (Autonomous), Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA",
+        "BCA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-016-holy-cross-trichy",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-016-holy-cross-trichy",
+      "slug": "deg-tn-holy-cross-college-autonomous-tiruchirappalli",
+      "code": "DEG-TN-16",
+      "name": "Holy Cross College (Autonomous), Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-017-jamal-mohamed-trichy",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-017-jamal-mohamed-trichy",
+      "slug": "deg-tn-jamal-mohamed-college-autonomous-tiruchirappalli",
+      "code": "DEG-TN-17",
+      "name": "Jamal Mohamed College (Autonomous), Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-018-thanthai-periyar-govt-trichy",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-018-thanthai-periyar-govt-trichy",
+      "slug": "deg-tn-thanthai-periyar-government-arts-and-science-college-autonomous-tiruchirappalli",
+      "code": "DEG-TN-18",
+      "name": "Thanthai Periyar Government Arts and Science College (Autonomous), Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-019-st-xaviers-palayamkottai",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-019-st-xaviers-palayamkottai",
+      "slug": "deg-tn-st-xavier-s-college-autonomous-palayamkottai",
+      "code": "DEG-TN-19",
+      "name": "St. Xavier's College (Autonomous), Palayamkottai",
+      "city": "Tirunelveli",
+      "district": "Tirunelveli",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://stxavierstn.edu.in",
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-020-rani-anna-govt-tirunelveli",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-020-rani-anna-govt-tirunelveli",
+      "slug": "deg-tn-rani-anna-government-college-for-women-tirunelveli",
+      "code": "DEG-TN-20",
+      "name": "Rani Anna Government College for Women, Tirunelveli",
+      "city": "Tirunelveli",
+      "district": "Tirunelveli",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-021-sri-sarada-salem",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-021-sri-sarada-salem",
+      "slug": "deg-tn-sri-sarada-college-for-women-autonomous-salem",
+      "code": "DEG-TN-21",
+      "name": "Sri Sarada College for Women (Autonomous), Salem",
+      "city": "Salem",
+      "district": "Salem",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-022-arignar-anna-govt-attur",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-022-arignar-anna-govt-attur",
+      "slug": "deg-tn-arignar-anna-government-arts-college-attur",
+      "code": "DEG-TN-22",
+      "name": "Arignar Anna Government Arts College, Attur",
+      "city": "Attur",
+      "district": "Salem",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-023-auxilium-vellore",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-023-auxilium-vellore",
+      "slug": "deg-tn-auxilium-college-autonomous-vellore",
+      "code": "DEG-TN-23",
+      "name": "Auxilium College (Autonomous), Vellore",
+      "city": "Vellore",
+      "district": "Vellore",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA",
+        "BCA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-024-sacred-heart-tirupattur",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-024-sacred-heart-tirupattur",
+      "slug": "deg-tn-sacred-heart-college-autonomous-tirupattur",
+      "code": "DEG-TN-24",
+      "name": "Sacred Heart College (Autonomous), Tirupattur",
+      "city": "Tirupattur",
+      "district": "Tirupathur",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA",
+        "BCA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": "https://shctpt.edu",
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-025-rajah-serfoji-thanjavur",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-025-rajah-serfoji-thanjavur",
+      "slug": "deg-tn-rajah-serfoji-government-college-autonomous-thanjavur",
+      "code": "DEG-TN-25",
+      "name": "Rajah Serfoji Government College (Autonomous), Thanjavur",
+      "city": "Thanjavur",
+      "district": "Thanjavur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-026-govt-arts-kumbakonam",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-026-govt-arts-kumbakonam",
+      "slug": "deg-tn-government-arts-college-autonomous-kumbakonam",
+      "code": "DEG-TN-26",
+      "name": "Government Arts College (Autonomous), Kumbakonam",
+      "city": "Kumbakonam",
+      "district": "Thanjavur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-027-kunthavai-naacchiyaar-thanjavur",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-027-kunthavai-naacchiyaar-thanjavur",
+      "slug": "deg-tn-kunthavai-naacchiyaar-government-arts-college-for-women-thanjavur",
+      "code": "DEG-TN-27",
+      "name": "Kunthavai Naacchiyaar Government Arts College for Women (Autonomous), Thanjavur",
+      "city": "Thanjavur",
+      "district": "Thanjavur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com"
+      ],
+      "entranceExam": "TNGASA Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "deg-tn-028-kongu-asc-erode",
+      "uid": "arts-science-commerce:tamil-nadu:deg-tn-028-kongu-asc-erode",
+      "slug": "deg-tn-kongu-arts-and-science-college-autonomous-erode",
+      "code": "DEG-TN-28",
+      "name": "Kongu Arts and Science College (Autonomous), Erode",
+      "city": "Erode",
+      "district": "Erode",
+      "managementType": "Private",
+      "coursesOffered": [
+        "B.A.",
+        "B.Sc.",
+        "B.Com",
+        "BBA",
+        "BCA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "arts-science-commerce",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    }
+  ]
+}

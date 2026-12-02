@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Meghalaya",
+    "stateSlug": "meghalaya",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:45:40.091Z"
+  },
+  "items": [
+    {
+      "id": "bba-ml-01-iim-shillong-ipm",
+      "uid": "bba:meghalaya:bba-ml-01-iim-shillong-ipm",
+      "slug": "bba-ml-indian-institute-of-management-iim-shillong-shillong",
+      "name": "Indian Institute of Management (IIM) Shillong",
+      "city": "Shillong",
+      "district": "East Khasi Hills",
+      "managementType": "Central Government",
+      "coursesOffered": [
+        "Integrated Programme in Management (IPM: BBA + MBA)"
+      ],
+      "entranceExam": "IPM Aptitude / National Entrance",
+      "affiliation": "Autonomous (Institute of National Importance)",
+      "approval": "MoE, Govt. of India",
+      "source_url": "https://www.iimshillong.ac.in",
+      "category": "bba",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-ml-02-st-anthonys-shillong",
+      "uid": "bba:meghalaya:bba-ml-02-st-anthonys-shillong",
+      "slug": "bba-ml-st-anthony-s-college-shillong-shillong",
+      "name": "St. Anthony's College, Shillong",
+      "city": "Shillong",
+      "district": "East Khasi Hills",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "CUET / Merit",
+      "affiliation": "North-Eastern Hill University (NEHU)",
+      "approval": "UGC",
+      "source_url": "https://anthonys.ac.in",
+      "category": "bba",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-ml-03-ustm-bba-baridua",
+      "uid": "bba:meghalaya:bba-ml-03-ustm-bba-baridua",
+      "slug": "bba-ml-school-of-management-university-of-science-and-technology-meghalaya-ustm-baridua",
+      "name": "School of Management, University of Science and Technology Meghalaya (USTM)",
+      "city": "Baridua",
+      "district": "Ri-Bhoi",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "CUET / Institutional",
+      "affiliation": "University of Science and Technology Meghalaya (USTM)",
+      "approval": "UGC / AICTE",
+      "source_url": "https://ustm.ac.in",
+      "category": "bba",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-ml-04-icfai-univ-meghalaya",
+      "uid": "bba:meghalaya:bba-ml-04-icfai-univ-meghalaya",
+      "slug": "bba-ml-the-icfai-university-meghalaya-tura",
+      "name": "The ICFAI University, Meghalaya",
+      "city": "Tura",
+      "district": "West Garo Hills",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Institutional / Merit",
+      "affiliation": "The ICFAI University Meghalaya",
+      "approval": "UGC / AICTE",
+      "source_url": "https://iumeghalaya.edu.in",
+      "category": "bba",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-ml-05-mlcu-shillong",
+      "uid": "bba:meghalaya:bba-ml-05-mlcu-shillong",
+      "slug": "bba-ml-martin-luther-christian-university-mlcu-shillong",
+      "name": "Martin Luther Christian University (MLCU)",
+      "city": "Shillong",
+      "district": "East Khasi Hills",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Institutional / Merit",
+      "affiliation": "Martin Luther Christian University",
+      "approval": "UGC",
+      "source_url": "https://megeducation.gov.in",
+      "category": "bba",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-ml-06-william-carey-univ",
+      "uid": "bba:meghalaya:bba-ml-06-william-carey-univ",
+      "slug": "bba-ml-william-carey-university-shillong",
+      "name": "William Carey University",
+      "city": "Shillong",
+      "district": "East Khasi Hills",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Institutional / Merit",
+      "affiliation": "William Carey University",
+      "approval": "UGC",
+      "source_url": "https://megeducation.gov.in",
+      "category": "bba",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

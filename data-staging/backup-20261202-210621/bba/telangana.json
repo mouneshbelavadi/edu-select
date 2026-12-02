@@ -1,0 +1,668 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Telangana",
+    "stateSlug": "telangana",
+    "count": 36,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "bba-ts-001-nizam-college",
+      "uid": "bba:telangana:bba-ts-001-nizam-college",
+      "slug": "bba-ts-nizam-college-autonomous-basheerbagh-hyderabad",
+      "code": "BBA-TS-01",
+      "name": "Nizam College (Autonomous), Basheerbagh, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": "https://nizamcollege.ac.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-002-govt-city-college",
+      "uid": "bba:telangana:bba-ts-002-govt-city-college",
+      "slug": "bba-ts-government-city-college-autonomous-nayapul-hyderabad",
+      "code": "BBA-TS-02",
+      "name": "Government City College (Autonomous), Nayapul, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-003-st-francis-begumpet",
+      "uid": "bba:telangana:bba-ts-003-st-francis-begumpet",
+      "slug": "bba-ts-st-francis-college-for-women-autonomous-begumpet-hyderabad",
+      "code": "BBA-TS-03",
+      "name": "St. Francis College for Women (Autonomous), Begumpet, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST / Institutional Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-004-loyola-academy-alwal",
+      "uid": "bba:telangana:bba-ts-004-loyola-academy-alwal",
+      "slug": "bba-ts-loyola-academy-degree-and-pg-college-alwal-secunderabad",
+      "code": "BBA-TS-04",
+      "name": "Loyola Academy Degree and PG College, Alwal, Secunderabad",
+      "city": "Secunderabad",
+      "district": "Medchal-Malkajgiri",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST / Institutional Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-005-bhavans-sainikpuri",
+      "uid": "bba:telangana:bba-ts-005-bhavans-sainikpuri",
+      "slug": "bba-ts-bhavan-s-vivekananda-college-of-science-humanities-and-commerce-sainikpuri",
+      "code": "BBA-TS-05",
+      "name": "Bhavan's Vivekananda College of Science, Humanities and Commerce, Sainikpuri",
+      "city": "Secunderabad",
+      "district": "Medchal-Malkajgiri",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": "https://bhavansvc.ac.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-006-avinash-commerce",
+      "uid": "bba:telangana:bba-ts-006-avinash-commerce",
+      "slug": "bba-ts-avinash-college-of-commerce-kukatpally-hyderabad",
+      "code": "BBA-TS-06",
+      "name": "Avinash College of Commerce, Kukatpally, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Medchal-Malkajgiri",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST / Institutional Merit",
+      "officialWebsite": "https://acc.edu.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-007-girraj-nizamabad",
+      "uid": "bba:telangana:bba-ts-007-girraj-nizamabad",
+      "slug": "bba-ts-girraj-government-college-autonomous-nizamabad",
+      "code": "BBA-TS-07",
+      "name": "Girraj Government College (Autonomous), Nizamabad",
+      "city": "Nizamabad",
+      "district": "Nizamabad",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": "https://ggcnzb.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-008-woxsen-univ-bba",
+      "uid": "bba:telangana:bba-ts-008-woxsen-univ-bba",
+      "slug": "bba-ts-woxsen-university-school-of-business-sadashivpet",
+      "code": "BBA-TS-08",
+      "name": "Woxsen University (School of Business), Sadashivpet",
+      "city": "Sadashivpet",
+      "district": "Sangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA (Hons)"
+      ],
+      "entranceExam": "WAT / CUET / UGAT",
+      "officialWebsite": "https://www.woxsen.edu.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-009-mahindra-univ-bba",
+      "uid": "bba:telangana:bba-ts-009-mahindra-univ-bba",
+      "slug": "bba-ts-mahindra-university-school-of-management-bba-hyderabad",
+      "code": "BBA-TS-09",
+      "name": "Mahindra University (School of Management), Bahadurpally, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Medchal-Malkajgiri",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA Digital Technologies",
+        "BBA Computational Business Analytics",
+        "BBA Entrepreneurship"
+      ],
+      "entranceExam": "MU Entrance / SAT / IPMAT",
+      "officialWebsite": "https://www.mahindrauniversity.edu.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-010-ibs-ifhe-bba",
+      "uid": "bba:telangana:bba-ts-010-ibs-ifhe-bba",
+      "slug": "bba-ts-icfai-business-school-ibs-ifhe-hyderabad",
+      "code": "BBA-TS-10",
+      "name": "ICFAI Business School (IBS), IFHE Hyderabad, Donthanapally",
+      "city": "Hyderabad",
+      "district": "Rangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Institutional Merit / Interview",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-011-scms-hyderabad",
+      "uid": "bba:telangana:bba-ts-011-scms-hyderabad",
+      "slug": "bba-ts-symbiosis-centre-for-management-studies-scms-hyderabad",
+      "code": "BBA-TS-11",
+      "name": "Symbiosis Centre for Management Studies (SCMS), Hyderabad",
+      "city": "Hyderabad",
+      "district": "Rangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "SET",
+      "officialWebsite": "https://scmshyd.edu.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-012-nmims-hyderabad-bba",
+      "uid": "bba:telangana:bba-ts-012-nmims-hyderabad-bba",
+      "slug": "bba-ts-nmims-hyderabad-school-of-business-management-bba",
+      "code": "BBA-TS-12",
+      "name": "NMIMS Hyderabad (School of Business Management), Jadcherla",
+      "city": "Jadcherla",
+      "district": "Mahabubnagar",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "NPAT",
+      "officialWebsite": "https://hyderabad.nmims.edu",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-013-gitam-hyderabad-bba",
+      "uid": "bba:telangana:bba-ts-013-gitam-hyderabad-bba",
+      "slug": "bba-ts-gitam-hyderabad-business-school-rudraram",
+      "code": "BBA-TS-13",
+      "name": "GITAM Hyderabad Business School, Rudraram",
+      "city": "Rudraram",
+      "district": "Sangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Business Analytics"
+      ],
+      "entranceExam": "GAT (GITAM Admission Test)",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-014-st-anns-mehdipatnam",
+      "uid": "bba:telangana:bba-ts-014-st-anns-mehdipatnam",
+      "slug": "bba-ts-st-anns-college-for-women-autonomous-mehdipatnam-hyderabad",
+      "code": "BBA-TS-14",
+      "name": "St. Ann's College for Women (Autonomous), Mehdipatnam, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST / Institutional Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-015-badruka-kachiguda",
+      "uid": "bba:telangana:bba-ts-015-badruka-kachiguda",
+      "slug": "bba-ts-badruka-college-of-commerce-and-arts-kachiguda-hyderabad",
+      "code": "BBA-TS-15",
+      "name": "Badruka College of Commerce and Arts, Kachiguda, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": "https://badruka.com",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-016-little-flower-uppal",
+      "uid": "bba:telangana:bba-ts-016-little-flower-uppal",
+      "slug": "bba-ts-little-flower-degree-college-uppal-hyderabad",
+      "code": "BBA-TS-16",
+      "name": "Little Flower Degree College, Uppal, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Medchal-Malkajgiri",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-017-auroras-chikkadpally",
+      "uid": "bba:telangana:bba-ts-017-auroras-chikkadpally",
+      "slug": "bba-ts-auroras-degree-and-pg-college-chikkadpally-hyderabad",
+      "code": "BBA-TS-17",
+      "name": "Aurora's Degree and PG College, Chikkadpally, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-018-kasturba-gandhi-secunderabad",
+      "uid": "bba:telangana:bba-ts-018-kasturba-gandhi-secunderabad",
+      "slug": "bba-ts-kasturba-gandhi-degree-and-pg-college-for-women-secunderabad",
+      "code": "BBA-TS-18",
+      "name": "Kasturba Gandhi Degree and PG College for Women, West Marredpally, Secunderabad",
+      "city": "Secunderabad",
+      "district": "Hyderabad",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-019-st-josephs-king-koti",
+      "uid": "bba:telangana:bba-ts-019-st-josephs-king-koti",
+      "slug": "bba-ts-st-josephs-degree-and-pg-college-autonomous-king-koti-hyderabad",
+      "code": "BBA-TS-19",
+      "name": "St. Joseph's Degree and PG College (Autonomous), King Koti, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA IT"
+      ],
+      "entranceExam": "TG DOST / Institutional Merit",
+      "officialWebsite": "https://josephscollege.ac.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-020-villa-marie-somajiguda",
+      "uid": "bba:telangana:bba-ts-020-villa-marie-somajiguda",
+      "slug": "bba-ts-villa-marie-degree-college-for-women-somajiguda-hyderabad",
+      "code": "BBA-TS-20",
+      "name": "Villa Marie Degree College for Women, Somajiguda, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-021-roots-collegium-somajiguda",
+      "uid": "bba:telangana:bba-ts-021-roots-collegium-somajiguda",
+      "slug": "bba-ts-roots-collegium-somajiguda-hyderabad",
+      "code": "BBA-TS-21",
+      "name": "Roots Collegium, Somajiguda, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST / Institutional Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-022-st-marys-yousufguda",
+      "uid": "bba:telangana:bba-ts-022-st-marys-yousufguda",
+      "slug": "bba-ts-st-marys-college-yousufguda-hyderabad",
+      "code": "BBA-TS-22",
+      "name": "St. Mary's College, Yousufguda, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST / Institutional Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-023-anurag-univ-bba",
+      "uid": "bba:telangana:bba-ts-023-anurag-univ-bba",
+      "slug": "bba-ts-anurag-university-school-of-management-bba-ghatkesar",
+      "code": "BBA-TS-23",
+      "name": "Anurag University (School of Management), Venkatapur, Ghatkesar",
+      "city": "Ghatkesar",
+      "district": "Medchal-Malkajgiri",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "University Admission / TG DOST",
+      "officialWebsite": "https://anurag.edu.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-024-iimc-khairatabad",
+      "uid": "bba:telangana:bba-ts-024-iimc-khairatabad",
+      "slug": "bba-ts-indian-institute-of-management-and-commerce-iimc-khairatabad-hyderabad",
+      "code": "BBA-TS-24",
+      "name": "Indian Institute of Management and Commerce (IIMC), Khairatabad, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-025-rbvrr-narayanguda",
+      "uid": "bba:telangana:bba-ts-025-rbvrr-narayanguda",
+      "slug": "bba-ts-rbvrr-womens-college-autonomous-narayanguda-hyderabad",
+      "code": "BBA-TS-25",
+      "name": "Raja Bahadur Venkata Rama Reddy (RBVRR) Women's College (Autonomous), Narayanguda",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": "https://rbvrrwomenscollege.net",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-026-wesley-secunderabad",
+      "uid": "bba:telangana:bba-ts-026-wesley-secunderabad",
+      "slug": "bba-ts-wesley-degree-college-secunderabad",
+      "code": "BBA-TS-26",
+      "name": "Wesley Degree College, Secunderabad",
+      "city": "Secunderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-027-pragati-mahavidyalaya-koti",
+      "uid": "bba:telangana:bba-ts-027-pragati-mahavidyalaya-koti",
+      "slug": "bba-ts-pragati-mahavidyalaya-degree-and-pg-college-koti-hyderabad",
+      "code": "BBA-TS-27",
+      "name": "Pragati Mahavidyalaya Degree and PG College, Sultan Bazar, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": "https://pragatimahavidyalaya.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-028-snvmv-nampally",
+      "uid": "bba:telangana:bba-ts-028-snvmv-nampally",
+      "slug": "bba-ts-sarojini-naidu-vanita-maha-vidyalaya-nampally-hyderabad",
+      "code": "BBA-TS-28",
+      "name": "Sarojini Naidu Vanita Maha Vidyalaya (Autonomous), Nampally, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": "https://snvanitahyd.ac.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-029-kl-univ-hyderabad",
+      "uid": "bba:telangana:bba-ts-029-kl-univ-hyderabad",
+      "slug": "bba-ts-kl-university-hyderabad-klh-global-business-school",
+      "code": "BBA-TS-29",
+      "name": "KL University Hyderabad (KLH Global Business School)",
+      "city": "Hyderabad",
+      "district": "Rangareddy",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Business Analytics"
+      ],
+      "entranceExam": "KL Entrance / Merit",
+      "officialWebsite": "https://klh.edu.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-030-sr-univ-warangal",
+      "uid": "bba:telangana:bba-ts-030-sr-univ-warangal",
+      "slug": "bba-ts-sr-university-school-of-business-warangal",
+      "code": "BBA-TS-30",
+      "name": "SR University (School of Business), Ananthasagar, Warangal",
+      "city": "Warangal",
+      "district": "Hanumakonda",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Business Analytics"
+      ],
+      "entranceExam": "University Admission",
+      "officialWebsite": "https://sru.edu.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-031-malla-reddy-univ-bba",
+      "uid": "bba:telangana:bba-ts-031-malla-reddy-univ-bba",
+      "slug": "bba-ts-malla-reddy-university-school-of-management-bba-hyderabad",
+      "code": "BBA-TS-31",
+      "name": "Malla Reddy University (School of Management), Maisammaguda, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Medchal-Malkajgiri",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Hons)"
+      ],
+      "entranceExam": "University Admission",
+      "officialWebsite": "https://mallareddyuniversity.ac.in",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-032-jahnavi-narayanguda",
+      "uid": "bba:telangana:bba-ts-032-jahnavi-narayanguda",
+      "slug": "bba-ts-jahnavi-degree-and-pg-college-narayanguda-hyderabad",
+      "code": "BBA-TS-32",
+      "name": "Jahnavi Degree and PG College, Narayanguda, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Business Analytics"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": "https://jahnavicolleges.com",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-033-tapasya-hyderabad",
+      "uid": "bba:telangana:bba-ts-033-tapasya-hyderabad",
+      "slug": "bba-ts-tapasya-college-of-commerce-and-management-hyderabad",
+      "code": "BBA-TS-33",
+      "name": "Tapasya College of Commerce and Management, Hyderabad",
+      "city": "Hyderabad",
+      "district": "Hyderabad",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": "https://tapasyaedu.com",
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-034-kakatiya-govt-hanamkonda",
+      "uid": "bba:telangana:bba-ts-034-kakatiya-govt-hanamkonda",
+      "slug": "bba-ts-kakatiya-government-college-hanamkonda",
+      "code": "BBA-TS-34",
+      "name": "Kakatiya Government College, Hanamkonda",
+      "city": "Hanamkonda",
+      "district": "Hanumakonda",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-035-srbgnr-khammam",
+      "uid": "bba:telangana:bba-ts-035-srbgnr-khammam",
+      "slug": "bba-ts-sr-and-bgnr-government-arts-and-science-college-khammam",
+      "code": "BBA-TS-35",
+      "name": "SR & BGNR Government Arts & Science College (Autonomous), Khammam",
+      "city": "Khammam",
+      "district": "Khammam",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    },
+    {
+      "id": "bba-ts-036-srr-govt-karimnagar",
+      "uid": "bba:telangana:bba-ts-036-srr-govt-karimnagar",
+      "slug": "bba-ts-srr-government-arts-and-science-college-karimnagar",
+      "code": "BBA-TS-36",
+      "name": "S.R.R. Government Arts & Science College (Autonomous), Karimnagar",
+      "city": "Karimnagar",
+      "district": "Karimnagar",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "TG DOST",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Telangana",
+      "stateSlug": "telangana"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Manipur",
+    "stateSlug": "manipur",
+    "count": 1,
+    "updatedAt": "2026-12-02T12:45:40.106Z"
+  },
+  "items": [
+    {
+      "id": "mba-mn-01-mims-manipur-univ",
+      "uid": "mba:manipur:mba-mn-01-mims-manipur-univ",
+      "slug": "mba-mn-manipur-institute-of-management-studies-mims-manipur-university-imphal",
+      "name": "Manipur Institute of Management Studies (MIMS), Manipur University",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "Central University",
+      "coursesOffered": [
+        "MBA",
+        "PGDBF",
+        "Ph.D."
+      ],
+      "entranceExam": "CAT / MAT / CMAT / XAT / GMAT",
+      "affiliation": "Manipur University",
+      "approval": "AICTE / UGC",
+      "source_url": "https://manipuruniv.ac.in",
+      "category": "mba",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

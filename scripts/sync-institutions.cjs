@@ -73,14 +73,6 @@ const STATE_SLUG_TO_NAME = {
   'uttar-pradesh': 'Uttar Pradesh',
   'uttarakhand': 'Uttarakhand',
   'west-bengal': 'West Bengal',
-  'delhi': 'Delhi',
-  'chandigarh': 'Chandigarh',
-  'jammu-and-kashmir': 'Jammu and Kashmir',
-  'ladakh': 'Ladakh',
-  'puducherry': 'Puducherry',
-  'andaman-and-nicobar-islands': 'Andaman and Nicobar Islands',
-  'dadra-and-nagar-haveli-and-daman-and-diu': 'Dadra and Nagar Haveli and Daman and Diu',
-  'lakshadweep': 'Lakshadweep',
 };
 
 function slugify(str) {
@@ -121,11 +113,6 @@ function getStateCode(stateSlug) {
     'uttar-pradesh': 'up',
     'uttarakhand': 'uk',
     'west-bengal': 'wb',
-    'delhi': 'dl',
-    'chandigarh': 'ch',
-    'jammu-and-kashmir': 'jk',
-    'ladakh': 'la',
-    'puducherry': 'py',
   };
   return map[stateSlug] || stateSlug.slice(0, 3);
 }
@@ -256,7 +243,7 @@ function syncInstitutions({ writeNormalizedShards = true } = {}) {
         globalUids.add(uid);
         globalSlugs.add(finalSlug);
 
-        const city = (item.city || item.district || canonicalState).toString().trim();
+        const city = item.city == null ? null : String(item.city).trim() || null;
 
         const normalized = {
           ...item,
@@ -286,7 +273,7 @@ function syncInstitutions({ writeNormalizedShards = true } = {}) {
         items: normalizedItems,
       };
 
-      if (writeNormalizedShards) {
+      if (writeNormalizedShards && stateSlug !== 'karnataka') {
         fs.writeFileSync(filePath, JSON.stringify(normalizedPayload, null, 2), 'utf8');
       }
 

@@ -10,6 +10,14 @@ import { Input } from '@/components/ui/Input';
 import { useSession } from 'next-auth/react';
 import toast from 'react-hot-toast';
 import Link from 'next/link';
+import { DataTrustBadge } from '@/components/features/DataTrustBadge';
+import {
+  buildInstitutionProvenance,
+  formatCountDisplay,
+  formatFeeDisplay,
+  formatLpaDisplay,
+  formatRatingDisplay,
+} from '@/lib/provenance';
 import {
   ScaleIcon,
   GraduationCapIcon,
@@ -225,7 +233,7 @@ function CompareContent() {
             </span>
           </div>
           <p className="text-xs sm:text-sm text-slate-500 mt-1">
-            Authoritative data comparison from the 28-State Engineering College Database
+            Side-by-side comparison across institutional records (check each row’s source &amp; estimate indicator)
           </p>
         </div>
 
@@ -252,7 +260,7 @@ function CompareContent() {
       {isLoading ? (
         <div className="p-16 text-center text-slate-500 text-sm flex flex-col items-center gap-3">
           <div className="w-8 h-8 border-2 border-indigo-600 border-t-transparent rounded-full animate-spin" />
-          <span>Loading verified comparison data...</span>
+          <span>Loading comparison data...</span>
         </div>
       ) : error ? (
         <div className="p-8 text-center bg-red-50 text-red-700 rounded-2xl border border-red-200 flex flex-col items-center gap-3">
@@ -316,7 +324,7 @@ function CompareContent() {
                         NIRF {col.nirfBand2025} Band
                       </span>
                     ) : (
-                      <span className="text-slate-400 font-medium">Unranked</span>
+                      <span className="text-slate-500 font-medium">Not NIRF-ranked</span>
                     )}
                   </td>
                 ))}
@@ -350,35 +358,48 @@ function CompareContent() {
               {/* Row 4: Student Rating */}
               <tr className="hover:bg-slate-50/50 transition-colors">
                 <td className="p-4 font-bold text-slate-900 bg-slate-50/50">Student Rating</td>
-                {colleges.map((col) => (
+                {colleges.map((col) => {
+                  const ratingLabel = formatRatingDisplay(col.rating, { ratingDisplay: col.ratingDisplay });
+                  const hasRating = ratingLabel !== 'Not rated';
+                  return (
                   <td key={col.id} className="p-4 text-center border-l border-slate-200">
-                    {col.rating !== null && col.rating !== undefined ? (
+                    {hasRating ? (
                       <span className="inline-flex items-center gap-1 font-black text-sm text-amber-600 bg-amber-50 px-2.5 py-1 rounded-lg border border-amber-200">
                         <StarIcon className="w-3.5 h-3.5 text-amber-500 fill-amber-500 shrink-0" />
-                        <span>{col.ratingDisplay || `${Number(col.rating).toFixed(1)}/5`}</span>
+                        <span>{ratingLabel}</span>
                       </span>
                     ) : (
-                      <span className="text-slate-400 font-medium italic">Not Rated</span>
+                      <span className="text-slate-500 font-medium italic">Not rated</span>
                     )}
                   </td>
-                ))}
+                  );
+                })}
               </tr>
 
               {/* Row 5: Annual Fees */}
               <tr className="hover:bg-slate-50/50 transition-colors">
                 <td className="p-4 font-bold text-slate-900 bg-slate-50/50">Annual Tuition Fee</td>
-                {colleges.map((col) => (
-                  <td key={col.id} className="p-4 text-center border-l border-slate-200 font-black text-indigo-700 text-sm">
+                {colleges.map((col) => {
+                  const feeInfo = formatFeeDisplay(col.fees, {
+                    feesDisplay: col.feesDisplay,
+                    feesIsEstimate: col.feesIsEstimate,
+                    notAvailableLabel: 'Fees not available',
+                  });
+                  return (
+                  <td key={col.id} className="p-4 text-center border-l border-slate-200 text-sm">
                     <div className="flex items-center justify-center gap-1.5 flex-wrap">
-                      <span>{col.feesDisplay || 'As per State Quota'}</span>
-                      {col.feesIsEstimate && (
+                      <span className={feeInfo.isAvailable ? 'font-black text-indigo-700' : 'font-medium text-slate-500'}>
+                        {feeInfo.text}
+                      </span>
+                      {feeInfo.isAvailable && feeInfo.isEstimate && (
                         <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-300">
                           Est.
                         </span>
                       )}
                     </div>
                   </td>
-                ))}
+                  );
+                })}
               </tr>
 
               {/* Row 6: Admission Routes & Exams */}
@@ -406,7 +427,7 @@ function CompareContent() {
                           </span>
                         ))
                       ) : (
-                        <span className="text-slate-400 font-medium">State / Direct Quota</span>
+                        <span className="text-slate-500 font-medium">Not listed — verify officially</span>
                       )}
                     </div>
                   </td>
@@ -420,7 +441,7 @@ function CompareContent() {
                   <td key={col.id} className="p-4 text-center border-l border-slate-200 font-bold text-slate-900">
                     <span className="inline-flex items-center justify-center gap-1.5">
                       <GraduationCapIcon className="w-4 h-4 text-blue-600" />
-                      <span>{col.totalBranchesOffered || col.courses?.length || 0} Programs Offered</span>
+                      <span>{formatCountDisplay(col.totalBranchesOffered || col.courses?.length || null, 'Program', 'Programs', { unknownLabel: 'Programs not listed' })}</span>
                     </span>
                   </td>
                 ))}
@@ -431,7 +452,7 @@ function CompareContent() {
                 <td className="p-4 font-bold text-slate-900 bg-slate-50/50">Affiliated University</td>
                 {colleges.map((col) => (
                   <td key={col.id} className="p-4 text-center border-l border-slate-200 text-slate-600 font-medium">
-                    {col.affiliation || `${col.state} Technical Board`}
+                    {col.affiliation || 'Not specified'}
                   </td>
                 ))}
               </tr>
@@ -444,10 +465,10 @@ function CompareContent() {
                     <div className="bg-amber-50/60 p-3 rounded-xl border border-amber-200/60">
                       {(col.placementStats?.medianPackageLpa || col.placementStats?.medianLPA) ? (
                         <div className="font-bold text-amber-900 mb-1">
-                          NIRF Median: ₹{col.placementStats.medianPackageLpa || col.placementStats.medianLPA} LPA ({col.placementStats.year})
+                          NIRF Median: {formatLpaDisplay(col.placementStats.medianPackageLpa || col.placementStats.medianLPA)} ({col.placementStats.year})
                         </div>
                       ) : null}
-                      "{col.placementText || 'Campus placement cell active.'}"
+                      <span>{col.placementText || 'Placement statistics not recorded'}</span>
                     </div>
                   </td>
                 ))}
@@ -459,8 +480,18 @@ function CompareContent() {
                 {colleges.map((col) => (
                   <td key={col.id} className="p-4 border-l border-slate-200 leading-relaxed text-slate-700 text-[11px]">
                     <div className="bg-slate-50 p-3 rounded-xl border border-slate-200">
-                      "{col.reviewsText || 'Positive academic feedback.'}"
+                      <span>{col.reviewsText || 'No review summary recorded'}</span>
                     </div>
+                  </td>
+                ))}
+              </tr>
+
+              {/* Row 10b: Data Provenance */}
+              <tr className="hover:bg-slate-50/50 transition-colors">
+                <td className="p-4 font-bold text-slate-900 bg-slate-50/50">Record Provenance</td>
+                {colleges.map((col) => (
+                  <td key={col.id} className="p-4 border-l border-slate-200 text-left">
+                    <DataTrustBadge data={buildInstitutionProvenance(col)} compact />
                   </td>
                 ))}
               </tr>

@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Mizoram",
+    "stateSlug": "mizoram",
+    "count": 1,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "arch-mz-1-mzu-arch",
+      "name": "Mizoram University - Department of Planning and Architecture",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Central Government",
+      "totalApprovedSeats": 30,
+      "entranceExam": "JEE Main Paper 2 / NATA",
+      "affiliation": "Mizoram University (Central University)",
+      "approval": "Council of Architecture (CoA)",
+      "address": "Tanhril, Aizawl, Mizoram",
+      "coursesOffered": [
+        "B.Arch (5 Years)"
+      ],
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "overview": "CoA-approved Department of Planning and Architecture under Mizoram University offering 5-year B.Arch with 30 seats.",
+      "category": "architecture",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "architecture:mizoram:arch-mz-1-mzu-arch",
+      "slug": "arch-mz-mizoram-university-department-of-planning-and-architecture-aizawl",
+      "source_url": "https://mzu.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

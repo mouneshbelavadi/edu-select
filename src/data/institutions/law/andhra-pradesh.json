@@ -1,0 +1,589 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Andhra Pradesh",
+    "stateSlug": "andhra-pradesh",
+    "count": 28,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "law-ap-001-dsnlu-visakhapatnam",
+      "uid": "law:andhra-pradesh:law-ap-001-dsnlu-visakhapatnam",
+      "slug": "law-ap-damodaram-sanjivayya-national-law-university-dsnlu-visakhapatnam",
+      "code": "LAW-AP-01",
+      "name": "Damodaram Sanjivayya National Law University (DSNLU), Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BA LLB (Hons)",
+        "LLM"
+      ],
+      "entranceExam": "CLAT",
+      "officialWebsite": "https://dsnlu.ac.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "website": "https://dsnlu.ac.in/",
+      "lat": 17.68009,
+      "lng": 83.20161,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I2802767510",
+      "lastVerified": "2026-12-02T15:48:44.936312+00:00"
+    },
+    {
+      "id": "law-ap-002-au-dr-br-ambedkar",
+      "uid": "law:andhra-pradesh:law-ap-002-au-dr-br-ambedkar",
+      "slug": "law-ap-dr-b-r-ambedkar-college-of-law-andhra-university-visakhapatnam",
+      "code": "LAW-AP-02",
+      "name": "Dr. B.R. Ambedkar College of Law, Andhra University, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": "https://andhrauniversity.edu.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-003-svu-college-of-law",
+      "uid": "law:andhra-pradesh:law-ap-003-svu-college-of-law",
+      "slug": "law-ap-sri-venkateswara-university-college-of-law-tirupati",
+      "code": "LAW-AP-03",
+      "name": "Sri Venkateswara University College of Law, Tirupati",
+      "city": "Tirupati",
+      "district": "Tirupati",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": "https://www.svuniversity.edu.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-004-anu-college-legal-studies",
+      "uid": "law:andhra-pradesh:law-ap-004-anu-college-legal-studies",
+      "slug": "law-ap-acharya-nagarjuna-university-college-of-legal-studies-guntur",
+      "code": "LAW-AP-04",
+      "name": "Acharya Nagarjuna University College of Legal Studies, Guntur",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": "https://www.nagarjunauniversity.ac.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-005-spmvv-law",
+      "uid": "law:andhra-pradesh:law-ap-005-spmvv-law",
+      "slug": "law-ap-sri-padmavati-mahila-visvavidyalayam-spmvv-department-of-law-tirupati",
+      "code": "LAW-AP-05",
+      "name": "Sri Padmavati Mahila Visvavidyalayam (SPMVV) Department of Law, Tirupati",
+      "city": "Tirupati",
+      "district": "Tirupati",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": "https://www.spmvv.ac.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-006-gitam-school-of-law",
+      "uid": "law:andhra-pradesh:law-ap-006-gitam-school-of-law",
+      "slug": "law-ap-gitam-school-of-law-visakhapatnam",
+      "code": "LAW-AP-06",
+      "name": "GITAM School of Law, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB (Hons)",
+        "BBA LLB (Hons)",
+        "LLM"
+      ],
+      "entranceExam": "CLAT / AP LAWCET",
+      "officialWebsite": "https://www.gitam.edu",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-007-sku-anantapur",
+      "uid": "law:andhra-pradesh:law-ap-007-sku-anantapur",
+      "slug": "law-ap-sri-krishnadevaraya-university-department-of-law-ananthapuramu",
+      "code": "LAW-AP-07",
+      "name": "Sri Krishnadevaraya University Department of Law, Ananthapuramu",
+      "city": "Ananthapuramu",
+      "district": "Ananthapuramu",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": "https://skuniversity.ac.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-008-yvu-kadapa",
+      "uid": "law:andhra-pradesh:law-ap-008-yvu-kadapa",
+      "slug": "law-ap-yogi-vemana-university-department-of-law-kadapa",
+      "code": "LAW-AP-08",
+      "name": "Yogi Vemana University Department of Law, Kadapa",
+      "city": "Kadapa",
+      "district": "YSR Kadapa",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": "https://www.yvu.edu.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-009-aknu-rajamahendravaram",
+      "uid": "law:andhra-pradesh:law-ap-009-aknu-rajamahendravaram",
+      "slug": "law-ap-adikavi-nannaya-university-department-of-law-rajamahendravaram",
+      "code": "LAW-AP-09",
+      "name": "Adikavi Nannaya University Department of Law, Rajamahendravaram",
+      "city": "Rajamahendravaram",
+      "district": "East Godavari",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": "https://www.aknu.edu.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-010-brau-srikakulam",
+      "uid": "law:andhra-pradesh:law-ap-010-brau-srikakulam",
+      "slug": "law-ap-dr-b-r-ambedkar-university-department-of-law-srikakulam",
+      "code": "LAW-AP-10",
+      "name": "Dr. B.R. Ambedkar University Department of Law, Srikakulam",
+      "city": "Srikakulam",
+      "district": "Srikakulam",
+      "managementType": "Government",
+      "coursesOffered": [
+        "LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": "https://www.brau.edu.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-011-rayalaseema-kurnool",
+      "uid": "law:andhra-pradesh:law-ap-011-rayalaseema-kurnool",
+      "slug": "law-ap-rayalaseema-university-department-of-law-kurnool",
+      "code": "LAW-AP-11",
+      "name": "Rayalaseema University Department of Law, Kurnool",
+      "city": "Kurnool",
+      "district": "Kurnool",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": "https://www.ruk.ac.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-012-kl-college-of-law",
+      "uid": "law:andhra-pradesh:law-ap-012-kl-college-of-law",
+      "slug": "law-ap-kl-college-of-law-klef-vaddeswaram",
+      "code": "LAW-AP-12",
+      "name": "KL College of Law (KLEF), Vaddeswaram",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA LLB",
+        "LLB",
+        "LLM"
+      ],
+      "entranceExam": "CLAT / AP LAWCET",
+      "officialWebsite": "https://www.kluniversity.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-013-vit-ap-law",
+      "uid": "law:andhra-pradesh:law-ap-013-vit-ap-law",
+      "slug": "law-ap-vit-ap-school-of-law-amaravati",
+      "code": "LAW-AP-13",
+      "name": "VIT-AP School of Law (VSL), Amaravati",
+      "city": "Amaravati",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB (Hons)",
+        "BBA LLB (Hons)"
+      ],
+      "entranceExam": "CLAT / LSAT-India / AP LAWCET",
+      "officialWebsite": "https://vitap.ac.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-014-nbm-law-vizag",
+      "uid": "law:andhra-pradesh:law-ap-014-nbm-law-vizag",
+      "slug": "law-ap-n-b-m-law-college-visakhapatnam",
+      "code": "LAW-AP-14",
+      "name": "N.B.M. Law College, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-015-nvp-law-vizag",
+      "uid": "law:andhra-pradesh:law-ap-015-nvp-law-vizag",
+      "slug": "law-ap-nyaya-vidya-parishad-nvp-law-college-visakhapatnam",
+      "code": "LAW-AP-15",
+      "name": "Nyaya Vidya Parishad (NVP) Law College, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-016-all-saints-vizag",
+      "uid": "law:andhra-pradesh:law-ap-016-all-saints-vizag",
+      "slug": "law-ap-all-saints-christian-law-college-visakhapatnam",
+      "code": "LAW-AP-16",
+      "name": "All Saints Christian Law College, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-017-rgil-kakinada",
+      "uid": "law:andhra-pradesh:law-ap-017-rgil-kakinada",
+      "slug": "law-ap-rajiv-gandhi-institute-of-law-kakinada",
+      "code": "LAW-AP-17",
+      "name": "Rajiv Gandhi Institute of Law, Kakinada",
+      "city": "Kakinada",
+      "district": "Kakinada",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": "https://rgil.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-018-sri-vijayanagar-anantapur",
+      "uid": "law:andhra-pradesh:law-ap-018-sri-vijayanagar-anantapur",
+      "slug": "law-ap-sri-vijayanagar-college-of-law-ananthapuramu",
+      "code": "LAW-AP-18",
+      "name": "Sri Vijayanagar College of Law, Ananthapuramu",
+      "city": "Ananthapuramu",
+      "district": "Ananthapuramu",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "BBA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": "https://vijayanagarlaw.edu.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-019-indira-priyadarshini-ongole",
+      "uid": "law:andhra-pradesh:law-ap-019-indira-priyadarshini-ongole",
+      "slug": "law-ap-indira-priyadarshini-law-college-ongole",
+      "code": "LAW-AP-19",
+      "name": "Indira Priyadarshini Law College, Ongole",
+      "city": "Ongole",
+      "district": "Prakasam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": "https://iplcongole.in",
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-020-jc-college-of-law-guntur",
+      "uid": "law:andhra-pradesh:law-ap-020-jc-college-of-law-guntur",
+      "slug": "law-ap-jagarlamudi-chandramouli-jc-college-of-law-guntur",
+      "code": "LAW-AP-20",
+      "name": "Jagarlamudi Chandramouli (J.C.) College of Law, Guntur",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-021-ac-college-of-law-guntur",
+      "uid": "law:andhra-pradesh:law-ap-021-ac-college-of-law-guntur",
+      "slug": "law-ap-andhra-christian-a-c-college-of-law-guntur",
+      "code": "LAW-AP-21",
+      "name": "Andhra Christian (A.C.) College of Law, Guntur",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-022-vds-law-vijayawada",
+      "uid": "law:andhra-pradesh:law-ap-022-vds-law-vijayawada",
+      "slug": "law-ap-smt-velagapudi-durgamba-siddhartha-law-college-vijayawada",
+      "code": "LAW-AP-22",
+      "name": "Smt. Velagapudi Durgamba Siddhartha Law College, Vijayawada",
+      "city": "Vijayawada",
+      "district": "NTR",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "AP LAWCET / AP PGLCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-023-vr-law-nellore",
+      "uid": "law:andhra-pradesh:law-ap-023-vr-law-nellore",
+      "slug": "law-ap-v-r-law-college-nellore",
+      "code": "LAW-AP-23",
+      "name": "V.R. Law College (Venkatagiri Raja Law College), Nellore",
+      "city": "Nellore",
+      "district": "SPSR Nellore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-024-veeravalli-rajahmundry",
+      "uid": "law:andhra-pradesh:law-ap-024-veeravalli-rajahmundry",
+      "slug": "law-ap-veeravalli-college-of-law-rajamahendravaram",
+      "code": "LAW-AP-24",
+      "name": "Veeravalli College of Law, Rajamahendravaram",
+      "city": "Rajamahendravaram",
+      "district": "East Godavari",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-025-dnr-law-bhimavaram",
+      "uid": "law:andhra-pradesh:law-ap-025-dnr-law-bhimavaram",
+      "slug": "law-ap-d-n-r-college-of-law-bhimavaram",
+      "code": "LAW-AP-25",
+      "name": "D.N.R. College of Law, Bhimavaram",
+      "city": "Bhimavaram",
+      "district": "West Godavari",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-026-basi-reddy-kadapa",
+      "uid": "law:andhra-pradesh:law-ap-026-basi-reddy-kadapa",
+      "slug": "law-ap-sri-p-basi-reddy-college-of-law-kadapa",
+      "code": "LAW-AP-26",
+      "name": "Sri P. Basi Reddy College of Law, Kadapa",
+      "city": "Kadapa",
+      "district": "YSR Kadapa",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-027-sv-college-of-law-tirupati",
+      "uid": "law:andhra-pradesh:law-ap-027-sv-college-of-law-tirupati",
+      "slug": "law-ap-sri-venkateswara-college-of-law-tirupati",
+      "code": "LAW-AP-27",
+      "name": "Sri Venkateswara College of Law, Tirupati",
+      "city": "Tirupati",
+      "district": "Tirupati",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "law-ap-028-ambedkar-global-tirupati",
+      "uid": "law:andhra-pradesh:law-ap-028-ambedkar-global-tirupati",
+      "slug": "law-ap-dr-ambedkar-global-law-institute-tirupati",
+      "code": "LAW-AP-28",
+      "name": "Dr. Ambedkar Global Law Institute, Tirupati",
+      "city": "Tirupati",
+      "district": "Tirupati",
+      "managementType": "Private",
+      "coursesOffered": [
+        "LLB",
+        "BA LLB"
+      ],
+      "entranceExam": "AP LAWCET",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    }
+  ]
+}

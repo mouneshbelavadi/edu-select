@@ -1,0 +1,565 @@
+{
+  "meta": {
+    "category": "puc",
+    "label": "Pre-University (PU / 11th-12th)",
+    "state": "Andhra Pradesh",
+    "stateSlug": "andhra-pradesh",
+    "count": 28,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "puc-ap-001-aprjc-nagarjunasagar",
+      "uid": "puc:andhra-pradesh:puc-ap-001-aprjc-nagarjunasagar",
+      "slug": "puc-ap-andhra-pradesh-residential-junior-college-aprjc-boys-nagarjunasagar",
+      "code": "PUC-AP-01",
+      "name": "Andhra Pradesh Residential Junior College (APRJC Boys), Nagarjunasagar",
+      "district": "Palnadu",
+      "city": "Palnadu",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-002-aprjc-banavasi",
+      "uid": "puc:andhra-pradesh:puc-ap-002-aprjc-banavasi",
+      "slug": "puc-ap-andhra-pradesh-residential-junior-college-aprjc-girls-banavasi",
+      "code": "PUC-AP-02",
+      "name": "Andhra Pradesh Residential Junior College (APRJC Girls), Banavasi",
+      "district": "Kurnool",
+      "city": "Kurnool",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-003-aprjc-kodigenahalli",
+      "uid": "puc:andhra-pradesh:puc-ap-003-aprjc-kodigenahalli",
+      "slug": "puc-ap-andhra-pradesh-residential-junior-college-aprjc-boys-kodigenahalli",
+      "code": "PUC-AP-03",
+      "name": "Andhra Pradesh Residential Junior College (APRJC Boys), Kodigenahalli",
+      "district": "Sri Sathya Sai",
+      "city": "Sri Sathya Sai",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-004-aprjc-gyarampalli",
+      "uid": "puc:andhra-pradesh:puc-ap-004-aprjc-gyarampalli",
+      "slug": "puc-ap-andhra-pradesh-residential-junior-college-aprjc-boys-gyarampalli",
+      "code": "PUC-AP-04",
+      "name": "Andhra Pradesh Residential Junior College (APRJC Boys), Gyarampalli",
+      "district": "Annamayya",
+      "city": "Annamayya",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-005-gjc-maharanipeta",
+      "uid": "puc:andhra-pradesh:puc-ap-005-gjc-maharanipeta",
+      "slug": "puc-ap-government-junior-college-maharanipeta",
+      "code": "PUC-AP-05",
+      "name": "Government Junior College, Maharanipeta",
+      "district": "Visakhapatnam",
+      "city": "Visakhapatnam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-006-gjc-gajuwaka",
+      "uid": "puc:andhra-pradesh:puc-ap-006-gjc-gajuwaka",
+      "slug": "puc-ap-government-junior-college-gajuwaka",
+      "code": "PUC-AP-06",
+      "name": "Government Junior College, Gajuwaka",
+      "district": "Visakhapatnam",
+      "city": "Visakhapatnam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-007-sv-gjc-tirupati",
+      "uid": "puc:andhra-pradesh:puc-ap-007-sv-gjc-tirupati",
+      "slug": "puc-ap-s-v-government-junior-college-tirupati",
+      "code": "PUC-AP-07",
+      "name": "S.V. Government Junior College, Tirupati",
+      "district": "Tirupati",
+      "city": "Tirupati",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-008-gjc-kothapet-guntur",
+      "uid": "puc:andhra-pradesh:puc-ap-008-gjc-kothapet-guntur",
+      "slug": "puc-ap-government-junior-college-kothapet",
+      "code": "PUC-AP-08",
+      "name": "Government Junior College, Kothapet",
+      "district": "Guntur",
+      "city": "Guntur",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-009-gjc-labbipet-vijayawada",
+      "uid": "puc:andhra-pradesh:puc-ap-009-gjc-labbipet-vijayawada",
+      "slug": "puc-ap-government-junior-college-bandar-road-labbipet",
+      "code": "PUC-AP-09",
+      "name": "Government Junior College, Bandar Road (Labbipet)",
+      "district": "NTR",
+      "city": "NTR",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-010-gjc-boys-kurnool",
+      "uid": "puc:andhra-pradesh:puc-ap-010-gjc-boys-kurnool",
+      "slug": "puc-ap-government-junior-college-for-boys-kurnool",
+      "code": "PUC-AP-10",
+      "name": "Government Junior College for Boys, Kurnool",
+      "district": "Kurnool",
+      "city": "Kurnool",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-011-aprjc-nimmakuru",
+      "uid": "puc:andhra-pradesh:puc-ap-011-aprjc-nimmakuru",
+      "slug": "puc-ap-andhra-pradesh-residential-junior-college-aprjc-nimmakuru",
+      "code": "PUC-AP-11",
+      "name": "Andhra Pradesh Residential Junior College (APRJC), Nimmakuru",
+      "district": "Krishna",
+      "city": "Krishna",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-012-aprjc-venkatagiri",
+      "uid": "puc:andhra-pradesh:puc-ap-012-aprjc-venkatagiri",
+      "slug": "puc-ap-andhra-pradesh-residential-junior-college-aprjc-boys-venkatagiri",
+      "code": "PUC-AP-12",
+      "name": "Andhra Pradesh Residential Junior College (APRJC Boys), Venkatagiri",
+      "district": "Tirupati",
+      "city": "Tirupati",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-013-aprjc-thatipudi",
+      "uid": "puc:andhra-pradesh:puc-ap-013-aprjc-thatipudi",
+      "slug": "puc-ap-andhra-pradesh-residential-junior-college-aprjc-girls-thatipudi",
+      "code": "PUC-AP-13",
+      "name": "Andhra Pradesh Residential Junior College (APRJC Girls), Thatipudi",
+      "district": "Vizianagaram",
+      "city": "Vizianagaram",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-014-pr-gjc-kakinada",
+      "uid": "puc:andhra-pradesh:puc-ap-014-pr-gjc-kakinada",
+      "slug": "puc-ap-p-r-government-junior-college-kakinada",
+      "code": "PUC-AP-14",
+      "name": "P.R. Government Junior College, Kakinada",
+      "district": "Kakinada",
+      "city": "Kakinada",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-015-kac-gjc-nellore",
+      "uid": "puc:andhra-pradesh:puc-ap-015-kac-gjc-nellore",
+      "slug": "puc-ap-k-a-c-government-junior-college-nellore",
+      "code": "PUC-AP-15",
+      "name": "K.A.C. Government Junior College, Stonehousepet, Nellore",
+      "district": "SPSR Nellore",
+      "city": "SPSR Nellore",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-016-gjc-ongole",
+      "uid": "puc:andhra-pradesh:puc-ap-016-gjc-ongole",
+      "slug": "puc-ap-government-junior-college-ongole",
+      "code": "PUC-AP-16",
+      "name": "Government Junior College, Ongole",
+      "district": "Prakasam",
+      "city": "Prakasam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-017-gjc-kadapa",
+      "uid": "puc:andhra-pradesh:puc-ap-017-gjc-kadapa",
+      "slug": "puc-ap-government-junior-college-kadapa",
+      "code": "PUC-AP-17",
+      "name": "Government Junior College, Kadapa",
+      "district": "YSR Kadapa",
+      "city": "YSR Kadapa",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-018-gjc-srikakulam",
+      "uid": "puc:andhra-pradesh:puc-ap-018-gjc-srikakulam",
+      "slug": "puc-ap-government-junior-college-srikakulam",
+      "code": "PUC-AP-18",
+      "name": "Government Junior College, Srikakulam",
+      "district": "Srikakulam",
+      "city": "Srikakulam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-019-gjc-vizianagaram",
+      "uid": "puc:andhra-pradesh:puc-ap-019-gjc-vizianagaram",
+      "slug": "puc-ap-government-junior-college-vizianagaram",
+      "code": "PUC-AP-19",
+      "name": "Government Junior College, Vizianagaram",
+      "district": "Vizianagaram",
+      "city": "Vizianagaram",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-020-gjc-eluru",
+      "uid": "puc:andhra-pradesh:puc-ap-020-gjc-eluru",
+      "slug": "puc-ap-government-junior-college-eluru",
+      "code": "PUC-AP-20",
+      "name": "Government Junior College, Eluru",
+      "district": "Eluru",
+      "city": "Eluru",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-021-gjc-boys-anantapur",
+      "uid": "puc:andhra-pradesh:puc-ap-021-gjc-boys-anantapur",
+      "slug": "puc-ap-government-junior-college-for-boys-anantapur",
+      "code": "PUC-AP-21",
+      "name": "Government Junior College for Boys, Srinivas Nagar, Anantapur",
+      "district": "Ananthapuramu",
+      "city": "Ananthapuramu",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-022-gjc-chittoor",
+      "uid": "puc:andhra-pradesh:puc-ap-022-gjc-chittoor",
+      "slug": "puc-ap-government-junior-college-chittoor",
+      "code": "PUC-AP-22",
+      "name": "Government Junior College, Chittoor",
+      "district": "Chittoor",
+      "city": "Chittoor",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-023-gjc-nandyal",
+      "uid": "puc:andhra-pradesh:puc-ap-023-gjc-nandyal",
+      "slug": "puc-ap-government-junior-college-nandyal",
+      "code": "PUC-AP-23",
+      "name": "Government Junior College, Nandyal",
+      "district": "Nandyal",
+      "city": "Nandyal",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-024-gjc-machilipatnam",
+      "uid": "puc:andhra-pradesh:puc-ap-024-gjc-machilipatnam",
+      "slug": "puc-ap-government-junior-college-machilipatnam",
+      "code": "PUC-AP-24",
+      "name": "Government Junior College, Machilipatnam",
+      "district": "Krishna",
+      "city": "Krishna",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-025-gjc-amalapuram",
+      "uid": "puc:andhra-pradesh:puc-ap-025-gjc-amalapuram",
+      "slug": "puc-ap-government-junior-college-amalapuram",
+      "code": "PUC-AP-25",
+      "name": "Government Junior College, Amalapuram",
+      "district": "Dr. B.R. Ambedkar Konaseema",
+      "city": "Dr. B.R. Ambedkar Konaseema",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-026-sgvr-gjc-bhimavaram",
+      "uid": "puc:andhra-pradesh:puc-ap-026-sgvr-gjc-bhimavaram",
+      "slug": "puc-ap-s-g-v-r-government-junior-college-bhimavaram",
+      "code": "PUC-AP-26",
+      "name": "S.G.V.R. Government Junior College, Bhimavaram",
+      "district": "West Godavari",
+      "city": "West Godavari",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-027-gjc-anakapalli",
+      "uid": "puc:andhra-pradesh:puc-ap-027-gjc-anakapalli",
+      "slug": "puc-ap-government-junior-college-anakapalli",
+      "code": "PUC-AP-27",
+      "name": "Government Junior College, Anakapalli",
+      "district": "Anakapalli",
+      "city": "Anakapalli",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "puc-ap-028-sm-gjc-girls-bapatla",
+      "uid": "puc:andhra-pradesh:puc-ap-028-sm-gjc-girls-bapatla",
+      "slug": "puc-ap-s-m-government-junior-college-for-girls-bapatla",
+      "code": "PUC-AP-28",
+      "name": "S.M. Government Junior College for Girls, Bapatla",
+      "district": "Bapatla",
+      "city": "Bapatla",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "BIEAP",
+      "category": "puc",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    }
+  ]
+}

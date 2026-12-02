@@ -1,0 +1,62 @@
+{
+  "items": [
+    {
+      "id": "law-as-stg-0001-national-law-university-and-judicial-academy",
+      "name": "National Law University and Judicial Academy",
+      "category": "law",
+      "state": "Assam",
+      "stateSlug": "assam",
+      "city": "Guwahati",
+      "district": null,
+      "pincode": null,
+      "type": null,
+      "affiliation": null,
+      "website": "http://www.nluassam.ac.in/",
+      "email": null,
+      "phone": null,
+      "establishedYear": null,
+      "coursesOffered": [
+        "LLB",
+        "LLM"
+      ],
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "lat": 26.172700881958008,
+      "lng": 91.75540161132812,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4210145317",
+      "fetchedAt": "2026-12-02T15:48:44.936312+00:00"
+    },
+    {
+      "id": "law-official-13a6cab61b8d2a0806",
+      "name": "National Law University and Judicial Academy",
+      "category": "law",
+      "state": "Assam",
+      "stateSlug": "assam",
+      "city": "Kamrup",
+      "district": null,
+      "pincode": null,
+      "type": null,
+      "affiliation": null,
+      "website": null,
+      "email": null,
+      "phone": null,
+      "establishedYear": null,
+      "coursesOffered": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "lat": null,
+      "lng": null,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0677.pdf",
+      "fetchedAt": "2026-12-02T20:20:23.523787+00:00",
+      "officialRecordId": "IR-L-U-0677",
+      "nirfRank2025": 35,
+      "nirfBand2025": null,
+      "enrichOnly": true,
+      "officialEvidence": true
+    }
+  ]
+}

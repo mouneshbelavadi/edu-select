@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "category": "medical",
+    "label": "Medical & Allied Health",
+    "state": "Goa",
+    "stateSlug": "goa",
+    "count": 7,
+    "updatedAt": "2026-12-02T12:45:39.953Z"
+  },
+  "items": [
+    {
+      "id": "med-ga-001-gmc",
+      "code": "GA-MED-001",
+      "name": "Goa Medical College (GMC), Bambolim",
+      "city": "Bambolim",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government",
+      "totalApprovedSeats": 250,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "MD/MS",
+        "DM/M.Ch"
+      ],
+      "officialWebsite": "https://gmcgoa.edu.in",
+      "category": "medical",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "medical:goa:med-ga-001-gmc",
+      "slug": "goa-medical-college-gmc-bambolim-bambolim"
+    },
+    {
+      "id": "med-ga-002-gdc",
+      "code": "GA-MED-002",
+      "name": "Goa Dental College & Hospital, Bambolim",
+      "city": "Bambolim",
+      "course": "BDS",
+      "discipline": "Dental",
+      "managementType": "Government",
+      "totalApprovedSeats": 50,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "BDS",
+        "MDS"
+      ],
+      "officialWebsite": "https://www.goa.gov.in",
+      "category": "medical",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "medical:goa:med-ga-002-gdc",
+      "slug": "goa-dental-college-and-hospital-bambolim-bambolim"
+    },
+    {
+      "id": "med-ga-003-gcp",
+      "code": "GA-MED-003",
+      "name": "Goa College of Pharmacy, Panaji",
+      "city": "Panaji",
+      "course": "B.Pharm",
+      "discipline": "Pharmacy",
+      "managementType": "Government",
+      "totalApprovedSeats": 100,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "B.Pharm",
+        "D.Pharm",
+        "M.Pharm"
+      ],
+      "officialWebsite": "https://gcp.goa.gov.in",
+      "category": "medical",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "medical:goa:med-ga-003-gcp",
+      "slug": "goa-college-of-pharmacy-panaji-panaji"
+    },
+    {
+      "id": "med-ga-004-pespharma",
+      "code": "GA-MED-004",
+      "name": "P.E.S.'s Rajaram and Tarabai Bandekar College of Pharmacy, Farmagudi",
+      "city": "Ponda",
+      "course": "B.Pharm",
+      "discipline": "Pharmacy",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 100,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "B.Pharm",
+        "M.Pharm"
+      ],
+      "officialWebsite": "https://pespharma.edu.in",
+      "category": "medical",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "medical:goa:med-ga-004-pespharma",
+      "slug": "p-e-s-s-rajaram-and-tarabai-bandekar-college-of-pharmacy-farmagudi-ponda"
+    },
+    {
+      "id": "med-ga-005-ine",
+      "code": "GA-MED-005",
+      "name": "Institute of Nursing Education (INE), Bambolim",
+      "city": "Bambolim",
+      "course": "B.Sc Nursing",
+      "discipline": "Nursing",
+      "managementType": "Government",
+      "totalApprovedSeats": 100,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "B.Sc Nursing",
+        "Post Basic B.Sc Nursing",
+        "M.Sc Nursing",
+        "GNM"
+      ],
+      "officialWebsite": "https://nursinginstitutegoa.org",
+      "category": "medical",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "medical:goa:med-ga-005-ine",
+      "slug": "institute-of-nursing-education-ine-bambolim-bambolim"
+    },
+    {
+      "id": "med-ga-006-gamrc",
+      "code": "GA-MED-006",
+      "name": "Gomantak Ayurveda Mahavidyalaya & Research Centre, Shiroda",
+      "city": "Shiroda",
+      "course": "BAMS",
+      "discipline": "AYUSH",
+      "managementType": "Private Aided",
+      "totalApprovedSeats": 65,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "BAMS",
+        "MD/MS (Ayurveda)"
+      ],
+      "officialWebsite": "https://gamrc.org",
+      "category": "medical",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "medical:goa:med-ga-006-gamrc",
+      "slug": "gomantak-ayurveda-mahavidyalaya-and-research-centre-shiroda-shiroda"
+    },
+    {
+      "id": "med-ga-007-kamaxidevi",
+      "code": "GA-MED-007",
+      "name": "Shri Kamaxidevi Homeopathic Medical College & Hospital, Shiroda",
+      "city": "Shiroda",
+      "course": "BHMS",
+      "discipline": "AYUSH",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 50,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "BHMS"
+      ],
+      "officialWebsite": "https://homoeopathycollegegoa.in",
+      "category": "medical",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "medical:goa:med-ga-007-kamaxidevi",
+      "slug": "shri-kamaxidevi-homeopathic-medical-college-and-hospital-shiroda-shiroda"
+    }
+  ]
+}

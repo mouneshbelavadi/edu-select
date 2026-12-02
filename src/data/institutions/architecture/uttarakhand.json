@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "count": 5,
+    "updatedAt": "2026-12-02T12:30:00.000Z"
+  },
+  "items": [
+    {
+      "id": "arch-uk-01-iit-roorkee",
+      "uid": "architecture:uttarakhand:arch-uk-01-iit-roorkee",
+      "slug": "department-of-architecture-and-planning-indian-institute-of-technology-iit-roorkee-roorkee",
+      "code": "ARCH-UK-01",
+      "name": "Department of Architecture & Planning, Indian Institute of Technology (IIT) Roorkee",
+      "city": "Roorkee",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Central Government",
+      "totalApprovedSeats": 40,
+      "entranceExam": "JEE Advanced + AAT",
+      "coursesOffered": [
+        "B.Arch",
+        "M.Arch",
+        "M.U.R.P."
+      ],
+      "officialWebsite": "https://www.iitr.ac.in",
+      "category": "architecture",
+      "state": "Uttarakhand",
+      "stateSlug": "uttarakhand",
+      "source_url": "https://www.iitr.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "website": "https://ar.iitr.ac.in/",
+      "email": "head@ar.iitr.ac.in",
+      "phone": "9411500150",
+      "pincode": "247667",
+      "establishedYear": 2001,
+      "source": "coa-ecoa-2026-barch",
+      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "lastVerified": "2026-12-02T15:54:26.209392+00:00",
+      "affiliation": "Indian Institute of Technology, Roorkee",
+      "seatCountVerified": true,
+      "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "seatAcademicYear": "2026-27",
+      "fieldSources": {
+        "https://ecoa.in/academic/public/Approved-Institution-UG-2026": {
+          "source": "coa-ecoa-2026-barch",
+          "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+        }
+      }
+    },
+    {
+      "id": "arch-uk-02-dit-dehradun",
+      "uid": "architecture:uttarakhand:arch-uk-02-dit-dehradun",
+      "slug": "faculty-of-architecture-and-design-dit-university-dehradun-dehradun",
+      "code": "ARCH-UK-02",
+      "name": "Faculty of Architecture & Design, DIT University, Dehradun",
+      "city": "Dehradun",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private University",
+      "totalApprovedSeats": 60,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.coa.gov.in",
+      "category": "architecture",
+      "state": "Uttarakhand",
+      "stateSlug": "uttarakhand",
+      "source_url": "https://www.coa.gov.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "arch-uk-03-dbuu-dehradun",
+      "uid": "architecture:uttarakhand:arch-uk-03-dbuu-dehradun",
+      "slug": "dev-bhoomi-uttarakhand-university-school-of-architecture-and-design-dehradun-dehradun",
+      "code": "ARCH-UK-03",
+      "name": "Dev Bhoomi Uttarakhand University (School of Architecture & Design), Dehradun",
+      "city": "Dehradun",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private University",
+      "totalApprovedSeats": 30,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.coa.gov.in",
+      "category": "architecture",
+      "state": "Uttarakhand",
+      "stateSlug": "uttarakhand",
+      "source_url": "https://www.coa.gov.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "arch-uk-stg-0312-dit-faculty-of-architecture-dehradun-institu",
+      "name": "DIT- Faculty Of Architecture Dehradun Institute Of Technology",
+      "category": "architecture",
+      "state": "Uttarakhand",
+      "stateSlug": "uttarakhand",
+      "city": "Dehradun",
+      "district": null,
+      "pincode": "248001",
+      "website": null,
+      "officialWebsite": null,
+      "email": "dean.soap@dituniversity.edu.in",
+      "phone": "8126812611",
+      "affiliation": "DIT University, Dehradun, Uttarakhand",
+      "establishedYear": 2005,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "coa-ecoa-2026-barch",
+      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "lastVerified": "2026-12-02T15:54:26.209392+00:00",
+      "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
+      "code": "arch-uk-stg-0312-dit-faculty-of-architecture-dehradun-institu",
+      "course": "Bachelor of Architecture",
+      "discipline": "Architecture",
+      "managementType": null,
+      "totalApprovedSeats": 60,
+      "seatCountVerified": true,
+      "entranceExam": null,
+      "coursesOffered": [
+        "Bachelor of Architecture"
+      ],
+      "needsReview": true,
+      "uid": "architecture:uttarakhand:arch-uk-stg-0312-dit-faculty-of-architecture-dehradun-institu",
+      "slug": "dit-faculty-of-architecture-dehradun-institute-of-technology-dehradun",
+      "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "seatAcademicYear": "2026-27",
+      "fieldSources": {
+        "https://ecoa.in/academic/public/Approved-Institution-UG-2026": {
+          "source": "coa-ecoa-2026-barch",
+          "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+        }
+      }
+    },
+    {
+      "id": "arch-uk-stg-0313-dev-bhoomi-school-of-architecture",
+      "name": "Dev Bhoomi School of Architecture",
+      "category": "architecture",
+      "state": "Uttarakhand",
+      "stateSlug": "uttarakhand",
+      "city": "Dehradun",
+      "district": null,
+      "pincode": "248007",
+      "website": "https://dbuu.ac.in",
+      "officialWebsite": "https://dbuu.ac.in",
+      "email": "registrar@dbuu.ac.in",
+      "phone": "9319790322",
+      "affiliation": "Dev Bhoomi Uttarakhand University, Dehradun",
+      "establishedYear": 2016,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "coa-ecoa-2026-barch",
+      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "lastVerified": "2026-12-02T15:54:26.209392+00:00",
+      "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
+      "code": "arch-uk-stg-0313-dev-bhoomi-school-of-architecture",
+      "course": "Bachelor of Architecture",
+      "discipline": "Architecture",
+      "managementType": null,
+      "totalApprovedSeats": 30,
+      "seatCountVerified": true,
+      "entranceExam": null,
+      "coursesOffered": [
+        "Bachelor of Architecture"
+      ],
+      "needsReview": true,
+      "uid": "architecture:uttarakhand:arch-uk-stg-0313-dev-bhoomi-school-of-architecture",
+      "slug": "dev-bhoomi-school-of-architecture-dehradun",
+      "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "seatAcademicYear": "2026-27",
+      "fieldSources": {
+        "https://ecoa.in/academic/public/Approved-Institution-UG-2026": {
+          "source": "coa-ecoa-2026-barch",
+          "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+        }
+      }
+    }
+  ]
+}

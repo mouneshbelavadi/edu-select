@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Madhya Pradesh",
+    "stateSlug": "madhya-pradesh",
+    "count": 4,
+    "updatedAt": "2026-12-02T12:44:57.604Z"
+  },
+  "items": [
+    {
+      "id": "arch-mp-01-spa-bhopal",
+      "uid": "architecture:madhya-pradesh:arch-mp-01-spa-bhopal",
+      "slug": "school-of-planning-and-architecture-spa-bhopal-bhopal",
+      "code": "ARCH-MP-01",
+      "name": "School of Planning and Architecture (SPA), Bhopal",
+      "city": "Bhopal",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "JEE Main Paper 2 (JoSAA)",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.spabhopal.ac.in/",
+      "category": "architecture",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://www.spabhopal.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-mp-02-manit-bhopal",
+      "uid": "architecture:madhya-pradesh:arch-mp-02-manit-bhopal",
+      "slug": "maulana-azad-national-institute-of-technology-manit-bhopal-bhopal",
+      "code": "ARCH-MP-02",
+      "name": "Maulana Azad National Institute of Technology (MANIT), Bhopal",
+      "city": "Bhopal",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government",
+      "totalApprovedSeats": 100,
+      "entranceExam": "JEE Main Paper 2 (JoSAA)",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.manit.ac.in",
+      "category": "architecture",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://www.manit.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-mp-03-mits-gwalior",
+      "uid": "architecture:madhya-pradesh:arch-mp-03-mits-gwalior",
+      "slug": "madhav-institute-of-technology-and-science-mits-gwalior-gwalior",
+      "code": "ARCH-MP-03",
+      "name": "Madhav Institute of Technology and Science (MITS), Gwalior",
+      "city": "Gwalior",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government Aided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA (MP DTE)",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://mitsgwalior.in",
+      "category": "architecture",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://mitsgwalior.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-mp-04-ips-academy-indore",
+      "uid": "architecture:madhya-pradesh:arch-mp-04-ips-academy-indore",
+      "slug": "ips-academy-school-of-architecture-indore-indore",
+      "code": "ARCH-MP-04",
+      "name": "IPS Academy, School of Architecture, Indore",
+      "city": "Indore",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 60,
+      "entranceExam": "NATA / JEE Main Paper 2 (MP DTE)",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://soa.ipsacademy.org",
+      "category": "architecture",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://soa.ipsacademy.org",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

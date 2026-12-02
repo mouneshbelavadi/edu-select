@@ -16,7 +16,7 @@ import {
   ArrowRightIcon,
 } from '@/components/ui/Icons';
 import toast from 'react-hot-toast';
-import { ALL_INDIAN_REGIONS, findStateSlug } from '@/lib/constants';
+import { ALL_INDIAN_STATES, findStateSlug } from '@/lib/constants';
 
 interface OnboardingProfile {
   level: string;
@@ -196,6 +196,36 @@ export default function OnboardingPage() {
       localStorage.setItem('student_profile', JSON.stringify(profile));
       localStorage.setItem('onboarding_dismissed', 'false');
 
+      // Mirror mapped journey profile so Career Explorer / JourneyProfileBanner stay synchronized
+      const journeyLevelMap: Record<string, string> = {
+        CLASS_10: '10th',
+        CLASS_12: '12th',
+        ITI: 'iti',
+        DIPLOMA: 'diploma',
+        UG_ENGG: 'btech',
+        UG_OTHER: 'degree',
+      };
+      const journeyStreamMap: Record<string, string> = {
+        PCM: 'PCM',
+        PCB: 'PCB',
+        PCMB: 'PCMB',
+        SCIENCE: 'PCMB',
+        COMMERCE: 'Commerce',
+        COMMERCE_MATHS: 'Commerce',
+        COMMERCE_NO_MATHS: 'Commerce',
+        ARTS: 'Arts',
+      };
+      localStorage.setItem(
+        'eduselect_student_profile',
+        JSON.stringify({
+          level: journeyLevelMap[level] || '12th',
+          stream: journeyStreamMap[stream] || 'Other',
+          state: state || 'Karnataka',
+          board: 'Other',
+          category: 'GM',
+        })
+      );
+
       toast.success('Profile personalized! Welcome to your dashboard.');
 
       // Redirect based on goal
@@ -251,7 +281,7 @@ export default function OnboardingPage() {
               Welcome, {userName}! Let’s tailor your journey
             </h1>
             <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-              Tell us where you are in your academic journey to unlock personalized college cutoffs, verified career roadmaps, and admissions advice tailored to your goals.
+              Tell us where you are right now in your academic journey so we can pre-fill your state guides, college directories, career roadmaps, and planning tools.
             </p>
           </div>
 
@@ -403,13 +433,13 @@ export default function OnboardingPage() {
             </div>
           </div>
 
-          {/* Section 4: Home State / Union Territory (Optional) */}
+          {/* Section 4: Home State (Optional) */}
           <div className="flex flex-col gap-3">
             <div className="flex items-center justify-between border-b border-slate-100 pb-2.5">
               <div>
                 <span className="text-xs font-bold text-blue-600 uppercase tracking-wider">4. Location</span>
                 <h2 className="text-base sm:text-lg font-black text-slate-900">
-                  State / Union Territory (Optional)
+                  Home State (Optional)
                 </h2>
               </div>
               <span className="text-xs text-slate-400 font-medium">Pre-fills tools &amp; guides</span>
@@ -417,7 +447,7 @@ export default function OnboardingPage() {
 
             <div className="flex flex-col sm:flex-row sm:items-center gap-3">
               <label htmlFor="onboarding-state" className="sr-only">
-                State / Union Territory
+                Home State
               </label>
               <select
                 id="onboarding-state"
@@ -425,8 +455,8 @@ export default function OnboardingPage() {
                 onChange={(e) => setState(e.target.value)}
                 className="w-full sm:max-w-sm px-3.5 py-2.5 text-sm rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
               >
-                <option value="">Select state or UT (Optional)</option>
-                {ALL_INDIAN_REGIONS.map((region) => (
+                <option value="">Select home state (Optional)</option>
+                {ALL_INDIAN_STATES.map((region) => (
                   <option key={region} value={region}>
                     {region}
                   </option>
@@ -434,16 +464,16 @@ export default function OnboardingPage() {
               </select>
 
               {state && (
-                <div className="flex flex-wrap items-center gap-3 text-xs font-semibold">
+                <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
                   <Link
                     href={`/states/${findStateSlug(state)}`}
-                    className="text-blue-700 hover:underline"
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-blue-200 bg-blue-50 text-[#1D4ED8] hover:bg-blue-100 transition-colors"
                   >
                     {state} Admissions Guide →
                   </Link>
                   <Link
                     href={`/colleges?state=${encodeURIComponent(state)}`}
-                    className="text-indigo-700 hover:underline"
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-[#1E2A78] hover:border-blue-300 hover:bg-blue-50 transition-colors"
                   >
                     Colleges in {state} →
                   </Link>

@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Goa",
+    "stateSlug": "goa",
+    "count": 1,
+    "updatedAt": "2026-12-02T12:45:40.113Z"
+  },
+  "items": [
+    {
+      "id": "arch-ga-001-gca",
+      "code": "GA-ARCH-001",
+      "name": "Goa College of Architecture, Altinho, Panaji",
+      "city": "Panaji",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://gcarch.edu.in",
+      "category": "architecture",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "architecture:goa:arch-ga-001-gca",
+      "slug": "goa-college-of-architecture-altinho-panaji-panaji"
+    }
+  ]
+}

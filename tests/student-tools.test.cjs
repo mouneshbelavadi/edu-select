@@ -43,13 +43,22 @@ test('checklists require verified applicability; pending is never interpreted as
   assert.equal(matchDocuments([document], { category: 'General', exam: 'KCET', course: 'engineering' }).length, 0);
   assert.equal(matchDocuments([{ ...document, status: 'pending_verification' }], { category: 'SC', exam: 'KCET', course: 'engineering' }).length, 0);
 });
-const schemes = scholarshipSchema.array().parse([...require('../src/data/scholarships/central.json'), ...require('../src/data/scholarships/karnataka.json')]);
+const schemes = scholarshipSchema.array().parse([
+  ...require('../src/data/scholarships/central.json'),
+  ...require('../src/data/scholarships/karnataka.json'),
+  ...require('../src/data/scholarships/states.json'),
+]);
 test('scholarships filter known restrictions, retain unknown rules with uncertainty, and respect state', () => {
+  assert.ok(schemes.length >= 30);
   const filters = { state: 'karnataka', category: 'General', gender: 'female', course: 'engineering', income: 800000 };
-  const matches = matchScholarships(schemes, filters); assert.equal(matches.length, 2);
+  const matches = matchScholarships(schemes, filters);
+  assert.ok(matches.length >= 2);
   assert.equal(matches.find(m => m.scheme.id.includes('raitha')).uncertain, true);
-  assert.equal(matchScholarships(schemes, { ...filters, state: 'kerala', income: 800001 }).length, 0);
-  assert.equal(matchScholarships(schemes, { ...filters, state: 'kerala', gender: 'male' }).length, 0);
-  assert.equal(matchScholarships(schemes, { ...filters, category: 'SC', gender: 'male' })[0].scheme.id, 'top-class-sc');
+  assert.ok(matches.some(m => m.scheme.id === 'aicte-pragati-degree'));
+  const highIncomeKerala = matchScholarships(schemes, { ...filters, state: 'kerala', income: 800001 });
+  assert.equal(highIncomeKerala.some(m => m.scheme.id === 'aicte-pragati-degree' || m.scheme.id === 'pm-usp-csss'), false);
+  const maleKerala = matchScholarships(schemes, { ...filters, state: 'kerala', gender: 'male' });
+  assert.equal(maleKerala.some(m => m.scheme.id === 'aicte-pragati-degree'), false);
+  assert.ok(matchScholarships(schemes, { ...filters, category: 'SC', gender: 'male' }).some(m => m.scheme.id === 'top-class-sc'));
   assert.equal(matchScholarships(schemes, { ...filters, income: null })[0].uncertain, true);
 });

@@ -4,7 +4,7 @@
     "label": "Engineering & Technology",
     "state": "Goa",
     "stateSlug": "goa",
-    "count": 8,
+    "count": 12,
     "updatedAt": "2026-12-01T12:37:05.229Z"
   },
   "items": [
@@ -70,7 +70,7 @@
       "approval": "Institute of National Importance (Act of Parliament)",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "verificationStatus": "needs-verification",
       "imageUrl": "/images/states/goa.webp",
       "sourceUrls": [
@@ -79,7 +79,9 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "goa",
-      "uid": "engineering:goa:rc-goa-1"
+      "uid": "engineering:goa:rc-goa-1",
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
     },
     {
       "id": "rc-goa-2",
@@ -166,7 +168,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "goa",
-      "uid": "engineering:goa:rc-goa-2"
+      "uid": "engineering:goa:rc-goa-2",
+      "needsReview": true
     },
     {
       "id": "rc-goa-3",
@@ -253,7 +256,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "goa",
-      "uid": "engineering:goa:rc-goa-3"
+      "uid": "engineering:goa:rc-goa-3",
+      "needsReview": true
     },
     {
       "id": "rc-goa-4",
@@ -340,7 +344,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "goa",
-      "uid": "engineering:goa:rc-goa-4"
+      "uid": "engineering:goa:rc-goa-4",
+      "needsReview": true
     },
     {
       "id": "rc-goa-5",
@@ -427,7 +432,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "goa",
-      "uid": "engineering:goa:rc-goa-5"
+      "uid": "engineering:goa:rc-goa-5",
+      "needsReview": true
     },
     {
       "id": "rc-goa-6",
@@ -505,7 +511,7 @@
       "approval": "AICTE approved (verify)",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "verificationStatus": "needs-verification",
       "imageUrl": "/images/states/goa.webp",
       "sourceUrls": [
@@ -514,7 +520,9 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "goa",
-      "uid": "engineering:goa:rc-goa-6"
+      "uid": "engineering:goa:rc-goa-6",
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
     },
     {
       "id": "rc-goa-7",
@@ -601,7 +609,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "goa",
-      "uid": "engineering:goa:rc-goa-7"
+      "uid": "engineering:goa:rc-goa-7",
+      "needsReview": true
     },
     {
       "id": "rc-goa-8",
@@ -688,7 +697,172 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "goa",
-      "uid": "engineering:goa:rc-goa-8"
+      "uid": "engineering:goa:rc-goa-8",
+      "needsReview": true
+    },
+    {
+      "id": "eng-ga-stg-0001-agnel-institute-of-engineering-and-managemen",
+      "name": "Agnel Institute of Engineering and Management",
+      "category": "engineering",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "agnel-institute-of-engineering-and-management-goa",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Agnel Institute of Engineering and Management in Goa, Goa. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:goa:eng-ga-stg-0001-agnel-institute-of-engineering-and-managemen"
+    },
+    {
+      "id": "eng-ga-stg-0002-birla-institute-of-technology-and-science-pi",
+      "name": "Birla Institute of Technology and Science, Pilani – Goa Campus",
+      "category": "engineering",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "birla-institute-of-technology-and-science-pilani-goa-campus-goa",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Birla Institute of Technology and Science, Pilani – Goa Campus in Goa, Goa. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:goa:eng-ga-stg-0002-birla-institute-of-technology-and-science-pi"
+    },
+    {
+      "id": "eng-ga-stg-0004-george-fernandes-institute-of-tunnel-technol",
+      "name": "George Fernandes Institute of Tunnel Technology",
+      "category": "engineering",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "george-fernandes-institute-of-tunnel-technology-goa",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "George Fernandes Institute of Tunnel Technology in Goa, Goa. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:goa:eng-ga-stg-0004-george-fernandes-institute-of-tunnel-technol"
+    },
+    {
+      "id": "eng-ga-stg-0007-national-institute-of-technology-goa",
+      "name": "National Institute of Technology, Goa",
+      "category": "engineering",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "national-institute-of-technology-goa-goa",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "National Institute of Technology, Goa in Goa, Goa. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:goa:eng-ga-stg-0007-national-institute-of-technology-goa"
     }
   ]
 }

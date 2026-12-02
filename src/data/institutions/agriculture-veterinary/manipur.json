@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Manipur",
+    "stateSlug": "manipur",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:45:40.127Z"
+  },
+  "items": [
+    {
+      "id": "agri-mn-01-cau-coa-imphal",
+      "uid": "agriculture-veterinary:manipur:agri-mn-01-cau-coa-imphal",
+      "slug": "agri-mn-college-of-agriculture-central-agricultural-university-cau-imphal-imphal",
+      "name": "College of Agriculture, Central Agricultural University (CAU), Imphal",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "course": "B.Sc. (Hons) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Central University",
+      "entranceExam": "ICAR AIEEA / CUET",
+      "coursesOffered": [
+        "B.Sc. (Hons) Agriculture",
+        "M.Sc. Agriculture",
+        "Ph.D."
+      ],
+      "affiliation": "Central Agricultural University (CAU), Imphal",
+      "approval": "ICAR",
+      "source_url": "https://cau.ac.in",
+      "category": "agriculture-veterinary",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "agri-mn-02-cau-coft-imphal",
+      "uid": "agriculture-veterinary:manipur:agri-mn-02-cau-coft-imphal",
+      "slug": "agri-mn-college-of-food-technology-central-agricultural-university-cau-imphal-imphal",
+      "name": "College of Food Technology, Central Agricultural University (CAU), Imphal",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "course": "B.Tech Food Technology",
+      "discipline": "Food Technology",
+      "managementType": "Central University",
+      "entranceExam": "ICAR AIEEA",
+      "coursesOffered": [
+        "B.Tech Food Technology"
+      ],
+      "affiliation": "Central Agricultural University (CAU), Imphal",
+      "approval": "ICAR",
+      "source_url": "https://cau.ac.in",
+      "category": "agriculture-veterinary",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

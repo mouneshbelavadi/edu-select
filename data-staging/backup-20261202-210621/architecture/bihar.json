@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Bihar",
+    "stateSlug": "bihar",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:45:40.112Z"
+  },
+  "items": [
+    {
+      "id": "arch-br-001-nit-patna-arch",
+      "uid": "architecture:bihar:arch-br-001-nit-patna-arch",
+      "slug": "national-institute-of-technology-nit-patna-department-of-architecture-and-planning-patna",
+      "code": "BR-ARCH-001",
+      "name": "National Institute of Technology (NIT) Patna — Department of Architecture and Planning",
+      "city": "Patna",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Central Government (INI)",
+      "totalApprovedSeats": null,
+      "entranceExam": "JEE Main Paper 2A (JoSAA)",
+      "coursesOffered": [
+        "B.Arch",
+        "M.Plan",
+        "M.Arch",
+        "Ph.D."
+      ],
+      "officialWebsite": "https://www.nitp.ac.in/",
+      "category": "architecture",
+      "state": "Bihar",
+      "stateSlug": "bihar",
+      "source_url": "https://www.nitp.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-br-002-bit-patna-arch",
+      "uid": "architecture:bihar:arch-br-002-bit-patna-arch",
+      "slug": "bit-mesra-patna-campus-department-of-architecture-patna",
+      "code": "BR-ARCH-002",
+      "name": "BIT Mesra Patna Campus — Department of Architecture",
+      "city": "Patna",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Deemed / Private University",
+      "totalApprovedSeats": 30,
+      "entranceExam": "JEE Main Paper 2 / NATA",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.bitmesra.ac.in/",
+      "category": "architecture",
+      "state": "Bihar",
+      "stateSlug": "bihar",
+      "source_url": "https://www.bitmesra.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

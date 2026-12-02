@@ -31,10 +31,258 @@ import shard_engineering_tripura from '@/data/institutions/engineering/tripura.j
 import shard_engineering_uttar_pradesh from '@/data/institutions/engineering/uttar-pradesh.json';
 import shard_engineering_uttarakhand from '@/data/institutions/engineering/uttarakhand.json';
 import shard_engineering_west_bengal from '@/data/institutions/engineering/west-bengal.json';
+import shard_medical_andhra_pradesh from '@/data/institutions/medical/andhra-pradesh.json';
+import shard_medical_arunachal_pradesh from '@/data/institutions/medical/arunachal-pradesh.json';
+import shard_medical_assam from '@/data/institutions/medical/assam.json';
+import shard_medical_bihar from '@/data/institutions/medical/bihar.json';
+import shard_medical_chhattisgarh from '@/data/institutions/medical/chhattisgarh.json';
+import shard_medical_goa from '@/data/institutions/medical/goa.json';
+import shard_medical_gujarat from '@/data/institutions/medical/gujarat.json';
+import shard_medical_haryana from '@/data/institutions/medical/haryana.json';
+import shard_medical_himachal_pradesh from '@/data/institutions/medical/himachal-pradesh.json';
+import shard_medical_jharkhand from '@/data/institutions/medical/jharkhand.json';
 import shard_medical_karnataka from '@/data/institutions/medical/karnataka.json';
+import shard_medical_kerala from '@/data/institutions/medical/kerala.json';
+import shard_medical_madhya_pradesh from '@/data/institutions/medical/madhya-pradesh.json';
+import shard_medical_maharashtra from '@/data/institutions/medical/maharashtra.json';
+import shard_medical_manipur from '@/data/institutions/medical/manipur.json';
+import shard_medical_meghalaya from '@/data/institutions/medical/meghalaya.json';
+import shard_medical_mizoram from '@/data/institutions/medical/mizoram.json';
+import shard_medical_nagaland from '@/data/institutions/medical/nagaland.json';
+import shard_medical_odisha from '@/data/institutions/medical/odisha.json';
+import shard_medical_punjab from '@/data/institutions/medical/punjab.json';
+import shard_medical_rajasthan from '@/data/institutions/medical/rajasthan.json';
+import shard_medical_sikkim from '@/data/institutions/medical/sikkim.json';
+import shard_medical_tamil_nadu from '@/data/institutions/medical/tamil-nadu.json';
+import shard_medical_telangana from '@/data/institutions/medical/telangana.json';
+import shard_medical_tripura from '@/data/institutions/medical/tripura.json';
+import shard_medical_uttar_pradesh from '@/data/institutions/medical/uttar-pradesh.json';
+import shard_medical_uttarakhand from '@/data/institutions/medical/uttarakhand.json';
+import shard_medical_west_bengal from '@/data/institutions/medical/west-bengal.json';
+import shard_puc_andhra_pradesh from '@/data/institutions/puc/andhra-pradesh.json';
+import shard_puc_arunachal_pradesh from '@/data/institutions/puc/arunachal-pradesh.json';
+import shard_puc_assam from '@/data/institutions/puc/assam.json';
+import shard_puc_bihar from '@/data/institutions/puc/bihar.json';
+import shard_puc_chhattisgarh from '@/data/institutions/puc/chhattisgarh.json';
+import shard_puc_goa from '@/data/institutions/puc/goa.json';
+import shard_puc_gujarat from '@/data/institutions/puc/gujarat.json';
+import shard_puc_haryana from '@/data/institutions/puc/haryana.json';
+import shard_puc_himachal_pradesh from '@/data/institutions/puc/himachal-pradesh.json';
+import shard_puc_jharkhand from '@/data/institutions/puc/jharkhand.json';
 import shard_puc_karnataka from '@/data/institutions/puc/karnataka.json';
+import shard_puc_kerala from '@/data/institutions/puc/kerala.json';
+import shard_puc_madhya_pradesh from '@/data/institutions/puc/madhya-pradesh.json';
+import shard_puc_maharashtra from '@/data/institutions/puc/maharashtra.json';
+import shard_puc_manipur from '@/data/institutions/puc/manipur.json';
+import shard_puc_meghalaya from '@/data/institutions/puc/meghalaya.json';
+import shard_puc_mizoram from '@/data/institutions/puc/mizoram.json';
+import shard_puc_nagaland from '@/data/institutions/puc/nagaland.json';
+import shard_puc_odisha from '@/data/institutions/puc/odisha.json';
+import shard_puc_punjab from '@/data/institutions/puc/punjab.json';
+import shard_puc_rajasthan from '@/data/institutions/puc/rajasthan.json';
+import shard_puc_sikkim from '@/data/institutions/puc/sikkim.json';
+import shard_puc_tamil_nadu from '@/data/institutions/puc/tamil-nadu.json';
+import shard_puc_telangana from '@/data/institutions/puc/telangana.json';
+import shard_puc_tripura from '@/data/institutions/puc/tripura.json';
+import shard_puc_uttar_pradesh from '@/data/institutions/puc/uttar-pradesh.json';
+import shard_puc_uttarakhand from '@/data/institutions/puc/uttarakhand.json';
+import shard_puc_west_bengal from '@/data/institutions/puc/west-bengal.json';
+import shard_bba_andhra_pradesh from '@/data/institutions/bba/andhra-pradesh.json';
+import shard_bba_arunachal_pradesh from '@/data/institutions/bba/arunachal-pradesh.json';
+import shard_bba_assam from '@/data/institutions/bba/assam.json';
+import shard_bba_bihar from '@/data/institutions/bba/bihar.json';
+import shard_bba_chhattisgarh from '@/data/institutions/bba/chhattisgarh.json';
+import shard_bba_goa from '@/data/institutions/bba/goa.json';
+import shard_bba_gujarat from '@/data/institutions/bba/gujarat.json';
+import shard_bba_haryana from '@/data/institutions/bba/haryana.json';
+import shard_bba_himachal_pradesh from '@/data/institutions/bba/himachal-pradesh.json';
+import shard_bba_jharkhand from '@/data/institutions/bba/jharkhand.json';
+import shard_bba_karnataka from '@/data/institutions/bba/karnataka.json';
+import shard_bba_kerala from '@/data/institutions/bba/kerala.json';
+import shard_bba_madhya_pradesh from '@/data/institutions/bba/madhya-pradesh.json';
+import shard_bba_maharashtra from '@/data/institutions/bba/maharashtra.json';
+import shard_bba_manipur from '@/data/institutions/bba/manipur.json';
+import shard_bba_meghalaya from '@/data/institutions/bba/meghalaya.json';
+import shard_bba_mizoram from '@/data/institutions/bba/mizoram.json';
+import shard_bba_nagaland from '@/data/institutions/bba/nagaland.json';
+import shard_bba_odisha from '@/data/institutions/bba/odisha.json';
+import shard_bba_punjab from '@/data/institutions/bba/punjab.json';
+import shard_bba_rajasthan from '@/data/institutions/bba/rajasthan.json';
+import shard_bba_sikkim from '@/data/institutions/bba/sikkim.json';
+import shard_bba_tamil_nadu from '@/data/institutions/bba/tamil-nadu.json';
+import shard_bba_telangana from '@/data/institutions/bba/telangana.json';
+import shard_bba_tripura from '@/data/institutions/bba/tripura.json';
+import shard_bba_uttar_pradesh from '@/data/institutions/bba/uttar-pradesh.json';
+import shard_bba_uttarakhand from '@/data/institutions/bba/uttarakhand.json';
+import shard_bba_west_bengal from '@/data/institutions/bba/west-bengal.json';
+import shard_mba_andhra_pradesh from '@/data/institutions/mba/andhra-pradesh.json';
+import shard_mba_arunachal_pradesh from '@/data/institutions/mba/arunachal-pradesh.json';
+import shard_mba_assam from '@/data/institutions/mba/assam.json';
+import shard_mba_bihar from '@/data/institutions/mba/bihar.json';
+import shard_mba_chhattisgarh from '@/data/institutions/mba/chhattisgarh.json';
+import shard_mba_goa from '@/data/institutions/mba/goa.json';
+import shard_mba_gujarat from '@/data/institutions/mba/gujarat.json';
+import shard_mba_haryana from '@/data/institutions/mba/haryana.json';
+import shard_mba_himachal_pradesh from '@/data/institutions/mba/himachal-pradesh.json';
+import shard_mba_jharkhand from '@/data/institutions/mba/jharkhand.json';
+import shard_mba_karnataka from '@/data/institutions/mba/karnataka.json';
+import shard_mba_kerala from '@/data/institutions/mba/kerala.json';
+import shard_mba_madhya_pradesh from '@/data/institutions/mba/madhya-pradesh.json';
+import shard_mba_maharashtra from '@/data/institutions/mba/maharashtra.json';
+import shard_mba_manipur from '@/data/institutions/mba/manipur.json';
+import shard_mba_meghalaya from '@/data/institutions/mba/meghalaya.json';
+import shard_mba_mizoram from '@/data/institutions/mba/mizoram.json';
+import shard_mba_nagaland from '@/data/institutions/mba/nagaland.json';
+import shard_mba_odisha from '@/data/institutions/mba/odisha.json';
+import shard_mba_punjab from '@/data/institutions/mba/punjab.json';
+import shard_mba_rajasthan from '@/data/institutions/mba/rajasthan.json';
+import shard_mba_sikkim from '@/data/institutions/mba/sikkim.json';
+import shard_mba_tamil_nadu from '@/data/institutions/mba/tamil-nadu.json';
+import shard_mba_telangana from '@/data/institutions/mba/telangana.json';
+import shard_mba_tripura from '@/data/institutions/mba/tripura.json';
+import shard_mba_uttar_pradesh from '@/data/institutions/mba/uttar-pradesh.json';
+import shard_mba_uttarakhand from '@/data/institutions/mba/uttarakhand.json';
+import shard_mba_west_bengal from '@/data/institutions/mba/west-bengal.json';
+import shard_architecture_andhra_pradesh from '@/data/institutions/architecture/andhra-pradesh.json';
+import shard_architecture_arunachal_pradesh from '@/data/institutions/architecture/arunachal-pradesh.json';
+import shard_architecture_assam from '@/data/institutions/architecture/assam.json';
+import shard_architecture_bihar from '@/data/institutions/architecture/bihar.json';
+import shard_architecture_chhattisgarh from '@/data/institutions/architecture/chhattisgarh.json';
+import shard_architecture_goa from '@/data/institutions/architecture/goa.json';
+import shard_architecture_gujarat from '@/data/institutions/architecture/gujarat.json';
+import shard_architecture_haryana from '@/data/institutions/architecture/haryana.json';
+import shard_architecture_himachal_pradesh from '@/data/institutions/architecture/himachal-pradesh.json';
+import shard_architecture_jharkhand from '@/data/institutions/architecture/jharkhand.json';
 import shard_architecture_karnataka from '@/data/institutions/architecture/karnataka.json';
+import shard_architecture_kerala from '@/data/institutions/architecture/kerala.json';
+import shard_architecture_madhya_pradesh from '@/data/institutions/architecture/madhya-pradesh.json';
+import shard_architecture_maharashtra from '@/data/institutions/architecture/maharashtra.json';
+import shard_architecture_manipur from '@/data/institutions/architecture/manipur.json';
+import shard_architecture_meghalaya from '@/data/institutions/architecture/meghalaya.json';
+import shard_architecture_mizoram from '@/data/institutions/architecture/mizoram.json';
+import shard_architecture_nagaland from '@/data/institutions/architecture/nagaland.json';
+import shard_architecture_odisha from '@/data/institutions/architecture/odisha.json';
+import shard_architecture_punjab from '@/data/institutions/architecture/punjab.json';
+import shard_architecture_rajasthan from '@/data/institutions/architecture/rajasthan.json';
+import shard_architecture_sikkim from '@/data/institutions/architecture/sikkim.json';
+import shard_architecture_tamil_nadu from '@/data/institutions/architecture/tamil-nadu.json';
+import shard_architecture_telangana from '@/data/institutions/architecture/telangana.json';
+import shard_architecture_tripura from '@/data/institutions/architecture/tripura.json';
+import shard_architecture_uttar_pradesh from '@/data/institutions/architecture/uttar-pradesh.json';
+import shard_architecture_uttarakhand from '@/data/institutions/architecture/uttarakhand.json';
+import shard_architecture_west_bengal from '@/data/institutions/architecture/west-bengal.json';
+import shard_agriculture_veterinary_andhra_pradesh from '@/data/institutions/agriculture-veterinary/andhra-pradesh.json';
+import shard_agriculture_veterinary_arunachal_pradesh from '@/data/institutions/agriculture-veterinary/arunachal-pradesh.json';
+import shard_agriculture_veterinary_assam from '@/data/institutions/agriculture-veterinary/assam.json';
+import shard_agriculture_veterinary_bihar from '@/data/institutions/agriculture-veterinary/bihar.json';
+import shard_agriculture_veterinary_chhattisgarh from '@/data/institutions/agriculture-veterinary/chhattisgarh.json';
+import shard_agriculture_veterinary_goa from '@/data/institutions/agriculture-veterinary/goa.json';
+import shard_agriculture_veterinary_gujarat from '@/data/institutions/agriculture-veterinary/gujarat.json';
+import shard_agriculture_veterinary_haryana from '@/data/institutions/agriculture-veterinary/haryana.json';
+import shard_agriculture_veterinary_himachal_pradesh from '@/data/institutions/agriculture-veterinary/himachal-pradesh.json';
+import shard_agriculture_veterinary_jharkhand from '@/data/institutions/agriculture-veterinary/jharkhand.json';
 import shard_agriculture_veterinary_karnataka from '@/data/institutions/agriculture-veterinary/karnataka.json';
+import shard_agriculture_veterinary_kerala from '@/data/institutions/agriculture-veterinary/kerala.json';
+import shard_agriculture_veterinary_madhya_pradesh from '@/data/institutions/agriculture-veterinary/madhya-pradesh.json';
+import shard_agriculture_veterinary_maharashtra from '@/data/institutions/agriculture-veterinary/maharashtra.json';
+import shard_agriculture_veterinary_manipur from '@/data/institutions/agriculture-veterinary/manipur.json';
+import shard_agriculture_veterinary_meghalaya from '@/data/institutions/agriculture-veterinary/meghalaya.json';
+import shard_agriculture_veterinary_mizoram from '@/data/institutions/agriculture-veterinary/mizoram.json';
+import shard_agriculture_veterinary_nagaland from '@/data/institutions/agriculture-veterinary/nagaland.json';
+import shard_agriculture_veterinary_odisha from '@/data/institutions/agriculture-veterinary/odisha.json';
+import shard_agriculture_veterinary_punjab from '@/data/institutions/agriculture-veterinary/punjab.json';
+import shard_agriculture_veterinary_rajasthan from '@/data/institutions/agriculture-veterinary/rajasthan.json';
+import shard_agriculture_veterinary_sikkim from '@/data/institutions/agriculture-veterinary/sikkim.json';
+import shard_agriculture_veterinary_tamil_nadu from '@/data/institutions/agriculture-veterinary/tamil-nadu.json';
+import shard_agriculture_veterinary_telangana from '@/data/institutions/agriculture-veterinary/telangana.json';
+import shard_agriculture_veterinary_tripura from '@/data/institutions/agriculture-veterinary/tripura.json';
+import shard_agriculture_veterinary_uttar_pradesh from '@/data/institutions/agriculture-veterinary/uttar-pradesh.json';
+import shard_agriculture_veterinary_uttarakhand from '@/data/institutions/agriculture-veterinary/uttarakhand.json';
+import shard_agriculture_veterinary_west_bengal from '@/data/institutions/agriculture-veterinary/west-bengal.json';
+import shard_arts_science_commerce_andhra_pradesh from '@/data/institutions/arts-science-commerce/andhra-pradesh.json';
+import shard_arts_science_commerce_arunachal_pradesh from '@/data/institutions/arts-science-commerce/arunachal-pradesh.json';
+import shard_arts_science_commerce_assam from '@/data/institutions/arts-science-commerce/assam.json';
+import shard_arts_science_commerce_bihar from '@/data/institutions/arts-science-commerce/bihar.json';
+import shard_arts_science_commerce_chhattisgarh from '@/data/institutions/arts-science-commerce/chhattisgarh.json';
+import shard_arts_science_commerce_goa from '@/data/institutions/arts-science-commerce/goa.json';
+import shard_arts_science_commerce_gujarat from '@/data/institutions/arts-science-commerce/gujarat.json';
+import shard_arts_science_commerce_haryana from '@/data/institutions/arts-science-commerce/haryana.json';
+import shard_arts_science_commerce_himachal_pradesh from '@/data/institutions/arts-science-commerce/himachal-pradesh.json';
+import shard_arts_science_commerce_jharkhand from '@/data/institutions/arts-science-commerce/jharkhand.json';
+import shard_arts_science_commerce_karnataka from '@/data/institutions/arts-science-commerce/karnataka.json';
+import shard_arts_science_commerce_kerala from '@/data/institutions/arts-science-commerce/kerala.json';
+import shard_arts_science_commerce_madhya_pradesh from '@/data/institutions/arts-science-commerce/madhya-pradesh.json';
+import shard_arts_science_commerce_maharashtra from '@/data/institutions/arts-science-commerce/maharashtra.json';
+import shard_arts_science_commerce_manipur from '@/data/institutions/arts-science-commerce/manipur.json';
+import shard_arts_science_commerce_meghalaya from '@/data/institutions/arts-science-commerce/meghalaya.json';
+import shard_arts_science_commerce_mizoram from '@/data/institutions/arts-science-commerce/mizoram.json';
+import shard_arts_science_commerce_nagaland from '@/data/institutions/arts-science-commerce/nagaland.json';
+import shard_arts_science_commerce_odisha from '@/data/institutions/arts-science-commerce/odisha.json';
+import shard_arts_science_commerce_punjab from '@/data/institutions/arts-science-commerce/punjab.json';
+import shard_arts_science_commerce_rajasthan from '@/data/institutions/arts-science-commerce/rajasthan.json';
+import shard_arts_science_commerce_sikkim from '@/data/institutions/arts-science-commerce/sikkim.json';
+import shard_arts_science_commerce_tamil_nadu from '@/data/institutions/arts-science-commerce/tamil-nadu.json';
+import shard_arts_science_commerce_telangana from '@/data/institutions/arts-science-commerce/telangana.json';
+import shard_arts_science_commerce_tripura from '@/data/institutions/arts-science-commerce/tripura.json';
+import shard_arts_science_commerce_uttar_pradesh from '@/data/institutions/arts-science-commerce/uttar-pradesh.json';
+import shard_arts_science_commerce_uttarakhand from '@/data/institutions/arts-science-commerce/uttarakhand.json';
+import shard_arts_science_commerce_west_bengal from '@/data/institutions/arts-science-commerce/west-bengal.json';
+import shard_polytechnic_andhra_pradesh from '@/data/institutions/polytechnic/andhra-pradesh.json';
+import shard_polytechnic_arunachal_pradesh from '@/data/institutions/polytechnic/arunachal-pradesh.json';
+import shard_polytechnic_assam from '@/data/institutions/polytechnic/assam.json';
+import shard_polytechnic_bihar from '@/data/institutions/polytechnic/bihar.json';
+import shard_polytechnic_chhattisgarh from '@/data/institutions/polytechnic/chhattisgarh.json';
+import shard_polytechnic_goa from '@/data/institutions/polytechnic/goa.json';
+import shard_polytechnic_gujarat from '@/data/institutions/polytechnic/gujarat.json';
+import shard_polytechnic_haryana from '@/data/institutions/polytechnic/haryana.json';
+import shard_polytechnic_himachal_pradesh from '@/data/institutions/polytechnic/himachal-pradesh.json';
+import shard_polytechnic_jharkhand from '@/data/institutions/polytechnic/jharkhand.json';
+import shard_polytechnic_karnataka from '@/data/institutions/polytechnic/karnataka.json';
+import shard_polytechnic_kerala from '@/data/institutions/polytechnic/kerala.json';
+import shard_polytechnic_madhya_pradesh from '@/data/institutions/polytechnic/madhya-pradesh.json';
+import shard_polytechnic_maharashtra from '@/data/institutions/polytechnic/maharashtra.json';
+import shard_polytechnic_manipur from '@/data/institutions/polytechnic/manipur.json';
+import shard_polytechnic_meghalaya from '@/data/institutions/polytechnic/meghalaya.json';
+import shard_polytechnic_mizoram from '@/data/institutions/polytechnic/mizoram.json';
+import shard_polytechnic_nagaland from '@/data/institutions/polytechnic/nagaland.json';
+import shard_polytechnic_odisha from '@/data/institutions/polytechnic/odisha.json';
+import shard_polytechnic_punjab from '@/data/institutions/polytechnic/punjab.json';
+import shard_polytechnic_rajasthan from '@/data/institutions/polytechnic/rajasthan.json';
+import shard_polytechnic_sikkim from '@/data/institutions/polytechnic/sikkim.json';
+import shard_polytechnic_tamil_nadu from '@/data/institutions/polytechnic/tamil-nadu.json';
+import shard_polytechnic_telangana from '@/data/institutions/polytechnic/telangana.json';
+import shard_polytechnic_tripura from '@/data/institutions/polytechnic/tripura.json';
+import shard_polytechnic_uttar_pradesh from '@/data/institutions/polytechnic/uttar-pradesh.json';
+import shard_polytechnic_uttarakhand from '@/data/institutions/polytechnic/uttarakhand.json';
+import shard_polytechnic_west_bengal from '@/data/institutions/polytechnic/west-bengal.json';
+import shard_law_andhra_pradesh from '@/data/institutions/law/andhra-pradesh.json';
+import shard_law_arunachal_pradesh from '@/data/institutions/law/arunachal-pradesh.json';
+import shard_law_assam from '@/data/institutions/law/assam.json';
+import shard_law_bihar from '@/data/institutions/law/bihar.json';
+import shard_law_chhattisgarh from '@/data/institutions/law/chhattisgarh.json';
+import shard_law_goa from '@/data/institutions/law/goa.json';
+import shard_law_gujarat from '@/data/institutions/law/gujarat.json';
+import shard_law_haryana from '@/data/institutions/law/haryana.json';
+import shard_law_himachal_pradesh from '@/data/institutions/law/himachal-pradesh.json';
+import shard_law_jharkhand from '@/data/institutions/law/jharkhand.json';
+import shard_law_karnataka from '@/data/institutions/law/karnataka.json';
+import shard_law_kerala from '@/data/institutions/law/kerala.json';
+import shard_law_madhya_pradesh from '@/data/institutions/law/madhya-pradesh.json';
+import shard_law_maharashtra from '@/data/institutions/law/maharashtra.json';
+import shard_law_manipur from '@/data/institutions/law/manipur.json';
+import shard_law_meghalaya from '@/data/institutions/law/meghalaya.json';
+import shard_law_mizoram from '@/data/institutions/law/mizoram.json';
+import shard_law_nagaland from '@/data/institutions/law/nagaland.json';
+import shard_law_odisha from '@/data/institutions/law/odisha.json';
+import shard_law_punjab from '@/data/institutions/law/punjab.json';
+import shard_law_rajasthan from '@/data/institutions/law/rajasthan.json';
+import shard_law_sikkim from '@/data/institutions/law/sikkim.json';
+import shard_law_tamil_nadu from '@/data/institutions/law/tamil-nadu.json';
+import shard_law_telangana from '@/data/institutions/law/telangana.json';
+import shard_law_tripura from '@/data/institutions/law/tripura.json';
+import shard_law_uttar_pradesh from '@/data/institutions/law/uttar-pradesh.json';
+import shard_law_uttarakhand from '@/data/institutions/law/uttarakhand.json';
+import shard_law_west_bengal from '@/data/institutions/law/west-bengal.json';
 
 export const INSTITUTION_REGISTRY = registryJson as unknown as InstitutionRegistry;
 
@@ -74,8 +322,256 @@ export const INSTITUTION_SHARDS: InstitutionShardData[] = [
   { category: 'engineering', state: 'Uttar Pradesh', stateSlug: 'uttar-pradesh', items: (shard_engineering_uttar_pradesh.items || []) as BaseInstitutionRecord[] },
   { category: 'engineering', state: 'Uttarakhand', stateSlug: 'uttarakhand', items: (shard_engineering_uttarakhand.items || []) as BaseInstitutionRecord[] },
   { category: 'engineering', state: 'West Bengal', stateSlug: 'west-bengal', items: (shard_engineering_west_bengal.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Andhra Pradesh', stateSlug: 'andhra-pradesh', items: (shard_medical_andhra_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Arunachal Pradesh', stateSlug: 'arunachal-pradesh', items: (shard_medical_arunachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Assam', stateSlug: 'assam', items: (shard_medical_assam.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Bihar', stateSlug: 'bihar', items: (shard_medical_bihar.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Chhattisgarh', stateSlug: 'chhattisgarh', items: (shard_medical_chhattisgarh.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Goa', stateSlug: 'goa', items: (shard_medical_goa.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Gujarat', stateSlug: 'gujarat', items: (shard_medical_gujarat.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Haryana', stateSlug: 'haryana', items: (shard_medical_haryana.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Himachal Pradesh', stateSlug: 'himachal-pradesh', items: (shard_medical_himachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Jharkhand', stateSlug: 'jharkhand', items: (shard_medical_jharkhand.items || []) as BaseInstitutionRecord[] },
   { category: 'medical', state: 'Karnataka', stateSlug: 'karnataka', items: (shard_medical_karnataka.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Kerala', stateSlug: 'kerala', items: (shard_medical_kerala.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Madhya Pradesh', stateSlug: 'madhya-pradesh', items: (shard_medical_madhya_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Maharashtra', stateSlug: 'maharashtra', items: (shard_medical_maharashtra.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Manipur', stateSlug: 'manipur', items: (shard_medical_manipur.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Meghalaya', stateSlug: 'meghalaya', items: (shard_medical_meghalaya.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Mizoram', stateSlug: 'mizoram', items: (shard_medical_mizoram.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Nagaland', stateSlug: 'nagaland', items: (shard_medical_nagaland.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Odisha', stateSlug: 'odisha', items: (shard_medical_odisha.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Punjab', stateSlug: 'punjab', items: (shard_medical_punjab.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Rajasthan', stateSlug: 'rajasthan', items: (shard_medical_rajasthan.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Sikkim', stateSlug: 'sikkim', items: (shard_medical_sikkim.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Tamil Nadu', stateSlug: 'tamil-nadu', items: (shard_medical_tamil_nadu.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Telangana', stateSlug: 'telangana', items: (shard_medical_telangana.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Tripura', stateSlug: 'tripura', items: (shard_medical_tripura.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Uttar Pradesh', stateSlug: 'uttar-pradesh', items: (shard_medical_uttar_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'Uttarakhand', stateSlug: 'uttarakhand', items: (shard_medical_uttarakhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'medical', state: 'West Bengal', stateSlug: 'west-bengal', items: (shard_medical_west_bengal.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Andhra Pradesh', stateSlug: 'andhra-pradesh', items: (shard_puc_andhra_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Arunachal Pradesh', stateSlug: 'arunachal-pradesh', items: (shard_puc_arunachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Assam', stateSlug: 'assam', items: (shard_puc_assam.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Bihar', stateSlug: 'bihar', items: (shard_puc_bihar.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Chhattisgarh', stateSlug: 'chhattisgarh', items: (shard_puc_chhattisgarh.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Goa', stateSlug: 'goa', items: (shard_puc_goa.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Gujarat', stateSlug: 'gujarat', items: (shard_puc_gujarat.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Haryana', stateSlug: 'haryana', items: (shard_puc_haryana.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Himachal Pradesh', stateSlug: 'himachal-pradesh', items: (shard_puc_himachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Jharkhand', stateSlug: 'jharkhand', items: (shard_puc_jharkhand.items || []) as BaseInstitutionRecord[] },
   { category: 'puc', state: 'Karnataka', stateSlug: 'karnataka', items: (shard_puc_karnataka.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Kerala', stateSlug: 'kerala', items: (shard_puc_kerala.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Madhya Pradesh', stateSlug: 'madhya-pradesh', items: (shard_puc_madhya_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Maharashtra', stateSlug: 'maharashtra', items: (shard_puc_maharashtra.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Manipur', stateSlug: 'manipur', items: (shard_puc_manipur.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Meghalaya', stateSlug: 'meghalaya', items: (shard_puc_meghalaya.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Mizoram', stateSlug: 'mizoram', items: (shard_puc_mizoram.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Nagaland', stateSlug: 'nagaland', items: (shard_puc_nagaland.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Odisha', stateSlug: 'odisha', items: (shard_puc_odisha.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Punjab', stateSlug: 'punjab', items: (shard_puc_punjab.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Rajasthan', stateSlug: 'rajasthan', items: (shard_puc_rajasthan.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Sikkim', stateSlug: 'sikkim', items: (shard_puc_sikkim.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Tamil Nadu', stateSlug: 'tamil-nadu', items: (shard_puc_tamil_nadu.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Telangana', stateSlug: 'telangana', items: (shard_puc_telangana.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Tripura', stateSlug: 'tripura', items: (shard_puc_tripura.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Uttar Pradesh', stateSlug: 'uttar-pradesh', items: (shard_puc_uttar_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'Uttarakhand', stateSlug: 'uttarakhand', items: (shard_puc_uttarakhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'puc', state: 'West Bengal', stateSlug: 'west-bengal', items: (shard_puc_west_bengal.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Andhra Pradesh', stateSlug: 'andhra-pradesh', items: (shard_bba_andhra_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Arunachal Pradesh', stateSlug: 'arunachal-pradesh', items: (shard_bba_arunachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Assam', stateSlug: 'assam', items: (shard_bba_assam.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Bihar', stateSlug: 'bihar', items: (shard_bba_bihar.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Chhattisgarh', stateSlug: 'chhattisgarh', items: (shard_bba_chhattisgarh.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Goa', stateSlug: 'goa', items: (shard_bba_goa.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Gujarat', stateSlug: 'gujarat', items: (shard_bba_gujarat.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Haryana', stateSlug: 'haryana', items: (shard_bba_haryana.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Himachal Pradesh', stateSlug: 'himachal-pradesh', items: (shard_bba_himachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Jharkhand', stateSlug: 'jharkhand', items: (shard_bba_jharkhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Karnataka', stateSlug: 'karnataka', items: (shard_bba_karnataka.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Kerala', stateSlug: 'kerala', items: (shard_bba_kerala.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Madhya Pradesh', stateSlug: 'madhya-pradesh', items: (shard_bba_madhya_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Maharashtra', stateSlug: 'maharashtra', items: (shard_bba_maharashtra.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Manipur', stateSlug: 'manipur', items: (shard_bba_manipur.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Meghalaya', stateSlug: 'meghalaya', items: (shard_bba_meghalaya.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Mizoram', stateSlug: 'mizoram', items: (shard_bba_mizoram.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Nagaland', stateSlug: 'nagaland', items: (shard_bba_nagaland.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Odisha', stateSlug: 'odisha', items: (shard_bba_odisha.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Punjab', stateSlug: 'punjab', items: (shard_bba_punjab.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Rajasthan', stateSlug: 'rajasthan', items: (shard_bba_rajasthan.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Sikkim', stateSlug: 'sikkim', items: (shard_bba_sikkim.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Tamil Nadu', stateSlug: 'tamil-nadu', items: (shard_bba_tamil_nadu.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Telangana', stateSlug: 'telangana', items: (shard_bba_telangana.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Tripura', stateSlug: 'tripura', items: (shard_bba_tripura.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Uttar Pradesh', stateSlug: 'uttar-pradesh', items: (shard_bba_uttar_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'Uttarakhand', stateSlug: 'uttarakhand', items: (shard_bba_uttarakhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'bba', state: 'West Bengal', stateSlug: 'west-bengal', items: (shard_bba_west_bengal.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Andhra Pradesh', stateSlug: 'andhra-pradesh', items: (shard_mba_andhra_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Arunachal Pradesh', stateSlug: 'arunachal-pradesh', items: (shard_mba_arunachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Assam', stateSlug: 'assam', items: (shard_mba_assam.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Bihar', stateSlug: 'bihar', items: (shard_mba_bihar.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Chhattisgarh', stateSlug: 'chhattisgarh', items: (shard_mba_chhattisgarh.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Goa', stateSlug: 'goa', items: (shard_mba_goa.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Gujarat', stateSlug: 'gujarat', items: (shard_mba_gujarat.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Haryana', stateSlug: 'haryana', items: (shard_mba_haryana.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Himachal Pradesh', stateSlug: 'himachal-pradesh', items: (shard_mba_himachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Jharkhand', stateSlug: 'jharkhand', items: (shard_mba_jharkhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Karnataka', stateSlug: 'karnataka', items: (shard_mba_karnataka.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Kerala', stateSlug: 'kerala', items: (shard_mba_kerala.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Madhya Pradesh', stateSlug: 'madhya-pradesh', items: (shard_mba_madhya_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Maharashtra', stateSlug: 'maharashtra', items: (shard_mba_maharashtra.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Manipur', stateSlug: 'manipur', items: (shard_mba_manipur.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Meghalaya', stateSlug: 'meghalaya', items: (shard_mba_meghalaya.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Mizoram', stateSlug: 'mizoram', items: (shard_mba_mizoram.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Nagaland', stateSlug: 'nagaland', items: (shard_mba_nagaland.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Odisha', stateSlug: 'odisha', items: (shard_mba_odisha.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Punjab', stateSlug: 'punjab', items: (shard_mba_punjab.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Rajasthan', stateSlug: 'rajasthan', items: (shard_mba_rajasthan.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Sikkim', stateSlug: 'sikkim', items: (shard_mba_sikkim.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Tamil Nadu', stateSlug: 'tamil-nadu', items: (shard_mba_tamil_nadu.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Telangana', stateSlug: 'telangana', items: (shard_mba_telangana.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Tripura', stateSlug: 'tripura', items: (shard_mba_tripura.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Uttar Pradesh', stateSlug: 'uttar-pradesh', items: (shard_mba_uttar_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'Uttarakhand', stateSlug: 'uttarakhand', items: (shard_mba_uttarakhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'mba', state: 'West Bengal', stateSlug: 'west-bengal', items: (shard_mba_west_bengal.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Andhra Pradesh', stateSlug: 'andhra-pradesh', items: (shard_architecture_andhra_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Arunachal Pradesh', stateSlug: 'arunachal-pradesh', items: (shard_architecture_arunachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Assam', stateSlug: 'assam', items: (shard_architecture_assam.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Bihar', stateSlug: 'bihar', items: (shard_architecture_bihar.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Chhattisgarh', stateSlug: 'chhattisgarh', items: (shard_architecture_chhattisgarh.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Goa', stateSlug: 'goa', items: (shard_architecture_goa.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Gujarat', stateSlug: 'gujarat', items: (shard_architecture_gujarat.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Haryana', stateSlug: 'haryana', items: (shard_architecture_haryana.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Himachal Pradesh', stateSlug: 'himachal-pradesh', items: (shard_architecture_himachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Jharkhand', stateSlug: 'jharkhand', items: (shard_architecture_jharkhand.items || []) as BaseInstitutionRecord[] },
   { category: 'architecture', state: 'Karnataka', stateSlug: 'karnataka', items: (shard_architecture_karnataka.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Kerala', stateSlug: 'kerala', items: (shard_architecture_kerala.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Madhya Pradesh', stateSlug: 'madhya-pradesh', items: (shard_architecture_madhya_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Maharashtra', stateSlug: 'maharashtra', items: (shard_architecture_maharashtra.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Manipur', stateSlug: 'manipur', items: (shard_architecture_manipur.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Meghalaya', stateSlug: 'meghalaya', items: (shard_architecture_meghalaya.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Mizoram', stateSlug: 'mizoram', items: (shard_architecture_mizoram.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Nagaland', stateSlug: 'nagaland', items: (shard_architecture_nagaland.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Odisha', stateSlug: 'odisha', items: (shard_architecture_odisha.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Punjab', stateSlug: 'punjab', items: (shard_architecture_punjab.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Rajasthan', stateSlug: 'rajasthan', items: (shard_architecture_rajasthan.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Sikkim', stateSlug: 'sikkim', items: (shard_architecture_sikkim.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Tamil Nadu', stateSlug: 'tamil-nadu', items: (shard_architecture_tamil_nadu.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Telangana', stateSlug: 'telangana', items: (shard_architecture_telangana.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Tripura', stateSlug: 'tripura', items: (shard_architecture_tripura.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Uttar Pradesh', stateSlug: 'uttar-pradesh', items: (shard_architecture_uttar_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'Uttarakhand', stateSlug: 'uttarakhand', items: (shard_architecture_uttarakhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'architecture', state: 'West Bengal', stateSlug: 'west-bengal', items: (shard_architecture_west_bengal.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Andhra Pradesh', stateSlug: 'andhra-pradesh', items: (shard_agriculture_veterinary_andhra_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Arunachal Pradesh', stateSlug: 'arunachal-pradesh', items: (shard_agriculture_veterinary_arunachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Assam', stateSlug: 'assam', items: (shard_agriculture_veterinary_assam.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Bihar', stateSlug: 'bihar', items: (shard_agriculture_veterinary_bihar.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Chhattisgarh', stateSlug: 'chhattisgarh', items: (shard_agriculture_veterinary_chhattisgarh.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Goa', stateSlug: 'goa', items: (shard_agriculture_veterinary_goa.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Gujarat', stateSlug: 'gujarat', items: (shard_agriculture_veterinary_gujarat.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Haryana', stateSlug: 'haryana', items: (shard_agriculture_veterinary_haryana.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Himachal Pradesh', stateSlug: 'himachal-pradesh', items: (shard_agriculture_veterinary_himachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Jharkhand', stateSlug: 'jharkhand', items: (shard_agriculture_veterinary_jharkhand.items || []) as BaseInstitutionRecord[] },
   { category: 'agriculture-veterinary', state: 'Karnataka', stateSlug: 'karnataka', items: (shard_agriculture_veterinary_karnataka.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Kerala', stateSlug: 'kerala', items: (shard_agriculture_veterinary_kerala.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Madhya Pradesh', stateSlug: 'madhya-pradesh', items: (shard_agriculture_veterinary_madhya_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Maharashtra', stateSlug: 'maharashtra', items: (shard_agriculture_veterinary_maharashtra.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Manipur', stateSlug: 'manipur', items: (shard_agriculture_veterinary_manipur.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Meghalaya', stateSlug: 'meghalaya', items: (shard_agriculture_veterinary_meghalaya.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Mizoram', stateSlug: 'mizoram', items: (shard_agriculture_veterinary_mizoram.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Nagaland', stateSlug: 'nagaland', items: (shard_agriculture_veterinary_nagaland.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Odisha', stateSlug: 'odisha', items: (shard_agriculture_veterinary_odisha.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Punjab', stateSlug: 'punjab', items: (shard_agriculture_veterinary_punjab.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Rajasthan', stateSlug: 'rajasthan', items: (shard_agriculture_veterinary_rajasthan.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Sikkim', stateSlug: 'sikkim', items: (shard_agriculture_veterinary_sikkim.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Tamil Nadu', stateSlug: 'tamil-nadu', items: (shard_agriculture_veterinary_tamil_nadu.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Telangana', stateSlug: 'telangana', items: (shard_agriculture_veterinary_telangana.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Tripura', stateSlug: 'tripura', items: (shard_agriculture_veterinary_tripura.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Uttar Pradesh', stateSlug: 'uttar-pradesh', items: (shard_agriculture_veterinary_uttar_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'Uttarakhand', stateSlug: 'uttarakhand', items: (shard_agriculture_veterinary_uttarakhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'agriculture-veterinary', state: 'West Bengal', stateSlug: 'west-bengal', items: (shard_agriculture_veterinary_west_bengal.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Andhra Pradesh', stateSlug: 'andhra-pradesh', items: (shard_arts_science_commerce_andhra_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Arunachal Pradesh', stateSlug: 'arunachal-pradesh', items: (shard_arts_science_commerce_arunachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Assam', stateSlug: 'assam', items: (shard_arts_science_commerce_assam.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Bihar', stateSlug: 'bihar', items: (shard_arts_science_commerce_bihar.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Chhattisgarh', stateSlug: 'chhattisgarh', items: (shard_arts_science_commerce_chhattisgarh.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Goa', stateSlug: 'goa', items: (shard_arts_science_commerce_goa.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Gujarat', stateSlug: 'gujarat', items: (shard_arts_science_commerce_gujarat.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Haryana', stateSlug: 'haryana', items: (shard_arts_science_commerce_haryana.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Himachal Pradesh', stateSlug: 'himachal-pradesh', items: (shard_arts_science_commerce_himachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Jharkhand', stateSlug: 'jharkhand', items: (shard_arts_science_commerce_jharkhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Karnataka', stateSlug: 'karnataka', items: (shard_arts_science_commerce_karnataka.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Kerala', stateSlug: 'kerala', items: (shard_arts_science_commerce_kerala.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Madhya Pradesh', stateSlug: 'madhya-pradesh', items: (shard_arts_science_commerce_madhya_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Maharashtra', stateSlug: 'maharashtra', items: (shard_arts_science_commerce_maharashtra.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Manipur', stateSlug: 'manipur', items: (shard_arts_science_commerce_manipur.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Meghalaya', stateSlug: 'meghalaya', items: (shard_arts_science_commerce_meghalaya.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Mizoram', stateSlug: 'mizoram', items: (shard_arts_science_commerce_mizoram.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Nagaland', stateSlug: 'nagaland', items: (shard_arts_science_commerce_nagaland.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Odisha', stateSlug: 'odisha', items: (shard_arts_science_commerce_odisha.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Punjab', stateSlug: 'punjab', items: (shard_arts_science_commerce_punjab.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Rajasthan', stateSlug: 'rajasthan', items: (shard_arts_science_commerce_rajasthan.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Sikkim', stateSlug: 'sikkim', items: (shard_arts_science_commerce_sikkim.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Tamil Nadu', stateSlug: 'tamil-nadu', items: (shard_arts_science_commerce_tamil_nadu.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Telangana', stateSlug: 'telangana', items: (shard_arts_science_commerce_telangana.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Tripura', stateSlug: 'tripura', items: (shard_arts_science_commerce_tripura.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Uttar Pradesh', stateSlug: 'uttar-pradesh', items: (shard_arts_science_commerce_uttar_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'Uttarakhand', stateSlug: 'uttarakhand', items: (shard_arts_science_commerce_uttarakhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'arts-science-commerce', state: 'West Bengal', stateSlug: 'west-bengal', items: (shard_arts_science_commerce_west_bengal.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Andhra Pradesh', stateSlug: 'andhra-pradesh', items: (shard_polytechnic_andhra_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Arunachal Pradesh', stateSlug: 'arunachal-pradesh', items: (shard_polytechnic_arunachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Assam', stateSlug: 'assam', items: (shard_polytechnic_assam.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Bihar', stateSlug: 'bihar', items: (shard_polytechnic_bihar.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Chhattisgarh', stateSlug: 'chhattisgarh', items: (shard_polytechnic_chhattisgarh.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Goa', stateSlug: 'goa', items: (shard_polytechnic_goa.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Gujarat', stateSlug: 'gujarat', items: (shard_polytechnic_gujarat.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Haryana', stateSlug: 'haryana', items: (shard_polytechnic_haryana.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Himachal Pradesh', stateSlug: 'himachal-pradesh', items: (shard_polytechnic_himachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Jharkhand', stateSlug: 'jharkhand', items: (shard_polytechnic_jharkhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Karnataka', stateSlug: 'karnataka', items: (shard_polytechnic_karnataka.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Kerala', stateSlug: 'kerala', items: (shard_polytechnic_kerala.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Madhya Pradesh', stateSlug: 'madhya-pradesh', items: (shard_polytechnic_madhya_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Maharashtra', stateSlug: 'maharashtra', items: (shard_polytechnic_maharashtra.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Manipur', stateSlug: 'manipur', items: (shard_polytechnic_manipur.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Meghalaya', stateSlug: 'meghalaya', items: (shard_polytechnic_meghalaya.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Mizoram', stateSlug: 'mizoram', items: (shard_polytechnic_mizoram.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Nagaland', stateSlug: 'nagaland', items: (shard_polytechnic_nagaland.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Odisha', stateSlug: 'odisha', items: (shard_polytechnic_odisha.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Punjab', stateSlug: 'punjab', items: (shard_polytechnic_punjab.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Rajasthan', stateSlug: 'rajasthan', items: (shard_polytechnic_rajasthan.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Sikkim', stateSlug: 'sikkim', items: (shard_polytechnic_sikkim.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Tamil Nadu', stateSlug: 'tamil-nadu', items: (shard_polytechnic_tamil_nadu.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Telangana', stateSlug: 'telangana', items: (shard_polytechnic_telangana.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Tripura', stateSlug: 'tripura', items: (shard_polytechnic_tripura.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Uttar Pradesh', stateSlug: 'uttar-pradesh', items: (shard_polytechnic_uttar_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'Uttarakhand', stateSlug: 'uttarakhand', items: (shard_polytechnic_uttarakhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'polytechnic', state: 'West Bengal', stateSlug: 'west-bengal', items: (shard_polytechnic_west_bengal.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Andhra Pradesh', stateSlug: 'andhra-pradesh', items: (shard_law_andhra_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Arunachal Pradesh', stateSlug: 'arunachal-pradesh', items: (shard_law_arunachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Assam', stateSlug: 'assam', items: (shard_law_assam.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Bihar', stateSlug: 'bihar', items: (shard_law_bihar.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Chhattisgarh', stateSlug: 'chhattisgarh', items: (shard_law_chhattisgarh.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Goa', stateSlug: 'goa', items: (shard_law_goa.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Gujarat', stateSlug: 'gujarat', items: (shard_law_gujarat.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Haryana', stateSlug: 'haryana', items: (shard_law_haryana.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Himachal Pradesh', stateSlug: 'himachal-pradesh', items: (shard_law_himachal_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Jharkhand', stateSlug: 'jharkhand', items: (shard_law_jharkhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Karnataka', stateSlug: 'karnataka', items: (shard_law_karnataka.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Kerala', stateSlug: 'kerala', items: (shard_law_kerala.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Madhya Pradesh', stateSlug: 'madhya-pradesh', items: (shard_law_madhya_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Maharashtra', stateSlug: 'maharashtra', items: (shard_law_maharashtra.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Manipur', stateSlug: 'manipur', items: (shard_law_manipur.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Meghalaya', stateSlug: 'meghalaya', items: (shard_law_meghalaya.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Mizoram', stateSlug: 'mizoram', items: (shard_law_mizoram.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Nagaland', stateSlug: 'nagaland', items: (shard_law_nagaland.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Odisha', stateSlug: 'odisha', items: (shard_law_odisha.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Punjab', stateSlug: 'punjab', items: (shard_law_punjab.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Rajasthan', stateSlug: 'rajasthan', items: (shard_law_rajasthan.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Sikkim', stateSlug: 'sikkim', items: (shard_law_sikkim.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Tamil Nadu', stateSlug: 'tamil-nadu', items: (shard_law_tamil_nadu.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Telangana', stateSlug: 'telangana', items: (shard_law_telangana.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Tripura', stateSlug: 'tripura', items: (shard_law_tripura.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Uttar Pradesh', stateSlug: 'uttar-pradesh', items: (shard_law_uttar_pradesh.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'Uttarakhand', stateSlug: 'uttarakhand', items: (shard_law_uttarakhand.items || []) as BaseInstitutionRecord[] },
+  { category: 'law', state: 'West Bengal', stateSlug: 'west-bengal', items: (shard_law_west_bengal.items || []) as BaseInstitutionRecord[] },
 ];

@@ -247,7 +247,7 @@ function SearchPageContent() {
               <T>{"Search Colleges, PUC, Medical, Careers & Exams"}</T>
             </h1>
             <p className="text-sm text-slate-600">
-              <T>{"Search across 8,500+ institutions, career roadmaps, engineering branches, and entrance exams in one place."}</T>
+              <T>{"Search across 26,900+ state-partitioned institutions, career roadmaps, engineering branches, and entrance exams in one place."}</T>
             </p>
           </div>
 

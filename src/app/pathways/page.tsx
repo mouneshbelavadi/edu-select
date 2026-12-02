@@ -310,7 +310,7 @@ export default function PathwaysDashboardPage() {
                         href="/medical-allied-health"
                         className="text-xs font-bold text-rose-600 hover:text-rose-800"
                       >
-                        View KEA Seat Matrix →
+                        View Medical &amp; Health Seats →
                       </Link>
                       <span className="text-[11px] text-slate-400 font-medium">{deg.degree}</span>
                     </div>

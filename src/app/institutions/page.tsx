@@ -7,13 +7,14 @@ import useSWR from 'swr';
 import { Pagination } from '@/components/ui/Pagination';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { T } from '@/components/providers/LanguageProvider';
-import { ALL_INDIAN_REGIONS, findStateSlug } from '@/lib/constants';
+import { ALL_INDIAN_STATES, findStateSlug } from '@/lib/constants';
 import {
   CATEGORY_DEFINITIONS,
   INSTITUTION_CATEGORIES,
   type BaseInstitutionRecord,
   type InstitutionCategory,
 } from '@/types/institution';
+import { buildInstitutionProvenance, getTrustTier } from '@/lib/provenance';
 import {
   ArrowRightIcon,
   BookOpenIcon,
@@ -307,7 +308,7 @@ function InstitutionsExplorerContent() {
               <T>{"Explore All Institutions Across India"}</T>
             </h1>
             <p className="text-sm text-slate-600 leading-relaxed">
-              <T>{"Browse category-isolated datasets across Engineering, Medical & Allied Health, PU Colleges, Architecture, Agriculture, and upcoming state-wise registries."}</T>
+              <T>{"Browse category-isolated directories across Engineering, Medical & Allied Health, PU Colleges, Architecture, Agriculture, Law, BBA, MBA, Polytechnic, and Degree colleges across 28 Indian states (verify current cycle rules via source links)."}</T>
             </p>
           </div>
 
@@ -331,28 +332,31 @@ function InstitutionsExplorerContent() {
         </section>
 
         {/* Accessible 10-Category Filter Tabs (+ All) */}
-        <section aria-label="Institution Categories" className="flex flex-col gap-2">
+        <section
+          aria-label="Institution Categories"
+          className="bg-white rounded-2xl border border-slate-200 p-3.5 sm:p-4 shadow-xs flex flex-col gap-2.5"
+        >
           <div
             role="tablist"
             aria-label="Filter institutions by category"
-            className="flex flex-wrap gap-2"
+            className="flex items-center gap-2 overflow-x-auto sm:flex-wrap pb-1 sm:pb-0"
           >
             <button
               role="tab"
               type="button"
               aria-selected={activeCategory === 'all'}
               onClick={() => updateUrl({ category: 'all', page: 1 })}
-              className={`px-3.5 py-2 rounded-xl text-xs font-semibold border transition-colors flex items-center gap-2 cursor-pointer ${
+              className={`shrink-0 px-3.5 py-2 rounded-xl text-xs font-semibold border transition-all inline-flex items-center gap-2 cursor-pointer ${
                 activeCategory === 'all'
                   ? 'bg-ink text-white border-ink shadow-xs'
-                  : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'
+                  : 'bg-slate-50/70 text-slate-700 border-slate-200 hover:bg-slate-100 hover:border-slate-300'
               }`}
             >
               <span>All Categories</span>
               {totalRegistryCount > 0 && (
                 <span
                   className={`px-1.5 py-0.5 rounded-full text-[11px] font-bold leading-none ${
-                    activeCategory === 'all' ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
+                    activeCategory === 'all' ? 'bg-white/20 text-white' : 'bg-white text-slate-600 border border-slate-200'
                   }`}
                 >
                   {totalRegistryCount.toLocaleString('en-IN')}
@@ -369,10 +373,10 @@ function InstitutionsExplorerContent() {
                   type="button"
                   aria-selected={isSelected}
                   onClick={() => updateUrl({ category: cat.id, page: 1 })}
-                  className={`px-3.5 py-2 rounded-xl text-xs font-semibold border transition-colors flex items-center gap-2 cursor-pointer ${
+                  className={`shrink-0 px-3.5 py-2 rounded-xl text-xs font-semibold border transition-all inline-flex items-center gap-2 cursor-pointer ${
                     isSelected
                       ? 'bg-ink text-white border-ink shadow-xs'
-                      : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100'
+                      : 'bg-slate-50/70 text-slate-700 border-slate-200 hover:bg-slate-100 hover:border-slate-300'
                   }`}
                 >
                   <span>{cat.shortLabel}</span>
@@ -381,7 +385,7 @@ function InstitutionsExplorerContent() {
                       isSelected
                         ? 'bg-white/20 text-white'
                         : cat.totalCount > 0
-                        ? 'bg-slate-100 text-slate-700'
+                        ? 'bg-white text-slate-700 border border-slate-200'
                         : 'bg-slate-100 text-slate-400'
                     }`}
                   >
@@ -393,7 +397,7 @@ function InstitutionsExplorerContent() {
           </div>
 
           {activeCategoryInfo && (
-            <p className="text-xs text-slate-600 px-1">
+            <p className="text-xs text-slate-600 px-1 pt-1 border-t border-slate-100">
               <strong className="text-slate-800">{activeCategoryInfo.label}:</strong>{' '}
               {activeCategoryInfo.description}
             </p>
@@ -402,8 +406,8 @@ function InstitutionsExplorerContent() {
 
         {/* Search & Location Filter Bar */}
         <section className="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-xs">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 items-end">
-            <div className="flex flex-col gap-1">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-end">
+            <div className="flex flex-col gap-1.5 sm:col-span-2 lg:col-span-4">
               <label htmlFor="inst-search" className="text-xs font-semibold text-slate-600">
                 Search Institution / Course / Code
               </label>
@@ -421,31 +425,31 @@ function InstitutionsExplorerContent() {
                     }
                   }}
                   placeholder="Name, exam code, branch, discipline..."
-                  className="w-full pl-9 pr-3 py-2.5 text-sm rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-ink"
+                  className="w-full h-[42px] pl-9 pr-3 text-sm rounded-xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:border-[#1D4ED8] focus:outline-none focus:ring-2 focus:ring-blue-500/20 transition-colors"
                 />
               </div>
             </div>
 
-            <div className="flex flex-col gap-1">
+            <div className="flex flex-col gap-1.5 lg:col-span-3">
               <label htmlFor="inst-state" className="text-xs font-semibold text-slate-600">
-                State / Union Territory
+                State
               </label>
               <select
                 id="inst-state"
                 value={paramState}
                 onChange={(e) => updateUrl({ state: e.target.value, page: 1 })}
-                className="w-full px-3 py-2.5 text-sm rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-ink"
+                className="w-full h-[42px] px-3 text-sm font-medium text-slate-800 rounded-xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:border-[#1D4ED8] focus:outline-none focus:ring-2 focus:ring-blue-500/20 transition-colors"
               >
-                <option value="">All States &amp; UTs</option>
-                {ALL_INDIAN_REGIONS.map((region) => (
-                  <option key={region} value={region}>
-                    {region}
+                <option value="">All 28 States</option>
+                {ALL_INDIAN_STATES.map((stateName) => (
+                  <option key={stateName} value={stateName}>
+                    {stateName}
                   </option>
                 ))}
               </select>
             </div>
 
-            <div className="flex flex-col gap-1">
+            <div className="flex flex-col gap-1.5 lg:col-span-3">
               <label htmlFor="inst-city" className="text-xs font-semibold text-slate-600">
                 City (Exact Match)
               </label>
@@ -461,15 +465,15 @@ function InstitutionsExplorerContent() {
                   }
                 }}
                 placeholder="e.g. Bengaluru, Mumbai, Chennai"
-                className="w-full px-3 py-2.5 text-sm rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-ink"
+                className="w-full h-[42px] px-3 text-sm rounded-xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:border-[#1D4ED8] focus:outline-none focus:ring-2 focus:ring-blue-500/20 transition-colors"
               />
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex items-center sm:col-span-2 lg:col-span-2">
               <button
                 type="button"
                 onClick={handleResetFilters}
-                className="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-700 text-sm font-semibold transition-colors cursor-pointer"
+                className="w-full h-[42px] px-4 rounded-xl border border-slate-200 bg-slate-100 hover:bg-slate-200/80 text-slate-700 text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
               >
                 Reset Filters
               </button>
@@ -489,7 +493,7 @@ function InstitutionsExplorerContent() {
             {paramState && (
               <Link
                 href={`/states/${findStateSlug(paramState)}`}
-                className="text-xs font-semibold text-ink hover:underline inline-flex items-center gap-1"
+                className="px-3 py-1.5 rounded-lg border border-blue-200 bg-blue-50 text-[#1D4ED8] hover:bg-blue-100 text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
               >
                 <span>View {paramState} Admissions Guide</span>
                 <ArrowRightIcon className="w-3.5 h-3.5" />
@@ -606,6 +610,7 @@ function InstitutionsExplorerContent() {
               const programs = extractProgramsList(item);
               const primaryLink = getPrimaryLink(item);
               const externalUrl = getSafeExternalUrl(item);
+              const trust = getTrustTier(buildInstitutionProvenance(item));
               const locationParts = [
                 item.city,
                 item.district && item.district !== item.city ? item.district : null,
@@ -647,11 +652,27 @@ function InstitutionsExplorerContent() {
                       <span>{locationParts.join(', ')}</span>
                     </p>
 
-                    {/* Management / Accreditation / Intake */}
+                    {/* Management / Provenance / Approval / Intake */}
                     <div className="flex flex-wrap gap-1.5 text-[11px]">
-                      {managementLabel && (
+                      <span
+                        className={`inline-flex items-center gap-1 px-2 py-0.5 rounded font-medium border ${
+                          trust.tier === 'official_verified'
+                            ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                            : trust.tier === 'secondary'
+                            ? 'bg-sky-50 text-sky-800 border-sky-200'
+                            : 'bg-amber-50 text-amber-900 border-amber-200'
+                        }`}
+                        title={trust.description}
+                      >
+                        {trust.label}
+                      </span>
+                      {managementLabel ? (
                         <span className="px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-medium">
                           {managementLabel}
+                        </span>
+                      ) : (
+                        <span className="px-2 py-0.5 rounded bg-slate-50 text-slate-500 border border-slate-200">
+                          Ownership not specified
                         </span>
                       )}
                       {item.approval && (
@@ -662,7 +683,7 @@ function InstitutionsExplorerContent() {
                       )}
                       {typeof item.totalApprovedSeats === 'number' && item.totalApprovedSeats > 0 && (
                         <span className="px-2 py-0.5 rounded bg-rose-50 text-rose-800 font-medium">
-                          {item.totalApprovedSeats} seats
+                          {item.totalApprovedSeats} seats{item.seatAcademicYear ? ` (${item.seatAcademicYear})` : ''}
                         </span>
                       )}
                       {item.entranceExam && (
@@ -696,7 +717,7 @@ function InstitutionsExplorerContent() {
                   <div className="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs">
                     <Link
                       href={primaryLink.href}
-                      className="font-bold text-ink hover:text-ink-900 inline-flex items-center gap-1"
+                      className="px-3 py-1.5 rounded-lg border border-blue-200 bg-blue-50 text-[#1D4ED8] hover:bg-blue-100 text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
                     >
                       <span>{primaryLink.label}</span>
                       <ArrowRightIcon className="w-3.5 h-3.5" />
@@ -707,7 +728,7 @@ function InstitutionsExplorerContent() {
                         href={externalUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-slate-600 hover:text-ink inline-flex items-center gap-1 font-medium"
+                        className="px-3 py-1.5 rounded-lg border border-blue-200 bg-blue-50 text-[#1D4ED8] hover:bg-blue-100 text-xs font-semibold inline-flex items-center gap-1.5 transition-colors"
                       >
                         <LinkIcon className="w-3.5 h-3.5" />
                         <span>Official Source</span>

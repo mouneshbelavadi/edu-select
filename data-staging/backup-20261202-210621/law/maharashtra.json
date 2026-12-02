@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "count": 7,
+    "updatedAt": "2026-12-02T12:45:40.165Z"
+  },
+  "items": [
+    {
+      "id": "law-mh-001-mnlumumbai",
+      "code": "MH-LAW-001",
+      "name": "Maharashtra National Law University (MNLU), Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai Suburban",
+      "managementType": "Government (National Law University)",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "LL.M.",
+        "Ph.D."
+      ],
+      "entranceExam": "CLAT",
+      "officialWebsite": "https://mnlumumbai.edu.in",
+      "category": "law",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "law:maharashtra:law-mh-001-mnlumumbai",
+      "slug": "maharashtra-national-law-university-mnlu-mumbai-mumbai"
+    },
+    {
+      "id": "law-mh-002-mnlunagpur",
+      "code": "MH-LAW-002",
+      "name": "Maharashtra National Law University (MNLU), Nagpur",
+      "city": "Nagpur",
+      "district": "Nagpur",
+      "managementType": "Government (National Law University)",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.M."
+      ],
+      "entranceExam": "CLAT",
+      "officialWebsite": "https://www.nlunagpur.ac.in",
+      "category": "law",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "law:maharashtra:law-mh-002-mnlunagpur",
+      "slug": "maharashtra-national-law-university-mnlu-nagpur-nagpur"
+    },
+    {
+      "id": "law-mh-003-glcmumbai",
+      "code": "MH-LAW-003",
+      "name": "Government Law College (GLC), Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai City",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A. LL.B. (5-Year)",
+        "LL.B. (3-Year)"
+      ],
+      "entranceExam": "MH-CET Law",
+      "officialWebsite": "https://www.glcmumbai.com",
+      "category": "law",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "law:maharashtra:law-mh-003-glcmumbai",
+      "slug": "government-law-college-glc-mumbai-mumbai"
+    },
+    {
+      "id": "law-mh-004-ilspune",
+      "code": "MH-LAW-004",
+      "name": "ILS Law College, Pune",
+      "city": "Pune",
+      "district": "Pune",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A. LL.B. (5-Year)",
+        "B.B.A. LL.B.",
+        "LL.B. (3-Year)"
+      ],
+      "entranceExam": "MH-CET Law",
+      "officialWebsite": "https://ilslaw.edu",
+      "category": "law",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "law:maharashtra:law-mh-004-ilspune",
+      "slug": "ils-law-college-pune-pune"
+    },
+    {
+      "id": "law-mh-005-slspune",
+      "code": "MH-LAW-005",
+      "name": "Symbiosis Law School (SLS), Pune",
+      "city": "Pune",
+      "district": "Pune",
+      "managementType": "Private Deemed",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.B.",
+        "LL.M."
+      ],
+      "entranceExam": "SLAT",
+      "officialWebsite": "https://www.symlaw.ac.in",
+      "category": "law",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "law:maharashtra:law-mh-005-slspune",
+      "slug": "symbiosis-law-school-sls-pune-pune"
+    },
+    {
+      "id": "law-mh-006-slsnagpur",
+      "code": "MH-LAW-006",
+      "name": "Symbiosis Law School (SLS), Nagpur",
+      "city": "Nagpur",
+      "district": "Nagpur",
+      "managementType": "Private Deemed",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.M."
+      ],
+      "entranceExam": "SLAT",
+      "officialWebsite": "https://www.slsnagpur.edu.in",
+      "category": "law",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "law:maharashtra:law-mh-006-slsnagpur",
+      "slug": "symbiosis-law-school-sls-nagpur-nagpur"
+    },
+    {
+      "id": "law-mh-007-bvnlcpune",
+      "code": "MH-LAW-007",
+      "name": "Bharati Vidyapeeth New Law College, Pune",
+      "city": "Pune",
+      "district": "Pune",
+      "managementType": "Private Deemed",
+      "coursesOffered": [
+        "B.A. LL.B.",
+        "B.B.A. LL.B.",
+        "LL.B. (3-Year)",
+        "LL.M."
+      ],
+      "entranceExam": "BV-CET Law / MH-CET Law",
+      "officialWebsite": "https://nlcpune.bharatividyapeeth.edu",
+      "category": "law",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "law:maharashtra:law-mh-007-bvnlcpune",
+      "slug": "bharati-vidyapeeth-new-law-college-pune-pune"
+    }
+  ]
+}

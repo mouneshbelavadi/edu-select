@@ -1,12 +1,11 @@
 'use client';
 
-import { StateListingStatus } from '@/components/features/StateListingStatus';
-
-import React, { useState, useMemo, Suspense, useEffect } from 'react';
+import React, { useState, useMemo, Suspense, useEffect, useCallback } from 'react';
 import Link from 'next/link';
-import { useSearchParams } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import useSWR from 'swr';
 import toast from 'react-hot-toast';
+import { ALL_INDIAN_STATES, findStateSlug } from '@/lib/constants';
 import {
   SparklesIcon,
   ScaleIcon,
@@ -48,8 +47,17 @@ const MANAGEMENT_TYPES = [
 ];
 
 function MedicalSeatsContent() {
+  const router = useRouter();
   const searchParams = useSearchParams();
-  const stateScope = searchParams.get('state') || 'Karnataka';
+  const rawStateParam = (searchParams.get('state') || '').trim();
+  const stateScope = useMemo(() => {
+    if (!rawStateParam || rawStateParam.toLowerCase() === 'all') return 'All';
+    const matched = ALL_INDIAN_STATES.find(
+      (s) => s.toLowerCase() === rawStateParam.toLowerCase()
+    );
+    return matched || rawStateParam;
+  }, [rawStateParam]);
+
   const [search, setSearch] = useState('');
   const [selectedDiscipline, setSelectedDiscipline] = useState(searchParams?.get('discipline') || 'All');
   const [selectedManagement, setSelectedManagement] = useState('All');
@@ -59,6 +67,22 @@ function MedicalSeatsContent() {
   const [selectedForCompare, setSelectedForCompare] = useState<any[]>([]);
   const [isCompareModalOpen, setIsCompareModalOpen] = useState(false);
   const limit = 30;
+
+  const updateStateParam = useCallback(
+    (nextState: string) => {
+      const params = new URLSearchParams(searchParams.toString());
+      if (!nextState || nextState === 'All') {
+        params.delete('state');
+      } else {
+        params.set('state', nextState);
+      }
+      const qs = params.toString();
+      router.replace(qs ? `/medical-allied-health?${qs}` : '/medical-allied-health', {
+        scroll: false,
+      });
+    },
+    [router, searchParams]
+  );
 
   // Load saved comparison list from localStorage
   useEffect(() => {
@@ -140,7 +164,9 @@ function MedicalSeatsContent() {
     page: page.toString(),
     limit: limit.toString(),
   });
-  queryParams.set('state', stateScope);
+  if (stateScope !== 'All') {
+    queryParams.set('state', stateScope);
+  }
   if (search) queryParams.set('search', search);
   if (selectedDiscipline !== 'All') queryParams.set('discipline', selectedDiscipline);
   if (selectedManagement !== 'All') queryParams.set('management', selectedManagement);
@@ -157,13 +183,30 @@ function MedicalSeatsContent() {
   const metadata = data?.metadata as
     | {
         totalInstitutes?: number;
+        panIndiaTotal?: number;
+        statesCount?: number;
+        states?: string[];
         disciplineCounts?: Record<string, number>;
         cities?: string[];
+        districts?: string[];
       }
     | undefined;
 
+  const stateOptions = useMemo(() => {
+    const merged = new Set<string>(ALL_INDIAN_STATES);
+    if (Array.isArray(metadata?.states)) {
+      metadata.states.forEach((s) => {
+        if (s && s.trim()) merged.add(s.trim());
+      });
+    }
+    if (stateScope !== 'All') merged.add(stateScope);
+    return Array.from(merged).sort((a, b) => a.localeCompare(b));
+  }, [metadata?.states, stateScope]);
+
   useEffect(() => {
     setKnownCities([]);
+    setSelectedCity('All');
+    setPage(1);
   }, [stateScope]);
 
   useEffect(() => {
@@ -171,7 +214,12 @@ function MedicalSeatsContent() {
       ? metadata.cities
       : colleges
           .map((c: any) => (typeof c.city === 'string' ? c.city.trim() : ''))
-          .filter((city: string) => Boolean(city) && city.toLowerCase() !== stateScope.toLowerCase());
+          .filter(
+            (city: string) =>
+              Boolean(city) &&
+              city.toLowerCase() !== stateScope.toLowerCase() &&
+              !ALL_INDIAN_STATES.some((s) => s.toLowerCase() === city.toLowerCase())
+          );
 
     if (incoming.length === 0) return;
 
@@ -196,6 +244,12 @@ function MedicalSeatsContent() {
     return ['All', ...Array.from(citySet).sort((a, b) => a.localeCompare(b))];
   }, [knownCities, selectedCity]);
 
+  const handleStateChange = (nextState: string) => {
+    setSelectedCity('All');
+    setPage(1);
+    updateStateParam(nextState);
+  };
+
   const handleDisciplineChange = (d: string) => {
     setSelectedDiscipline(d);
     setPage(1);
@@ -216,84 +270,48 @@ function MedicalSeatsContent() {
     setPage(1);
   };
 
-  if (stateScope !== 'Karnataka') {
-    const encodedState = encodeURIComponent(stateScope);
-    return (
-      <div className="min-h-screen bg-surface-50 pb-16">
-        <StateListingStatus
-          state={stateScope}
-          title="Medical and allied health colleges"
-          loading={isLoading}
-          error={Boolean(error)}
-          colleges={colleges}
-        />
-        <section className="mx-auto max-w-6xl px-4">
-          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm flex flex-col gap-4">
-            <div>
-              <h2 className="text-lg font-bold text-slate-900">
-                Explore verified resources for {stateScope}
-              </h2>
-              <p className="text-sm text-slate-600 mt-1">
-                Detailed KEA medical &amp; allied health seat matrices are currently published for Karnataka. For {stateScope}, explore engineering listings, cross-category state institutions, or the state admissions guide below.
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <Link
-                href={`/colleges?state=${encodedState}`}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-rose-600 px-4 py-2.5 text-xs font-bold text-white hover:bg-rose-700 transition-colors"
-              >
-                Explore Engineering Colleges in {stateScope} →
-              </Link>
-              <Link
-                href={`/institutions?state=${encodedState}`}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-xs font-bold text-slate-800 hover:bg-slate-100 transition-colors"
-              >
-                View {stateScope} Institutions Directory →
-              </Link>
-              <Link
-                href="/states"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:bg-slate-50 transition-colors"
-              >
-                All State Admissions Guides
-              </Link>
-              <Link
-                href="/medical-allied-health"
-                className="inline-flex items-center gap-1.5 rounded-xl px-3 py-2.5 text-xs font-semibold text-rose-700 hover:underline"
-              >
-                Switch to Karnataka Medical Seat Matrix
-              </Link>
-            </div>
-          </div>
-        </section>
-      </div>
-    );
-  }
-
   return (
     <div className="min-h-screen bg-surface-50 py-10 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto flex flex-col gap-8">
         {/* Header Section */}
         <div className="bg-gradient-to-r from-rose-950 via-red-900 to-slate-900 text-white rounded-3xl p-8 sm:p-10 shadow-xl relative overflow-hidden">
           <div className="absolute -right-10 -bottom-10 w-96 h-96 bg-rose-500/20 rounded-full blur-3xl pointer-events-none" />
-          <div className="relative z-10 max-w-3xl flex flex-col gap-3">
+          <div className="relative z-10 max-w-4xl flex flex-col gap-3">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-400/20 border border-rose-300/30 text-rose-200 text-xs font-semibold uppercase tracking-wider w-fit">
               <GraduationCapIcon className="w-3.5 h-3.5 text-rose-200" />
-              <span>Official KEA Seat Matrix • NEET UG & KCET 2025–2026</span>
+              <span>Medical &amp; Allied Health Directory • All 28 States • Multi-Cycle Official Lists</span>
             </div>
             <h1 className="text-3xl sm:text-5xl font-black tracking-tight">
-              Karnataka <span className="text-rose-300">Medical & Allied Health</span> Seats
+              {stateScope === 'All' ? (
+                <>
+                  Pan-India <span className="text-rose-300">Medical &amp; Allied Health</span> Seats
+                </>
+              ) : (
+                <>
+                  {stateScope} <span className="text-rose-300">Medical &amp; Allied Health</span> Seats
+                </>
+              )}
             </h1>
             <p className="text-surface-200 text-sm sm:text-base leading-relaxed">
               Explore{' '}
               <strong>
                 {typeof metadata?.totalInstitutes === 'number'
                   ? metadata.totalInstitutes.toLocaleString()
-                  : 'Verified'}{' '}
+                  : 'All 28 States —'}{' '}
                 Health Sciences &amp; Professional Colleges
               </strong>{' '}
-              across Karnataka. Check verified KEA seat matrices, Government vs Private quota seats, approved intake, and entrance exam requirements for MBBS, BDS, Pharmacy, B.Sc Nursing, AYUSH, Physiotherapy, Allied Health Sciences, and Architecture.
+              {stateScope === 'All'
+                ? 'across all 28 Indian states alongside Karnataka’s KEA seat allotment breakdowns.'
+                : `in ${stateScope}.`}{' '}
+              Compare recorded intake (note: DCI Dental and NCISM Unani/Siddha retain 2025–26 published cycles; NMC MBBS, NCISM Ayurveda &amp; NCH reflect 2026–27 directories) and entrance exam requirements — confirm current seat approvals on official regulator portals.
             </p>
             <div className="flex flex-wrap gap-2 pt-2 text-xs text-rose-200 font-medium">
+              <span className="bg-white/15 border border-white/20 px-3 py-1 rounded-lg backdrop-blur-sm">
+                🗺️ <strong>All 28 States</strong>{' '}
+                {typeof metadata?.statesCount === 'number' && metadata.statesCount > 0
+                  ? `(${metadata.statesCount} Active)`
+                  : ''}
+              </span>
               {HERO_DISCIPLINE_BADGES.map((badge) => {
                 const count = metadata?.disciplineCounts?.[badge.id];
                 return (
@@ -386,8 +404,23 @@ function MedicalSeatsContent() {
 
             <div className="flex flex-wrap sm:flex-nowrap gap-2">
               <select
+                value={stateScope}
+                onChange={(e) => handleStateChange(e.target.value)}
+                aria-label="Filter by state"
+                className="px-3 py-2 text-xs font-semibold bg-surface-50 border border-surface-200 rounded-xl text-surface-800 focus:ring-2 focus:ring-rose-500"
+              >
+                <option value="All">All 28 States (Pan-India)</option>
+                {stateOptions.map((st) => (
+                  <option key={st} value={st}>
+                    {st}
+                  </option>
+                ))}
+              </select>
+
+              <select
                 value={selectedManagement}
                 onChange={(e) => handleManagementChange(e.target.value)}
+                aria-label="Filter by management type"
                 className="px-3 py-2 text-xs font-semibold bg-surface-50 border border-surface-200 rounded-xl text-surface-800 focus:ring-2 focus:ring-rose-500"
               >
                 {MANAGEMENT_TYPES.map((m) => (
@@ -414,7 +447,7 @@ function MedicalSeatsContent() {
         </div>
 
         {/* Results Count & Meta */}
-        <div className="flex items-center justify-between text-xs text-surface-500 px-1 font-medium">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-surface-500 px-1 font-medium">
           <div>
             Showing{' '}
             <strong className="text-surface-900">
@@ -422,7 +455,8 @@ function MedicalSeatsContent() {
               {Math.min(page * limit, pagination.total)}
             </strong>{' '}
             of <strong className="text-surface-900">{pagination.total.toLocaleString()}</strong> Colleges
-            {selectedDiscipline !== 'All' && ` in ${selectedDiscipline}`}
+            {stateScope !== 'All' ? ` in ${stateScope}` : ' across India'}
+            {selectedDiscipline !== 'All' && ` · ${selectedDiscipline}`}
           </div>
           <div>
             Page <strong>{page}</strong> of <strong>{pagination.totalPages || 1}</strong>
@@ -430,7 +464,11 @@ function MedicalSeatsContent() {
         </div>
 
         {/* Colleges Grid */}
-        {isLoading ? (
+        {error ? (
+          <div className="text-center py-12 bg-rose-50 rounded-2xl border border-rose-200 text-rose-800 text-sm font-medium">
+            Unable to load medical &amp; allied health institutions right now. Please try again shortly.
+          </div>
+        ) : isLoading ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {[...Array(6)].map((_, i) => (
               <div
@@ -440,98 +478,180 @@ function MedicalSeatsContent() {
             ))}
           </div>
         ) : colleges.length === 0 ? (
-          <div className="text-center py-16 bg-white rounded-2xl border border-dashed border-surface-300">
-            <p className="text-base text-surface-600 font-semibold">
-              No health sciences colleges found matching your criteria.
+          <div className="text-center py-14 px-6 bg-white rounded-2xl border border-dashed border-surface-300 flex flex-col items-center gap-3">
+            <p className="text-base text-surface-700 font-semibold">
+              {stateScope !== 'All' && (metadata?.totalInstitutes ?? 0) === 0
+                ? `No medical or allied health institutions indexed for ${stateScope} yet.`
+                : 'No health sciences colleges found matching your criteria.'}
             </p>
-            <p className="text-xs text-surface-400 mt-1">
-              Try clearing your search query or selecting a different discipline.
+            <p className="text-xs text-surface-500 max-w-xl">
+              {stateScope !== 'All' && (metadata?.totalInstitutes ?? 0) === 0
+                ? `State-wise medical & allied health datasets are actively expanding across India. View All 28 States or explore ${stateScope} admissions & engineering resources below.`
+                : 'Try clearing your search query or selecting a different discipline, city, or state.'}
             </p>
-            <button
-              onClick={() => {
-                setSearch('');
-                setSelectedDiscipline('All');
-                setSelectedManagement('All');
-                setSelectedCity('All');
-                setPage(1);
-              }}
-              className="mt-4 px-4 py-2 bg-rose-600 text-white rounded-xl text-xs font-bold hover:bg-rose-700"
-            >
-              Reset Filters
-            </button>
+            <div className="flex flex-wrap items-center justify-center gap-2.5 mt-2">
+              {stateScope !== 'All' && (
+                <button
+                  type="button"
+                  onClick={() => handleStateChange('All')}
+                  className="px-4 py-2 bg-rose-600 text-white rounded-xl text-xs font-bold hover:bg-rose-700 transition-colors"
+                >
+                  Show All 28 States
+                </button>
+              )}
+              {(search || selectedDiscipline !== 'All' || selectedManagement !== 'All' || selectedCity !== 'All') && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSearch('');
+                    setSelectedDiscipline('All');
+                    setSelectedManagement('All');
+                    setSelectedCity('All');
+                    setPage(1);
+                  }}
+                  className="px-4 py-2 bg-surface-100 text-surface-800 rounded-xl text-xs font-bold hover:bg-surface-200 transition-colors"
+                >
+                  Reset Filters
+                </button>
+              )}
+              {stateScope !== 'All' && (
+                <>
+                  <Link
+                    href={`/states/${findStateSlug(stateScope)}`}
+                    className="px-4 py-2 rounded-xl border border-blue-200 bg-blue-50 text-[#1D4ED8] hover:bg-blue-100 text-xs font-semibold transition-colors"
+                  >
+                    {stateScope} Admissions Guide →
+                  </Link>
+                  <Link
+                    href={`/colleges?state=${encodeURIComponent(stateScope)}`}
+                    className="px-4 py-2 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 text-xs font-semibold transition-colors"
+                  >
+                    {stateScope} Engineering →
+                  </Link>
+                </>
+              )}
+            </div>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {colleges.map((col: any) => (
-              <div
-                key={col.id}
-                className="p-5 rounded-2xl border border-surface-200 hover:border-rose-300 transition-all bg-white hover:shadow-md flex flex-col justify-between gap-3"
-              >
-                <div className="flex flex-col gap-2">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="px-2 py-0.5 text-[11px] font-mono font-bold bg-rose-50 text-rose-700 border border-rose-200 rounded">
-                      KEA: {col.code}
-                    </span>
-                    <span
-                      className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full ${
-                        col.managementType.includes('Government')
-                          ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
-                          : col.managementType.includes('Deemed')
-                          ? 'bg-purple-50 text-purple-700 border border-purple-200'
-                          : 'bg-amber-50 text-amber-700 border border-amber-200'
-                      }`}
-                    >
-                      {col.managementType}
-                    </span>
+            {colleges.map((col: any) => {
+              const mgmt = col.managementType || col.management || col.type || 'Ownership not specified';
+              const collegeState = col.state || 'Karnataka';
+              const locationLine = [
+                col.city && col.city.toLowerCase() !== collegeState.toLowerCase() ? col.city : null,
+                collegeState,
+              ]
+                .filter(Boolean)
+                .join(', ');
+              const hasTotalSeats =
+                typeof col.totalApprovedSeats === 'number' && col.totalApprovedSeats > 0;
+              const hasGovSeats =
+                typeof col.govQuotaSeats === 'number' && col.govQuotaSeats > 0;
+
+              return (
+                <div
+                  key={col.id}
+                  className="p-5 rounded-2xl border border-surface-200 hover:border-rose-300 transition-all bg-white hover:shadow-md flex flex-col justify-between gap-3"
+                >
+                  <div className="flex flex-col gap-2">
+                    <div className="flex items-center justify-between gap-2">
+                      {col.code ? (
+                        <span className="px-2 py-0.5 text-[11px] font-mono font-bold bg-rose-50 text-rose-700 border border-rose-200 rounded">
+                          {collegeState === 'Karnataka' ? `KEA: ${col.code}` : `Code: ${col.code}`}
+                        </span>
+                      ) : (
+                        <span className="px-2 py-0.5 text-[11px] font-semibold bg-slate-100 text-slate-700 border border-slate-200 rounded">
+                          {collegeState}
+                        </span>
+                      )}
+                      <span
+                        className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full ${
+                          mgmt.includes('Government')
+                            ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+                            : mgmt.includes('Deemed')
+                            ? 'bg-purple-50 text-purple-700 border border-purple-200'
+                            : 'bg-amber-50 text-amber-700 border border-amber-200'
+                        }`}
+                      >
+                        {mgmt}
+                      </span>
+                    </div>
+
+                    <div>
+                      <h3 className="font-bold text-sm text-surface-900 leading-snug line-clamp-2">
+                        {col.name}
+                      </h3>
+                      <p className="text-xs text-surface-500 mt-0.5 flex items-center gap-1">
+                        <span>📍</span>
+                        <span className="truncate">{locationLine}</span>
+                      </p>
+                    </div>
                   </div>
 
-                  <div>
-                    <h3 className="font-bold text-sm text-surface-900 leading-snug line-clamp-2">
-                      {col.name}
-                    </h3>
-                    <p className="text-xs text-surface-500 mt-0.5 flex items-center gap-1">
-                      <span>📍</span>
-                      <span className="truncate">{col.city}, Karnataka</span>
-                    </p>
+                  {/* Seat Matrix Breakdown */}
+                  <div className="pt-3 border-t border-surface-100 flex flex-col gap-2">
+                    <div className="grid grid-cols-3 gap-2 bg-surface-50 p-2.5 rounded-xl text-center items-center">
+                      <div>
+                        <span className="text-[10px] text-surface-400 block font-medium">Course</span>
+                        <span className="text-xs font-bold text-surface-800 line-clamp-1">
+                          {col.course || col.discipline || 'Health Sciences'}
+                        </span>
+                      </div>
+                      <div>
+                        <span className="text-[10px] text-surface-400 block font-medium">Total Seats</span>
+                        {hasTotalSeats ? (
+                          <span className="text-xs font-bold text-rose-600">
+                            {col.totalApprovedSeats}
+                          </span>
+                        ) : (
+                          <span className="text-[10px] font-semibold text-amber-700 leading-tight block">
+                            Verified Intake Pending
+                          </span>
+                        )}
+                      </div>
+                      <div>
+                        <span className="text-[10px] text-surface-400 block font-medium">Gov Quota</span>
+                        {hasGovSeats ? (
+                          <span className="text-xs font-bold text-emerald-600">
+                            {col.govQuotaSeats}
+                          </span>
+                        ) : hasTotalSeats && typeof col.govQuotaSeats === 'number' ? (
+                          <span className="text-xs font-bold text-emerald-600">
+                            {col.govQuotaSeats}
+                          </span>
+                        ) : (
+                          <span className="text-[10px] font-semibold text-surface-500 leading-tight block">
+                            See Official Portal
+                          </span>
+                        )}
+                      </div>
+                    </div>
+
+                    <div className="flex items-center justify-between text-[11px] pt-1 text-surface-500">
+                      <span className="truncate pr-2">
+                        Exam:{' '}
+                        <strong className="text-surface-700">
+                          {col.entranceExam || 'NEET / State Counselling'}
+                        </strong>
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => toggleCompare(col)}
+                        className={`shrink-0 font-semibold inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs transition-all ${
+                          isCollegeSelected(col.id)
+                            ? 'bg-rose-600 text-white shadow-sm ring-2 ring-rose-300 font-bold'
+                            : 'text-rose-600 hover:text-rose-700 hover:bg-rose-50 border border-rose-200'
+                        }`}
+                        title={isCollegeSelected(col.id) ? 'Remove from medical comparison' : 'Add to medical compare board'}
+                      >
+                        <ScaleIcon className={`w-3.5 h-3.5 ${isCollegeSelected(col.id) ? 'text-white' : 'text-rose-600'}`} />
+                        <span>{isCollegeSelected(col.id) ? '✓ Comparing' : '+ Compare'}</span>
+                      </button>
+                    </div>
                   </div>
                 </div>
-
-                {/* Seat Matrix Breakdown */}
-                <div className="pt-3 border-t border-surface-100 flex flex-col gap-2">
-                  <div className="grid grid-cols-3 gap-2 bg-surface-50 p-2.5 rounded-xl text-center">
-                    <div>
-                      <span className="text-[10px] text-surface-400 block font-medium">Course</span>
-                      <span className="text-xs font-bold text-surface-800">{col.course}</span>
-                    </div>
-                    <div>
-                      <span className="text-[10px] text-surface-400 block font-medium">Total Seats</span>
-                      <span className="text-xs font-bold text-rose-600">{col.totalApprovedSeats}</span>
-                    </div>
-                    <div>
-                      <span className="text-[10px] text-surface-400 block font-medium">Gov Quota</span>
-                      <span className="text-xs font-bold text-emerald-600">{col.govQuotaSeats}</span>
-                    </div>
-                  </div>
-
-                  <div className="flex items-center justify-between text-[11px] pt-1 text-surface-500">
-                    <span>Exam: <strong className="text-surface-700">{col.entranceExam}</strong></span>
-                    <button
-                      type="button"
-                      onClick={() => toggleCompare(col)}
-                      className={`font-semibold inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs transition-all ${
-                        isCollegeSelected(col.id)
-                          ? 'bg-rose-600 text-white shadow-sm ring-2 ring-rose-300 font-bold'
-                          : 'text-rose-600 hover:text-rose-700 hover:bg-rose-50 border border-rose-200'
-                      }`}
-                      title={isCollegeSelected(col.id) ? 'Remove from medical comparison' : 'Add to medical compare board'}
-                    >
-                      <ScaleIcon className={`w-3.5 h-3.5 ${isCollegeSelected(col.id) ? 'text-white' : 'text-rose-600'}`} />
-                      <span>{isCollegeSelected(col.id) ? '✓ Comparing' : '+ Compare'}</span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         )}
 
@@ -639,13 +759,13 @@ function MedicalSeatsContent() {
                 <div className="flex flex-col gap-1.5">
                   <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-rose-400/20 border border-rose-300/30 text-rose-200 text-xs font-semibold uppercase tracking-wider w-fit">
                     <ScaleIcon className="w-3.5 h-3.5 text-rose-200" />
-                    <span>Official KEA Seat Matrix Comparison • NEET UG 2025–2026</span>
+                    <span>Medical &amp; Allied Health Comparison (Check Source Cycle)</span>
                   </div>
                   <h2 className="text-xl sm:text-3xl font-black tracking-tight">
                     Medical & Allied Health Colleges Comparison
                   </h2>
                   <p className="text-surface-200 text-xs sm:text-sm">
-                    Comparing <strong>{selectedForCompare.length} institutions</strong> across verified approved intake, Government vs Private quota seats, and admission details.
+                    Comparing <strong>{selectedForCompare.length} institutions</strong> across recorded intake and admission details (verify current-cycle seat allotments on official portals).
                   </p>
                 </div>
                 <div className="flex items-center gap-2 shrink-0">
@@ -675,32 +795,47 @@ function MedicalSeatsContent() {
                       <th className="p-3 font-bold text-surface-400 uppercase text-[11px] w-48 bg-surface-50/80 sticky left-0 z-10">
                         College Name & Code
                       </th>
-                      {selectedForCompare.map((col) => (
-                        <th key={col.id} className="p-4 align-top min-w-[240px] max-w-[300px]">
-                          <div className="flex flex-col gap-2">
-                            <div className="flex items-center justify-between gap-2">
-                              <span className="px-2 py-0.5 text-[10px] font-mono font-bold bg-rose-50 text-rose-700 border border-rose-200 rounded">
-                                KEA: {col.code}
-                              </span>
-                              <button
-                                type="button"
-                                onClick={() => removeCompare(col.id)}
-                                className="text-surface-400 hover:text-rose-600 text-xs font-semibold"
-                                title="Remove this college"
-                              >
-                                Remove ✕
-                              </button>
+                      {selectedForCompare.map((col) => {
+                        const collegeState = col.state || 'Karnataka';
+                        const locationLine = [
+                          col.city && col.city.toLowerCase() !== collegeState.toLowerCase()
+                            ? col.city
+                            : null,
+                          collegeState,
+                        ]
+                          .filter(Boolean)
+                          .join(', ');
+                        return (
+                          <th key={col.id} className="p-4 align-top min-w-[240px] max-w-[300px]">
+                            <div className="flex flex-col gap-2">
+                              <div className="flex items-center justify-between gap-2">
+                                <span className="px-2 py-0.5 text-[10px] font-mono font-bold bg-rose-50 text-rose-700 border border-rose-200 rounded">
+                                  {col.code
+                                    ? collegeState === 'Karnataka'
+                                      ? `KEA: ${col.code}`
+                                      : `Code: ${col.code}`
+                                    : collegeState}
+                                </span>
+                                <button
+                                  type="button"
+                                  onClick={() => removeCompare(col.id)}
+                                  className="text-surface-400 hover:text-rose-600 text-xs font-semibold"
+                                  title="Remove this college"
+                                >
+                                  Remove ✕
+                                </button>
+                              </div>
+                              <h3 className="font-bold text-surface-900 leading-snug line-clamp-2">
+                                {col.name}
+                              </h3>
+                              <p className="text-xs text-surface-500 flex items-center gap-1">
+                                <span>📍</span>
+                                <span>{locationLine}</span>
+                              </p>
                             </div>
-                            <h3 className="font-bold text-surface-900 leading-snug line-clamp-2">
-                              {col.name}
-                            </h3>
-                            <p className="text-xs text-surface-500 flex items-center gap-1">
-                              <span>📍</span>
-                              <span>{col.city}, Karnataka</span>
-                            </p>
-                          </div>
-                        </th>
-                      ))}
+                          </th>
+                        );
+                      })}
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-surface-100">
@@ -711,8 +846,12 @@ function MedicalSeatsContent() {
                       </td>
                       {selectedForCompare.map((col) => (
                         <td key={col.id} className="p-4">
-                          <span className="font-bold text-surface-900">{col.course}</span>{' '}
-                          <span className="text-surface-500">({col.discipline})</span>
+                          <span className="font-bold text-surface-900">
+                            {col.course || col.discipline || 'Health Sciences'}
+                          </span>{' '}
+                          {col.discipline && (
+                            <span className="text-surface-500">({col.discipline})</span>
+                          )}
                         </td>
                       ))}
                     </tr>
@@ -722,21 +861,24 @@ function MedicalSeatsContent() {
                       <td className="p-3 font-semibold text-surface-600 bg-surface-50/80 sticky left-0 z-10">
                         Management Type
                       </td>
-                      {selectedForCompare.map((col) => (
-                        <td key={col.id} className="p-4">
-                          <span
-                            className={`inline-block text-xs font-bold px-2.5 py-0.5 rounded-full ${
-                              col.managementType.includes('Government')
-                                ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
-                                : col.managementType.includes('Deemed')
-                                ? 'bg-purple-50 text-purple-700 border border-purple-200'
-                                : 'bg-amber-50 text-amber-700 border border-amber-200'
-                            }`}
-                          >
-                            {col.managementType}
-                          </span>
-                        </td>
-                      ))}
+                      {selectedForCompare.map((col) => {
+                        const mgmt = col.managementType || col.management || col.type || 'Ownership not specified';
+                        return (
+                          <td key={col.id} className="p-4">
+                            <span
+                              className={`inline-block text-xs font-bold px-2.5 py-0.5 rounded-full ${
+                                mgmt.includes('Government')
+                                  ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+                                  : mgmt.includes('Deemed')
+                                  ? 'bg-purple-50 text-purple-700 border border-purple-200'
+                                  : 'bg-amber-50 text-amber-700 border border-amber-200'
+                              }`}
+                            >
+                              {mgmt}
+                            </span>
+                          </td>
+                        );
+                      })}
                     </tr>
 
                     {/* Total Approved Seats */}
@@ -746,9 +888,15 @@ function MedicalSeatsContent() {
                       </td>
                       {selectedForCompare.map((col) => (
                         <td key={col.id} className="p-4">
-                          <span className="text-base font-black text-rose-600">
-                            {col.totalApprovedSeats} Seats
-                          </span>
+                          {typeof col.totalApprovedSeats === 'number' && col.totalApprovedSeats > 0 ? (
+                            <span className="text-base font-black text-rose-600">
+                              {col.totalApprovedSeats} Seats
+                            </span>
+                          ) : (
+                            <span className="text-xs font-semibold text-amber-700">
+                              Intake not verified
+                            </span>
+                          )}
                         </td>
                       ))}
                     </tr>
@@ -760,9 +908,17 @@ function MedicalSeatsContent() {
                       </td>
                       {selectedForCompare.map((col) => (
                         <td key={col.id} className="p-4">
-                          <span className="text-base font-black text-emerald-600">
-                            {col.govQuotaSeats} Seats
-                          </span>
+                          {typeof col.govQuotaSeats === 'number' &&
+                          typeof col.totalApprovedSeats === 'number' &&
+                          col.totalApprovedSeats > 0 ? (
+                            <span className="text-base font-black text-emerald-600">
+                              {col.govQuotaSeats} Seats
+                            </span>
+                          ) : (
+                            <span className="text-xs font-semibold text-surface-500">
+                              See Official Portal
+                            </span>
+                          )}
                         </td>
                       ))}
                     </tr>
@@ -774,9 +930,17 @@ function MedicalSeatsContent() {
                       </td>
                       {selectedForCompare.map((col) => (
                         <td key={col.id} className="p-4">
-                          <span className="font-bold text-surface-700">
-                            {Math.max(0, col.totalApprovedSeats - col.govQuotaSeats)} Seats
-                          </span>
+                          {typeof col.totalApprovedSeats === 'number' &&
+                          col.totalApprovedSeats > 0 &&
+                          typeof col.govQuotaSeats === 'number' ? (
+                            <span className="font-bold text-surface-700">
+                              {Math.max(0, col.totalApprovedSeats - col.govQuotaSeats)} Seats
+                            </span>
+                          ) : (
+                            <span className="text-xs font-semibold text-surface-500">
+                              See Official Portal
+                            </span>
+                          )}
                         </td>
                       ))}
                     </tr>
@@ -787,21 +951,30 @@ function MedicalSeatsContent() {
                         State Quota Ratio
                       </td>
                       {selectedForCompare.map((col) => {
-                        const pct =
-                          col.totalApprovedSeats > 0
-                            ? ((col.govQuotaSeats / col.totalApprovedSeats) * 100).toFixed(1)
-                            : '0.0';
+                        const hasRatio =
+                          typeof col.totalApprovedSeats === 'number' &&
+                          col.totalApprovedSeats > 0 &&
+                          typeof col.govQuotaSeats === 'number';
+                        const pct = hasRatio
+                          ? ((col.govQuotaSeats / col.totalApprovedSeats) * 100).toFixed(1)
+                          : null;
                         return (
                           <td key={col.id} className="p-4">
-                            <div className="flex flex-col gap-1">
-                              <span className="font-bold text-surface-800">{pct}% Government Quota</span>
-                              <div className="w-full bg-surface-100 rounded-full h-1.5 overflow-hidden">
-                                <div
-                                  className="bg-emerald-500 h-1.5 rounded-full"
-                                  style={{ width: `${pct}%` }}
-                                />
+                            {pct !== null ? (
+                              <div className="flex flex-col gap-1">
+                                <span className="font-bold text-surface-800">{pct}% Government Quota</span>
+                                <div className="w-full bg-surface-100 rounded-full h-1.5 overflow-hidden">
+                                  <div
+                                    className="bg-emerald-500 h-1.5 rounded-full"
+                                    style={{ width: `${pct}%` }}
+                                  />
+                                </div>
                               </div>
-                            </div>
+                            ) : (
+                              <span className="text-xs font-semibold text-surface-500">
+                                Intake not verified
+                              </span>
+                            )}
                           </td>
                         );
                       })}
@@ -815,7 +988,7 @@ function MedicalSeatsContent() {
                       {selectedForCompare.map((col) => (
                         <td key={col.id} className="p-4">
                           <span className="font-bold text-surface-900 bg-surface-100 px-2 py-0.5 rounded">
-                            {col.entranceExam}
+                            {col.entranceExam || 'NEET / State Counselling'}
                           </span>
                         </td>
                       ))}
@@ -826,12 +999,18 @@ function MedicalSeatsContent() {
                       <td className="p-3 font-semibold text-surface-600 bg-surface-50/80 sticky left-0 z-10">
                         Counselling Authorities
                       </td>
-                      {selectedForCompare.map((col) => (
-                        <td key={col.id} className="p-4 text-xs text-surface-600 leading-relaxed">
-                          <div>• <strong>KEA:</strong> 85% State Quota</div>
-                          <div>• <strong>MCC:</strong> 15% All India Quota</div>
-                        </td>
-                      ))}
+                      {selectedForCompare.map((col) => {
+                        const collegeState = col.state || 'Karnataka';
+                        return (
+                          <td key={col.id} className="p-4 text-xs text-surface-600 leading-relaxed">
+                            <div>
+                              • <strong>{collegeState === 'Karnataka' ? 'KEA' : `${collegeState} State Cell`}:</strong>{' '}
+                              85% State Quota
+                            </div>
+                            <div>• <strong>MCC:</strong> 15% All India Quota</div>
+                          </td>
+                        );
+                      })}
                     </tr>
 
                     {/* Fee Classification Guide */}
@@ -839,23 +1018,26 @@ function MedicalSeatsContent() {
                       <td className="p-3 font-semibold text-surface-600 bg-surface-50/80 sticky left-0 z-10">
                         Fee Structure Guide
                       </td>
-                      {selectedForCompare.map((col) => (
-                        <td key={col.id} className="p-4 text-xs text-surface-600 leading-relaxed">
-                          {col.managementType.includes('Government') ? (
-                            <span className="text-emerald-700 font-semibold">
-                              Subsidized State Govt Fees (~₹60,000/year for MBBS)
-                            </span>
-                          ) : col.managementType.includes('Deemed') ? (
-                            <span className="text-purple-700 font-semibold">
-                              Deemed University Tuition (~₹18L–₹25L/year)
-                            </span>
-                          ) : (
-                            <span className="text-amber-800 font-semibold">
-                              Govt Quota: ~₹1.4L/yr · Private Quota: ~₹11L–₹14L/yr
-                            </span>
-                          )}
-                        </td>
-                      ))}
+                      {selectedForCompare.map((col) => {
+                        const mgmt = col.managementType || col.management || col.type || '';
+                        return (
+                          <td key={col.id} className="p-4 text-xs text-surface-600 leading-relaxed">
+                            {mgmt.includes('Government') ? (
+                              <span className="text-emerald-700 font-semibold">
+                                Subsidized State Govt Fees (~₹60,000/year for MBBS)
+                              </span>
+                            ) : mgmt.includes('Deemed') ? (
+                              <span className="text-purple-700 font-semibold">
+                                Deemed University Tuition (~₹18L–₹25L/year)
+                              </span>
+                            ) : (
+                              <span className="text-amber-800 font-semibold">
+                                Govt Quota: ~₹1.4L/yr · Private Quota: ~₹11L–₹14L/yr
+                              </span>
+                            )}
+                          </td>
+                        );
+                      })}
                     </tr>
 
                     {/* Full Address */}
@@ -865,7 +1047,9 @@ function MedicalSeatsContent() {
                       </td>
                       {selectedForCompare.map((col) => (
                         <td key={col.id} className="p-4 text-xs text-surface-600">
-                          {col.address}
+                          {col.address ||
+                            [col.city, col.state].filter(Boolean).join(', ') ||
+                            'See Official Portal'}
                         </td>
                       ))}
                     </tr>
@@ -876,7 +1060,7 @@ function MedicalSeatsContent() {
               {/* Modal Footer */}
               <div className="bg-surface-50 p-4 sm:p-5 border-t border-surface-200 flex flex-wrap items-center justify-between gap-3 shrink-0">
                 <span className="text-xs text-surface-500 font-medium">
-                  Official seat matrices sourced from Karnataka Examination Authority (KEA).
+                  Official seat matrices sourced from KEA (Karnataka) and state / MCC counselling portals.
                 </span>
                 <div className="flex items-center gap-2">
                   <button
@@ -905,7 +1089,7 @@ function MedicalSeatsContent() {
 
 export default function MedicalSeatsPage() {
   return (
-    <Suspense fallback={<div className="min-h-screen bg-surface-50 p-10 text-center text-surface-500">Loading Karnataka Medical Colleges...</div>}>
+    <Suspense fallback={<div className="min-h-screen bg-surface-50 p-10 text-center text-surface-500">Loading Medical &amp; Allied Health Colleges...</div>}>
       <MedicalSeatsContent />
     </Suspense>
   );

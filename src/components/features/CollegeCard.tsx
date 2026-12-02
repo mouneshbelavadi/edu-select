@@ -13,6 +13,7 @@ import {
   CheckIcon,
   HeartIcon,
 } from '@/components/ui/Icons';
+import { formatFeeDisplay } from '@/lib/provenance';
 import toast from 'react-hot-toast';
 
 export interface CollegeCardData {
@@ -21,15 +22,15 @@ export interface CollegeCardData {
   slug: string;
   city: string;
   state: string;
-  type: string;
-  typeDetail?: string;
-  establishedYear?: number;
+  type: string | null;
+  typeDetail?: string | null;
+  establishedYear?: number | null;
   established?: number | null;
-  fees: number;
-  feesDisplay?: string;
-  feesIsEstimate?: boolean;
+  fees: number | null;
+  feesDisplay?: string | null;
+  feesIsEstimate?: boolean | null;
   rating: number | null;
-  ratingDisplay?: string;
+  ratingDisplay?: string | null;
   nirfRank2025?: number | null;
   nirfBand2025?: string | null;
   imageUrl?: string | null;
@@ -86,15 +87,16 @@ export const CollegeCard: React.FC<{ college: CollegeCardData }> = ({ college })
       ? 'government'
       : college.type === 'PRIVATE'
       ? 'private'
-      : 'deemed';
+      : college.type === 'DEEMED'
+      ? 'deemed'
+      : 'secondary';
 
-  const formattedFees =
-    college.feesDisplay ||
-    new Intl.NumberFormat('en-IN', {
-      style: 'currency',
-      currency: 'INR',
-      maximumFractionDigits: 0,
-    }).format(college.fees);
+  const feeDisplay = formatFeeDisplay(college.fees, {
+    feesDisplay: college.feesDisplay,
+    feesIsEstimate: college.feesIsEstimate,
+  });
+  const establishedYear = college.established || college.establishedYear;
+  const locationText = [college.city, college.state].filter(Boolean).join(', ');
 
   const nirfBadge = college.nirfRank2025 ? (
     <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800 bg-emerald-50 px-2.5 py-0.5 rounded-md border border-emerald-300">
@@ -118,15 +120,17 @@ export const CollegeCard: React.FC<{ college: CollegeCardData }> = ({ college })
         <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors" />
         <div className="relative z-10 flex flex-col items-center justify-center h-full text-center gap-1">
           <span className="text-xs font-semibold uppercase tracking-wider text-brand-200">
-            Estd. {college.established || college.establishedYear || 'N/A'}
+            {establishedYear ? `Estd. ${establishedYear}` : college.state}
           </span>
           <h3 className="font-bold text-lg text-white line-clamp-2 leading-tight group-hover:text-brand-300 transition-colors">
             {college.name}
           </h3>
-          <span className="text-xs text-surface-300 flex items-center justify-center gap-1">
-            <MapPinIcon className="w-3.5 h-3.5 text-surface-300 shrink-0" />
-            <span>{college.city}, {college.state}</span>
-          </span>
+          {locationText && (
+            <span className="text-xs text-surface-300 flex items-center justify-center gap-1">
+              <MapPinIcon className="w-3.5 h-3.5 text-surface-300 shrink-0" />
+              <span>{locationText}</span>
+            </span>
+          )}
         </div>
       </Link>
 
@@ -134,7 +138,7 @@ export const CollegeCard: React.FC<{ college: CollegeCardData }> = ({ college })
       <div className="p-5 flex-1 flex flex-col justify-between gap-4">
         <div className="flex flex-col gap-3">
           <div className="flex items-center justify-between gap-2 flex-wrap">
-            <Badge variant={badgeVariant}>{college.type}</Badge>
+            <Badge variant={badgeVariant}>{college.type || 'Ownership not recorded'}</Badge>
             {nirfBadge}
           </div>
 
@@ -145,12 +149,18 @@ export const CollegeCard: React.FC<{ college: CollegeCardData }> = ({ college })
             </div>
           )}
 
-          <div className="flex items-baseline justify-between border-t border-surface-100 pt-3">
-            <span className="text-xs text-surface-500 font-medium">Avg Annual Fee</span>
-            <div className="flex items-center gap-1.5">
-              <span className="text-sm font-bold text-surface-900">{formattedFees}</span>
-              {college.feesIsEstimate !== false && (
-                <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200">
+          <div className="flex items-baseline justify-between gap-2 border-t border-surface-100 pt-3">
+            <span className="text-xs text-surface-500 font-medium shrink-0">Avg Annual Fee</span>
+            <div className="flex items-center justify-end gap-1.5 text-right">
+              <span
+                className={`text-sm font-bold ${
+                  feeDisplay.isAvailable ? 'text-surface-900' : 'text-surface-600 font-semibold text-xs'
+                }`}
+              >
+                {feeDisplay.text}
+              </span>
+              {feeDisplay.isAvailable && feeDisplay.isEstimate && (
+                <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200 shrink-0">
                   Est.
                 </span>
               )}

@@ -1,0 +1,809 @@
+{
+  "meta": {
+    "category": "engineering",
+    "label": "Engineering & Technology",
+    "state": "Himachal Pradesh",
+    "stateSlug": "himachal-pradesh",
+    "count": 9,
+    "updatedAt": "2026-12-01T12:37:05.231Z"
+  },
+  "items": [
+    {
+      "id": "rc-himachal-pradesh-1",
+      "name": "IIT Mandi",
+      "slug": "iit-mandi-himachal-pradesh",
+      "city": "Mandi",
+      "state": "Himachal Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "Indian Institute of Technology - Institute of National Importance",
+      "institutionCategory": "IIT",
+      "rating": 4.6,
+      "ratingDisplay": "NIRF 2025 #26",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 26,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 200000,
+      "feesMax": 220000,
+      "feesDisplay": "≈ ₹2 Lakh/year tuition (₹1 Lakh/semester); fee remission for SC/ST/PwD and by family income (est. 2026)",
+      "feesIsEstimate": true,
+      "overview": "IIT Mandi is located in Mandi, Himachal Pradesh. Category: Indian Institute of Technology - Institute of National Importance. B.Tech admission: JEE Advanced (JoSAA). NIRF 2025 Engineering rank 26.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Advanced (JoSAA)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JA"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-himachal-pradesh-1-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-1-c2",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-1-c3",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-1-c4",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 4,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/himachal-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "himachal-pradesh",
+      "uid": "engineering:himachal-pradesh:rc-himachal-pradesh-1"
+    },
+    {
+      "id": "rc-himachal-pradesh-2",
+      "name": "NIT Hamirpur",
+      "slug": "nit-hamirpur-himachal-pradesh",
+      "city": "Hamirpur",
+      "state": "Himachal Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "National Institute of Technology - Institute of National Importance",
+      "institutionCategory": "NIT_NEW",
+      "rating": 4.3,
+      "ratingDisplay": "NIRF 2025 #97",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": 97,
+      "nirfBand2025": "1-100",
+      "nirfNote": null,
+      "fees": 125000,
+      "feesMax": 140000,
+      "feesDisplay": "≈ ₹1.25 Lakh/year tuition (₹62,500/semester); waivers by category and family income (est. 2026-27)",
+      "feesIsEstimate": true,
+      "overview": "NIT Hamirpur is located in Hamirpur, Himachal Pradesh. Category: National Institute of Technology - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). NIRF 2025 Engineering rank 97.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-himachal-pradesh-2-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-2-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-2-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-2-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-2-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/himachal-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "himachal-pradesh",
+      "uid": "engineering:himachal-pradesh:rc-himachal-pradesh-2"
+    },
+    {
+      "id": "rc-himachal-pradesh-3",
+      "name": "IIIT Una",
+      "slug": "iiit-una-himachal-pradesh",
+      "city": "Una",
+      "state": "Himachal Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "IIIT (Public-Private Partnership) - Institute of National Importance",
+      "institutionCategory": "IIIT_PPP",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 300000,
+      "feesDisplay": "≈ ₹1.5-3 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "IIIT Una is located in Una, Himachal Pradesh. Category: IIIT (Public-Private Partnership) - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-himachal-pradesh-3-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-3-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 2,
+      "affiliation": "Autonomous - Institute of National Importance (IIIT PPP Act 2017)",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/himachal-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "himachal-pradesh",
+      "uid": "engineering:himachal-pradesh:rc-himachal-pradesh-3"
+    },
+    {
+      "id": "rc-himachal-pradesh-4",
+      "name": "Jaypee University of Information Technology (JUIT)",
+      "slug": "jaypee-university-of-information-technology-juit-himachal-pradesh",
+      "city": "Waknaghat",
+      "state": "Himachal Pradesh",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Jaypee University of Information Technology (JUIT) is located in Waknaghat, Himachal Pradesh. Category: State Private University. B.Tech admission: JEE Main (JoSAA / CSAB). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-himachal-pradesh-4-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-4-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-4-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-4-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-4-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-4-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-4-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/himachal-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "himachal-pradesh",
+      "uid": "engineering:himachal-pradesh:rc-himachal-pradesh-4"
+    },
+    {
+      "id": "rc-himachal-pradesh-5",
+      "name": "University Institute of Technology, HPU",
+      "slug": "university-institute-of-technology-hpu-himachal-pradesh",
+      "city": "Shimla",
+      "state": "Himachal Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "State University / university engineering college",
+      "institutionCategory": "STATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "University Institute of Technology, HPU is located in Shimla, Himachal Pradesh. Category: State University / university engineering college. B.Tech admission: HP state counselling (JEE Main). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "HP state counselling (JEE Main)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-himachal-pradesh-5-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-5-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-5-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-5-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-5-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "State University",
+      "approval": "UGC / AICTE (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/himachal-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "himachal-pradesh",
+      "uid": "engineering:himachal-pradesh:rc-himachal-pradesh-5"
+    },
+    {
+      "id": "rc-himachal-pradesh-6",
+      "name": "Jawaharlal Nehru Government Engineering College",
+      "slug": "jawaharlal-nehru-government-engineering-college-himachal-pradesh",
+      "city": "Sundernagar",
+      "state": "Himachal Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "State Government engineering college",
+      "institutionCategory": "STATE",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "Jawaharlal Nehru Government Engineering College is located in Sundernagar, Himachal Pradesh. Category: State Government engineering college. B.Tech admission: HP state counselling (JEE Main). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "HP state counselling (JEE Main)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-himachal-pradesh-6-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-6-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-6-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-6-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-6-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Himachal Pradesh Technical University",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/himachal-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "himachal-pradesh",
+      "uid": "engineering:himachal-pradesh:rc-himachal-pradesh-6"
+    },
+    {
+      "id": "rc-himachal-pradesh-7",
+      "name": "Atal Bihari Vajpayee Government Institute of Engineering & Technology",
+      "slug": "atal-bihari-vajpayee-government-institute-of-engineering-and-technology-himachal-pradesh",
+      "city": "Pragatinagar (Shimla)",
+      "state": "Himachal Pradesh",
+      "type": "GOVERNMENT",
+      "typeDetail": "State Government engineering college",
+      "institutionCategory": "STATE",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 10000,
+      "feesMax": 100000,
+      "feesDisplay": "≈ ₹10,000-1 Lakh/year on government seats (est.)",
+      "feesIsEstimate": true,
+      "overview": "Atal Bihari Vajpayee Government Institute of Engineering & Technology is located in Pragatinagar (Shimla), Himachal Pradesh. Category: State Government engineering college. B.Tech admission: HP state counselling (JEE Main). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "HP state counselling (JEE Main)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "STATE"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-himachal-pradesh-7-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-7-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-7-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-7-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-7-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Himachal Pradesh Technical University",
+      "approval": "AICTE approved (verify)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/himachal-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "himachal-pradesh",
+      "uid": "engineering:himachal-pradesh:rc-himachal-pradesh-7"
+    },
+    {
+      "id": "rc-himachal-pradesh-8",
+      "name": "Chitkara University, Himachal Pradesh",
+      "slug": "chitkara-university-himachal-pradesh-himachal-pradesh",
+      "city": "Baddi",
+      "state": "Himachal Pradesh",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Chitkara University, Himachal Pradesh is located in Baddi, Himachal Pradesh. Category: State Private University. B.Tech admission: Own admission (verify). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Own admission (verify)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:Own admission (verify)"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-himachal-pradesh-8-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-8-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-8-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-8-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-8-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-8-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-8-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/himachal-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "himachal-pradesh",
+      "uid": "engineering:himachal-pradesh:rc-himachal-pradesh-8"
+    },
+    {
+      "id": "rc-himachal-pradesh-9",
+      "name": "Shoolini University",
+      "slug": "shoolini-university-himachal-pradesh",
+      "city": "Solan",
+      "state": "Himachal Pradesh",
+      "type": "PRIVATE",
+      "typeDetail": "State Private University",
+      "institutionCategory": "PRIVATE_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 150000,
+      "feesMax": 500000,
+      "feesDisplay": "≈ ₹1.5-5 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Shoolini University is located in Solan, Himachal Pradesh. Category: State Private University. B.Tech admission: Own admission (verify). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "Own admission (verify)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:Own admission (verify)"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-himachal-pradesh-9-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-9-c2",
+          "name": "B.Tech Artificial Intelligence and Machine Learning",
+          "branchCode": "AI",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-9-c3",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-9-c4",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-9-c5",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-9-c6",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-himachal-pradesh-9-c7",
+          "name": "B.Tech Biotechnology",
+          "branchCode": "BT",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 7,
+      "affiliation": "State Private University (UGC)",
+      "approval": "UGC (State Private University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/himachal-pradesh.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "himachal-pradesh",
+      "uid": "engineering:himachal-pradesh:rc-himachal-pradesh-9"
+    }
+  ]
+}

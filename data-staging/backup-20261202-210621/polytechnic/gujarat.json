@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "category": "polytechnic",
+    "label": "Polytechnic & Diploma Institutes",
+    "state": "Gujarat",
+    "stateSlug": "gujarat",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:45:40.151Z"
+  },
+  "items": [
+    {
+      "id": "poly-gj-001-ahmedabad",
+      "code": "GJ-POLY-001",
+      "name": "Government Polytechnic, Ahmedabad",
+      "city": "Ahmedabad",
+      "district": "Ahmedabad",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Computer Engineering",
+        "Diploma in Electrical Engineering",
+        "Diploma in IT"
+      ],
+      "entranceExam": "SSC Merit (ACPDC Gujarat)",
+      "officialWebsite": "https://gpahd.gujarat.gov.in",
+      "category": "polytechnic",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "polytechnic:gujarat:poly-gj-001-ahmedabad",
+      "slug": "government-polytechnic-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "poly-gj-002-vadodara",
+      "code": "GJ-POLY-002",
+      "name": "Government Polytechnic, Vadodara",
+      "city": "Vadodara",
+      "district": "Vadodara",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Electrical Engineering",
+        "Diploma in Electronics & Communication"
+      ],
+      "entranceExam": "SSC Merit (ACPDC Gujarat)",
+      "officialWebsite": "https://gpvadodara.gujarat.gov.in",
+      "category": "polytechnic",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "polytechnic:gujarat:poly-gj-002-vadodara",
+      "slug": "government-polytechnic-vadodara-vadodara"
+    },
+    {
+      "id": "poly-gj-003-surat",
+      "code": "GJ-POLY-003",
+      "name": "Dr. S. & S.S. Ghandhy College of Engineering & Technology (Polytechnic), Surat",
+      "city": "Surat",
+      "district": "Surat",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Electrical Engineering",
+        "Diploma in Textile Manufacturing"
+      ],
+      "entranceExam": "SSC Merit (ACPDC Gujarat)",
+      "officialWebsite": "https://www.gpgsurat.ac.in",
+      "category": "polytechnic",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "polytechnic:gujarat:poly-gj-003-surat",
+      "slug": "dr-s-and-s-s-ghandhy-college-of-engineering-and-technology-polytechnic-surat-surat"
+    },
+    {
+      "id": "poly-gj-004-rajkot",
+      "code": "GJ-POLY-004",
+      "name": "Government Polytechnic, Rajkot",
+      "city": "Rajkot",
+      "district": "Rajkot",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Computer Engineering",
+        "Diploma in Electrical Engineering"
+      ],
+      "entranceExam": "SSC Merit (ACPDC Gujarat)",
+      "officialWebsite": "https://www.gprajkot.ac.in",
+      "category": "polytechnic",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "polytechnic:gujarat:poly-gj-004-rajkot",
+      "slug": "government-polytechnic-rajkot-rajkot"
+    },
+    {
+      "id": "poly-gj-005-sbpi",
+      "code": "GJ-POLY-005",
+      "name": "Sir Bhavsinhji Polytechnic Institute, Bhavnagar",
+      "city": "Bhavnagar",
+      "district": "Bhavnagar",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Information Technology",
+        "Diploma in Automobile Engineering"
+      ],
+      "entranceExam": "SSC Merit (ACPDC Gujarat)",
+      "officialWebsite": "https://www.sbpi.ac.in",
+      "category": "polytechnic",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "polytechnic:gujarat:poly-gj-005-sbpi",
+      "slug": "sir-bhavsinhji-polytechnic-institute-bhavnagar-bhavnagar"
+    },
+    {
+      "id": "poly-gj-006-gandhinagar",
+      "code": "GJ-POLY-006",
+      "name": "Government Polytechnic, Gandhinagar",
+      "city": "Gandhinagar",
+      "district": "Gandhinagar",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Computer Engineering",
+        "Diploma in Information Technology",
+        "Diploma in Electrical Engineering",
+        "Diploma in Biomedical Engineering"
+      ],
+      "entranceExam": "SSC Merit (ACPDC Gujarat)",
+      "officialWebsite": "https://www.gpgandhinagar.ac.in",
+      "category": "polytechnic",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "polytechnic:gujarat:poly-gj-006-gandhinagar",
+      "slug": "government-polytechnic-gandhinagar-gandhinagar"
+    }
+  ]
+}

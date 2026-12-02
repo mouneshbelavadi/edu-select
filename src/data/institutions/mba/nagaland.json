@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Nagaland",
+    "stateSlug": "nagaland",
+    "count": 4,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "mba-nl-1-nu-mba",
+      "name": "Nagaland University - Department of Management",
+      "city": "Kohima",
+      "district": "Kohima",
+      "managementType": "Central Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "CAT / CMAT / MAT / CUET PG",
+      "affiliation": "Nagaland University (Central University)",
+      "approval": "UGC / AICTE",
+      "address": "Meriema, Kohima / Lumami, Zunheboto, Nagaland",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "overview": "Central university management department offering postgraduate MBA education in Nagaland.",
+      "category": "mba",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "mba:nagaland:mba-nl-1-nu-mba",
+      "slug": "mba-nl-nagaland-university-department-of-management-kohima",
+      "source_url": "https://nagalanduniversity.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "mba-nl-2-icfai-mba-nl",
+      "name": "The ICFAI University, Nagaland",
+      "city": "Dimapur",
+      "district": "Chümoukedima",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "IBSAT / CAT / Merit & PI",
+      "affiliation": "The ICFAI University, Nagaland",
+      "approval": "UGC",
+      "address": "6th Mile, Sovima, Chümoukedima, Dimapur, Nagaland",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "overview": "Private university campus near Dimapur offering a full-time 2-year MBA program.",
+      "category": "mba",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "mba:nagaland:mba-nl-2-icfai-mba-nl",
+      "slug": "mba-nl-the-icfai-university-nagaland-dimapur",
+      "source_url": "https://icfaiuniversity.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "mba-nl-3-st-joseph-univ-mba",
+      "name": "St. Joseph University",
+      "city": "Chümoukedima",
+      "district": "Chümoukedima",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "University Merit / Management Test",
+      "affiliation": "St. Joseph University, Nagaland",
+      "approval": "UGC",
+      "address": "Virgin Town, Ikishe Model Village, Chümoukedima, Nagaland",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "overview": "Private university in Chümoukedima offering postgraduate MBA studies.",
+      "category": "mba",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "mba:nagaland:mba-nl-3-st-joseph-univ-mba",
+      "slug": "mba-nl-st-joseph-university-ch-moukedima",
+      "source_url": "https://stjosephuniv.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "secondary",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "mba-nl-4-tgou-mba",
+      "name": "The Global Open University (TGOU)",
+      "city": "Dimapur",
+      "district": "Dimapur",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "Direct / Merit",
+      "affiliation": "The Global Open University, Nagaland",
+      "approval": "UGC",
+      "address": "Sodzulhou Village, Dimapur, Nagaland",
+      "coursesOffered": [
+        "MBA",
+        "MBA Hospital Administration"
+      ],
+      "overview": "State private university in Dimapur offering regular and flexible MBA specializations.",
+      "category": "mba",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "mba:nagaland:mba-nl-4-tgou-mba",
+      "slug": "mba-nl-the-global-open-university-tgou-dimapur",
+      "source_url": "https://nagaland.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

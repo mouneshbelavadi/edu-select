@@ -6,6 +6,7 @@ import useSWR from 'swr';
 import Link from 'next/link';
 import { useSession } from 'next-auth/react';
 import { CollegeCard, CollegeCardData } from '@/components/features/CollegeCard';
+import { useCompareStore } from '@/lib/store/useCompareStore';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
 import {
@@ -35,11 +36,13 @@ interface StudentProfile {
   stream: string;
   subjects: string[];
   primaryGoal?: string;
+  state?: string;
   completedAt?: string;
 }
 
 export default function SavedDashboardPage() {
   const { data: session } = useSession();
+  const { selectedColleges, removeCollege, clearColleges } = useCompareStore();
   const userName = session?.user?.name ? session.user.name.split(' ')[0] : 'there';
 
   const { data: collegesData, mutate: mutateColleges, isLoading: loadingColleges } = useSWR(
@@ -73,6 +76,18 @@ export default function SavedDashboardPage() {
       // ignore localStorage errors
     }
   }, []);
+
+  const handleResetProfile = () => {
+    setProfile(null);
+    try {
+      localStorage.removeItem('student_profile');
+      localStorage.removeItem('eduselect_student_profile');
+      localStorage.removeItem('onboarding_dismissed');
+      toast.success('Profile preferences cleared');
+    } catch {
+      // ignore
+    }
+  };
 
   const handleDismissBanner = () => {
     setIsBannerDismissed(true);
@@ -167,7 +182,7 @@ export default function SavedDashboardPage() {
             Welcome back, {userName}!
           </h1>
           <p className="text-sm text-slate-500 mt-1">
-            Your personal educational workspace, bookmarked institutions, and verified career roadmaps.
+            Your personal study planner, shortlisted institutions, saved comparisons, and quick links to tools.
           </p>
         </div>
 
@@ -198,7 +213,7 @@ export default function SavedDashboardPage() {
               Personalize Your Academic & Career Journey
             </h2>
             <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
-              Tell us where you are right now (Class 10th, 12th, Diploma, or Degree) to unlock verified cutoff chances, personalized college suggestions, and year-by-year career roadmaps.
+              Tell us your stage (Class 10th, 12th, Diploma, or Degree) and home state to pre-fill college filters, state guides, scholarship rules, and career roadmaps.
             </p>
           </div>
 
@@ -238,6 +253,11 @@ export default function SavedDashboardPage() {
                   {streamLabels[profile.stream] || profile.stream}
                 </span>
               )}
+              {profile.state && (
+                <span className="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 text-[11px] font-bold border border-emerald-200">
+                  {profile.state}
+                </span>
+              )}
             </div>
 
             {profile.subjects && profile.subjects.length > 0 && (
@@ -272,6 +292,62 @@ export default function SavedDashboardPage() {
             >
               Edit
             </Link>
+            <button
+              type="button"
+              onClick={handleResetProfile}
+              className="px-2.5 py-2 text-xs font-semibold text-slate-600 hover:text-red-700 hover:underline cursor-pointer"
+            >
+              Reset
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* 3b. LOCAL COMPARISON SHORTLIST (Works without login) */}
+      {selectedColleges.length > 0 && (
+        <div className="bg-white border border-indigo-200 rounded-3xl p-5 sm:p-6 flex flex-col gap-3 shadow-xs">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-2">
+              <ScaleIcon className="w-5 h-5 text-indigo-600" />
+              <h2 className="text-base font-black text-slate-900">
+                Current Comparison Tray ({selectedColleges.length}/4)
+              </h2>
+            </div>
+            <div className="flex items-center gap-2">
+              {selectedColleges.length >= 2 && (
+                <Link
+                  href={`/compare?ids=${encodeURIComponent(selectedColleges.map((c) => c.id).join(','))}`}
+                  className="px-3.5 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition-colors"
+                >
+                  Compare Now →
+                </Link>
+              )}
+              <button
+                type="button"
+                onClick={clearColleges}
+                className="px-3 py-1.5 rounded-xl border border-slate-200 text-xs font-semibold text-slate-600 hover:bg-slate-50 cursor-pointer"
+              >
+                Clear Tray
+              </button>
+            </div>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {selectedColleges.map((c) => (
+              <span
+                key={c.id}
+                className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-medium text-slate-800"
+              >
+                <span>{c.name}</span>
+                <button
+                  type="button"
+                  onClick={() => removeCollege(c.id)}
+                  className="text-slate-400 hover:text-red-600 font-bold cursor-pointer"
+                  aria-label={`Remove ${c.name} from comparison tray`}
+                >
+                  ✕
+                </button>
+              </span>
+            ))}
           </div>
         </div>
       )}
@@ -305,7 +381,7 @@ export default function SavedDashboardPage() {
                 AI Career Counsellor
               </h3>
               <p className="text-xs text-slate-500 mt-1 leading-relaxed">
-                Diagnostic recommendations and year-by-year roadmaps using verified data.
+                Grounded Q&amp;A across state portals, exams, scholarships, careers, and institution records.
               </p>
             </div>
             <span className="text-xs font-bold text-blue-600 flex items-center gap-1 group-hover:underline">
@@ -357,7 +433,7 @@ export default function SavedDashboardPage() {
                 Cutoff Predictor
               </h3>
               <p className="text-xs text-slate-500 mt-1 leading-relaxed">
-                Rank-based branch matching across 455 Karnataka engineering colleges.
+                Historical KEA cutoff lookup across 242 Karnataka engineering colleges (reference estimates only).
               </p>
             </div>
             <span className="text-xs font-bold text-blue-600 flex items-center gap-1 group-hover:underline">
@@ -375,7 +451,7 @@ export default function SavedDashboardPage() {
                 <GraduationCapIcon className="w-5 h-5" />
               </div>
               <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200">
-                455 Verified
+                28 States
               </span>
             </div>
             <div>
@@ -383,7 +459,7 @@ export default function SavedDashboardPage() {
                 College Directory
               </h3>
               <p className="text-xs text-slate-500 mt-1 leading-relaxed">
-                Official government fees, seat matrices, campus placements, and rankings.
+                Compare NIRF standings, accepted exams, listed fees where available, and branches.
               </p>
             </div>
             <span className="text-xs font-bold text-blue-600 flex items-center gap-1 group-hover:underline">
@@ -424,7 +500,7 @@ export default function SavedDashboardPage() {
             <div className="flex items-center gap-2 flex-wrap justify-center pt-1">
               <Link href="/colleges">
                 <Button variant="primary" size="sm" className="font-bold text-xs">
-                  Explore 455 Colleges
+                  Explore Engineering Colleges
                 </Button>
               </Link>
               <Link href="/careers">

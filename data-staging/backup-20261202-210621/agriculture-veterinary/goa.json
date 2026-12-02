@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Goa",
+    "stateSlug": "goa",
+    "count": 1,
+    "updatedAt": "2026-12-02T12:45:40.124Z"
+  },
+  "items": [
+    {
+      "id": "agri-ga-001-ccari",
+      "code": "GA-AGRI-001",
+      "name": "ICAR - Central Coastal Agricultural Research Institute (CCARI), Ela, Old Goa",
+      "city": "Old Goa",
+      "course": "Agricultural Research & Training",
+      "discipline": "Agriculture",
+      "managementType": "Government (ICAR)",
+      "totalApprovedSeats": null,
+      "entranceExam": "ICAR AIEEA / State Quota",
+      "coursesOffered": [
+        "Coastal Agricultural Research",
+        "ICAR Training & Extension"
+      ],
+      "officialWebsite": "https://ccari.icar.gov.in",
+      "category": "agriculture-veterinary",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "agriculture-veterinary:goa:agri-ga-001-ccari",
+      "slug": "icar-central-coastal-agricultural-research-institute-ccari-ela-old-goa-old-goa"
+    }
+  ]
+}

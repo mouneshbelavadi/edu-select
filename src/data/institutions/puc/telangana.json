@@ -1,0 +1,590 @@
+{
+  "meta": {
+    "category": "puc",
+    "label": "Pre-University (PU / 11th-12th)",
+    "state": "Telangana",
+    "stateSlug": "telangana",
+    "count": 28,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "puc-ts-001-gjc-aliya",
+      "uid": "puc:telangana:puc-ts-001-gjc-aliya",
+      "slug": "puc-ts-government-junior-college-aliya-hyderabad",
+      "code": "PUC-TS-01",
+      "name": "Government Junior College (Aliya), Hyderabad",
+      "district": "Hyderabad",
+      "city": "Hyderabad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-002-gjc-nampally",
+      "uid": "puc:telangana:puc-ts-002-gjc-nampally",
+      "slug": "puc-ts-government-junior-college-boys-nampally",
+      "code": "PUC-TS-02",
+      "name": "Government Junior College (Boys), Nampally",
+      "district": "Hyderabad",
+      "city": "Hyderabad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-003-bjr-gjc-golconda",
+      "uid": "puc:telangana:puc-ts-003-bjr-gjc-golconda",
+      "slug": "puc-ts-b-j-r-government-junior-college-girls-golconda",
+      "code": "PUC-TS-03",
+      "name": "B.J.R. Government Junior College (Girls), Golconda",
+      "district": "Hyderabad",
+      "city": "Hyderabad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-004-tsrjc-hasanparthy",
+      "uid": "puc:telangana:puc-ts-004-tsrjc-hasanparthy",
+      "slug": "puc-ts-telangana-state-residential-junior-college-tsrjc-girls-hasanparthy",
+      "code": "PUC-TS-04",
+      "name": "Telangana State Residential Junior College (TSRJC Girls), Hasanparthy",
+      "district": "Hanumakonda",
+      "city": "Hanumakonda",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-005-pingali-wjc-waddepally",
+      "uid": "puc:telangana:puc-ts-005-pingali-wjc-waddepally",
+      "slug": "puc-ts-government-pingali-women-s-junior-college-waddepally",
+      "code": "PUC-TS-05",
+      "name": "Government Pingali Women's Junior College, Waddepally",
+      "district": "Hanumakonda",
+      "city": "Hanumakonda",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-006-tsrjc-pochampad",
+      "uid": "puc:telangana:puc-ts-006-tsrjc-pochampad",
+      "slug": "puc-ts-telangana-state-residential-junior-college-tsrjc-boys-pochampad",
+      "code": "PUC-TS-06",
+      "name": "Telangana State Residential Junior College (TSRJC Boys), Pochampad",
+      "district": "Nizamabad",
+      "city": "Nizamabad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-007-tsrjc-peddapur",
+      "uid": "puc:telangana:puc-ts-007-tsrjc-peddapur",
+      "slug": "puc-ts-telangana-state-residential-junior-college-tsrjc-boys-peddapur-camp",
+      "code": "PUC-TS-07",
+      "name": "Telangana State Residential Junior College (TSRJC Boys), Peddapur Camp",
+      "district": "Jagtial",
+      "city": "Jagtial",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-008-tsrjc-nerella",
+      "uid": "puc:telangana:puc-ts-008-tsrjc-nerella",
+      "slug": "puc-ts-telangana-state-residential-junior-college-tsrjc-girls-nerella",
+      "code": "PUC-TS-08",
+      "name": "Telangana State Residential Junior College (TSRJC Girls), Nerella",
+      "district": "Rajanna Sircilla",
+      "city": "Rajanna Sircilla",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-009-tsrjc-sarvail",
+      "uid": "puc:telangana:puc-ts-009-tsrjc-sarvail",
+      "slug": "puc-ts-telangana-state-residential-junior-college-tsrjc-boys-sarvail",
+      "code": "PUC-TS-09",
+      "name": "Telangana State Residential Junior College (TSRJC Boys), Sarvail",
+      "district": "Yadadri Bhuvanagiri",
+      "city": "Yadadri Bhuvanagiri",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-010-tsrjc-borabanda",
+      "uid": "puc:telangana:puc-ts-010-tsrjc-borabanda",
+      "slug": "puc-ts-telangana-state-residential-junior-college-tsrjc-borabanda",
+      "code": "PUC-TS-10",
+      "name": "Telangana State Residential Junior College (TSRJC), Borabanda",
+      "district": "Hyderabad",
+      "city": "Hyderabad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-011-tsrjc-zaheerabad",
+      "uid": "puc:telangana:puc-ts-011-tsrjc-zaheerabad",
+      "slug": "puc-ts-telangana-state-residential-junior-college-tsrjc-girls-zaheerabad",
+      "code": "PUC-TS-11",
+      "name": "Telangana State Residential Junior College (TSRJC Girls), Zaheerabad",
+      "district": "Sangareddy",
+      "city": "Sangareddy",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-012-tsrjc-enkoor",
+      "uid": "puc:telangana:puc-ts-012-tsrjc-enkoor",
+      "slug": "puc-ts-telangana-state-residential-junior-college-tsrjc-boys-enkoor",
+      "code": "PUC-TS-12",
+      "name": "Telangana State Residential Junior College (TSRJC Boys), Enkoor",
+      "district": "Khammam",
+      "city": "Khammam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-013-tsrjc-burgampahad",
+      "uid": "puc:telangana:puc-ts-013-tsrjc-burgampahad",
+      "slug": "puc-ts-telangana-state-residential-junior-college-tsrjc-girls-burgampahad",
+      "code": "PUC-TS-13",
+      "name": "Telangana State Residential Junior College (TSRJC Girls), Burgampahad",
+      "district": "Bhadradri Kothagudem",
+      "city": "Bhadradri Kothagudem",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-014-tsrjc-tatipally",
+      "uid": "puc:telangana:puc-ts-014-tsrjc-tatipally",
+      "slug": "puc-ts-telangana-state-residential-junior-college-tsrjc-girls-tatipally",
+      "code": "PUC-TS-14",
+      "name": "Telangana State Residential Junior College (TSRJC Girls), Tatipally",
+      "district": "Jagtial",
+      "city": "Jagtial",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-015-mjptbcwr-jc-lmd-karimnagar",
+      "uid": "puc:telangana:puc-ts-015-mjptbcwr-jc-lmd-karimnagar",
+      "slug": "puc-ts-mjptbcwr-junior-college-girls-lmd-colony-karimnagar",
+      "code": "PUC-TS-15",
+      "name": "MJPTBCWR Junior College (Girls), LMD Colony, Thimmapur",
+      "district": "Karimnagar",
+      "city": "Karimnagar",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-016-mjptbcwr-jc-bonakal",
+      "uid": "puc:telangana:puc-ts-016-mjptbcwr-jc-bonakal",
+      "slug": "puc-ts-mjptbcwr-junior-college-boys-bonakal",
+      "code": "PUC-TS-16",
+      "name": "MJPTBCWR Junior College (Boys), Bonakal",
+      "district": "Khammam",
+      "city": "Khammam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-017-mjptbcwr-jc-nakrekal",
+      "uid": "puc:telangana:puc-ts-017-mjptbcwr-jc-nakrekal",
+      "slug": "puc-ts-mjptbcwr-junior-college-boys-nakrekal",
+      "code": "PUC-TS-17",
+      "name": "MJPTBCWR Junior College (Boys), Nakrekal",
+      "district": "Nalgonda",
+      "city": "Nalgonda",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-018-mjptbcwr-jc-burugupally",
+      "uid": "puc:telangana:puc-ts-018-mjptbcwr-jc-burugupally",
+      "slug": "puc-ts-mjptbcwr-junior-college-boys-burugupally",
+      "code": "PUC-TS-18",
+      "name": "MJPTBCWR Junior College (Boys), Burugupally",
+      "district": "Mahabubnagar",
+      "city": "Mahabubnagar",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-019-mjptbcwr-jc-gajwel",
+      "uid": "puc:telangana:puc-ts-019-mjptbcwr-jc-gajwel",
+      "slug": "puc-ts-mjptbcwr-junior-college-girls-gajwel",
+      "code": "PUC-TS-19",
+      "name": "MJPTBCWR Junior College (Girls), Gajwel",
+      "district": "Siddipet",
+      "city": "Siddipet",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-020-mjptbcwr-jc-tuniki",
+      "uid": "puc:telangana:puc-ts-020-mjptbcwr-jc-tuniki",
+      "slug": "puc-ts-mjptbcwr-junior-college-boys-tuniki",
+      "code": "PUC-TS-20",
+      "name": "MJPTBCWR Junior College (Boys), Tuniki",
+      "district": "Medak",
+      "city": "Medak",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-021-mjptbcwr-jc-adilabad",
+      "uid": "puc:telangana:puc-ts-021-mjptbcwr-jc-adilabad",
+      "slug": "puc-ts-mjptbcwr-junior-college-girls-adilabad",
+      "code": "PUC-TS-21",
+      "name": "MJPTBCWR Junior College (Girls), Adilabad",
+      "district": "Adilabad",
+      "city": "Adilabad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-022-gjc-boys-karimnagar",
+      "uid": "puc:telangana:puc-ts-022-gjc-boys-karimnagar",
+      "slug": "puc-ts-government-junior-college-boys-karimnagar",
+      "code": "PUC-TS-22",
+      "name": "Government Junior College (Boys), Karimnagar",
+      "district": "Karimnagar",
+      "city": "Karimnagar",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-023-gjc-boys-khammam",
+      "uid": "puc:telangana:puc-ts-023-gjc-boys-khammam",
+      "slug": "puc-ts-government-junior-college-for-boys-khammam",
+      "code": "PUC-TS-23",
+      "name": "Government Junior College for Boys, Khammam",
+      "district": "Khammam",
+      "city": "Khammam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-024-gjc-boys-nalgonda",
+      "uid": "puc:telangana:puc-ts-024-gjc-boys-nalgonda",
+      "slug": "puc-ts-government-junior-college-for-boys-nalgonda",
+      "code": "PUC-TS-24",
+      "name": "Government Junior College for Boys, Nalgonda",
+      "district": "Nalgonda",
+      "city": "Nalgonda",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-025-gjc-boys-mahabubnagar",
+      "uid": "puc:telangana:puc-ts-025-gjc-boys-mahabubnagar",
+      "slug": "puc-ts-government-junior-college-for-boys-mahabubnagar",
+      "code": "PUC-TS-25",
+      "name": "Government Junior College for Boys, Mahabubnagar",
+      "district": "Mahabubnagar",
+      "city": "Mahabubnagar",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-026-gjc-boys-adilabad",
+      "uid": "puc:telangana:puc-ts-026-gjc-boys-adilabad",
+      "slug": "puc-ts-government-junior-college-boys-adilabad",
+      "code": "PUC-TS-26",
+      "name": "Government Junior College (Boys), Adilabad",
+      "district": "Adilabad",
+      "city": "Adilabad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-027-gjc-sangareddy",
+      "uid": "puc:telangana:puc-ts-027-gjc-sangareddy",
+      "slug": "puc-ts-government-junior-college-sangareddy",
+      "code": "PUC-TS-27",
+      "name": "Government Junior College, Sangareddy",
+      "district": "Sangareddy",
+      "city": "Sangareddy",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ts-028-gjc-bhongir",
+      "uid": "puc:telangana:puc-ts-028-gjc-bhongir",
+      "slug": "puc-ts-government-junior-college-bhongir",
+      "code": "PUC-TS-28",
+      "name": "Government Junior College, Bhongir",
+      "district": "Yadadri Bhuvanagiri",
+      "city": "Yadadri Bhuvanagiri",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TGBIE",
+      "category": "puc",
+      "state": "Telangana",
+      "stateSlug": "telangana",
+      "needsReview": true
+    }
+  ]
+}

@@ -862,7 +862,7 @@ export default async function CareerDetailPage({ params, searchParams }: CareerP
                     <span>{collegesHeading}</span>
                   </h2>
                   <p className="text-xs text-slate-500 mt-0.5">
-                    Ranked by verified NIRF 2025 ranking and state counseling cutoffs
+                    Ordered by NIRF 2025 standing where available (verify state counselling cutoffs on official portals)
                   </p>
                 </div>
                 <Link

@@ -27,9 +27,9 @@ const fraunces = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://careers.vtuadda.com'),
-  title: 'EduSelect — Find Your Best Engineering College & Career Path in India',
+  title: 'EduSelect — College Discovery, Pathways & Exam Guidance for India',
   description:
-    'Explore 450+ top engineering colleges across 28 Indian states. Discover career pathways, compare institutions, predict cutoffs, and plan your engineering future.',
+    'Explore 26,900+ institutions across 10 categories and 28 Indian states. Compare colleges, plan career pathways, review exams, and verify official admission sources.',
 };
 
 export default function RootLayout({

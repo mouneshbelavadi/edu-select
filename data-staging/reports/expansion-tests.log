@@ -1,0 +1,14 @@
+✔ python shared normalizer, pincode validation, state canonicalization, stable ids, and fuzzy thresholds (229.7171ms)
+✔ merge helper never overwrites non-empty fields (0.3676ms)
+✔ Karnataka institution files remain completely unmodified (15.588ms)
+✔ live shaping never invents missing ownership, courses, location or exams (10.3263ms)
+✔ seat counts need explicit verification and a seat source (0.7656ms)
+✔ official AYUSH candidates without published UG seats do not claim an undergraduate course (38.0398ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 537.8585

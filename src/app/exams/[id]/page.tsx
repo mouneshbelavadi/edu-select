@@ -76,12 +76,12 @@ export default function ExamPage({ params }: { params: { id: string } }) {
       <DataTrustBadge data={{}} />
 
       <aside
-        aria-label="Legacy verification disclaimer"
+        aria-label="Historical verification disclaimer"
         className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950 space-y-1.5"
       >
-        <p className="font-semibold"><T>{"Legacy curated record — check current official notifications"}</T></p>
+        <p className="font-semibold"><T>{"Historical reference record — check current official notifications"}</T></p>
         <p>
-          <T>{"This legacy record has not yet been individually verified for the current admissions cycle. Always confirm current eligibility, dates, age limits, fees, and application instructions directly on the official conducting body portal."}</T>{' '}
+          <T>{"This historical reference record has not yet been individually verified for the current admissions cycle. Always confirm current eligibility, dates, age limits, fees, and application instructions directly on the official conducting body portal."}</T>{' '}
           (<T>{"Compiled:"}</T> {exams.meta.compiledOn})
         </p>
       </aside>
@@ -180,7 +180,7 @@ export default function ExamPage({ params }: { params: { id: string } }) {
                 </>
               ) : (
                 <span className="text-slate-600">
-                  <T>{"Not recorded in this legacy entry. Check verified state portals or national testing agency notices."}</T>
+                  <T>{"Not recorded in this reference entry. Check verified state portals or national testing agency notices."}</T>
                 </span>
               )}
             </dd>

@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "category": "engineering",
+    "label": "Engineering & Technology",
+    "state": "Mizoram",
+    "stateSlug": "mizoram",
+    "count": 2,
+    "updatedAt": "2026-12-01T12:37:05.234Z"
+  },
+  "items": [
+    {
+      "id": "rc-mizoram-1",
+      "name": "NIT Mizoram",
+      "slug": "nit-mizoram-mizoram",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "type": "GOVERNMENT",
+      "typeDetail": "National Institute of Technology - Institute of National Importance",
+      "institutionCategory": "NIT_NEW",
+      "rating": 4.1,
+      "ratingDisplay": "NIRF 2025 band 101-150",
+      "ratingBasis": "Derived from NIRF 2025 Engineering rank band (≤10→4.9, ≤25→4.8, ≤50→4.6, ≤75→4.4, ≤100→4.3, 101-150→4.1, 151-200→4.0); null when not ranked",
+      "nirfRank2025": null,
+      "nirfBand2025": "101-150",
+      "nirfNote": null,
+      "fees": 125000,
+      "feesMax": 140000,
+      "feesDisplay": "≈ ₹1.25 Lakh/year tuition (₹62,500/semester); waivers by category and family income (est. 2026-27)",
+      "feesIsEstimate": true,
+      "overview": "NIT Mizoram is located in Aizawl, Mizoram. Category: National Institute of Technology - Institute of National Importance. B.Tech admission: JEE Main (JoSAA / CSAB). NIRF 2025 Engineering rank band 101-150.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "JM"
+      ],
+      "routeNote": null,
+      "courses": [
+        {
+          "id": "rc-mizoram-1-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-mizoram-1-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-mizoram-1-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-mizoram-1-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-mizoram-1-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Institute of National Importance (Act of Parliament)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "partially-verified",
+      "imageUrl": "/images/states/mizoram.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "mizoram",
+      "uid": "engineering:mizoram:rc-mizoram-1"
+    },
+    {
+      "id": "rc-mizoram-2",
+      "name": "Mizoram University - School of Engineering & Technology",
+      "slug": "mizoram-university-school-of-engineering-and-technology-mizoram",
+      "city": "Aizawl",
+      "state": "Mizoram",
+      "type": "GOVERNMENT",
+      "typeDetail": "Central University (engineering school / faculty)",
+      "institutionCategory": "CENTRAL_UNIV",
+      "rating": null,
+      "ratingDisplay": "Not in NIRF 2025 top 100",
+      "ratingBasis": null,
+      "nirfRank2025": null,
+      "nirfBand2025": null,
+      "nirfNote": null,
+      "fees": 20000,
+      "feesMax": 125000,
+      "feesDisplay": "≈ ₹20,000-1.25 Lakh/year (est.)",
+      "feesIsEstimate": true,
+      "overview": "Mizoram University - School of Engineering & Technology is located in Aizawl, Mizoram. Category: Central University (engineering school / faculty). B.Tech admission: MZUEEE, JEE Main (JoSAA / CSAB). Not in the NIRF 2025 Engineering top 100.",
+      "placementText": "Official placement statistics (UG 4-year median salary, students placed) are published in the institute's NIRF Data Capturing System file on nirfindia.org - check the latest year before quoting.",
+      "placementStats": null,
+      "reviewsText": "Student reviews not yet collected on EduSelect.",
+      "entranceExams": [
+        {
+          "exam": "MZUEEE",
+          "code": "Accepted"
+        },
+        {
+          "exam": "JEE Main (JoSAA / CSAB)",
+          "code": "Accepted"
+        }
+      ],
+      "admissionRoutes": [
+        "OWN:MZUEEE",
+        "JM"
+      ],
+      "routeNote": "About 50% seats via JEE Main and the rest via MZUEEE",
+      "courses": [
+        {
+          "id": "rc-mizoram-2-c1",
+          "name": "B.Tech Computer Science and Engineering",
+          "branchCode": "CSE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-mizoram-2-c2",
+          "name": "B.Tech Electronics and Communication Engineering",
+          "branchCode": "ECE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-mizoram-2-c3",
+          "name": "B.Tech Electrical (and Electronics) Engineering",
+          "branchCode": "EEE",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-mizoram-2-c4",
+          "name": "B.Tech Mechanical Engineering",
+          "branchCode": "ME",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        },
+        {
+          "id": "rc-mizoram-2-c5",
+          "name": "B.Tech Civil Engineering",
+          "branchCode": "CIVIL",
+          "duration": "4 Years",
+          "feesDisplay": "As per institute fee (see college fees)"
+        }
+      ],
+      "coursesNote": "Typical core B.Tech branches for this type of institution - verify the exact branch list and intake on the official website before publishing.",
+      "totalBranchesOffered": 5,
+      "affiliation": "Central University",
+      "approval": "UGC (Central University)",
+      "established": null,
+      "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "verificationStatus": "needs-verification",
+      "imageUrl": "/images/states/mizoram.webp",
+      "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
+      ],
+      "isRealData": true,
+      "category": "engineering",
+      "stateSlug": "mizoram",
+      "uid": "engineering:mizoram:rc-mizoram-2"
+    }
+  ]
+}

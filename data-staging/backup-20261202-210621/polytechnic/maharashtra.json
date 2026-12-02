@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "category": "polytechnic",
+    "label": "Polytechnic & Diploma Institutes",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "count": 7,
+    "updatedAt": "2026-12-02T12:45:40.154Z"
+  },
+  "items": [
+    {
+      "id": "poly-mh-001-mumbai",
+      "code": "MH-POLY-001",
+      "name": "Government Polytechnic, Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai Suburban",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Computer Engineering",
+        "Diploma in Electrical Engineering",
+        "Diploma in Electronics"
+      ],
+      "entranceExam": "SSC Merit (DTE Maharashtra CAP)",
+      "officialWebsite": "https://gpmumbai.ac.in",
+      "category": "polytechnic",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "polytechnic:maharashtra:poly-mh-001-mumbai",
+      "slug": "government-polytechnic-mumbai-mumbai"
+    },
+    {
+      "id": "poly-mh-002-pune",
+      "code": "MH-POLY-002",
+      "name": "Government Polytechnic, Pune",
+      "city": "Pune",
+      "district": "Pune",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Computer Engineering",
+        "Diploma in E&TC",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Electrical Engineering"
+      ],
+      "entranceExam": "SSC Merit (DTE Maharashtra CAP)",
+      "officialWebsite": "https://gppune.ac.in",
+      "category": "polytechnic",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "polytechnic:maharashtra:poly-mh-002-pune",
+      "slug": "government-polytechnic-pune-pune"
+    },
+    {
+      "id": "poly-mh-003-nagpur",
+      "code": "MH-POLY-003",
+      "name": "Government Polytechnic, Nagpur",
+      "city": "Nagpur",
+      "district": "Nagpur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Electrical Engineering",
+        "Diploma in Computer Engineering"
+      ],
+      "entranceExam": "SSC Merit (DTE Maharashtra CAP)",
+      "officialWebsite": "https://gpnagpur.ac.in",
+      "category": "polytechnic",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "polytechnic:maharashtra:poly-mh-003-nagpur",
+      "slug": "government-polytechnic-nagpur-nagpur"
+    },
+    {
+      "id": "poly-mh-004-nashik",
+      "code": "MH-POLY-004",
+      "name": "Government Polytechnic, Nashik",
+      "city": "Nashik",
+      "district": "Nashik",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Computer Technology",
+        "Diploma in Electrical Engineering"
+      ],
+      "entranceExam": "SSC Merit (DTE Maharashtra CAP)",
+      "officialWebsite": "https://www.gpnashik.ac.in",
+      "category": "polytechnic",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "polytechnic:maharashtra:poly-mh-004-nashik",
+      "slug": "government-polytechnic-nashik-nashik"
+    },
+    {
+      "id": "poly-mh-005-aurangabad",
+      "code": "MH-POLY-005",
+      "name": "Government Polytechnic, Chhatrapati Sambhajinagar (Aurangabad)",
+      "city": "Chhatrapati Sambhajinagar",
+      "district": "Chhatrapati Sambhajinagar",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Computer Engineering",
+        "Diploma in Electrical Engineering"
+      ],
+      "entranceExam": "SSC Merit (DTE Maharashtra CAP)",
+      "officialWebsite": "https://www.gpabad.ac.in",
+      "category": "polytechnic",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "polytechnic:maharashtra:poly-mh-005-aurangabad",
+      "slug": "government-polytechnic-chhatrapati-sambhajinagar-aurangabad-chhatrapati-sambhajinagar"
+    },
+    {
+      "id": "poly-mh-006-kolhapur",
+      "code": "MH-POLY-006",
+      "name": "Government Polytechnic, Kolhapur",
+      "city": "Kolhapur",
+      "district": "Kolhapur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Information Technology",
+        "Diploma in Electronics"
+      ],
+      "entranceExam": "SSC Merit (DTE Maharashtra CAP)",
+      "officialWebsite": "https://www.gpkolhapur.ac.in",
+      "category": "polytechnic",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "polytechnic:maharashtra:poly-mh-006-kolhapur",
+      "slug": "government-polytechnic-kolhapur-kolhapur"
+    },
+    {
+      "id": "poly-mh-007-amravati",
+      "code": "MH-POLY-007",
+      "name": "Government Polytechnic, Amravati",
+      "city": "Amravati",
+      "district": "Amravati",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Electrical Engineering",
+        "Diploma in Computer Engineering"
+      ],
+      "entranceExam": "SSC Merit (DTE Maharashtra CAP)",
+      "officialWebsite": "https://www.gpamravati.ac.in",
+      "category": "polytechnic",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "polytechnic:maharashtra:poly-mh-007-amravati",
+      "slug": "government-polytechnic-amravati-amravati"
+    }
+  ]
+}

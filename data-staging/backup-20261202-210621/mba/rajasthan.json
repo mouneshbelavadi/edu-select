@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Rajasthan",
+    "stateSlug": "rajasthan",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:44:57.604Z"
+  },
+  "items": [
+    {
+      "id": "mba-rj-01-iim-udaipur",
+      "uid": "mba:rajasthan:mba-rj-01-iim-udaipur",
+      "slug": "indian-institute-of-management-iim-udaipur-udaipur",
+      "code": "MBA-RJ-01",
+      "name": "Indian Institute of Management (IIM) Udaipur",
+      "city": "Udaipur",
+      "district": "Udaipur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA",
+        "MBA Global Supply Chain Management",
+        "MBA Digital Enterprise Management"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://www.iimu.ac.in",
+      "category": "mba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://www.iimu.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-rj-02-mnit-jaipur-dms",
+      "uid": "mba:rajasthan:mba-rj-02-mnit-jaipur-dms",
+      "slug": "mnit-jaipur-department-of-management-studies-jaipur",
+      "code": "MBA-RJ-02",
+      "name": "MNIT Jaipur - Department of Management Studies",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / CMAT",
+      "officialWebsite": "https://www.mnit.ac.in",
+      "category": "mba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://www.mnit.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-rj-03-rapim-jaipur",
+      "uid": "mba:rajasthan:mba-rj-03-rapim-jaipur",
+      "slug": "r-a-podar-institute-of-management-rapim-university-of-rajasthan-jaipur",
+      "code": "MBA-RJ-03",
+      "name": "R.A. Podar Institute of Management (RAPIM), University of Rajasthan",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA",
+        "MBA Services Management"
+      ],
+      "entranceExam": "PIM-MAT / CAT",
+      "officialWebsite": "https://www.rapim.ac.in/",
+      "category": "mba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://www.rapim.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-rj-04-fms-mlsu-udaipur",
+      "uid": "mba:rajasthan:mba-rj-04-fms-mlsu-udaipur",
+      "slug": "faculty-of-management-studies-fms-mohanlal-sukhadia-university-udaipur",
+      "code": "MBA-RJ-04",
+      "name": "Faculty of Management Studies (FMS), Mohanlal Sukhadia University",
+      "city": "Udaipur",
+      "district": "Udaipur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CMAT / RMAT",
+      "officialWebsite": "http://www.fmsudaipur.org/",
+      "category": "mba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://hte.rajasthan.gov.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-rj-05-iihmr-jaipur",
+      "uid": "mba:rajasthan:mba-rj-05-iihmr-jaipur",
+      "slug": "iihmr-university-jaipur-jaipur",
+      "code": "MBA-RJ-05",
+      "name": "IIHMR University, Jaipur",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "MBA Hospital & Health Management",
+        "MBA Pharmaceutical Management"
+      ],
+      "entranceExam": "CAT / MAT / CMAT / IIHMR-U MAT",
+      "officialWebsite": "https://iihmr.edu.in/",
+      "category": "mba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://iihmr.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-rj-06-taxila-jaipur",
+      "uid": "mba:rajasthan:mba-rj-06-taxila-jaipur",
+      "slug": "taxila-business-school-jaipur-jaipur",
+      "code": "MBA-RJ-06",
+      "name": "Taxila Business School, Jaipur",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT",
+      "officialWebsite": "https://taxila.in",
+      "category": "mba",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://taxila.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Manipur",
+    "stateSlug": "manipur",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:45:40.165Z"
+  },
+  "items": [
+    {
+      "id": "law-mn-01-lms-law-college",
+      "uid": "law:manipur:law-mn-01-lms-law-college",
+      "slug": "law-mn-l-m-s-law-college-imphal-imphal",
+      "name": "L.M.S. Law College, Imphal",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "Government",
+      "coursesOffered": [
+        "3-Year LL.B.",
+        "LL.M."
+      ],
+      "entranceExam": "DMU / Institutional Entrance",
+      "affiliation": "Dhanamanjuri University (DMU)",
+      "approval": "Bar Council of India (BCI)",
+      "source_url": "https://lmslawcollege.ac.in",
+      "category": "law",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "law-mn-02-royal-academy-law-oinam",
+      "uid": "law:manipur:law-mn-02-royal-academy-law-oinam",
+      "slug": "law-mn-royal-academy-of-law-oinam-oinam",
+      "name": "Royal Academy of Law, Oinam",
+      "city": "Oinam",
+      "district": "Bishnupur",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "3-Year LL.B.",
+        "5-Year B.A. LL.B."
+      ],
+      "entranceExam": "Institutional / Merit",
+      "affiliation": "Manipur University",
+      "approval": "Bar Council of India (BCI)",
+      "source_url": "https://manipuruniv.ac.in",
+      "category": "law",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "law-mn-03-manipur-univ-law",
+      "uid": "law:manipur:law-mn-03-manipur-univ-law",
+      "slug": "law-mn-department-of-law-manipur-university-imphal",
+      "name": "Department of Law, Manipur University",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "Central University",
+      "coursesOffered": [
+        "LL.M.",
+        "Ph.D. in Law"
+      ],
+      "entranceExam": "CUET PG / Institutional",
+      "affiliation": "Manipur University",
+      "approval": "UGC",
+      "source_url": "https://manipuruniv.ac.in",
+      "category": "law",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

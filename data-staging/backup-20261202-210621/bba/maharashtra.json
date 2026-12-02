@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:45:40.090Z"
+  },
+  "items": [
+    {
+      "id": "bba-mh-001-scms",
+      "code": "MH-BBA-001",
+      "name": "Symbiosis Centre for Management Studies (SCMS), Pune",
+      "city": "Pune",
+      "district": "Pune",
+      "managementType": "Private Deemed",
+      "coursesOffered": [
+        "BBA (Hons.)"
+      ],
+      "entranceExam": "SET (Symbiosis Entrance Test)",
+      "officialWebsite": "https://www.scmspune.ac.in",
+      "category": "bba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "bba:maharashtra:bba-mh-001-scms",
+      "slug": "symbiosis-centre-for-management-studies-scms-pune-pune"
+    },
+    {
+      "id": "bba-mh-002-nmims",
+      "code": "MH-BBA-002",
+      "name": "NMIMS Anil Surendra Modi School of Commerce (ASMSOC), Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai Suburban",
+      "managementType": "Private Deemed",
+      "coursesOffered": [
+        "BBA",
+        "BBA (FinTech)",
+        "B.Com (Hons.)"
+      ],
+      "entranceExam": "NPAT",
+      "officialWebsite": "https://www.nmims.edu",
+      "category": "bba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "bba:maharashtra:bba-mh-002-nmims",
+      "slug": "nmims-anil-surendra-modi-school-of-commerce-asmsoc-mumbai-mumbai"
+    },
+    {
+      "id": "bba-mh-003-hr",
+      "code": "MH-BBA-003",
+      "name": "H.R. College of Commerce and Economics, Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai City",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BMS",
+        "BBA",
+        "B.Com"
+      ],
+      "entranceExam": "MAH BBA CET / University Merit",
+      "officialWebsite": "https://www.hrcollege.edu",
+      "category": "bba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "bba:maharashtra:bba-mh-003-hr",
+      "slug": "h-r-college-of-commerce-and-economics-mumbai-mumbai"
+    },
+    {
+      "id": "bba-mh-004-jaihind",
+      "code": "MH-BBA-004",
+      "name": "Jai Hind College, Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai City",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BMS",
+        "BBA",
+        "B.Com"
+      ],
+      "entranceExam": "MAH BBA CET",
+      "officialWebsite": "https://www.jaihindcollege.com",
+      "category": "bba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "bba:maharashtra:bba-mh-004-jaihind",
+      "slug": "jai-hind-college-mumbai-mumbai"
+    },
+    {
+      "id": "bba-mh-005-mithibai",
+      "code": "MH-BBA-005",
+      "name": "Mithibai College of Arts, Science & Commerce, Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai Suburban",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BMS",
+        "BBA",
+        "B.Com"
+      ],
+      "entranceExam": "MAH BBA CET",
+      "officialWebsite": "https://www.mithibai.ac.in",
+      "category": "bba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "bba:maharashtra:bba-mh-005-mithibai",
+      "slug": "mithibai-college-of-arts-science-and-commerce-mumbai-mumbai"
+    },
+    {
+      "id": "bba-mh-006-xaviers",
+      "code": "MH-BBA-006",
+      "name": "St. Xavier's College, Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai City",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BMS",
+        "B.Com"
+      ],
+      "entranceExam": "XET / MAH BBA CET",
+      "officialWebsite": "https://xaviers.edu",
+      "category": "bba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "bba:maharashtra:bba-mh-006-xaviers",
+      "slug": "st-xavier-s-college-mumbai-mumbai"
+    }
+  ]
+}

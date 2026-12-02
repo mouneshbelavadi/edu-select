@@ -1,0 +1,672 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Kerala",
+    "stateSlug": "kerala",
+    "count": 33,
+    "updatedAt": "2026-12-02T14:09:23.057Z"
+  },
+  "items": [
+    {
+      "id": "arch-kl-001-nitc",
+      "code": "KL-ARCH-001",
+      "name": "National Institute of Technology (NIT), Calicut (Dept. of Architecture & Planning)",
+      "city": "Kozhikode",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government (INI)",
+      "totalApprovedSeats": null,
+      "entranceExam": "JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://nitc.ac.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-001-nitc",
+      "slug": "national-institute-of-technology-nit-calicut-dept-of-architecture-and-planning-kozhikode"
+    },
+    {
+      "id": "arch-kl-002-cet",
+      "code": "KL-ARCH-002",
+      "name": "College of Engineering Trivandrum (CET), Department of Architecture",
+      "city": "Thiruvananthapuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.cet.ac.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-002-cet",
+      "slug": "college-of-engineering-trivandrum-cet-department-of-architecture-thiruvananthapuram"
+    },
+    {
+      "id": "arch-kl-003-gectcr",
+      "code": "KL-ARCH-003",
+      "name": "Government Engineering College (GEC), Thrissur (School of Architecture)",
+      "city": "Thrissur",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.gectcr.ac.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-003-gectcr",
+      "slug": "government-engineering-college-gec-thrissur-school-of-architecture-thrissur"
+    },
+    {
+      "id": "arch-kl-004-tkmce",
+      "code": "KL-ARCH-004",
+      "name": "TKM College of Engineering (Department of Architecture & Planning), Kollam",
+      "city": "Kollam",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Aided",
+      "totalApprovedSeats": null,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://dap.tkmce.ac.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-004-tkmce",
+      "slug": "tkm-college-of-engineering-department-of-architecture-and-planning-kollam-kollam"
+    },
+    {
+      "id": "arch-kl-005-mesce",
+      "code": "KL-ARCH-005",
+      "name": "MES College of Engineering (MES School of Architecture), Kuttippuram",
+      "city": "Kuttippuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.mesce.ac.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-005-mesce",
+      "slug": "mes-college-of-engineering-mes-school-of-architecture-kuttippuram-kuttippuram"
+    },
+    {
+      "id": "arch-kl-006-kmct",
+      "code": "KL-ARCH-006",
+      "name": "KMCT College of Architecture, Kozhikode",
+      "city": "Kozhikode",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.kmctarchitecturecollege.org",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-006-kmct",
+      "slug": "kmct-college-of-architecture-kozhikode-kozhikode"
+    },
+    {
+      "id": "arch-kl-007-rit",
+      "code": "KL-ARCH-007",
+      "name": "Rajiv Gandhi Institute of Technology (RIT), Department of Architecture",
+      "city": "Kottayam",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.rit.ac.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-007-rit",
+      "slug": "rajiv-gandhi-institute-of-technology-rit-department-of-architecture-kottayam"
+    },
+    {
+      "id": "arch-kl-008-cat",
+      "code": "KL-ARCH-008",
+      "name": "College of Architecture Trivandrum (CAT)",
+      "city": "Thiruvananthapuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 120,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.collarctvm.com",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-008-cat",
+      "slug": "college-of-architecture-trivandrum-cat-thiruvananthapuram"
+    },
+    {
+      "id": "arch-kl-009-dc-vagamon",
+      "code": "KL-ARCH-009",
+      "name": "DC School of Architecture and Design, Vagamon",
+      "city": "Vagamon, Idukki",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 60,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.dcschool.net",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-009-dc-vagamon",
+      "slug": "dc-school-of-architecture-and-design-vagamon-vagamon"
+    },
+    {
+      "id": "arch-kl-010-dc-tvm",
+      "code": "KL-ARCH-010",
+      "name": "DC School of Architecture and Design, Trivandrum",
+      "city": "Thiruvananthapuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.dcschool.net",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-010-dc-tvm",
+      "slug": "dc-school-of-architecture-and-design-trivandrum-thiruvananthapuram"
+    },
+    {
+      "id": "arch-kl-011-bishop-jerome",
+      "code": "KL-ARCH-011",
+      "name": "Bishop Jerome School of Architecture & Design",
+      "city": "Kollam",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 30,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.bjgi.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-011-bishop-jerome",
+      "slug": "bishop-jerome-school-of-architecture-design-kollam"
+    },
+    {
+      "id": "arch-kl-012-avani",
+      "code": "KL-ARCH-012",
+      "name": "Avani Institute of Design",
+      "city": "Kozhikode",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 80,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.avani.edu.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-012-avani",
+      "slug": "avani-institute-of-design-kozhikode"
+    },
+    {
+      "id": "arch-kl-013-asadi",
+      "code": "KL-ARCH-013",
+      "name": "Asian School of Architecture and Design Innovations (ASADI)",
+      "city": "Kochi",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.asadi.edu.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-013-asadi",
+      "slug": "asian-school-of-architecture-and-design-innovations-asadi-kochi"
+    },
+    {
+      "id": "arch-kl-014-scms",
+      "code": "KL-ARCH-014",
+      "name": "SCMS School of Architecture",
+      "city": "Karukutty, Ernakulam",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.scmsgroup.org/ssa",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-014-scms",
+      "slug": "scms-school-of-architecture-karukutty"
+    },
+    {
+      "id": "arch-kl-015-kmea",
+      "code": "KL-ARCH-015",
+      "name": "KMEA College of Architecture",
+      "city": "Aluva, Ernakulam",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 80,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.kmeacoa.ac.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-015-kmea",
+      "slug": "kmea-college-of-architecture-aluva"
+    },
+    {
+      "id": "arch-kl-016-ies",
+      "code": "KL-ARCH-016",
+      "name": "IES College of Architecture",
+      "city": "Chittilappilly, Thrissur",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.iesca.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-016-ies",
+      "slug": "ies-college-of-architecture-chittilappilly"
+    },
+    {
+      "id": "arch-kl-017-devaki-amma",
+      "code": "KL-ARCH-017",
+      "name": "Devaki Amma's Guruvayurappan College of Architecture",
+      "city": "Chelembra, Malappuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.devakiamma.org",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-017-devaki-amma",
+      "slug": "devaki-amma-s-guruvayurappan-college-of-architecture-chelembra"
+    },
+    {
+      "id": "arch-kl-018-global",
+      "code": "KL-ARCH-018",
+      "name": "Global Institute of Architecture",
+      "city": "Peradikunnu, Palakkad",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.globalinstituteofarchitecture.com",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-018-global",
+      "slug": "global-institute-of-architecture-peradikunnu"
+    },
+    {
+      "id": "arch-kl-019-nehru",
+      "code": "KL-ARCH-019",
+      "name": "Nehru College of Architecture",
+      "city": "Lakkidi, Palakkad",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.nehrucolleges.com",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-019-nehru",
+      "slug": "nehru-college-of-architecture-lakkidi"
+    },
+    {
+      "id": "arch-kl-020-holy-crescent",
+      "code": "KL-ARCH-020",
+      "name": "Holy Crescent College of Architecture",
+      "city": "Aluva, Ernakulam",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://holycrescentcollege.edu.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-020-holy-crescent",
+      "slug": "holy-crescent-college-of-architecture-aluva"
+    },
+    {
+      "id": "arch-kl-021-al-salama",
+      "code": "KL-ARCH-021",
+      "name": "Al Salama Institute of Architecture",
+      "city": "Perinthalmanna, Malappuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.alsalamainstituteofarchitecture.com",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-021-al-salama",
+      "slug": "al-salama-institute-of-architecture-perinthalmanna"
+    },
+    {
+      "id": "arch-kl-022-marian",
+      "code": "KL-ARCH-022",
+      "name": "Marian College of Architecture & Planning",
+      "city": "Thiruvananthapuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 80,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.marianarch.ac.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-022-marian",
+      "slug": "marian-college-of-architecture-planning-thiruvananthapuram"
+    },
+    {
+      "id": "arch-kl-023-eranad",
+      "code": "KL-ARCH-023",
+      "name": "Eranad Knowledge City College of Architecture",
+      "city": "Manjeri, Malappuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 80,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.ekc.edu.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-023-eranad",
+      "slug": "eranad-knowledge-city-college-of-architecture-manjeri"
+    },
+    {
+      "id": "arch-kl-024-sneha",
+      "code": "KL-ARCH-024",
+      "name": "Sneha College of Architecture",
+      "city": "Govindapuram, Palakkad",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.snehacoa.org",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-024-sneha",
+      "slug": "sneha-college-of-architecture-govindapuram"
+    },
+    {
+      "id": "arch-kl-025-abate",
+      "code": "KL-ARCH-025",
+      "name": "ABATE Institute of Architecture",
+      "city": "Perinthalmanna, Malappuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://abateinstitutions.com",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-025-abate",
+      "slug": "abate-institute-of-architecture-perinthalmanna"
+    },
+    {
+      "id": "arch-kl-026-seed",
+      "code": "KL-ARCH-026",
+      "name": "SEED - APJ Abdul Kalam School of Environmental Design",
+      "city": "Muvattupuzha, Ernakulam",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.seed.edu.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-026-seed",
+      "slug": "seed-apj-abdul-kalam-school-of-environmental-design-muvattupuzha"
+    },
+    {
+      "id": "arch-kl-027-tkm-sa",
+      "code": "KL-ARCH-027",
+      "name": "TKM School of Architecture",
+      "city": "Ezhukone, Kollam",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.tkmsa.org",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-027-tkm-sa",
+      "slug": "tkm-school-of-architecture-ezhukone"
+    },
+    {
+      "id": "arch-kl-028-masap",
+      "code": "KL-ARCH-028",
+      "name": "Mangalam School of Architecture and Planning (MASAP)",
+      "city": "Ettumanoor, Kottayam",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.masap.in",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-028-masap",
+      "slug": "mangalam-school-of-architecture-and-planning-masap-ettumanoor"
+    },
+    {
+      "id": "arch-kl-029-thejus",
+      "code": "KL-ARCH-029",
+      "name": "Thejus College of Architecture",
+      "city": "Erumappetty, Thrissur",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.thejusarch.com",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-029-thejus",
+      "slug": "thejus-college-of-architecture-erumappetty"
+    },
+    {
+      "id": "arch-kl-030-talent",
+      "code": "KL-ARCH-030",
+      "name": "Talent Institute of Architecture (TIBA)",
+      "city": "Edappal, Malappuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": null,
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-030-talent",
+      "slug": "talent-institute-of-architecture-tiba-edappal"
+    },
+    {
+      "id": "arch-kl-031-vedavyasa",
+      "code": "KL-ARCH-031",
+      "name": "Vedavyasa College of Architecture",
+      "city": "Karadparamba, Malappuram",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.vedavyasa.org",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-031-vedavyasa",
+      "slug": "vedavyasa-college-of-architecture-karadparamba"
+    },
+    {
+      "id": "arch-kl-032-mes-kakkodi",
+      "code": "KL-ARCH-032",
+      "name": "MES College of Architecture, Kakkodi",
+      "city": "Kozhikode",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.mescoa.com",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-032-mes-kakkodi",
+      "slug": "mes-college-of-architecture-kakkodi-kozhikode"
+    },
+    {
+      "id": "arch-kl-033-mookambika",
+      "code": "KL-ARCH-033",
+      "name": "School of Architecture, Mookambika Technical Campus",
+      "city": "Muvattupuzha, Ernakulam",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.soamtc.org",
+      "category": "architecture",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "architecture:kerala:arch-kl-033-mookambika",
+      "slug": "school-of-architecture-mookambika-technical-campus-muvattupuzha"
+    }
+  ]
+}

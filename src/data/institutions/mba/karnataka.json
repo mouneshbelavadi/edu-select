@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "count": 9,
+    "updatedAt": "2026-12-02T12:45:40.103Z"
+  },
+  "items": [
+    {
+      "id": "mba-ka-001-iim-bangalore",
+      "uid": "mba:karnataka:mba-ka-001-iim-bangalore",
+      "slug": "mba-ka-indian-institute-of-management-iim-bangalore",
+      "code": "MBA-KA-01",
+      "name": "Indian Institute of Management (IIM) Bangalore",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Central Govt",
+      "coursesOffered": [
+        "MBA (PGP)",
+        "MBA Business Analytics",
+        "EPGP"
+      ],
+      "entranceExam": "CAT / GMAT",
+      "officialWebsite": "https://www.iimb.ac.in",
+      "category": "mba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "mba-ka-002-iisc-doms",
+      "uid": "mba:karnataka:mba-ka-002-iisc-doms",
+      "slug": "mba-ka-department-of-management-studies-indian-institute-of-science-iisc-bengaluru",
+      "code": "MBA-KA-02",
+      "name": "Department of Management Studies, Indian Institute of Science (IISc), Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Central Govt",
+      "coursesOffered": [
+        "Master of Management (M.Mgt)"
+      ],
+      "entranceExam": "CAT / GATE / GMAT",
+      "officialWebsite": "https://mgmt.iisc.ac.in",
+      "category": "mba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "mba-ka-003-nitk-surathkal-som",
+      "uid": "mba:karnataka:mba-ka-003-nitk-surathkal-som",
+      "slug": "mba-ka-school-of-management-nitk-surathkal-mangaluru",
+      "code": "MBA-KA-03",
+      "name": "School of Management, NITK Surathkal, Mangaluru",
+      "city": "Mangaluru",
+      "district": "Dakshina Kannada",
+      "managementType": "Central Govt",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://www.nitk.ac.in",
+      "category": "mba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "mba-ka-004-tapmi-manipal",
+      "uid": "mba:karnataka:mba-ka-004-tapmi-manipal",
+      "slug": "mba-ka-t-a-pai-management-institute-tapmi-manipal",
+      "code": "MBA-KA-04",
+      "name": "T.A. Pai Management Institute (TAPMI), Manipal",
+      "city": "Manipal",
+      "district": "Udupi",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA",
+        "MBA Banking and Financial Services",
+        "MBA HRM"
+      ],
+      "entranceExam": "CAT / XAT / NMAT / GMAT",
+      "officialWebsite": "https://www.tapmi.edu.in",
+      "category": "mba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "mba-ka-005-sibm-bengaluru",
+      "uid": "mba:karnataka:mba-ka-005-sibm-bengaluru",
+      "slug": "mba-ka-symbiosis-institute-of-business-management-sibm-bengaluru",
+      "code": "MBA-KA-05",
+      "name": "Symbiosis Institute of Business Management (SIBM), Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA",
+        "MBA Quantitative Finance"
+      ],
+      "entranceExam": "SNAP",
+      "officialWebsite": "https://www.sibmbengaluru.edu.in",
+      "category": "mba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "mba-ka-006-xime-bengaluru",
+      "uid": "mba:karnataka:mba-ka-006-xime-bengaluru",
+      "slug": "mba-ka-xavier-institute-of-management-and-entrepreneurship-xime-bengaluru",
+      "code": "MBA-KA-06",
+      "name": "Xavier Institute of Management and Entrepreneurship (XIME), Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private",
+      "coursesOffered": [
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT / ATMA",
+      "officialWebsite": "https://xime.org",
+      "category": "mba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "mba-ka-007-jagsom-bengaluru",
+      "uid": "mba:karnataka:mba-ka-007-jagsom-bengaluru",
+      "slug": "mba-ka-jagdish-sheth-school-of-management-jagsom-bengaluru",
+      "code": "MBA-KA-07",
+      "name": "Jagdish Sheth School of Management (JAGSoM), Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private",
+      "coursesOffered": [
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT / GMAT / NMAT",
+      "officialWebsite": "https://jagsom.edu.in",
+      "category": "mba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "mba-ka-008-sdmimd-mysuru",
+      "uid": "mba:karnataka:mba-ka-008-sdmimd-mysuru",
+      "slug": "mba-ka-shri-dharmasthala-manjunatheshwara-institute-for-management-development-sdmimd-mysuru",
+      "code": "MBA-KA-08",
+      "name": "Shri Dharmasthala Manjunatheshwara Institute for Management Development (SDMIMD), Mysuru",
+      "city": "Mysuru",
+      "district": "Mysuru",
+      "managementType": "Private",
+      "coursesOffered": [
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "mba-ka-009-bcu-cbsms",
+      "uid": "mba:karnataka:mba-ka-009-bcu-cbsms",
+      "slug": "mba-ka-canara-bank-school-of-management-studies-bengaluru-city-university",
+      "code": "MBA-KA-09",
+      "name": "Canara Bank School of Management Studies, Bengaluru City University",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "Karnataka PGCET",
+      "officialWebsite": "https://www.bcu.ac.in",
+      "category": "mba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    }
+  ]
+}

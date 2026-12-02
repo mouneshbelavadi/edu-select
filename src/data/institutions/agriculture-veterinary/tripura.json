@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Tripura",
+    "stateSlug": "tripura",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "agri-tr-1-coa-lembucherra",
+      "name": "College of Agriculture, Tripura",
+      "city": "Lembucherra",
+      "district": "West Tripura",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "Tripura JEE / ICAR AIEEA",
+      "affiliation": "Tripura University",
+      "approval": "ICAR Accredited",
+      "address": "Lembucherra, West Tripura, Tripura",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture"
+      ],
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "overview": "ICAR-accredited state agriculture college in Lembucherra affiliated with Tripura University.",
+      "category": "agriculture-veterinary",
+      "state": "Tripura",
+      "stateSlug": "tripura",
+      "uid": "agriculture-veterinary:tripura:agri-tr-1-coa-lembucherra",
+      "slug": "agri-tr-college-of-agriculture-tripura-lembucherra",
+      "source_url": "https://coatripura.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "agri-tr-2-cvsc-rknagar",
+      "name": "College of Veterinary Science and Animal Husbandry, R.K. Nagar",
+      "city": "Agartala",
+      "district": "West Tripura",
+      "managementType": "Government",
+      "totalApprovedSeats": 100,
+      "entranceExam": "NEET UG (VCI & State Quota)",
+      "affiliation": "Tripura University",
+      "approval": "Veterinary Council of India (VCI)",
+      "address": "R.K. Nagar, Agartala, West Tripura, Tripura",
+      "coursesOffered": [
+        "B.V.Sc. & A.H.",
+        "M.V.Sc."
+      ],
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary Science",
+      "overview": "State veterinary college at R.K. Nagar, Agartala offering 100 B.V.Sc. & A.H. seats under Tripura University.",
+      "category": "agriculture-veterinary",
+      "state": "Tripura",
+      "stateSlug": "tripura",
+      "uid": "agriculture-veterinary:tripura:agri-tr-2-cvsc-rknagar",
+      "slug": "agri-tr-college-of-veterinary-science-and-animal-husbandry-r-k-nagar-agartala",
+      "source_url": "https://tripurauniv.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "agri-tr-3-cof-lembucherra",
+      "name": "College of Fisheries, CAU",
+      "city": "Lembucherra",
+      "district": "West Tripura",
+      "managementType": "Central Government",
+      "totalApprovedSeats": 25,
+      "entranceExam": "ICAR AIEEA / NE State Nomination",
+      "affiliation": "Central Agricultural University (CAU), Imphal",
+      "approval": "ICAR / CAU",
+      "address": "Lembucherra, West Tripura, Tripura",
+      "coursesOffered": [
+        "B.F.Sc.",
+        "M.F.Sc.",
+        "Ph.D."
+      ],
+      "course": "B.F.Sc.",
+      "discipline": "Fisheries Science",
+      "overview": "Constituent fisheries science college of Central Agricultural University in Lembucherra admitting ~25 B.F.Sc. students annually.",
+      "category": "agriculture-veterinary",
+      "state": "Tripura",
+      "stateSlug": "tripura",
+      "uid": "agriculture-veterinary:tripura:agri-tr-3-cof-lembucherra",
+      "slug": "agri-tr-college-of-fisheries-cau-lembucherra",
+      "source_url": "https://cau.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

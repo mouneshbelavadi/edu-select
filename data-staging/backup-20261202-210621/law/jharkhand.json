@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Jharkhand",
+    "stateSlug": "jharkhand",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:45:40.163Z"
+  },
+  "items": [
+    {
+      "id": "law-jh-001-nusrl-ranchi",
+      "uid": "law:jharkhand:law-jh-001-nusrl-ranchi",
+      "slug": "national-university-of-study-and-research-in-law-nusrl-ranchi-ranchi",
+      "code": "JH-LAW-001",
+      "name": "National University of Study and Research in Law (NUSRL), Ranchi",
+      "city": "Ranchi",
+      "managementType": "Government (National Law University)",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "LL.M.",
+        "Ph.D."
+      ],
+      "entranceExam": "CLAT",
+      "affiliation": "Autonomous (NUSRL Act)",
+      "approval": "BCI / UGC",
+      "officialWebsite": "https://www.nusrlranchi.ac.in/",
+      "category": "law",
+      "state": "Jharkhand",
+      "stateSlug": "jharkhand",
+      "source_url": "https://www.nusrlranchi.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-jh-002-chotanagpur-law-ranchi",
+      "uid": "law:jharkhand:law-jh-002-chotanagpur-law-ranchi",
+      "slug": "chotanagpur-law-college-ranchi-ranchi",
+      "code": "JH-LAW-002",
+      "name": "Chotanagpur Law College, Ranchi",
+      "city": "Ranchi",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "LL.B. (3-Year)"
+      ],
+      "entranceExam": "College Entrance Test / Merit",
+      "affiliation": "Ranchi University",
+      "approval": "BCI",
+      "officialWebsite": "https://cnlawcollege.ac.in/",
+      "category": "law",
+      "state": "Jharkhand",
+      "stateSlug": "jharkhand",
+      "source_url": "https://cnlawcollege.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-jh-003-amity-ranchi-law",
+      "uid": "law:jharkhand:law-jh-003-amity-ranchi-law",
+      "slug": "amity-law-school-amity-university-jharkhand-ranchi-ranchi",
+      "code": "JH-LAW-003",
+      "name": "Amity Law School, Amity University Jharkhand, Ranchi",
+      "city": "Ranchi",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.M."
+      ],
+      "entranceExam": "CLAT / CUET / Institutional",
+      "affiliation": "Amity University Jharkhand",
+      "approval": "BCI / UGC",
+      "officialWebsite": "https://ranchi.amity.edu/",
+      "category": "law",
+      "state": "Jharkhand",
+      "stateSlug": "jharkhand",
+      "source_url": "https://ranchi.amity.edu/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

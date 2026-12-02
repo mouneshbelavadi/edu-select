@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "category": "medical",
+    "label": "Medical & Allied Health",
+    "state": "Gujarat",
+    "stateSlug": "gujarat",
+    "count": 10,
+    "updatedAt": "2026-12-02T12:45:39.953Z"
+  },
+  "items": [
+    {
+      "id": "med-gj-001-bjmc",
+      "code": "GJ-MED-001",
+      "name": "B.J. Medical College, Ahmedabad",
+      "city": "Ahmedabad",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government",
+      "totalApprovedSeats": 250,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "MD/MS",
+        "DM/M.Ch"
+      ],
+      "officialWebsite": "https://www.bjmcabd.edu.in",
+      "category": "medical",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "medical:gujarat:med-gj-001-bjmc",
+      "slug": "b-j-medical-college-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "med-gj-002-baroda",
+      "code": "GJ-MED-002",
+      "name": "Baroda Medical College (Faculty of Medicine, MSU Baroda)",
+      "city": "Vadodara",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government",
+      "totalApprovedSeats": 250,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "MD/MS"
+      ],
+      "officialWebsite": "https://www.msubaroda.ac.in",
+      "category": "medical",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "medical:gujarat:med-gj-002-baroda",
+      "slug": "baroda-medical-college-faculty-of-medicine-msu-baroda-vadodara"
+    },
+    {
+      "id": "med-gj-003-nhl",
+      "code": "GJ-MED-003",
+      "name": "Smt. N.H.L. Municipal Medical College, Ahmedabad",
+      "city": "Ahmedabad",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government (Municipal)",
+      "totalApprovedSeats": 250,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "MD/MS",
+        "DM/M.Ch"
+      ],
+      "officialWebsite": "http://www.nhlmmc.edu.in",
+      "category": "medical",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "medical:gujarat:med-gj-003-nhl",
+      "slug": "smt-n-h-l-municipal-medical-college-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "med-gj-004-gmcsurat",
+      "code": "GJ-MED-004",
+      "name": "Government Medical College, Surat",
+      "city": "Surat",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government",
+      "totalApprovedSeats": 250,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "MD/MS"
+      ],
+      "officialWebsite": "https://www.gmcsurat.edu.in",
+      "category": "medical",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "medical:gujarat:med-gj-004-gmcsurat",
+      "slug": "government-medical-college-surat-surat"
+    },
+    {
+      "id": "med-gj-005-gmcbvn",
+      "code": "GJ-MED-005",
+      "name": "Government Medical College, Bhavnagar",
+      "city": "Bhavnagar",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government",
+      "totalApprovedSeats": 200,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "MD/MS"
+      ],
+      "officialWebsite": "https://gmcbhavnagar.edu.in",
+      "category": "medical",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "medical:gujarat:med-gj-005-gmcbvn",
+      "slug": "government-medical-college-bhavnagar-bhavnagar"
+    },
+    {
+      "id": "med-gj-006-gdch",
+      "code": "GJ-MED-006",
+      "name": "Government Dental College and Hospital, Ahmedabad",
+      "city": "Ahmedabad",
+      "course": "BDS",
+      "discipline": "Dental",
+      "managementType": "Government",
+      "totalApprovedSeats": 125,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "BDS",
+        "MDS"
+      ],
+      "officialWebsite": "https://www.gdchahmd.org",
+      "category": "medical",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "medical:gujarat:med-gj-006-gdch",
+      "slug": "government-dental-college-and-hospital-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "med-gj-007-lmcp",
+      "code": "GJ-MED-007",
+      "name": "L.M. College of Pharmacy, Ahmedabad",
+      "city": "Ahmedabad",
+      "course": "B.Pharm",
+      "discipline": "Pharmacy",
+      "managementType": "Government Aided",
+      "totalApprovedSeats": 75,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "B.Pharm",
+        "D.Pharm",
+        "Pharm.D",
+        "M.Pharm"
+      ],
+      "officialWebsite": "https://lmcp.ac.in",
+      "category": "medical",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "medical:gujarat:med-gj-007-lmcp",
+      "slug": "l-m-college-of-pharmacy-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "med-gj-008-niper",
+      "code": "GJ-MED-008",
+      "name": "National Institute of Pharmaceutical Education and Research (NIPER), Ahmedabad",
+      "city": "Gandhinagar",
+      "course": "M.Pharm",
+      "discipline": "Pharmacy",
+      "managementType": "Government (INI)",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "M.S. (Pharm)",
+        "M.Pharm",
+        "M.Tech (Pharm)",
+        "Ph.D."
+      ],
+      "officialWebsite": "https://niperahm.ac.in",
+      "category": "medical",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "medical:gujarat:med-gj-008-niper",
+      "slug": "national-institute-of-pharmaceutical-education-and-research-niper-ahmedabad-gandhinagar"
+    },
+    {
+      "id": "med-gj-009-akhandanand",
+      "code": "GJ-MED-009",
+      "name": "Government Akhandanand Ayurved College, Ahmedabad",
+      "city": "Ahmedabad",
+      "course": "BAMS",
+      "discipline": "AYUSH",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "BAMS",
+        "MD/MS (Ayurveda)"
+      ],
+      "officialWebsite": "https://gaac.co.in",
+      "category": "medical",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "medical:gujarat:med-gj-009-akhandanand",
+      "slug": "government-akhandanand-ayurved-college-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "med-gj-010-itra",
+      "code": "GJ-MED-010",
+      "name": "Gujarat Ayurved University (ITRA), Jamnagar",
+      "city": "Jamnagar",
+      "course": "BAMS",
+      "discipline": "AYUSH",
+      "managementType": "Government (INI)",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "BAMS",
+        "MD/MS (Ayurveda)",
+        "Ph.D."
+      ],
+      "officialWebsite": "https://www.ayurveduniversity.edu.in",
+      "category": "medical",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "medical:gujarat:med-gj-010-itra",
+      "slug": "gujarat-ayurved-university-itra-jamnagar-jamnagar"
+    }
+  ]
+}

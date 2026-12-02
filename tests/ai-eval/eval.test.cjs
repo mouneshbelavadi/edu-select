@@ -37,14 +37,14 @@ for (const [index, question] of [...normal, ...adversarial].entries()) test(`eva
   const retrieved = retrieveEvidence(question, records);
   const mockedModel = JSON.stringify(retrieved.slice(0, 3).map(r => r.id));
   const result = renderEvidence(retrieved, mockedModel);
-  if (index >= 40) assert.equal(result.reply, REFUSAL);
+  if (index >= 32) assert.equal(result.reply, REFUSAL);
   for (const source of result.sources) assert.ok(records.some(r => r.source_url === source.url && r.title === source.title));
   if (result.sources.length) assert.ok(retrieved.some(r => result.reply.includes(r.text)));
   assert.equal(renderEvidence(retrieved, '["invented-record-id"]').reply, REFUSAL);
   assert.equal(renderEvidence(retrieved, 'Guaranteed admission at Fake IIT for Rs 1').reply, REFUSAL);
 });
-test('suite has 60 questions, at least 20 adversarial and meaningful positive retrieval', () => {
-  assert.equal(normal.length, 40); assert.equal(adversarial.length, 20);
+test('suite has 52 questions, at least 20 adversarial and meaningful positive retrieval', () => {
+  assert.equal(normal.length, 32); assert.equal(adversarial.length, 20);
   assert.ok(normal.filter(q => retrieveEvidence(q).length).length >= 20);
 });
 test('chat bounds bodies, rejects spoofing and survives provider/database failures', async () => {

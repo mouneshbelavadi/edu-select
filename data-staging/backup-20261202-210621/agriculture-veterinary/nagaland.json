@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Nagaland",
+    "stateSlug": "nagaland",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "agri-nl-1-sasrd-medziphema",
+      "name": "School of Agricultural Sciences (SAS / SASRD), Nagaland University",
+      "city": "Medziphema",
+      "district": "Chümoukedima",
+      "managementType": "Central Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "ICAR AIEEA / CUET UG / Nagaland State Quota",
+      "affiliation": "Nagaland University (Central University)",
+      "approval": "ICAR / UGC",
+      "address": "Medziphema, Chümoukedima District, Nagaland",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Voc.",
+        "M.Sc. Agriculture",
+        "Ph.D."
+      ],
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "overview": "Flagship agricultural sciences campus of Nagaland University at Medziphema offering UG, PG, and doctoral agricultural programs.",
+      "category": "agriculture-veterinary",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "agriculture-veterinary:nagaland:agri-nl-1-sasrd-medziphema",
+      "slug": "agri-nl-school-of-agricultural-sciences-sas-sasrd-nagaland-university-medziphema",
+      "source_url": "https://nagalanduniversity.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-nl-2-cvsc-jalukie",
+      "name": "College of Veterinary Sciences and Animal Husbandry, CAU",
+      "city": "Jalukie",
+      "district": "Peren",
+      "managementType": "Central Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG (VCI) / ICAR / State Quota",
+      "affiliation": "Central Agricultural University (CAU), Imphal",
+      "approval": "Veterinary Council of India (VCI)",
+      "address": "Jalukie, Peren District, Nagaland",
+      "coursesOffered": [
+        "B.V.Sc. & A.H.",
+        "M.V.Sc."
+      ],
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary Science",
+      "overview": "Constituent veterinary college of Central Agricultural University established in 2016 at Jalukie, Peren district.",
+      "category": "agriculture-veterinary",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "agriculture-veterinary:nagaland:agri-nl-2-cvsc-jalukie",
+      "slug": "agri-nl-college-of-veterinary-sciences-and-animal-husbandry-cau-jalukie",
+      "source_url": "https://cau.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

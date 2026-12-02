@@ -3,53 +3,54 @@ import { CollegeQueryInput } from './validation/college';
 import { db } from './db';
 import { PlacementStats } from '@/types/careerData';
 
-import type { Provenance } from '@/types/provenance';
+import type { ProvenanceInput } from '@/types/provenance';
+import { compareNullablePositiveNumber, isKnownPositiveNumber } from '@/lib/provenance';
 
-export interface CollegeDetail extends Partial<Provenance> {
+export interface CollegeDetail extends ProvenanceInput {
   id: string;
   name: string;
   slug: string;
   city: string;
   state: string;
-  type: string;
+  type: string | null;
   rating: number | null;
-  ratingDisplay: string;
-  fees: number;
-  feesDisplay: string;
-  overview: string;
-  placementText: string;
-  reviewsText: string;
+  ratingDisplay?: string | null;
+  fees: number | null;
+  feesDisplay?: string | null;
+  overview?: string | null;
+  placementText?: string | null;
+  reviewsText?: string | null;
   entranceExams: { exam: string; code: string }[];
   courses: {
     id: string;
     name: string;
     branchCode: string;
     duration: string;
-    feesDisplay: string;
-    seats?: number;
+    feesDisplay?: string | null;
+    seats?: number | null;
   }[];
-  totalBranchesOffered: number;
-  affiliation: string;
-  approval: string;
-  dataSource: string;
-  lastVerified: string;
-  imageUrl: string;
+  totalBranchesOffered?: number;
+  affiliation?: string | null;
+  approval?: string | null;
+  dataSource?: string | null;
+  lastVerified?: string | null;
+  imageUrl?: string | null;
 
   // RealCollegeExtras optional fields
-  typeDetail?: string;
-  institutionCategory?: string;
+  typeDetail?: string | null;
+  institutionCategory?: string | null;
   ratingBasis?: string | null;
   nirfRank2025?: number | null;
   nirfBand2025?: string | null;
   nirfNote?: string | null;
-  feesMax?: number;
-  feesIsEstimate?: boolean;
+  feesMax?: number | null;
+  feesIsEstimate?: boolean | null;
   placementStats?: PlacementStats | null;
   admissionRoutes?: string[];
   routeNote?: string | null;
-  coursesNote?: string;
+  coursesNote?: string | null;
   established?: number | null;
-  verificationStatus?: string;
+  verificationStatus?: string | null;
   sourceUrls?: string[];
   isRealData?: boolean;
 }
@@ -147,7 +148,10 @@ function getNirfSortScore(college: CollegeDetail): number {
   return 999999;
 }
 
-export async function getColleges(params: CollegeQueryInput) {
+export function filterAndSortColleges(
+  dataset: readonly CollegeDetail[],
+  params: Partial<CollegeQueryInput>
+): CollegeDetail[] {
   const {
     search,
     city,
@@ -161,11 +165,8 @@ export async function getColleges(params: CollegeQueryInput) {
     minRating,
     sortBy = 'nirf',
     sortOrder = 'asc',
-    page = 1,
-    limit = 12,
   } = params;
 
-  const dataset = await getMergedDataset();
   let filtered = [...dataset];
 
   if (search) {
@@ -215,11 +216,13 @@ export async function getColleges(params: CollegeQueryInput) {
   }
 
   if (city) {
-    filtered = filtered.filter((c) => c.city.toLowerCase() === city.toLowerCase());
+    const cityLower = city.toLowerCase();
+    filtered = filtered.filter((c) => (c.city || '').toLowerCase() === cityLower);
   }
 
   if (state) {
-    filtered = filtered.filter((c) => c.state.toLowerCase() === state.toLowerCase());
+    const stateLower = state.toLowerCase();
+    filtered = filtered.filter((c) => (c.state || '').toLowerCase() === stateLower);
   }
 
   if (type) {
@@ -246,24 +249,25 @@ export async function getColleges(params: CollegeQueryInput) {
         c.courses &&
         c.courses.some(
           (crs) =>
-            crs.branchCode.toLowerCase() === branchQ ||
-            crs.branchCode.toLowerCase().includes(branchQ) ||
-            crs.name.toLowerCase().includes(branchQ)
+            (crs.branchCode || '').toLowerCase() === branchQ ||
+            (crs.branchCode || '').toLowerCase().includes(branchQ) ||
+            (crs.name || '').toLowerCase().includes(branchQ)
         )
     );
   }
 
+  // Fee filters require a known positive fee so null/unknown fees are excluded (never coerced to 0).
   if (minFees !== undefined) {
-    filtered = filtered.filter((c) => c.fees >= minFees);
+    filtered = filtered.filter((c) => isKnownPositiveNumber(c.fees) && c.fees >= minFees);
   }
 
   if (maxFees !== undefined) {
-    filtered = filtered.filter((c) => c.fees <= maxFees);
+    filtered = filtered.filter((c) => isKnownPositiveNumber(c.fees) && c.fees <= maxFees);
   }
 
-  // minRating ignores null ratings
+  // minRating ignores null/non-positive ratings
   if (minRating !== undefined) {
-    filtered = filtered.filter((c) => c.rating !== null && c.rating !== undefined && c.rating >= minRating);
+    filtered = filtered.filter((c) => isKnownPositiveNumber(c.rating) && c.rating >= minRating);
   }
 
   filtered.sort((a, b) => {
@@ -274,19 +278,26 @@ export async function getColleges(params: CollegeQueryInput) {
     }
 
     if (sortBy === 'rating') {
-      if (a.rating === null && b.rating === null) return 0;
-      if (a.rating === null) return 1;
-      if (b.rating === null) return -1;
-      return sortOrder === 'asc' ? a.rating - b.rating : b.rating - a.rating;
+      return compareNullablePositiveNumber(a.rating, b.rating, sortOrder);
     }
 
-    let valA = (a as any)[sortBy];
-    let valB = (b as any)[sortBy];
-    if (typeof valA === 'string') {
-      return sortOrder === 'asc' ? valA.localeCompare(valB) : valB.localeCompare(valA);
+    if (sortBy === 'fees') {
+      return compareNullablePositiveNumber(a.fees, b.fees, sortOrder);
     }
-    return sortOrder === 'asc' ? valA - valB : valB - valA;
+
+    return sortOrder === 'asc'
+      ? (a.name || '').localeCompare(b.name || '')
+      : (b.name || '').localeCompare(a.name || '');
   });
+
+  return filtered;
+}
+
+export async function getColleges(params: CollegeQueryInput) {
+  const { page = 1, limit = 12 } = params;
+
+  const dataset = await getMergedDataset();
+  const filtered = filterAndSortColleges(dataset, params);
 
   const total = filtered.length;
   const skip = (page - 1) * limit;

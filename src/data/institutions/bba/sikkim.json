@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Sikkim",
+    "stateSlug": "sikkim",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "bba-sk-1-smit-bba",
+      "name": "Sikkim Manipal Institute of Technology (SMIT) - Department of Management Studies",
+      "city": "Majitar",
+      "district": "Pakyong",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "Merit / SMU Entrance",
+      "affiliation": "Sikkim Manipal University",
+      "approval": "UGC / AICTE",
+      "address": "Majitar, Rangpo, Pakyong District, Sikkim",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Hons. / Research)"
+      ],
+      "overview": "NAAC-accredited management department at SMIT Majitar offering BBA with FinTech, Finance, and Digital Marketing tracks.",
+      "category": "bba",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "bba:sikkim:bba-sk-1-smit-bba",
+      "slug": "bba-sk-sikkim-manipal-institute-of-technology-smit-department-of-management-studies-majitar",
+      "source_url": "https://smu.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "bba-sk-2-srm-sikkim-bba",
+      "name": "SRM University Sikkim",
+      "city": "Gangtok",
+      "district": "Gangtok",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "Merit & Personal Interview",
+      "affiliation": "SRM University Sikkim",
+      "approval": "UGC",
+      "address": "5th Mile, Tadong, Gangtok, Sikkim",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "overview": "NAAC A+ accredited state private university in Tadong, Gangtok offering BBA with HR, Marketing, and Finance tracks.",
+      "category": "bba",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "bba:sikkim:bba-sk-2-srm-sikkim-bba",
+      "slug": "bba-sk-srm-university-sikkim-gangtok",
+      "source_url": "https://srmus.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "bba-sk-3-icfai-sikkim-bba",
+      "name": "The ICFAI University, Sikkim",
+      "city": "Gangtok",
+      "district": "Gangtok",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "Merit & Personal Interview",
+      "affiliation": "The ICFAI University, Sikkim",
+      "approval": "UGC",
+      "address": "Ranka Road, Lower Sichey, Gangtok, Sikkim",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Hons. / Research)"
+      ],
+      "overview": "Private university in Gangtok offering BBA and BBA (Hons.) with subsidized Government Quota seats for Sikkim natives.",
+      "category": "bba",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "bba:sikkim:bba-sk-3-icfai-sikkim-bba",
+      "slug": "bba-sk-the-icfai-university-sikkim-gangtok",
+      "source_url": "https://iusikkim.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

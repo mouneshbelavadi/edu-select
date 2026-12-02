@@ -4,7 +4,7 @@
     "label": "Engineering & Technology",
     "state": "Rajasthan",
     "stateSlug": "rajasthan",
-    "count": 13,
+    "count": 20,
     "updatedAt": "2026-12-01T12:37:05.236Z"
   },
   "items": [
@@ -91,7 +91,7 @@
       "approval": "UGC (Deemed-to-be University)",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "verificationStatus": "partially-verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
@@ -100,7 +100,9 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-1"
+      "uid": "engineering:rajasthan:rc-rajasthan-1",
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
     },
     {
       "id": "rc-rajasthan-2",
@@ -187,7 +189,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-2"
+      "uid": "engineering:rajasthan:rc-rajasthan-2",
+      "needsReview": true
     },
     {
       "id": "rc-rajasthan-3",
@@ -288,7 +291,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-3"
+      "uid": "engineering:rajasthan:rc-rajasthan-3",
+      "needsReview": true
     },
     {
       "id": "rc-rajasthan-4",
@@ -380,7 +384,7 @@
       "approval": "UGC (State Private University)",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T20:20:17.326862+00:00",
       "verificationStatus": "partially-verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
@@ -389,7 +393,11 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-4"
+      "uid": "engineering:rajasthan:rc-rajasthan-4",
+      "needsReview": true,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0749.pdf",
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
     },
     {
       "id": "rc-rajasthan-5",
@@ -481,7 +489,7 @@
       "approval": "UGC (Deemed-to-be University)",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T20:20:17.326862+00:00",
       "verificationStatus": "partially-verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
@@ -490,7 +498,11 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-5"
+      "uid": "engineering:rajasthan:rc-rajasthan-5",
+      "needsReview": true,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0389.pdf",
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
     },
     {
       "id": "rc-rajasthan-6",
@@ -563,7 +575,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-6"
+      "uid": "engineering:rajasthan:rc-rajasthan-6",
+      "needsReview": true
     },
     {
       "id": "rc-rajasthan-7",
@@ -629,7 +642,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-7"
+      "uid": "engineering:rajasthan:rc-rajasthan-7",
+      "needsReview": true
     },
     {
       "id": "rc-rajasthan-8",
@@ -716,7 +730,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-8"
+      "uid": "engineering:rajasthan:rc-rajasthan-8",
+      "needsReview": true
     },
     {
       "id": "rc-rajasthan-9",
@@ -803,7 +818,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-9"
+      "uid": "engineering:rajasthan:rc-rajasthan-9",
+      "needsReview": true
     },
     {
       "id": "rc-rajasthan-10",
@@ -897,7 +913,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-10"
+      "uid": "engineering:rajasthan:rc-rajasthan-10",
+      "needsReview": true
     },
     {
       "id": "rc-rajasthan-11",
@@ -984,7 +1001,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-11"
+      "uid": "engineering:rajasthan:rc-rajasthan-11",
+      "needsReview": true
     },
     {
       "id": "rc-rajasthan-12",
@@ -1085,7 +1103,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-12"
+      "uid": "engineering:rajasthan:rc-rajasthan-12",
+      "needsReview": true
     },
     {
       "id": "rc-rajasthan-13",
@@ -1186,7 +1205,312 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
-      "uid": "engineering:rajasthan:rc-rajasthan-13"
+      "uid": "engineering:rajasthan:rc-rajasthan-13",
+      "needsReview": true
+    },
+    {
+      "id": "eng-rj-stg-0001-birla-institute-of-technology-and-science-pi",
+      "name": "Birla Institute of Technology and Science, Pilani",
+      "category": "engineering",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "city": "Pilāni",
+      "district": null,
+      "pincode": null,
+      "website": "http://www.bits-pilani.ac.in/",
+      "officialWebsite": "http://www.bits-pilani.ac.in/",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://api.openalex.org/institutions",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "birla-institute-of-technology-and-science-pilani-pil-ni",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Birla Institute of Technology and Science, Pilani in Pilāni, Rajasthan. Source: openalex.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "http://www.bits-pilani.ac.in/",
+        "https://api.openalex.org/institutions"
+      ],
+      "needsReview": true,
+      "uid": "engineering:rajasthan:eng-rj-stg-0001-birla-institute-of-technology-and-science-pi"
+    },
+    {
+      "id": "eng-rj-stg-0002-malaviya-national-institute-of-technology-ja",
+      "name": "Malaviya National Institute of Technology Jaipur",
+      "category": "engineering",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "city": "Jaipur",
+      "district": null,
+      "pincode": null,
+      "website": "http://www.mnit.ac.in/",
+      "officialWebsite": "http://www.mnit.ac.in/",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://api.openalex.org/institutions",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "malaviya-national-institute-of-technology-jaipur-jaipur",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Malaviya National Institute of Technology Jaipur in Jaipur, Rajasthan. Source: openalex.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "http://www.mnit.ac.in/",
+        "https://api.openalex.org/institutions"
+      ],
+      "needsReview": true,
+      "uid": "engineering:rajasthan:eng-rj-stg-0002-malaviya-national-institute-of-technology-ja",
+      "nirfRank2025": 42,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0410.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
+        }
+      }
+    },
+    {
+      "id": "eng-rj-stg-0003-indian-institute-of-technology-jodhpur",
+      "name": "Indian Institute of Technology Jodhpur",
+      "category": "engineering",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "city": "Jodhpur",
+      "district": null,
+      "pincode": null,
+      "website": "https://iitj.ac.in",
+      "officialWebsite": "https://iitj.ac.in",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://api.openalex.org/institutions",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "indian-institute-of-technology-jodhpur-jodhpur",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Indian Institute of Technology Jodhpur in Jodhpur, Rajasthan. Source: openalex.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://iitj.ac.in",
+        "https://api.openalex.org/institutions"
+      ],
+      "needsReview": true,
+      "uid": "engineering:rajasthan:eng-rj-stg-0003-indian-institute-of-technology-jodhpur",
+      "nirfRank2025": 27,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0395.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
+        }
+      }
+    },
+    {
+      "id": "eng-rj-stg-0004-arya-college",
+      "name": "Arya College",
+      "category": "engineering",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "arya-college-rajasthan",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Arya College in Rajasthan, Rajasthan. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:rajasthan:eng-rj-stg-0004-arya-college"
+    },
+    {
+      "id": "eng-rj-stg-0006-b-k-birla-institute-of-engineering-and-techn",
+      "name": "B.K. Birla Institute of Engineering & Technology",
+      "category": "engineering",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "b-k-birla-institute-of-engineering-and-technology-rajasthan",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "B.K. Birla Institute of Engineering & Technology in Rajasthan, Rajasthan. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:rajasthan:eng-rj-stg-0006-b-k-birla-institute-of-engineering-and-techn"
+    },
+    {
+      "id": "eng-rj-stg-0008-mody-university-of-science-and-technology",
+      "name": "Mody University of Science and Technology",
+      "category": "engineering",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "mody-university-of-science-and-technology-rajasthan",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Mody University of Science and Technology in Rajasthan, Rajasthan. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:rajasthan:eng-rj-stg-0008-mody-university-of-science-and-technology"
+    },
+    {
+      "id": "eng-rj-stg-0009-rajasthan-pre-engineering-test",
+      "name": "Rajasthan Pre-Engineering Test",
+      "category": "engineering",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "rajasthan-pre-engineering-test-rajasthan",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Rajasthan Pre-Engineering Test in Rajasthan, Rajasthan. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:rajasthan:eng-rj-stg-0009-rajasthan-pre-engineering-test"
     }
   ]
 }

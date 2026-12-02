@@ -10,23 +10,30 @@ const REPORT_STATUSES = ['pending', 'reviewed', 'resolved', 'rejected'] as const
 
 const patchSchema = z.object({
   status: z.enum(REPORT_STATUSES),
+  resolutionNote: z.string().trim().max(500).optional(),
 });
 
 async function requireAdmin() {
   const session = await getServerSession(authOptions);
   if (!session?.user) {
-    return NextResponse.json(
-      { error: { message: 'Authentication required.' } },
-      { status: 401 }
-    );
+    return {
+      error: NextResponse.json(
+        { error: { message: 'Authentication required.' } },
+        { status: 401 }
+      ),
+      session: null,
+    };
   }
   if (session.user.role !== 'ADMIN') {
-    return NextResponse.json(
-      { error: { message: 'Forbidden. Admin privileges required.' } },
-      { status: 403 }
-    );
+    return {
+      error: NextResponse.json(
+        { error: { message: 'Forbidden. Admin privileges required.' } },
+        { status: 403 }
+      ),
+      session: null,
+    };
   }
-  return null;
+  return { error: null, session };
 }
 
 function isNotFoundError(error: unknown): boolean {
@@ -43,7 +50,7 @@ export async function PATCH(
   { params }: { params: { id: string } }
 ) {
   try {
-    const authError = await requireAdmin();
+    const { error: authError, session } = await requireAdmin();
     if (authError) return authError;
 
     const id = params?.id?.trim();
@@ -76,9 +83,34 @@ export async function PATCH(
       );
     }
 
+    const existing = await db.dataReport.findUnique({
+      where: { id },
+      select: { suggestedValue: true },
+    });
+    if (!existing) {
+      return NextResponse.json(
+        { error: { message: 'Report not found.' } },
+        { status: 404 }
+      );
+    }
+
+    const noteText = parsed.data.resolutionNote?.trim();
+    const reviewer = session?.user?.email || session?.user?.name || 'admin';
+    const stamp = new Date().toISOString();
+    const auditEntry = noteText
+      ? `\n\n[Moderation ${stamp} · ${reviewer} → ${parsed.data.status}]: ${noteText}`
+      : `\n\n[Moderation ${stamp} · ${reviewer} → ${parsed.data.status}]`;
+    const nextSuggestedValue =
+      existing.suggestedValue.length + auditEntry.length <= 4000
+        ? `${existing.suggestedValue}${auditEntry}`
+        : `${existing.suggestedValue.slice(0, Math.max(0, 4000 - auditEntry.length))}${auditEntry}`;
+
     const updated = await db.dataReport.update({
       where: { id },
-      data: { status: parsed.data.status },
+      data: {
+        status: parsed.data.status,
+        suggestedValue: nextSuggestedValue,
+      },
     });
 
     return NextResponse.json({ data: updated });
@@ -102,7 +134,7 @@ export async function DELETE(
   { params }: { params: { id: string } }
 ) {
   try {
-    const authError = await requireAdmin();
+    const { error: authError } = await requireAdmin();
     if (authError) return authError;
 
     const id = params?.id?.trim();

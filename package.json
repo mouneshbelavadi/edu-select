@@ -21,7 +21,11 @@
     "test:500": "node scripts/run-500-tests.cjs",
     "test:expansion": "node --test tests/trust.test.cjs tests/state-profiles.test.cjs tests/student-tools.test.cjs tests/predictors.test.cjs tests/reach.test.cjs tests/ai-eval/eval.test.cjs",
     "data:coverage": "npm run data:sync",
-    "test:ai-eval": "node --test tests/ai-eval/eval.test.cjs"
+    "ingest:merge": "node scripts/ingest/merge.mjs",
+    "test:ai-eval": "node --test tests/ai-eval/eval.test.cjs",
+    "release:check": "node scripts/release-check.cjs",
+    "check:ka-hashes": "node scripts/check-karnataka-hashes.cjs",
+    "audit:freshness": "node scripts/audit-freshness.cjs --check"
   },
   "prisma": {
     "seed": "ts-node --compiler-options {\"module\":\"CommonJS\"} prisma/seed.ts"

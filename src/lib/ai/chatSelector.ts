@@ -5,7 +5,16 @@ import { reserveChatBudget } from './chatBudget';
 
 export async function selectEvidence(question: string, evidence: Evidence[]): Promise<string | undefined> {
   if (!process.env.GEMINI_API_KEY || evidence.length === 0) return undefined;
-  const contents = JSON.stringify({ question, records: evidence.map(({ id, title, text }) => ({ id, title, text })) });
+  const contents = JSON.stringify({
+    question,
+    records: evidence.map(({ id, title, scope, tier, text }) => ({
+      id,
+      title,
+      scope,
+      tier: tier || 'official_verified',
+      text,
+    })),
+  });
   if (!await reserveChatBudget(Buffer.byteLength(contents + SYSTEM_PROMPT, 'utf8'))) return undefined;
   const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
   const result = await ai.models.generateContent({ model: 'gemini-2.5-flash', contents, config: {

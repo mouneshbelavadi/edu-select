@@ -1,0 +1,1986 @@
+{
+  "scope": "All 27 non-Karnataka states; template examples excluded",
+  "beforeTotal": 15803,
+  "afterTotal": 18625,
+  "categoryTotals": {
+    "agriculture-veterinary": {
+      "before": 217,
+      "after": 277,
+      "added": 60
+    },
+    "architecture": {
+      "before": 389,
+      "after": 389,
+      "added": 0
+    },
+    "arts-science-commerce": {
+      "before": 11636,
+      "after": 11636,
+      "added": 0
+    },
+    "bba": {
+      "before": 426,
+      "after": 426,
+      "added": 0
+    },
+    "engineering": {
+      "before": 888,
+      "after": 888,
+      "added": 0
+    },
+    "law": {
+      "before": 222,
+      "after": 222,
+      "added": 0
+    },
+    "mba": {
+      "before": 371,
+      "after": 371,
+      "added": 0
+    },
+    "medical": {
+      "before": 803,
+      "after": 1910,
+      "added": 1107
+    },
+    "polytechnic": {
+      "before": 459,
+      "after": 459,
+      "added": 0
+    },
+    "puc": {
+      "before": 392,
+      "after": 2047,
+      "added": 1655
+    }
+  },
+  "counts": [
+    {
+      "state": "andhra-pradesh",
+      "category": "agriculture-veterinary",
+      "before": 26,
+      "after": 26,
+      "added": 0
+    },
+    {
+      "state": "arunachal-pradesh",
+      "category": "agriculture-veterinary",
+      "before": 4,
+      "after": 4,
+      "added": 0
+    },
+    {
+      "state": "assam",
+      "category": "agriculture-veterinary",
+      "before": 12,
+      "after": 13,
+      "added": 1
+    },
+    {
+      "state": "bihar",
+      "category": "agriculture-veterinary",
+      "before": 5,
+      "after": 6,
+      "added": 1
+    },
+    {
+      "state": "chhattisgarh",
+      "category": "agriculture-veterinary",
+      "before": 6,
+      "after": 8,
+      "added": 2
+    },
+    {
+      "state": "goa",
+      "category": "agriculture-veterinary",
+      "before": 1,
+      "after": 2,
+      "added": 1
+    },
+    {
+      "state": "gujarat",
+      "category": "agriculture-veterinary",
+      "before": 6,
+      "after": 7,
+      "added": 1
+    },
+    {
+      "state": "haryana",
+      "category": "agriculture-veterinary",
+      "before": 4,
+      "after": 11,
+      "added": 7
+    },
+    {
+      "state": "himachal-pradesh",
+      "category": "agriculture-veterinary",
+      "before": 3,
+      "after": 5,
+      "added": 2
+    },
+    {
+      "state": "jharkhand",
+      "category": "agriculture-veterinary",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "kerala",
+      "category": "agriculture-veterinary",
+      "before": 20,
+      "after": 20,
+      "added": 0
+    },
+    {
+      "state": "madhya-pradesh",
+      "category": "agriculture-veterinary",
+      "before": 6,
+      "after": 7,
+      "added": 1
+    },
+    {
+      "state": "maharashtra",
+      "category": "agriculture-veterinary",
+      "before": 10,
+      "after": 20,
+      "added": 10
+    },
+    {
+      "state": "manipur",
+      "category": "agriculture-veterinary",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "meghalaya",
+      "category": "agriculture-veterinary",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "mizoram",
+      "category": "agriculture-veterinary",
+      "before": 2,
+      "after": 4,
+      "added": 2
+    },
+    {
+      "state": "nagaland",
+      "category": "agriculture-veterinary",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "odisha",
+      "category": "agriculture-veterinary",
+      "before": 3,
+      "after": 6,
+      "added": 3
+    },
+    {
+      "state": "punjab",
+      "category": "agriculture-veterinary",
+      "before": 5,
+      "after": 8,
+      "added": 3
+    },
+    {
+      "state": "rajasthan",
+      "category": "agriculture-veterinary",
+      "before": 6,
+      "after": 20,
+      "added": 14
+    },
+    {
+      "state": "sikkim",
+      "category": "agriculture-veterinary",
+      "before": 4,
+      "after": 4,
+      "added": 0
+    },
+    {
+      "state": "tamil-nadu",
+      "category": "agriculture-veterinary",
+      "before": 43,
+      "after": 43,
+      "added": 0
+    },
+    {
+      "state": "telangana",
+      "category": "agriculture-veterinary",
+      "before": 25,
+      "after": 25,
+      "added": 0
+    },
+    {
+      "state": "tripura",
+      "category": "agriculture-veterinary",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "uttar-pradesh",
+      "category": "agriculture-veterinary",
+      "before": 6,
+      "after": 15,
+      "added": 9
+    },
+    {
+      "state": "uttarakhand",
+      "category": "agriculture-veterinary",
+      "before": 5,
+      "after": 6,
+      "added": 1
+    },
+    {
+      "state": "west-bengal",
+      "category": "agriculture-veterinary",
+      "before": 3,
+      "after": 5,
+      "added": 2
+    },
+    {
+      "state": "andhra-pradesh",
+      "category": "architecture",
+      "before": 16,
+      "after": 16,
+      "added": 0
+    },
+    {
+      "state": "arunachal-pradesh",
+      "category": "architecture",
+      "before": 0,
+      "after": 0,
+      "added": 0
+    },
+    {
+      "state": "assam",
+      "category": "architecture",
+      "before": 4,
+      "after": 4,
+      "added": 0
+    },
+    {
+      "state": "bihar",
+      "category": "architecture",
+      "before": 4,
+      "after": 4,
+      "added": 0
+    },
+    {
+      "state": "chhattisgarh",
+      "category": "architecture",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "goa",
+      "category": "architecture",
+      "before": 1,
+      "after": 1,
+      "added": 0
+    },
+    {
+      "state": "gujarat",
+      "category": "architecture",
+      "before": 23,
+      "after": 23,
+      "added": 0
+    },
+    {
+      "state": "haryana",
+      "category": "architecture",
+      "before": 16,
+      "after": 16,
+      "added": 0
+    },
+    {
+      "state": "himachal-pradesh",
+      "category": "architecture",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "jharkhand",
+      "category": "architecture",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "kerala",
+      "category": "architecture",
+      "before": 49,
+      "after": 49,
+      "added": 0
+    },
+    {
+      "state": "madhya-pradesh",
+      "category": "architecture",
+      "before": 12,
+      "after": 12,
+      "added": 0
+    },
+    {
+      "state": "maharashtra",
+      "category": "architecture",
+      "before": 76,
+      "after": 76,
+      "added": 0
+    },
+    {
+      "state": "manipur",
+      "category": "architecture",
+      "before": 0,
+      "after": 0,
+      "added": 0
+    },
+    {
+      "state": "meghalaya",
+      "category": "architecture",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "mizoram",
+      "category": "architecture",
+      "before": 1,
+      "after": 1,
+      "added": 0
+    },
+    {
+      "state": "nagaland",
+      "category": "architecture",
+      "before": 0,
+      "after": 0,
+      "added": 0
+    },
+    {
+      "state": "odisha",
+      "category": "architecture",
+      "before": 12,
+      "after": 12,
+      "added": 0
+    },
+    {
+      "state": "punjab",
+      "category": "architecture",
+      "before": 17,
+      "after": 17,
+      "added": 0
+    },
+    {
+      "state": "rajasthan",
+      "category": "architecture",
+      "before": 12,
+      "after": 12,
+      "added": 0
+    },
+    {
+      "state": "sikkim",
+      "category": "architecture",
+      "before": 0,
+      "after": 0,
+      "added": 0
+    },
+    {
+      "state": "tamil-nadu",
+      "category": "architecture",
+      "before": 69,
+      "after": 69,
+      "added": 0
+    },
+    {
+      "state": "telangana",
+      "category": "architecture",
+      "before": 21,
+      "after": 21,
+      "added": 0
+    },
+    {
+      "state": "tripura",
+      "category": "architecture",
+      "before": 1,
+      "after": 1,
+      "added": 0
+    },
+    {
+      "state": "uttar-pradesh",
+      "category": "architecture",
+      "before": 21,
+      "after": 21,
+      "added": 0
+    },
+    {
+      "state": "uttarakhand",
+      "category": "architecture",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "west-bengal",
+      "category": "architecture",
+      "before": 14,
+      "after": 14,
+      "added": 0
+    },
+    {
+      "state": "andhra-pradesh",
+      "category": "arts-science-commerce",
+      "before": 519,
+      "after": 519,
+      "added": 0
+    },
+    {
+      "state": "arunachal-pradesh",
+      "category": "arts-science-commerce",
+      "before": 16,
+      "after": 16,
+      "added": 0
+    },
+    {
+      "state": "assam",
+      "category": "arts-science-commerce",
+      "before": 352,
+      "after": 352,
+      "added": 0
+    },
+    {
+      "state": "bihar",
+      "category": "arts-science-commerce",
+      "before": 466,
+      "after": 466,
+      "added": 0
+    },
+    {
+      "state": "chhattisgarh",
+      "category": "arts-science-commerce",
+      "before": 225,
+      "after": 225,
+      "added": 0
+    },
+    {
+      "state": "goa",
+      "category": "arts-science-commerce",
+      "before": 44,
+      "after": 44,
+      "added": 0
+    },
+    {
+      "state": "gujarat",
+      "category": "arts-science-commerce",
+      "before": 507,
+      "after": 507,
+      "added": 0
+    },
+    {
+      "state": "haryana",
+      "category": "arts-science-commerce",
+      "before": 179,
+      "after": 179,
+      "added": 0
+    },
+    {
+      "state": "himachal-pradesh",
+      "category": "arts-science-commerce",
+      "before": 53,
+      "after": 53,
+      "added": 0
+    },
+    {
+      "state": "jharkhand",
+      "category": "arts-science-commerce",
+      "before": 154,
+      "after": 154,
+      "added": 0
+    },
+    {
+      "state": "kerala",
+      "category": "arts-science-commerce",
+      "before": 306,
+      "after": 306,
+      "added": 0
+    },
+    {
+      "state": "madhya-pradesh",
+      "category": "arts-science-commerce",
+      "before": 412,
+      "after": 412,
+      "added": 0
+    },
+    {
+      "state": "maharashtra",
+      "category": "arts-science-commerce",
+      "before": 1683,
+      "after": 1683,
+      "added": 0
+    },
+    {
+      "state": "manipur",
+      "category": "arts-science-commerce",
+      "before": 80,
+      "after": 80,
+      "added": 0
+    },
+    {
+      "state": "meghalaya",
+      "category": "arts-science-commerce",
+      "before": 48,
+      "after": 48,
+      "added": 0
+    },
+    {
+      "state": "mizoram",
+      "category": "arts-science-commerce",
+      "before": 35,
+      "after": 35,
+      "added": 0
+    },
+    {
+      "state": "nagaland",
+      "category": "arts-science-commerce",
+      "before": 51,
+      "after": 51,
+      "added": 0
+    },
+    {
+      "state": "odisha",
+      "category": "arts-science-commerce",
+      "before": 523,
+      "after": 523,
+      "added": 0
+    },
+    {
+      "state": "punjab",
+      "category": "arts-science-commerce",
+      "before": 236,
+      "after": 236,
+      "added": 0
+    },
+    {
+      "state": "rajasthan",
+      "category": "arts-science-commerce",
+      "before": 360,
+      "after": 360,
+      "added": 0
+    },
+    {
+      "state": "sikkim",
+      "category": "arts-science-commerce",
+      "before": 11,
+      "after": 11,
+      "added": 0
+    },
+    {
+      "state": "tamil-nadu",
+      "category": "arts-science-commerce",
+      "before": 786,
+      "after": 786,
+      "added": 0
+    },
+    {
+      "state": "telangana",
+      "category": "arts-science-commerce",
+      "before": 341,
+      "after": 341,
+      "added": 0
+    },
+    {
+      "state": "tripura",
+      "category": "arts-science-commerce",
+      "before": 26,
+      "after": 26,
+      "added": 0
+    },
+    {
+      "state": "uttar-pradesh",
+      "category": "arts-science-commerce",
+      "before": 3576,
+      "after": 3576,
+      "added": 0
+    },
+    {
+      "state": "uttarakhand",
+      "category": "arts-science-commerce",
+      "before": 95,
+      "after": 95,
+      "added": 0
+    },
+    {
+      "state": "west-bengal",
+      "category": "arts-science-commerce",
+      "before": 552,
+      "after": 552,
+      "added": 0
+    },
+    {
+      "state": "andhra-pradesh",
+      "category": "bba",
+      "before": 33,
+      "after": 33,
+      "added": 0
+    },
+    {
+      "state": "arunachal-pradesh",
+      "category": "bba",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "assam",
+      "category": "bba",
+      "before": 11,
+      "after": 11,
+      "added": 0
+    },
+    {
+      "state": "bihar",
+      "category": "bba",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "chhattisgarh",
+      "category": "bba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "goa",
+      "category": "bba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "gujarat",
+      "category": "bba",
+      "before": 11,
+      "after": 11,
+      "added": 0
+    },
+    {
+      "state": "haryana",
+      "category": "bba",
+      "before": 11,
+      "after": 11,
+      "added": 0
+    },
+    {
+      "state": "himachal-pradesh",
+      "category": "bba",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "jharkhand",
+      "category": "bba",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "kerala",
+      "category": "bba",
+      "before": 37,
+      "after": 37,
+      "added": 0
+    },
+    {
+      "state": "madhya-pradesh",
+      "category": "bba",
+      "before": 12,
+      "after": 12,
+      "added": 0
+    },
+    {
+      "state": "maharashtra",
+      "category": "bba",
+      "before": 83,
+      "after": 83,
+      "added": 0
+    },
+    {
+      "state": "manipur",
+      "category": "bba",
+      "before": 1,
+      "after": 1,
+      "added": 0
+    },
+    {
+      "state": "meghalaya",
+      "category": "bba",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "mizoram",
+      "category": "bba",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "nagaland",
+      "category": "bba",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "odisha",
+      "category": "bba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "punjab",
+      "category": "bba",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "rajasthan",
+      "category": "bba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "sikkim",
+      "category": "bba",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "tamil-nadu",
+      "category": "bba",
+      "before": 41,
+      "after": 41,
+      "added": 0
+    },
+    {
+      "state": "telangana",
+      "category": "bba",
+      "before": 41,
+      "after": 41,
+      "added": 0
+    },
+    {
+      "state": "tripura",
+      "category": "bba",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "uttar-pradesh",
+      "category": "bba",
+      "before": 50,
+      "after": 50,
+      "added": 0
+    },
+    {
+      "state": "uttarakhand",
+      "category": "bba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "west-bengal",
+      "category": "bba",
+      "before": 12,
+      "after": 12,
+      "added": 0
+    },
+    {
+      "state": "andhra-pradesh",
+      "category": "engineering",
+      "before": 118,
+      "after": 118,
+      "added": 0
+    },
+    {
+      "state": "arunachal-pradesh",
+      "category": "engineering",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "assam",
+      "category": "engineering",
+      "before": 23,
+      "after": 23,
+      "added": 0
+    },
+    {
+      "state": "bihar",
+      "category": "engineering",
+      "before": 34,
+      "after": 34,
+      "added": 0
+    },
+    {
+      "state": "chhattisgarh",
+      "category": "engineering",
+      "before": 17,
+      "after": 17,
+      "added": 0
+    },
+    {
+      "state": "goa",
+      "category": "engineering",
+      "before": 12,
+      "after": 12,
+      "added": 0
+    },
+    {
+      "state": "gujarat",
+      "category": "engineering",
+      "before": 22,
+      "after": 22,
+      "added": 0
+    },
+    {
+      "state": "haryana",
+      "category": "engineering",
+      "before": 22,
+      "after": 22,
+      "added": 0
+    },
+    {
+      "state": "himachal-pradesh",
+      "category": "engineering",
+      "before": 14,
+      "after": 14,
+      "added": 0
+    },
+    {
+      "state": "jharkhand",
+      "category": "engineering",
+      "before": 20,
+      "after": 20,
+      "added": 0
+    },
+    {
+      "state": "kerala",
+      "category": "engineering",
+      "before": 142,
+      "after": 142,
+      "added": 0
+    },
+    {
+      "state": "madhya-pradesh",
+      "category": "engineering",
+      "before": 32,
+      "after": 32,
+      "added": 0
+    },
+    {
+      "state": "maharashtra",
+      "category": "engineering",
+      "before": 29,
+      "after": 29,
+      "added": 0
+    },
+    {
+      "state": "manipur",
+      "category": "engineering",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "meghalaya",
+      "category": "engineering",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "mizoram",
+      "category": "engineering",
+      "before": 4,
+      "after": 4,
+      "added": 0
+    },
+    {
+      "state": "nagaland",
+      "category": "engineering",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "odisha",
+      "category": "engineering",
+      "before": 37,
+      "after": 37,
+      "added": 0
+    },
+    {
+      "state": "punjab",
+      "category": "engineering",
+      "before": 14,
+      "after": 14,
+      "added": 0
+    },
+    {
+      "state": "rajasthan",
+      "category": "engineering",
+      "before": 20,
+      "after": 20,
+      "added": 0
+    },
+    {
+      "state": "sikkim",
+      "category": "engineering",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "tamil-nadu",
+      "category": "engineering",
+      "before": 110,
+      "after": 110,
+      "added": 0
+    },
+    {
+      "state": "telangana",
+      "category": "engineering",
+      "before": 106,
+      "after": 106,
+      "added": 0
+    },
+    {
+      "state": "tripura",
+      "category": "engineering",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "uttar-pradesh",
+      "category": "engineering",
+      "before": 26,
+      "after": 26,
+      "added": 0
+    },
+    {
+      "state": "uttarakhand",
+      "category": "engineering",
+      "before": 18,
+      "after": 18,
+      "added": 0
+    },
+    {
+      "state": "west-bengal",
+      "category": "engineering",
+      "before": 38,
+      "after": 38,
+      "added": 0
+    },
+    {
+      "state": "andhra-pradesh",
+      "category": "law",
+      "before": 28,
+      "after": 28,
+      "added": 0
+    },
+    {
+      "state": "arunachal-pradesh",
+      "category": "law",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "assam",
+      "category": "law",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "bihar",
+      "category": "law",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "chhattisgarh",
+      "category": "law",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "goa",
+      "category": "law",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "gujarat",
+      "category": "law",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "haryana",
+      "category": "law",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "himachal-pradesh",
+      "category": "law",
+      "before": 4,
+      "after": 4,
+      "added": 0
+    },
+    {
+      "state": "jharkhand",
+      "category": "law",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "kerala",
+      "category": "law",
+      "before": 29,
+      "after": 29,
+      "added": 0
+    },
+    {
+      "state": "madhya-pradesh",
+      "category": "law",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "maharashtra",
+      "category": "law",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "manipur",
+      "category": "law",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "meghalaya",
+      "category": "law",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "mizoram",
+      "category": "law",
+      "before": 1,
+      "after": 1,
+      "added": 0
+    },
+    {
+      "state": "nagaland",
+      "category": "law",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "odisha",
+      "category": "law",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "punjab",
+      "category": "law",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "rajasthan",
+      "category": "law",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "sikkim",
+      "category": "law",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "tamil-nadu",
+      "category": "law",
+      "before": 29,
+      "after": 29,
+      "added": 0
+    },
+    {
+      "state": "telangana",
+      "category": "law",
+      "before": 27,
+      "after": 27,
+      "added": 0
+    },
+    {
+      "state": "tripura",
+      "category": "law",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "uttar-pradesh",
+      "category": "law",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "uttarakhand",
+      "category": "law",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "west-bengal",
+      "category": "law",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "andhra-pradesh",
+      "category": "mba",
+      "before": 37,
+      "after": 37,
+      "added": 0
+    },
+    {
+      "state": "arunachal-pradesh",
+      "category": "mba",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "assam",
+      "category": "mba",
+      "before": 11,
+      "after": 11,
+      "added": 0
+    },
+    {
+      "state": "bihar",
+      "category": "mba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "chhattisgarh",
+      "category": "mba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "goa",
+      "category": "mba",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "gujarat",
+      "category": "mba",
+      "before": 14,
+      "after": 14,
+      "added": 0
+    },
+    {
+      "state": "haryana",
+      "category": "mba",
+      "before": 15,
+      "after": 15,
+      "added": 0
+    },
+    {
+      "state": "himachal-pradesh",
+      "category": "mba",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "jharkhand",
+      "category": "mba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "kerala",
+      "category": "mba",
+      "before": 39,
+      "after": 39,
+      "added": 0
+    },
+    {
+      "state": "madhya-pradesh",
+      "category": "mba",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "maharashtra",
+      "category": "mba",
+      "before": 28,
+      "after": 28,
+      "added": 0
+    },
+    {
+      "state": "manipur",
+      "category": "mba",
+      "before": 1,
+      "after": 1,
+      "added": 0
+    },
+    {
+      "state": "meghalaya",
+      "category": "mba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "mizoram",
+      "category": "mba",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "nagaland",
+      "category": "mba",
+      "before": 4,
+      "after": 4,
+      "added": 0
+    },
+    {
+      "state": "odisha",
+      "category": "mba",
+      "before": 13,
+      "after": 13,
+      "added": 0
+    },
+    {
+      "state": "punjab",
+      "category": "mba",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "rajasthan",
+      "category": "mba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "sikkim",
+      "category": "mba",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "tamil-nadu",
+      "category": "mba",
+      "before": 47,
+      "after": 47,
+      "added": 0
+    },
+    {
+      "state": "telangana",
+      "category": "mba",
+      "before": 46,
+      "after": 46,
+      "added": 0
+    },
+    {
+      "state": "tripura",
+      "category": "mba",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "uttar-pradesh",
+      "category": "mba",
+      "before": 20,
+      "after": 20,
+      "added": 0
+    },
+    {
+      "state": "uttarakhand",
+      "category": "mba",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "west-bengal",
+      "category": "mba",
+      "before": 15,
+      "after": 15,
+      "added": 0
+    },
+    {
+      "state": "andhra-pradesh",
+      "category": "medical",
+      "before": 78,
+      "after": 99,
+      "added": 21
+    },
+    {
+      "state": "arunachal-pradesh",
+      "category": "medical",
+      "before": 1,
+      "after": 2,
+      "added": 1
+    },
+    {
+      "state": "assam",
+      "category": "medical",
+      "before": 24,
+      "after": 29,
+      "added": 5
+    },
+    {
+      "state": "bihar",
+      "category": "medical",
+      "before": 21,
+      "after": 59,
+      "added": 38
+    },
+    {
+      "state": "chhattisgarh",
+      "category": "medical",
+      "before": 18,
+      "after": 43,
+      "added": 25
+    },
+    {
+      "state": "goa",
+      "category": "medical",
+      "before": 7,
+      "after": 11,
+      "added": 4
+    },
+    {
+      "state": "gujarat",
+      "category": "medical",
+      "before": 36,
+      "after": 141,
+      "added": 105
+    },
+    {
+      "state": "haryana",
+      "category": "medical",
+      "before": 21,
+      "after": 49,
+      "added": 28
+    },
+    {
+      "state": "himachal-pradesh",
+      "category": "medical",
+      "before": 14,
+      "after": 21,
+      "added": 7
+    },
+    {
+      "state": "jharkhand",
+      "category": "medical",
+      "before": 14,
+      "after": 22,
+      "added": 8
+    },
+    {
+      "state": "kerala",
+      "category": "medical",
+      "before": 67,
+      "after": 121,
+      "added": 54
+    },
+    {
+      "state": "madhya-pradesh",
+      "category": "medical",
+      "before": 33,
+      "after": 99,
+      "added": 66
+    },
+    {
+      "state": "maharashtra",
+      "category": "medical",
+      "before": 56,
+      "after": 357,
+      "added": 301
+    },
+    {
+      "state": "manipur",
+      "category": "medical",
+      "before": 7,
+      "after": 9,
+      "added": 2
+    },
+    {
+      "state": "meghalaya",
+      "category": "medical",
+      "before": 5,
+      "after": 7,
+      "added": 2
+    },
+    {
+      "state": "mizoram",
+      "category": "medical",
+      "before": 6,
+      "after": 7,
+      "added": 1
+    },
+    {
+      "state": "nagaland",
+      "category": "medical",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "odisha",
+      "category": "medical",
+      "before": 26,
+      "after": 43,
+      "added": 17
+    },
+    {
+      "state": "punjab",
+      "category": "medical",
+      "before": 17,
+      "after": 41,
+      "added": 24
+    },
+    {
+      "state": "rajasthan",
+      "category": "medical",
+      "before": 30,
+      "after": 90,
+      "added": 60
+    },
+    {
+      "state": "sikkim",
+      "category": "medical",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "tamil-nadu",
+      "category": "medical",
+      "before": 86,
+      "after": 163,
+      "added": 77
+    },
+    {
+      "state": "telangana",
+      "category": "medical",
+      "before": 88,
+      "after": 112,
+      "added": 24
+    },
+    {
+      "state": "tripura",
+      "category": "medical",
+      "before": 7,
+      "after": 8,
+      "added": 1
+    },
+    {
+      "state": "uttar-pradesh",
+      "category": "medical",
+      "before": 74,
+      "after": 251,
+      "added": 177
+    },
+    {
+      "state": "uttarakhand",
+      "category": "medical",
+      "before": 10,
+      "after": 31,
+      "added": 21
+    },
+    {
+      "state": "west-bengal",
+      "category": "medical",
+      "before": 49,
+      "after": 87,
+      "added": 38
+    },
+    {
+      "state": "andhra-pradesh",
+      "category": "polytechnic",
+      "before": 51,
+      "after": 51,
+      "added": 0
+    },
+    {
+      "state": "arunachal-pradesh",
+      "category": "polytechnic",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "assam",
+      "category": "polytechnic",
+      "before": 29,
+      "after": 29,
+      "added": 0
+    },
+    {
+      "state": "bihar",
+      "category": "polytechnic",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "chhattisgarh",
+      "category": "polytechnic",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "goa",
+      "category": "polytechnic",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "gujarat",
+      "category": "polytechnic",
+      "before": 13,
+      "after": 13,
+      "added": 0
+    },
+    {
+      "state": "haryana",
+      "category": "polytechnic",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "himachal-pradesh",
+      "category": "polytechnic",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "jharkhand",
+      "category": "polytechnic",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "kerala",
+      "category": "polytechnic",
+      "before": 75,
+      "after": 75,
+      "added": 0
+    },
+    {
+      "state": "madhya-pradesh",
+      "category": "polytechnic",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "maharashtra",
+      "category": "polytechnic",
+      "before": 15,
+      "after": 15,
+      "added": 0
+    },
+    {
+      "state": "manipur",
+      "category": "polytechnic",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "meghalaya",
+      "category": "polytechnic",
+      "before": 4,
+      "after": 4,
+      "added": 0
+    },
+    {
+      "state": "mizoram",
+      "category": "polytechnic",
+      "before": 3,
+      "after": 3,
+      "added": 0
+    },
+    {
+      "state": "nagaland",
+      "category": "polytechnic",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "odisha",
+      "category": "polytechnic",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "punjab",
+      "category": "polytechnic",
+      "before": 12,
+      "after": 12,
+      "added": 0
+    },
+    {
+      "state": "rajasthan",
+      "category": "polytechnic",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "sikkim",
+      "category": "polytechnic",
+      "before": 2,
+      "after": 2,
+      "added": 0
+    },
+    {
+      "state": "tamil-nadu",
+      "category": "polytechnic",
+      "before": 51,
+      "after": 51,
+      "added": 0
+    },
+    {
+      "state": "telangana",
+      "category": "polytechnic",
+      "before": 57,
+      "after": 57,
+      "added": 0
+    },
+    {
+      "state": "tripura",
+      "category": "polytechnic",
+      "before": 7,
+      "after": 7,
+      "added": 0
+    },
+    {
+      "state": "uttar-pradesh",
+      "category": "polytechnic",
+      "before": 11,
+      "after": 11,
+      "added": 0
+    },
+    {
+      "state": "uttarakhand",
+      "category": "polytechnic",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "west-bengal",
+      "category": "polytechnic",
+      "before": 27,
+      "after": 27,
+      "added": 0
+    },
+    {
+      "state": "andhra-pradesh",
+      "category": "puc",
+      "before": 28,
+      "after": 28,
+      "added": 0
+    },
+    {
+      "state": "arunachal-pradesh",
+      "category": "puc",
+      "before": 10,
+      "after": 10,
+      "added": 0
+    },
+    {
+      "state": "assam",
+      "category": "puc",
+      "before": 18,
+      "after": 18,
+      "added": 0
+    },
+    {
+      "state": "bihar",
+      "category": "puc",
+      "before": 10,
+      "after": 10,
+      "added": 0
+    },
+    {
+      "state": "chhattisgarh",
+      "category": "puc",
+      "before": 6,
+      "after": 6,
+      "added": 0
+    },
+    {
+      "state": "goa",
+      "category": "puc",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "gujarat",
+      "category": "puc",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "haryana",
+      "category": "puc",
+      "before": 13,
+      "after": 13,
+      "added": 0
+    },
+    {
+      "state": "himachal-pradesh",
+      "category": "puc",
+      "before": 12,
+      "after": 12,
+      "added": 0
+    },
+    {
+      "state": "jharkhand",
+      "category": "puc",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "kerala",
+      "category": "puc",
+      "before": 40,
+      "after": 1695,
+      "added": 1655
+    },
+    {
+      "state": "madhya-pradesh",
+      "category": "puc",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "maharashtra",
+      "category": "puc",
+      "before": 13,
+      "after": 13,
+      "added": 0
+    },
+    {
+      "state": "manipur",
+      "category": "puc",
+      "before": 5,
+      "after": 5,
+      "added": 0
+    },
+    {
+      "state": "meghalaya",
+      "category": "puc",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "mizoram",
+      "category": "puc",
+      "before": 15,
+      "after": 15,
+      "added": 0
+    },
+    {
+      "state": "nagaland",
+      "category": "puc",
+      "before": 14,
+      "after": 14,
+      "added": 0
+    },
+    {
+      "state": "odisha",
+      "category": "puc",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "punjab",
+      "category": "puc",
+      "before": 15,
+      "after": 15,
+      "added": 0
+    },
+    {
+      "state": "rajasthan",
+      "category": "puc",
+      "before": 8,
+      "after": 8,
+      "added": 0
+    },
+    {
+      "state": "sikkim",
+      "category": "puc",
+      "before": 9,
+      "after": 9,
+      "added": 0
+    },
+    {
+      "state": "tamil-nadu",
+      "category": "puc",
+      "before": 42,
+      "after": 42,
+      "added": 0
+    },
+    {
+      "state": "telangana",
+      "category": "puc",
+      "before": 28,
+      "after": 28,
+      "added": 0
+    },
+    {
+      "state": "tripura",
+      "category": "puc",
+      "before": 11,
+      "after": 11,
+      "added": 0
+    },
+    {
+      "state": "uttar-pradesh",
+      "category": "puc",
+      "before": 14,
+      "after": 14,
+      "added": 0
+    },
+    {
+      "state": "uttarakhand",
+      "category": "puc",
+      "before": 11,
+      "after": 11,
+      "added": 0
+    },
+    {
+      "state": "west-bengal",
+      "category": "puc",
+      "before": 19,
+      "after": 19,
+      "added": 0
+    }
+  ],
+  "fieldFill": {
+    "website": {
+      "before": 523,
+      "after": 541,
+      "beforePercent": 3.31,
+      "afterPercent": 2.9
+    },
+    "pincode": {
+      "before": 364,
+      "after": 10211,
+      "beforePercent": 2.3,
+      "afterPercent": 54.82
+    },
+    "phone": {
+      "before": 231,
+      "after": 1908,
+      "beforePercent": 1.46,
+      "afterPercent": 10.24
+    },
+    "email": {
+      "before": 232,
+      "after": 2098,
+      "beforePercent": 1.47,
+      "afterPercent": 11.26
+    },
+    "verifiedSeats": {
+      "before": 168,
+      "after": 1371,
+      "beforePercent": 1.06,
+      "afterPercent": 7.36
+    }
+  },
+  "karnatakaUnchanged": true,
+  "liveStateCount": 28,
+  "crossCategoryBbaClashes": [],
+  "knownProtectedKarnatakaBranchErrors": 730,
+  "reviewCandidates": "See match-decisions.csv; fuzzy-only matches are not enriched automatically."
+}

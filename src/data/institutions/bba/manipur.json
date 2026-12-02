@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Manipur",
+    "stateSlug": "manipur",
+    "count": 1,
+    "updatedAt": "2026-12-02T12:45:40.091Z"
+  },
+  "items": [
+    {
+      "id": "bba-mn-01-dm-college-commerce-imphal",
+      "uid": "bba:manipur:bba-mn-01-dm-college-commerce-imphal",
+      "slug": "bba-mn-d-m-college-of-commerce-dhanamanjuri-university-imphal",
+      "name": "D.M. College of Commerce (Dhanamanjuri University)",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "State University",
+      "coursesOffered": [
+        "BBA (4-Year Undergraduate)"
+      ],
+      "entranceExam": "DMU Samarth / Merit",
+      "affiliation": "Dhanamanjuri University (DMU)",
+      "approval": "UGC",
+      "source_url": "https://dmu.ac.in",
+      "category": "bba",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

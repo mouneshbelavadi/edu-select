@@ -26,3 +26,42 @@ test('report route enforces body bounds, database rate limit and truthful storag
   const unavailable = loadTs('src/app/api/reports/route.ts', { '@/lib/db': { db: { reportRateLimit: { upsert: async () => { throw new Error('offline'); } } } } });
   assert.equal((await unavailable.POST(req(JSON.stringify(valid)))).status, 503);
 });
+
+test('provenance helpers keep null/missing metrics distinct from ₹0 or verified values and sort unknowns last', async () => {
+  const {
+    formatFeeDisplay,
+    formatCountDisplay,
+    compareNullablePositiveNumber,
+    buildInstitutionProvenance,
+    getTrustTier,
+  } = loadTs('src/lib/provenance.ts');
+
+  assert.equal(formatFeeDisplay(null).text, 'Fees not available');
+  assert.equal(formatFeeDisplay(null).isAvailable, false);
+  assert.equal(formatFeeDisplay(undefined).text, 'Fees not available');
+  assert.equal(formatFeeDisplay(0).text, 'Fees not available');
+  assert.equal(formatFeeDisplay(0, { zeroIsWaived: true }).text, '₹0 (Tuition waived)');
+  assert.equal(formatFeeDisplay(125000, { feesIsEstimate: true }).isAvailable, true);
+  assert.equal(formatFeeDisplay(125000, { feesIsEstimate: true }).isEstimate, true);
+
+  assert.equal(formatCountDisplay(null, 'seat', 'seats'), 'Not available');
+  assert.equal(formatCountDisplay(null, 'seat', 'seats', { status: 'unverified', pendingLabel: 'Intake not verified' }), 'Intake not verified');
+  assert.equal(formatCountDisplay(0, 'seat', 'seats'), '0 seats');
+
+  const sortedFees = [120000, null, 0, 45000, undefined].sort((a, b) => compareNullablePositiveNumber(a, b, 'asc'));
+  assert.equal(sortedFees[0], 45000);
+  assert.equal(sortedFees[1], 120000);
+  assert.ok(sortedFees.slice(2).every((v) => v == null || v === 0));
+
+  const prov = buildInstitutionProvenance({
+    fees: null,
+    feesIsEstimate: false,
+    type: null,
+    source_url: 'https://en.wikipedia.org/wiki/Example',
+    status: 'verified',
+    confidence: 'official',
+  });
+  const tier = getTrustTier(prov);
+  assert.notEqual(tier.tier, 'official_verified', 'Secondary/Wikipedia host must never be treated as official_verified');
+  assert.equal(getTrustTier(prov, 'fees').tier, 'unverified');
+});

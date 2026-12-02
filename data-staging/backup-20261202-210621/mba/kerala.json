@@ -1,0 +1,671 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Kerala",
+    "stateSlug": "kerala",
+    "count": 32,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "mba-kl-001-iimk",
+      "code": "KL-MBA-001",
+      "name": "Indian Institute of Management (IIM) Kozhikode",
+      "city": "Kozhikode",
+      "district": "Kozhikode",
+      "managementType": "Government (INI)",
+      "coursesOffered": [
+        "MBA (PGP)",
+        "PGP-Finance",
+        "PGP-LSM",
+        "Executive MBA"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://www.iimk.ac.in",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-001-iimk",
+      "slug": "indian-institute-of-management-iim-kozhikode-kozhikode"
+    },
+    {
+      "id": "mba-kl-002-cusat",
+      "code": "KL-MBA-002",
+      "name": "School of Management Studies (SMS), CUSAT, Kochi",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / CMAT / KMAT Kerala",
+      "officialWebsite": "https://sms.cusat.ac.in",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-002-cusat",
+      "slug": "school-of-management-studies-sms-cusat-kochi-kochi"
+    },
+    {
+      "id": "mba-kl-003-cet",
+      "code": "KL-MBA-003",
+      "name": "College of Engineering Trivandrum (CET) - Department of Business Administration",
+      "city": "Thiruvananthapuram",
+      "district": "Thiruvananthapuram",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / CMAT / KMAT Kerala",
+      "officialWebsite": "https://www.cet.ac.in",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-003-cet",
+      "slug": "college-of-engineering-trivandrum-cet-department-of-business-administration-thiruvananthapuram"
+    },
+    {
+      "id": "mba-kl-004-rajagiri",
+      "code": "KL-MBA-004",
+      "name": "Rajagiri Business School / Rajagiri Centre for Business Studies, Kochi",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA",
+        "PGDM",
+        "MHRM"
+      ],
+      "entranceExam": "CAT / CMAT / KMAT Kerala / MAT",
+      "officialWebsite": "https://rcbs.rajagiri.edu",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-004-rajagiri",
+      "slug": "rajagiri-business-school-rajagiri-centre-for-business-studies-kochi-kochi"
+    },
+    {
+      "id": "mba-kl-005-scms",
+      "code": "KL-MBA-005",
+      "name": "SCMS Cochin School of Business, Kochi",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT / KMAT",
+      "officialWebsite": "https://www.scms.edu.in",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-005-scms",
+      "slug": "scms-cochin-school-of-business-kochi-kochi"
+    },
+    {
+      "id": "mba-kl-006-xime",
+      "code": "KL-MBA-006",
+      "name": "Xavier Institute of Management and Entrepreneurship (XIME), Kochi",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT",
+      "officialWebsite": "https://www.xime.org",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-006-xime",
+      "slug": "xavier-institute-of-management-and-entrepreneurship-xime-kochi-kochi"
+    },
+    {
+      "id": "mba-kl-007-tkmim",
+      "code": "KL-MBA-007",
+      "name": "TKM Institute of Management (TIM), Kollam",
+      "city": "Kollam",
+      "district": "Kollam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / CMAT / KMAT Kerala",
+      "officialWebsite": "https://tkmim.ac.in",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-007-tkmim",
+      "slug": "tkm-institute-of-management-tim-kollam-kollam"
+    },
+    {
+      "id": "mba-kl-008-dcsmat",
+      "code": "KL-MBA-008",
+      "name": "DC School of Management and Technology (DCSMAT), Vagamon",
+      "city": "Vagamon",
+      "district": "Idukki",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / CMAT / KMAT Kerala",
+      "officialWebsite": "https://dcschool.net",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-008-dcsmat",
+      "slug": "mba-kl-dc-school-of-management-and-technology-dcsmat-vagamon-vagamon"
+    },
+    {
+      "id": "mba-kl-ext-009-amrita-schools-of-business",
+      "code": "MBA-KL-E009",
+      "name": "Amrita School of Business, Kochi",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Private Deemed",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / XAT / MAT / CMAT / KMAT Kerala",
+      "officialWebsite": "https://www.amrita.edu/school/business/kochi",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-ext-009-amrita-schools-of-business",
+      "slug": "amrita-school-of-business-kochi-kochi"
+    },
+    {
+      "id": "mba-kl-ext-010-lead-college-autonomous",
+      "code": "MBA-KL-E010",
+      "name": "LEAD College of Management (Autonomous), Palakkad",
+      "city": "Palakkad",
+      "district": "Palakkad",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://www.lead.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-ext-010-lead-college-autonomous",
+      "slug": "lead-college-of-management-autonomous-palakkad-palakkad"
+    },
+    {
+      "id": "mba-kl-011-nitc",
+      "code": "KL-MBA-011",
+      "name": "National Institute of Technology (NIT) Calicut - Department of Management Studies",
+      "city": "Kozhikode",
+      "district": "Kozhikode",
+      "managementType": "Government (INI)",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://nitc.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-011-nitc",
+      "slug": "national-institute-of-technology-nit-calicut-department-of-management-studies-kozhikode"
+    },
+    {
+      "id": "mba-kl-012-imk",
+      "code": "KL-MBA-012",
+      "name": "Institute of Management in Kerala (IMK), University of Kerala",
+      "city": "Thiruvananthapuram",
+      "district": "Thiruvananthapuram",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "MBA",
+        "MBA (Tourism)",
+        "MBA (Shipping & Logistics)"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://admissions.keralauniversity.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-012-imk",
+      "slug": "institute-of-management-in-kerala-imk-university-of-kerala-thiruvananthapuram"
+    },
+    {
+      "id": "mba-kl-013-smbs-mgu",
+      "code": "KL-MBA-013",
+      "name": "School of Management and Business Studies (SMBS), Mahatma Gandhi University",
+      "city": "Kottayam",
+      "district": "Kottayam",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "MBA",
+        "Ph.D."
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://smbs.mgu.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-013-smbs-mgu",
+      "slug": "school-of-management-and-business-studies-smbs-mahatma-gandhi-university-kottayam"
+    },
+    {
+      "id": "mba-kl-014-dcms-uoc",
+      "code": "KL-MBA-014",
+      "name": "Department of Commerce and Management Studies (DCMS), University of Calicut",
+      "city": "Thenhipalam",
+      "district": "Malappuram",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "MBA",
+        "M.Com"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://commerce.uoc.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-014-dcms-uoc",
+      "slug": "department-of-commerce-and-management-studies-dcms-university-of-calicut-thenhipalam"
+    },
+    {
+      "id": "mba-kl-015-kannur-dms",
+      "code": "KL-MBA-015",
+      "name": "Department of Management Studies, Kannur University",
+      "city": "Thalassery",
+      "district": "Kannur",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://www.kannuruniversity.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-015-kannur-dms",
+      "slug": "department-of-management-studies-kannur-university-thalassery"
+    },
+    {
+      "id": "mba-kl-016-bims-sb",
+      "code": "KL-MBA-016",
+      "name": "Berchmans Institute of Management Studies (BIMS), St. Berchmans College, Changanassery",
+      "city": "Changanassery",
+      "district": "Kottayam",
+      "managementType": "Private Aided (Autonomous)",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://sbmba.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-016-bims-sb",
+      "slug": "berchmans-institute-of-management-studies-bims-st-berchmans-college-changanassery-changanassery"
+    },
+    {
+      "id": "mba-kl-017-asb",
+      "code": "KL-MBA-017",
+      "name": "Asian School of Business (ASB), Thiruvananthapuram",
+      "city": "Thiruvananthapuram",
+      "district": "Thiruvananthapuram",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "PGDM",
+        "MBA"
+      ],
+      "entranceExam": "CAT / CMAT / KMAT Kerala / MAT",
+      "officialWebsite": "https://asb.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-017-asb",
+      "slug": "asian-school-of-business-asb-thiruvananthapuram-thiruvananthapuram"
+    },
+    {
+      "id": "mba-kl-018-aim-alberts",
+      "code": "KL-MBA-018",
+      "name": "Albertian Institute of Management (AIM), St. Albert's College, Kochi",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Private Aided (Autonomous)",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://aim.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-018-aim-alberts",
+      "slug": "albertian-institute-of-management-aim-st-albert-s-college-kochi-kochi"
+    },
+    {
+      "id": "mba-kl-019-saintgits",
+      "code": "KL-MBA-019",
+      "name": "Saintgits Institute of Management, Kottayam",
+      "city": "Kottayam",
+      "district": "Kottayam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA",
+        "MBA (Logistics & Supply Chain Management)"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://saintgits.org",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-019-saintgits",
+      "slug": "saintgits-institute-of-management-kottayam-kottayam"
+    },
+    {
+      "id": "mba-kl-020-fisat",
+      "code": "KL-MBA-020",
+      "name": "FISAT Business School (FBS), Angamaly",
+      "city": "Angamaly",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://fbs.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-020-fisat",
+      "slug": "fisat-business-school-fbs-angamaly-angamaly"
+    },
+    {
+      "id": "mba-kl-021-macfast",
+      "code": "KL-MBA-021",
+      "name": "Mar Athanasios College for Advanced Studies (MACFAST), Tiruvalla",
+      "city": "Thiruvalla",
+      "district": "Pathanamthitta",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://macfast.org",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-021-macfast",
+      "slug": "mar-athanasios-college-for-advanced-studies-macfast-tiruvalla-thiruvalla"
+    },
+    {
+      "id": "mba-kl-022-marian-mim",
+      "code": "KL-MBA-022",
+      "name": "Marian Institute of Management (MIM), Kuttikkanam",
+      "city": "Kuttikkanam",
+      "district": "Idukki",
+      "managementType": "Private Unaided (Autonomous)",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://mim.mariancollege.org",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-022-marian-mim",
+      "slug": "marian-institute-of-management-mim-kuttikkanam-kuttikkanam"
+    },
+    {
+      "id": "mba-kl-023-christ-ijk",
+      "code": "KL-MBA-023",
+      "name": "Christ College (Autonomous) - Department of Management Studies, Irinjalakuda",
+      "city": "Irinjalakuda",
+      "district": "Thrissur",
+      "managementType": "Private Aided (Autonomous)",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://www.christcollegeijk.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-023-christ-ijk",
+      "slug": "christ-college-autonomous-department-of-management-studies-irinjalakuda-irinjalakuda"
+    },
+    {
+      "id": "mba-kl-024-brim",
+      "code": "KL-MBA-024",
+      "name": "Bhavan's Royal Institute of Management (BRIM), Kochi",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://www.brim.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-024-brim",
+      "slug": "bhavan-s-royal-institute-of-management-brim-kochi-kochi"
+    },
+    {
+      "id": "mba-kl-025-bmim",
+      "code": "KL-MBA-025",
+      "name": "Bharata Mata Institute of Management (BMIM), Kochi",
+      "city": "Kochi",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://www.bmim.org",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-025-bmim",
+      "slug": "bharata-mata-institute-of-management-bmim-kochi-kochi"
+    },
+    {
+      "id": "mba-kl-026-adishankara",
+      "code": "KL-MBA-026",
+      "name": "Adi Shankara Business School, Kalady",
+      "city": "Kalady",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://www.adishankara.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-026-adishankara",
+      "slug": "adi-shankara-business-school-kalady-kalady"
+    },
+    {
+      "id": "mba-kl-027-toch",
+      "code": "KL-MBA-027",
+      "name": "Toc H Institute of Science and Technology - Department of Management Studies",
+      "city": "Arakkunnam",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": "https://tistcochin.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-027-toch",
+      "slug": "toc-h-institute-of-science-and-technology-department-of-management-studies-arakkunnam"
+    },
+    {
+      "id": "mba-kl-028-mes-aimat",
+      "code": "KL-MBA-028",
+      "name": "MES Advanced Institute of Management and Technology (MES AIMAT), Marampally",
+      "city": "Aluva",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": null,
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-028-mes-aimat",
+      "slug": "mes-advanced-institute-of-management-and-technology-mes-aimat-marampally-aluva"
+    },
+    {
+      "id": "mba-kl-029-sngce",
+      "code": "KL-MBA-029",
+      "name": "Sree Narayana Gurukulam College of Engineering (SNGCE) - Department of Management Studies",
+      "city": "Kolenchery",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": null,
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-029-sngce",
+      "slug": "sree-narayana-gurukulam-college-of-engineering-sngce-department-of-management-studies-kolenchery"
+    },
+    {
+      "id": "mba-kl-030-rajadhani",
+      "code": "KL-MBA-030",
+      "name": "Rajadhani Business School, Attingal",
+      "city": "Attingal",
+      "district": "Thiruvananthapuram",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": null,
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-030-rajadhani",
+      "slug": "rajadhani-business-school-attingal-attingal"
+    },
+    {
+      "id": "mba-kl-031-musaliar",
+      "code": "KL-MBA-031",
+      "name": "Musaliar Institute of Management, Pathanamthitta",
+      "city": "Pathanamthitta",
+      "district": "Pathanamthitta",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CMAT / MAT",
+      "officialWebsite": null,
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-031-musaliar",
+      "slug": "musaliar-institute-of-management-pathanamthitta-pathanamthitta"
+    },
+    {
+      "id": "mba-kl-032-mcmat",
+      "code": "KL-MBA-032",
+      "name": "Mar Thoma College of Management and Technology (MCMAT), Perumbavoor",
+      "city": "Perumbavoor",
+      "district": "Ernakulam",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "KMAT Kerala / CAT / CMAT",
+      "officialWebsite": null,
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "status": "verified",
+      "category": "mba",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "mba:kerala:mba-kl-032-mcmat",
+      "slug": "mar-thoma-college-of-management-and-technology-mcmat-perumbavoor-perumbavoor"
+    }
+  ]
+}

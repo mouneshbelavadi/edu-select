@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Odisha",
+    "stateSlug": "odisha",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:45:40.129Z"
+  },
+  "items": [
+    {
+      "id": "agri-od-001-ouat-bhubaneswar",
+      "uid": "agriculture-veterinary:odisha:agri-od-001-ouat-bhubaneswar",
+      "slug": "odisha-university-of-agriculture-and-technology-ouat-bhubaneswar-bhubaneswar",
+      "code": "OD-AGRI-001",
+      "name": "Odisha University of Agriculture and Technology (OUAT), Bhubaneswar",
+      "city": "Bhubaneswar",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture & Veterinary Sciences",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "OUAT Entrance Exam / CUET (ICAR-UG)",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture",
+        "B.Sc. (Hons.) Forestry",
+        "B.V.Sc. & A.H.",
+        "B.F.Sc.",
+        "B.Tech (Agri. Engg.)"
+      ],
+      "officialWebsite": "https://www.ouat.ac.in/",
+      "category": "agriculture-veterinary",
+      "state": "Odisha",
+      "stateSlug": "odisha",
+      "source_url": "https://www.ouat.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-od-002-soa-ias-bhubaneswar",
+      "uid": "agriculture-veterinary:odisha:agri-od-002-soa-ias-bhubaneswar",
+      "slug": "institute-of-agricultural-sciences-ias-siksha-o-anusandhan-soa-bhubaneswar-bhubaneswar",
+      "code": "OD-AGRI-002",
+      "name": "Institute of Agricultural Sciences (IAS), Siksha 'O' Anusandhan (SOA), Bhubaneswar",
+      "city": "Bhubaneswar",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Deemed / Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "SAAT / ICAR-UG",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "M.Sc. Agriculture"
+      ],
+      "officialWebsite": "https://www.soa.ac.in/",
+      "category": "agriculture-veterinary",
+      "state": "Odisha",
+      "stateSlug": "odisha",
+      "source_url": "https://www.soa.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-od-003-cutm-paralakhemundi",
+      "uid": "agriculture-veterinary:odisha:agri-od-003-cutm-paralakhemundi",
+      "slug": "centurion-university-of-technology-and-management-cutm-school-of-agriculture-paralakhemundi-paralakhemundi",
+      "code": "OD-AGRI-003",
+      "name": "Centurion University of Technology and Management (CUTM) — School of Agriculture, Paralakhemundi",
+      "city": "Paralakhemundi",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "CUEE / ICAR-UG",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Tech Agricultural Engineering",
+        "B.F.Sc."
+      ],
+      "officialWebsite": "https://cutm.ac.in/",
+      "category": "agriculture-veterinary",
+      "state": "Odisha",
+      "stateSlug": "odisha",
+      "source_url": "https://cutm.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

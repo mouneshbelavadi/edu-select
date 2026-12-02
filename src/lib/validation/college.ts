@@ -1,5 +1,16 @@
 import { z } from 'zod';
 
+const optionalNonNegativeNumber = (msg: string) =>
+  z.preprocess(
+    (value) => (value === '' || value === null || value === undefined ? undefined : value),
+    z.coerce.number().finite().min(0, msg).optional()
+  );
+
+const optionalBoundedRating = z.preprocess(
+  (value) => (value === '' || value === null || value === undefined ? undefined : value),
+  z.coerce.number().finite().min(0).max(5, 'minRating must be between 0 and 5').optional()
+);
+
 export const collegeQuerySchema = z.object({
   search: z.string().optional(),
   city: z.string().optional(),
@@ -8,9 +19,9 @@ export const collegeQuerySchema = z.object({
   category: z.string().optional(),
   exam: z.string().optional(),
   branch: z.string().optional(),
-  minFees: z.coerce.number().min(0, 'minFees must be non-negative').optional(),
-  maxFees: z.coerce.number().min(0, 'maxFees must be non-negative').optional(),
-  minRating: z.coerce.number().min(0).max(5, 'minRating must be between 0 and 5').optional(),
+  minFees: optionalNonNegativeNumber('minFees must be non-negative'),
+  maxFees: optionalNonNegativeNumber('maxFees must be non-negative'),
+  minRating: optionalBoundedRating,
   sortBy: z.enum(['nirf', 'rating', 'fees', 'name']).default('nirf'),
   sortOrder: z.enum(['asc', 'desc']).default('asc'),
   page: z.coerce.number().int().min(1, 'page must be at least 1').default(1),

@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Mizoram",
+    "stateSlug": "mizoram",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "agri-mz-1-cvsc-selesih",
+      "name": "College of Veterinary Sciences and Animal Husbandry (CVSc & AH), CAU",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Central Government",
+      "totalApprovedSeats": 67,
+      "entranceExam": "NEET UG (VCI) / SMATEE / CAU Quota",
+      "affiliation": "Central Agricultural University (CAU), Imphal",
+      "approval": "Veterinary Council of India (VCI)",
+      "address": "Selesih, Aizawl, Mizoram",
+      "coursesOffered": [
+        "B.V.Sc. & A.H.",
+        "M.V.Sc.",
+        "Ph.D."
+      ],
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary Science",
+      "overview": "Constituent veterinary college of Central Agricultural University in Selesih, Aizawl offering B.V.Sc. & A.H. (approx. 67 seats).",
+      "category": "agriculture-veterinary",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "agriculture-veterinary:mizoram:agri-mz-1-cvsc-selesih",
+      "slug": "agri-mz-college-of-veterinary-sciences-and-animal-husbandry-cvsc-and-ah-cau-aizawl",
+      "source_url": "https://cvsccauaizawl.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-mz-2-coh-thenzawl",
+      "name": "College of Horticulture, CAU",
+      "city": "Thenzawl",
+      "district": "Serchhip",
+      "managementType": "Central Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "ICAR AIEEA / CUET UG / SMATEE",
+      "affiliation": "Central Agricultural University (CAU), Imphal",
+      "approval": "ICAR / CAU",
+      "address": "Thenzawl, Serchhip District, Mizoram",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Horticulture"
+      ],
+      "course": "B.Sc. (Hons.) Horticulture",
+      "discipline": "Horticulture",
+      "overview": "Constituent horticulture college of Central Agricultural University located at Thenzawl in Serchhip district.",
+      "category": "agriculture-veterinary",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "agriculture-veterinary:mizoram:agri-mz-2-coh-thenzawl",
+      "slug": "agri-mz-college-of-horticulture-cau-thenzawl",
+      "source_url": "https://cau.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

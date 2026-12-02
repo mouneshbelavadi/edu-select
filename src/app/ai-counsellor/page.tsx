@@ -10,12 +10,90 @@ import {
   GraduationCapIcon,
   BuildingLibraryIcon,
   CompassIcon,
+  BookOpenIcon,
+  ScaleIcon,
+  MapPinIcon,
 } from '@/components/ui/Icons';
+
+type TopicIconType =
+  | 'compass'
+  | 'calendar'
+  | 'badge'
+  | 'grad'
+  | 'book'
+  | 'building'
+  | 'document'
+  | 'scale'
+  | 'pin'
+  | 'university'
+  | 'award'
+  | 'map';
+
+function TopicIcon({ type, className = 'w-4 h-4' }: { type: TopicIconType; className?: string }) {
+  switch (type) {
+    case 'compass':
+      return <CompassIcon className={className} aria-hidden="true" />;
+    case 'grad':
+      return <GraduationCapIcon className={className} aria-hidden="true" />;
+    case 'book':
+      return <BookOpenIcon className={className} aria-hidden="true" />;
+    case 'building':
+    case 'university':
+      return <BuildingLibraryIcon className={className} aria-hidden="true" />;
+    case 'scale':
+      return <ScaleIcon className={className} aria-hidden="true" />;
+    case 'pin':
+      return <MapPinIcon className={className} aria-hidden="true" />;
+    case 'calendar':
+      return (
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+          <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+          <line x1="16" x2="16" y1="2" y2="6" />
+          <line x1="8" x2="8" y1="2" y2="6" />
+          <line x1="3" x2="21" y1="10" y2="10" />
+        </svg>
+      );
+    case 'badge':
+      return (
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+          <rect width="20" height="14" x="2" y="5" rx="2" />
+          <circle cx="8" cy="12" r="2" />
+          <path d="M14 10h4" />
+          <path d="M14 14h4" />
+        </svg>
+      );
+    case 'document':
+      return (
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+          <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+          <polyline points="14 2 14 8 20 8" />
+          <line x1="8" x2="16" y1="13" y2="13" />
+          <line x1="8" x2="16" y1="17" y2="17" />
+        </svg>
+      );
+    case 'award':
+      return (
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+          <circle cx="12" cy="8" r="6" />
+          <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+        </svg>
+      );
+    case 'map':
+      return (
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+          <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21" />
+          <line x1="9" x2="9" y1="3" y2="18" />
+          <line x1="15" x2="15" y1="6" y2="21" />
+        </svg>
+      );
+  }
+}
 
 interface MessageSource {
   title: string;
   url: string;
   type: string;
+  tier?: string;
 }
 
 interface ChatMessage {
@@ -29,132 +107,173 @@ interface ChatMessage {
 interface QuickTopic {
   id: string;
   category: string;
-  icon: string;
+  iconType: TopicIconType;
   title: string;
   prompt: string;
   badge: string;
 }
 
 const CAREER_TOPIC_CATEGORIES = [
-  { id: 'all', label: 'All Verified Topics' },
+  { id: 'all', label: 'All Project Topics (Verified & Estimates)' },
+  { id: 'institutions', label: 'Colleges & Institutions' },
   { id: 'exams', label: 'Exams & Dates' },
-  { id: 'karnataka', label: 'Karnataka Guides' },
+  { id: 'careers', label: 'Careers & Pathways' },
   { id: 'scholarships', label: 'Scholarships' },
-  { id: 'states', label: 'State PSCs' },
+  { id: 'states', label: 'State Guides & PSCs' },
 ];
 
 const PRE_FILLED_QUESTIONS: QuickTopic[] = [
   {
+    id: 'iit-bombay',
+    category: 'institutions',
+    iconType: 'university',
+    title: 'IIT Bombay (Engineering Directory)',
+    prompt: 'Tell me about IIT Bombay',
+    badge: 'Directory',
+  },
+  {
     id: 'kcet-kea',
     category: 'exams',
-    icon: '🧭',
+    iconType: 'compass',
     title: 'KCET & Karnataka Authority (KEA)',
     prompt: 'What is the Karnataka Common Entrance Test (KCET) and KEA?',
-    badge: 'Karnataka / KCET',
+    badge: 'Official Verified',
   },
   {
     id: 'jee-2027-dates',
     category: 'exams',
-    icon: '📅',
+    iconType: 'calendar',
     title: 'JEE Main 2027 Session 1 Dates',
     prompt: 'When are JEE Main 2027 Session 1 exam dates?',
-    badge: 'National Exam',
-  },
-  {
-    id: 'jee-2027-admit',
-    category: 'exams',
-    icon: '🪪',
-    title: 'JEE Main 2027 Admit Card Release',
-    prompt: 'When is the JEE Main 2027 admit card release?',
-    badge: 'Calendar',
+    badge: 'Official Calendar',
   },
   {
     id: 'aicte-pragati',
     category: 'scholarships',
-    icon: '🎓',
+    iconType: 'grad',
     title: 'AICTE Pragati Scholarship & Deadline',
     prompt: 'Tell me about AICTE Pragati Scholarship for Girl Students and its deadline',
-    badge: 'NSP / Central',
+    badge: 'Official Verified',
+  },
+  {
+    id: 'kl-med-colleges',
+    category: 'institutions',
+    iconType: 'building',
+    title: 'Medical Colleges in Kerala',
+    prompt: 'Show medical colleges in Kerala',
+    badge: 'Directory',
+  },
+  {
+    id: 'branch-cse',
+    category: 'careers',
+    iconType: 'book',
+    title: 'Computer Science Engineering (CSE)',
+    prompt: 'Tell me about Computer Science engineering branch and careers',
+    badge: 'Career Guide',
+  },
+  {
+    id: 'rvce-kcet-cutoff',
+    category: 'exams',
+    iconType: 'scale',
+    title: 'RVCE KCET Historical Cutoffs',
+    prompt: 'Show KCET cutoff estimate for RV College of Engineering',
+    badge: 'Unverified Estimate',
+  },
+  {
+    id: 'ka-kseab',
+    category: 'states',
+    iconType: 'document',
+    title: 'Karnataka SSLC & II PUC Board (KSEAB)',
+    prompt: 'Which board conducts Karnataka SSLC and II PUC examination results (KSEAB)?',
+    badge: 'Official Verified',
+  },
+  {
+    id: 'mh-eng-colleges',
+    category: 'institutions',
+    iconType: 'university',
+    title: 'Engineering Colleges in Maharashtra',
+    prompt: 'Show engineering colleges in Maharashtra',
+    badge: 'Directory',
+  },
+  {
+    id: 'ka-puc-colleges',
+    category: 'institutions',
+    iconType: 'building',
+    title: 'PU Colleges in Karnataka',
+    prompt: 'Show PU colleges in Karnataka',
+    badge: 'Directory',
+  },
+  {
+    id: 'gj-law-colleges',
+    category: 'institutions',
+    iconType: 'scale',
+    title: 'Law Colleges in Gujarat',
+    prompt: 'Show law colleges in Gujarat',
+    badge: 'Directory',
+  },
+  {
+    id: 'tn-bba-mba',
+    category: 'institutions',
+    iconType: 'award',
+    title: 'BBA vs MBA Colleges in Tamil Nadu',
+    prompt: 'Compare BBA vs MBA colleges in Tamil Nadu',
+    badge: 'Directory',
+  },
+  {
+    id: 'neet-ug-guide',
+    category: 'exams',
+    iconType: 'compass',
+    title: 'NEET-UG Entrance Exam Guide',
+    prompt: 'Tell me about NEET-UG entrance exam',
+    badge: 'Exam Guide',
+  },
+  {
+    id: 'after-12-pcm',
+    category: 'careers',
+    iconType: 'compass',
+    title: 'Career Pathways After 12th PCM',
+    prompt: 'What are the career pathways after 12th PCM?',
+    badge: 'Career Guide',
+  },
+  {
+    id: 'govt-jobs-guide',
+    category: 'careers',
+    iconType: 'badge',
+    title: 'Government Jobs (UPSC / SSC)',
+    prompt: 'Tell me about government jobs after graduation like UPSC and SSC',
+    badge: 'Career Guide',
   },
   {
     id: 'top-class-sc',
     category: 'scholarships',
-    icon: '📘',
+    iconType: 'book',
     title: 'Top Class Scholarship (SC) & Deadline',
     prompt: 'Tell me about Top Class Scholarship for SC Students and its deadline',
-    badge: 'NSP / Central',
+    badge: 'Official Verified',
   },
   {
     id: 'ka-ssp',
     category: 'scholarships',
-    icon: '🏛️',
+    iconType: 'building',
     title: 'Karnataka State Scholarship Portal (SSP)',
     prompt: 'What is the Karnataka State Scholarship Portal (SSP)?',
-    badge: 'Karnataka SSP',
-  },
-  {
-    id: 'ka-kseab',
-    category: 'karnataka',
-    icon: '📝',
-    title: 'Karnataka SSLC & II PUC Board (KSEAB)',
-    prompt: 'Which board conducts Karnataka SSLC and II PUC examination results (KSEAB)?',
-    badge: 'Board Results',
+    badge: 'Official Verified',
   },
   {
     id: 'mh-psc',
     category: 'states',
-    icon: '⚖️',
+    iconType: 'map',
     title: 'Maharashtra PSC Authority (MPSC)',
     prompt: 'What is the Maharashtra Public Service Commission authority?',
-    badge: 'Maharashtra',
-  },
-  {
-    id: 'jee-2027-city',
-    category: 'exams',
-    icon: '📍',
-    title: 'JEE Main 2027 City Intimation Date',
-    prompt: 'When is the JEE Main 2027 city intimation announcement?',
-    badge: 'Calendar',
-  },
-  {
-    id: 'ka-vtu',
-    category: 'karnataka',
-    icon: '🏫',
-    title: 'VTU Belagavi UGC Directory Status',
-    prompt: 'What is Visvesvaraya Technological University (VTU) in Karnataka?',
-    badge: 'Universities',
-  },
-  {
-    id: 'ka-raitha',
-    category: 'scholarships',
-    icon: '🌾',
-    title: 'Mukhyamantri Raitha Vidya Nidhi',
-    prompt: 'Tell me about Mukhyamantri Raitha Vidya Nidhi scholarship',
-    badge: 'Karnataka',
+    badge: 'Official Verified',
   },
   {
     id: 'tn-psc',
     category: 'states',
-    icon: '🗺️',
-    title: 'Tamil Nadu PSC Authority',
+    iconType: 'map',
+    title: 'Tamil Nadu PSC Authority (TNPSC)',
     prompt: 'What is the Tamil Nadu Public Service Commission authority?',
-    badge: 'Tamil Nadu',
-  },
-  {
-    id: 'up-psc',
-    category: 'states',
-    icon: '🗺️',
-    title: 'Uttar Pradesh PSC Authority',
-    prompt: 'What is the Uttar Pradesh Public Service Commission authority?',
-    badge: 'Uttar Pradesh',
-  },
-  {
-    id: 'kl-psc',
-    category: 'states',
-    icon: '🗺️',
-    title: 'Kerala PSC Authority',
-    prompt: 'What is the Kerala Public Service Commission authority?',
-    badge: 'Kerala',
+    badge: 'Official Verified',
   },
 ];
 
@@ -228,11 +347,26 @@ function MarkdownRenderer({ content }: { content: string }) {
     };
 
     const formatInline = (text: string) => {
-      return text
+      const escaped = text
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+      return escaped
         .replace(/\*\*(.*?)\*\*/g, '<strong class="font-semibold text-slate-900">$1</strong>')
         .replace(/\*(.*?)\*/g, '<em class="italic text-slate-800">$1</em>')
         .replace(/`([^`]+)`/g, '<code class="bg-slate-100 text-blue-700 px-1 py-0.5 rounded text-[12px] font-mono">$1</code>')
-        .replace(/\[(.*?)\]\((.*?)\)/g, '<a href="$2" class="text-blue-600 underline font-medium hover:text-blue-800" target="_blank" rel="noopener noreferrer">$1</a>');
+        .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_m, label, rawUrl) => {
+          const url = String(rawUrl).trim();
+          const isInternal = url.startsWith('/') && !url.startsWith('//');
+          const isExternal = /^https?:\/\//i.test(url);
+          if (!isInternal && !isExternal) return label;
+          if (isInternal) {
+            return `<a href="${url}" class="text-blue-700 underline font-medium hover:text-blue-900">${label}</a>`;
+          }
+          return `<a href="${url}" class="text-blue-700 underline font-medium hover:text-blue-900" target="_blank" rel="noopener noreferrer">${label}</a>`;
+        });
     };
 
     for (let i = 0; i < lines.length; i++) {
@@ -404,7 +538,7 @@ function AiCounsellorChat() {
           const assistantMessage: ChatMessage = {
             id: `assistant-${Date.now()}`,
             role: 'assistant',
-            content: `⚠️ **Notice:** ${errorMsg}`,
+            content: `**Notice:** ${errorMsg}`,
             timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
           };
           setMessages((prev) => [...prev, assistantMessage]);
@@ -413,7 +547,7 @@ function AiCounsellorChat() {
         const assistantMessage: ChatMessage = {
           id: `assistant-${Date.now()}`,
           role: 'assistant',
-          content: `⚠️ **Network Issue:** Could not reach the counsellor service. Please check your connection and try again.`,
+          content: `**Network Issue:** Could not reach the counsellor service. Please check your connection and try again.`,
           timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
         };
         setMessages((prev) => [...prev, assistantMessage]);
@@ -475,11 +609,11 @@ function AiCounsellorChat() {
                 </h1>
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                  Verified Records Guide
+                  Grounded Records Guide
                 </span>
               </div>
               <p className="text-xs text-slate-500 hidden sm:block">
-                Answers strictly from verified EduSelect state guides, exam calendar dates, and scholarship records
+                Verified state guides, exam dates &amp; scholarships plus 26,904 directory institutions, careers &amp; KCET estimates
               </p>
             </div>
           </div>
@@ -507,7 +641,13 @@ function AiCounsellorChat() {
       </header>
 
       {/* 2. CHAT MESSAGES CONTAINER */}
-      <main className="flex-1 overflow-y-auto px-4 sm:px-6 py-6" role="log" aria-live="polite">
+      <main
+        className="flex-1 overflow-y-auto px-4 sm:px-6 py-6"
+        role="log"
+        aria-live="polite"
+        aria-relevant="additions"
+        aria-label="EduSelect AI Counsellor conversation"
+      >
         <div className="max-w-4xl mx-auto space-y-6">
           {/* EMPTY STATE / PURE CHATBOT LANDING WITH PRE-FILLED DATA SELECTOR */}
           {messages.length === 0 && (
@@ -516,11 +656,11 @@ function AiCounsellorChat() {
                 <SparklesIcon className="w-8 h-8 text-blue-600" />
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                Ask About Verified Official Records
+                Ask EduSelect AI Counsellor
               </h2>
               <p className="mt-2 text-sm text-slate-600 max-w-xl leading-relaxed">
-                Select a verified prompt below or ask about official state authorities, exam calendar dates, and scholarship portals.
-                Questions about fees, cutoffs, salaries, seats, or personal eligibility are refused by design so no figures are guessed.
+                Say hi or ask about verified state portals, exam dates, 37 scholarships, 26,904 institutions across 28 states, 97 exams, career pathways, or historical KCET cutoff references (clearly labeled verified vs directory/estimate).
+                Invented fees, salaries, seat counts, personal eligibility verdicts, and admission guarantees are refused by design.
               </p>
               <div className="mt-3 max-w-xl rounded-xl border border-blue-200 bg-blue-50/70 px-4 py-2.5 text-xs text-slate-700 leading-relaxed">
                 Need rank &amp; cutoff estimates? Try the{' '}
@@ -566,7 +706,9 @@ function AiCounsellorChat() {
                       className="p-3.5 bg-white border border-slate-200 hover:border-blue-300 hover:bg-blue-50/30 rounded-xl text-left transition-all duration-150 group flex flex-col justify-between shadow-xs hover:shadow-sm cursor-pointer"
                     >
                       <div className="flex items-start justify-between gap-2">
-                        <span className="text-xl">{item.icon}</span>
+                        <div className="w-8 h-8 rounded-lg bg-blue-50 border border-blue-100 text-[#1D4ED8] flex items-center justify-center shrink-0">
+                          <TopicIcon type={item.iconType} className="w-4 h-4" />
+                        </div>
                         <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 group-hover:bg-blue-100 group-hover:text-blue-700">
                           {item.badge}
                         </span>
@@ -592,6 +734,8 @@ function AiCounsellorChat() {
             return (
               <div
                 key={message.id}
+                role="article"
+                aria-label={isUser ? 'Your message' : 'EduSelect AI Counsellor response'}
                 className={`flex gap-3 sm:gap-4 ${isUser ? 'justify-end' : 'justify-start'}`}
               >
                 {/* Assistant Avatar */}
@@ -621,22 +765,29 @@ function AiCounsellorChat() {
                       {message.sources && message.sources.length > 0 && (
                         <div className="mt-4 pt-3 border-t border-slate-100">
                           <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-2">
-                            Verified Official Sources &amp; References:
+                            {message.sources.every((s) => s.tier === 'official_verified' || (s.type === 'official' && !s.tier))
+                              ? 'Verified Official Sources:'
+                              : 'Grounded Platform Sources & References (check provenance labels):'}
                           </span>
                           <div className="flex flex-wrap gap-1.5">
                             {message.sources.map((src, sIdx) => {
                               const chipClass =
-                                'inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[11px] font-semibold bg-slate-50 hover:bg-blue-50 text-slate-700 hover:text-blue-700 border border-slate-200 hover:border-blue-200 transition-colors';
+                                'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] font-semibold bg-slate-50 hover:bg-blue-50 text-slate-700 hover:text-blue-700 border border-slate-200 hover:border-blue-200 transition-colors';
                               const chipContent = (
                                 <>
-                                  {src.type === 'College' || src.type === 'Colleges' ? (
+                                  {src.type === 'College' || src.type === 'Colleges' || src.type === 'Directory' ? (
                                     <BuildingLibraryIcon className="w-3 h-3 text-slate-400" />
-                                  ) : src.type === 'Branch' ? (
+                                  ) : src.type === 'Branch' || src.type === 'Pathway' || src.type === 'Career' ? (
                                     <GraduationCapIcon className="w-3 h-3 text-slate-400" />
                                   ) : (
                                     <CompassIcon className="w-3 h-3 text-slate-400" />
                                   )}
                                   <span>{src.title}</span>
+                                  {src.type && src.type !== 'official' && (
+                                    <span className="rounded bg-slate-200/80 px-1 py-0.2 text-[9px] font-bold uppercase text-slate-600">
+                                      {src.type}
+                                    </span>
+                                  )}
                                   <ArrowRightIcon className="w-2.5 h-2.5 opacity-60" />
                                 </>
                               );
@@ -706,7 +857,7 @@ function AiCounsellorChat() {
 
           {/* THINKING / TYPING INDICATOR */}
           {isLoading && (
-            <div className="flex gap-3 sm:gap-4 justify-start items-center">
+            <div className="flex gap-3 sm:gap-4 justify-start items-center" role="status" aria-live="polite">
               <div className="w-8 h-8 rounded-xl bg-[#1E2A78] flex items-center justify-center text-white shrink-0 shadow-xs">
                 <SparklesIcon className="w-4 h-4 text-amber-300" />
               </div>
@@ -717,7 +868,7 @@ function AiCounsellorChat() {
                   <span className="w-2 h-2 rounded-full bg-blue-600 animate-bounce" />
                 </div>
                 <span className="text-xs font-medium text-slate-500">
-                  Checking EduSelect database & generating recommendations...
+                  Searching EduSelect records &amp; verifying provenance...
                 </span>
               </div>
             </div>
@@ -741,16 +892,16 @@ function AiCounsellorChat() {
                 type="button"
                 onClick={() => sendMessage(q.prompt)}
                 disabled={isLoading}
-                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-600 text-[11px] font-medium whitespace-nowrap transition-colors border border-slate-200 hover:border-blue-200 cursor-pointer disabled:opacity-50 shrink-0"
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-100 hover:bg-blue-50 hover:text-blue-700 text-slate-600 text-[11px] font-medium whitespace-nowrap transition-colors border border-slate-200 hover:border-blue-200 cursor-pointer disabled:opacity-50 shrink-0"
               >
-                <span>{q.icon}</span>
+                <TopicIcon type={q.iconType} className="w-3.5 h-3.5 text-[#1D4ED8] shrink-0" />
                 <span>{q.title}</span>
               </button>
             ))}
           </div>
 
           <p className="my-2.5 text-xs text-slate-700 leading-relaxed">
-            Do not share personal identifiers or documents. If AI selection is enabled, your question is sent to Google Gemini. Answers use limited verified records; check official notices. For cutoff predictions visit{' '}
+            Do not share personal identifiers or documents. If AI selection is enabled, your domain question is sent to Google Gemini. Answers clearly label verified official notices vs directory records &amp; estimates. For cutoff exploration visit{' '}
             <Link href="/kcet-2026-predictor" className="font-semibold text-blue-700 underline hover:text-blue-900">
               KCET 2026 Predictor
             </Link>
@@ -775,7 +926,7 @@ function AiCounsellorChat() {
               value={inputText}
               onChange={(e) => setInputText(e.target.value)}
               onKeyDown={handleKeyDown}
-              placeholder="Ask about verified state portals, exam dates, or scholarships (use Predictor or Cost Calculator for cutoffs & fees)..."
+              placeholder="Say hi or ask about colleges, exams, scholarships, state guides, careers, or KCET references..."
               className="flex-1 bg-transparent border-0 resize-none px-2 py-1.5 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-0 max-h-40 leading-relaxed"
               disabled={isLoading}
             />
@@ -795,7 +946,7 @@ function AiCounsellorChat() {
               Press <kbd className="font-mono bg-slate-100 px-1 py-0.5 rounded text-[10px]">Enter</kbd> to send,{' '}
               <kbd className="font-mono bg-slate-100 px-1 py-0.5 rounded text-[10px]">Shift + Enter</kbd> for newline
             </span>
-            <span className="hidden sm:inline">Grounded only in verified state, calendar &amp; scholarship records • Always verify official notices</span>
+            <span className="hidden sm:inline">Grounded in verified state/calendar/scholarship data &amp; labeled directory/estimate records • Always verify official notices</span>
           </div>
         </div>
       </footer>

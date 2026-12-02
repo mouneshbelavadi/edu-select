@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Punjab",
+    "stateSlug": "punjab",
+    "count": 4,
+    "updatedAt": "2026-12-02T12:30:00.000Z"
+  },
+  "items": [
+    {
+      "id": "agri-pb-01-pau-ludhiana",
+      "uid": "agriculture-veterinary:punjab:agri-pb-01-pau-ludhiana",
+      "slug": "punjab-agricultural-university-pau-ludhiana-ludhiana",
+      "code": "AGRI-PB-01",
+      "name": "Punjab Agricultural University (PAU), Ludhiana",
+      "city": "Ludhiana",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "PAU CET / ICAR AIEEA",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Tech Agricultural Engineering",
+        "B.Tech Food Technology",
+        "M.Sc.",
+        "Ph.D."
+      ],
+      "officialWebsite": "https://www.pau.edu",
+      "category": "agriculture-veterinary",
+      "state": "Punjab",
+      "stateSlug": "punjab",
+      "source_url": "https://www.pau.edu",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-pb-02-gadvasu-ludhiana",
+      "uid": "agriculture-veterinary:punjab:agri-pb-02-gadvasu-ludhiana",
+      "slug": "guru-angad-dev-veterinary-and-animal-sciences-university-gadvasu-ludhiana-ludhiana",
+      "code": "AGRI-PB-02",
+      "name": "Guru Angad Dev Veterinary & Animal Sciences University (GADVASU), Ludhiana",
+      "city": "Ludhiana",
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG / VCI / State Counselling",
+      "coursesOffered": [
+        "B.V.Sc. & A.H.",
+        "B.F.Sc. (Fisheries)",
+        "B.Tech Dairy Technology",
+        "B.Tech Biotechnology"
+      ],
+      "officialWebsite": "https://www.gadvasu.in",
+      "category": "agriculture-veterinary",
+      "state": "Punjab",
+      "stateSlug": "punjab",
+      "source_url": "https://www.gadvasu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-pb-03-khalsa-amritsar-agri",
+      "uid": "agriculture-veterinary:punjab:agri-pb-03-khalsa-amritsar-agri",
+      "slug": "khalsa-college-faculty-of-agriculture-amritsar-amritsar",
+      "code": "AGRI-PB-03",
+      "name": "Khalsa College (Faculty of Agriculture), Amritsar",
+      "city": "Amritsar",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government Aided",
+      "totalApprovedSeats": null,
+      "entranceExam": "University / State Entrance",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "M.Sc. Agriculture"
+      ],
+      "officialWebsite": "https://www.khalsacollege.edu.in",
+      "category": "agriculture-veterinary",
+      "state": "Punjab",
+      "stateSlug": "punjab",
+      "source_url": "https://www.khalsacollege.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-pb-04-lpu-agri",
+      "uid": "agriculture-veterinary:punjab:agri-pb-04-lpu-agri",
+      "slug": "school-of-agriculture-lovely-professional-university-lpu-phagwara-phagwara",
+      "code": "AGRI-PB-04",
+      "name": "School of Agriculture, Lovely Professional University (LPU), Phagwara",
+      "city": "Phagwara",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Private University",
+      "totalApprovedSeats": 540,
+      "entranceExam": "LPUNEST / ICAR AIEEA",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "M.Sc. Agriculture",
+        "Ph.D."
+      ],
+      "officialWebsite": "https://www.lpu.in",
+      "category": "agriculture-veterinary",
+      "state": "Punjab",
+      "stateSlug": "punjab",
+      "source_url": "https://www.lpu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

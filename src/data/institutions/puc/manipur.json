@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "category": "puc",
+    "label": "Pre-University (PU / 11th-12th)",
+    "state": "Manipur",
+    "stateSlug": "manipur",
+    "count": 5,
+    "updatedAt": "2026-12-02T12:45:40.076Z"
+  },
+  "items": [
+    {
+      "id": "puc-mn-01-johnstone-hss",
+      "uid": "puc:manipur:puc-mn-01-johnstone-hss",
+      "slug": "puc-mn-johnstone-higher-secondary-school-imphal",
+      "name": "Johnstone Higher Secondary School",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Commerce",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "COHSEM (Council of Higher Secondary Education, Manipur)",
+      "approval": "COHSEM",
+      "source_url": "https://cohsem.nic.in",
+      "category": "puc",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "source": "wikipedia-category",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Manipur",
+      "lastVerified": "2026-12-02T15:49:20+00:00"
+    },
+    {
+      "id": "puc-mn-02-cc-hss",
+      "uid": "puc:manipur:puc-mn-02-cc-hss",
+      "slug": "puc-mn-c-c-higher-secondary-school-imphal",
+      "name": "C.C. Higher Secondary School",
+      "city": "Imphal",
+      "district": "Imphal East",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Commerce",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "COHSEM (Council of Higher Secondary Education, Manipur)",
+      "approval": "COHSEM",
+      "source_url": "https://cohsem.nic.in",
+      "category": "puc",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-mn-03-tamphasana-girls-hss",
+      "uid": "puc:manipur:puc-mn-03-tamphasana-girls-hss",
+      "slug": "puc-mn-tamphasana-girls-higher-secondary-school-t-g-higher-secondary-school-imphal",
+      "name": "Tamphasana Girls' Higher Secondary School (T.G. Higher Secondary School)",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Commerce",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "COHSEM (Council of Higher Secondary Education, Manipur)",
+      "approval": "COHSEM",
+      "source_url": "https://cohsem.nic.in",
+      "category": "puc",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-mn-04-herbert-school",
+      "uid": "puc:manipur:puc-mn-04-herbert-school",
+      "slug": "puc-mn-herbert-school-changangei-imphal",
+      "name": "Herbert School, Changangei",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "Private Unaided",
+      "streams": [
+        "Science",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "COHSEM (Council of Higher Secondary Education, Manipur)",
+      "approval": "COHSEM",
+      "source_url": "https://cohsem.nic.in",
+      "category": "puc",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-mn-05-comet-school",
+      "uid": "puc:manipur:puc-mn-05-comet-school",
+      "slug": "puc-mn-comet-school-changangei-imphal",
+      "name": "Comet School, Changangei",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "Private Unaided",
+      "streams": [
+        "Science"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science"
+      ],
+      "affiliation": "COHSEM (Council of Higher Secondary Education, Manipur)",
+      "approval": "COHSEM",
+      "source_url": "https://cohsem.nic.in",
+      "category": "puc",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

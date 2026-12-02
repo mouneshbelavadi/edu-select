@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Goa",
+    "stateSlug": "goa",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:45:40.161Z"
+  },
+  "items": [
+    {
+      "id": "law-ga-001-vmscl",
+      "code": "GA-LAW-001",
+      "name": "V.M. Salgaocar College of Law, Miramar, Panaji",
+      "city": "Panaji",
+      "district": "North Goa",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A. LL.B. (5-Year)",
+        "LL.B. (3-Year)",
+        "LL.M."
+      ],
+      "entranceExam": "GU-CLAT / Institutional Test",
+      "officialWebsite": "https://vmslaw.edu.in",
+      "category": "law",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "law:goa:law-ga-001-vmscl",
+      "slug": "v-m-salgaocar-college-of-law-miramar-panaji-panaji"
+    },
+    {
+      "id": "law-ga-002-grkare",
+      "code": "GA-LAW-002",
+      "name": "Govind Ramnath Kare College of Law, Margao",
+      "city": "Margao",
+      "district": "South Goa",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "B.A. LL.B. (5-Year)",
+        "LL.B. (3-Year)"
+      ],
+      "entranceExam": "GU-CLAT / Goa University Merit",
+      "officialWebsite": "https://grkarelaw.ac.in",
+      "category": "law",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "law:goa:law-ga-002-grkare",
+      "slug": "govind-ramnath-kare-college-of-law-margao-margao"
+    }
+  ]
+}

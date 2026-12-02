@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Mizoram",
+    "stateSlug": "mizoram",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "mba-mz-1-mzu-mba",
+      "name": "Mizoram University - Department of Management",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Central Government",
+      "totalApprovedSeats": 67,
+      "entranceExam": "CAT / CMAT / XAT / CUET PG",
+      "affiliation": "Mizoram University (Central University)",
+      "approval": "UGC / AICTE",
+      "address": "Tanhril, Aizawl, Mizoram",
+      "coursesOffered": [
+        "MBA General (~47 seats)",
+        "MBA Tourism & Hospitality Management (~20 seats)"
+      ],
+      "overview": "School of Economics, Management & Information Sciences at MZU offering MBA General and MBA Tourism & Hospitality.",
+      "category": "mba",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "mba:mizoram:mba-mz-1-mzu-mba",
+      "slug": "mba-mz-mizoram-university-department-of-management-aizawl",
+      "source_url": "https://mzu.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-mz-2-icfai-mba-mz",
+      "name": "The ICFAI University, Mizoram - Faculty of Management Studies",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "CAT / CMAT / Institutional Merit & PI",
+      "affiliation": "The ICFAI University, Mizoram",
+      "approval": "UGC",
+      "address": "Durtlang North, Aizawl, Mizoram",
+      "coursesOffered": [
+        "MBA (Dual Specialization)"
+      ],
+      "overview": "Full-time 2-year MBA program at ICFAI University Mizoram with dual specialization options.",
+      "category": "mba",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "mba:mizoram:mba-mz-2-icfai-mba-mz",
+      "slug": "mba-mz-the-icfai-university-mizoram-faculty-of-management-studies-aizawl",
+      "source_url": "https://iumizoram.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

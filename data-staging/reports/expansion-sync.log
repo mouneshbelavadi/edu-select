@@ -1,0 +1,26 @@
+
+> college-discovery@0.1.0 data:sync
+> node scripts/sync-institutions.cjs
+
+Provenance institutions: 1162/26904 with fields; 1150/26904 verified official records.
+WARNING: 25742 institutions lack provenance. Legacy records remain usable but unverified.
+Provenance cutoffs: 0/1218 with fields; 0/1218 verified official records.
+WARNING: 1218 cutoffs lack provenance. Legacy records remain usable but unverified.
+
+✅ Institution sync complete!
+   Total Institutions: 26904
+   • engineering              :  1073 institutions across 28 state(s)
+   • medical                  :  3458 institutions across 28 state(s)
+   • puc                      :  8464 institutions across 28 state(s)
+   • bba                      :   434 institutions across 28 state(s)
+   • mba                      :   380 institutions across 28 state(s)
+   • architecture             :   423 institutions across 28 state(s)
+   • agriculture-veterinary   :   330 institutions across 28 state(s)
+   • arts-science-commerce    : 11645 institutions across 28 state(s)
+   • polytechnic              :   467 institutions across 28 state(s)
+   • law                      :   230 institutions across 28 state(s)
+   Registry: src\data\institutions\registry.json
+   TS Index: src\lib\institutions\generatedIndex.ts
+
+State profiles: 28; verified sections: 31/504.
+Student tools: 12 national events; 37 scholarships.

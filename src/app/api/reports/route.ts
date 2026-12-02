@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { createHash } from 'node:crypto';
 import { db } from '@/lib/db';
-import { reportSchema } from '@/lib/validation/report';
+import { reportSchema, combineReportSuggestion } from '@/lib/validation/report';
 
 export const dynamic = 'force-dynamic';
 const WINDOW_MS = 10 * 60 * 1000;
@@ -50,8 +50,17 @@ export async function POST(request: NextRequest) {
     });
     if (bucket.count > 5) return NextResponse.json({ error: 'Too many reports. Try again in ten minutes.' }, { status: 429, headers: { 'Retry-After': '600' } });
     await db.reportRateLimit.deleteMany({ where: { windowStart: { lt: new Date(Date.now() - 24 * 60 * 60 * 1000) } } });
-    const { consent, contact, ...data } = parsed.data;
-    const report = await db.dataReport.create({ data: { ...data, contact: contact || null, consentAt: new Date() }, select: { id: true } });
+    const { consent, contact, evidenceUrl, suggestedValue, ...rest } = parsed.data;
+    const combinedValue = combineReportSuggestion(suggestedValue, evidenceUrl);
+    const report = await db.dataReport.create({
+      data: {
+        ...rest,
+        suggestedValue: combinedValue,
+        contact: contact || null,
+        consentAt: new Date(),
+      },
+      select: { id: true },
+    });
     return NextResponse.json({ id: report.id }, { status: 201 });
   } catch {
     return NextResponse.json({ error: 'Your report was not saved. Please try again later.' }, { status: 503 });

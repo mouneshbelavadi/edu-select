@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Odisha",
+    "stateSlug": "odisha",
+    "count": 5,
+    "updatedAt": "2026-12-02T12:45:40.093Z"
+  },
+  "items": [
+    {
+      "id": "bba-od-001-kiit-ksom-bba",
+      "uid": "bba:odisha:bba-od-001-kiit-ksom-bba",
+      "slug": "kiit-school-of-management-ksom-bhubaneswar-bhubaneswar",
+      "code": "OD-BBA-001",
+      "name": "KIIT School of Management (KSOM), Bhubaneswar",
+      "city": "Bhubaneswar",
+      "managementType": "Deemed / Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "KIITEE",
+      "affiliation": "KIIT Deemed to be University",
+      "approval": "UGC / AICTE",
+      "officialWebsite": "https://kiit.ac.in/",
+      "category": "bba",
+      "state": "Odisha",
+      "stateSlug": "odisha",
+      "source_url": "https://kiit.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-od-002-bgu-bhubaneswar-bba",
+      "uid": "bba:odisha:bba-od-002-bgu-bhubaneswar-bba",
+      "slug": "birla-global-university-bgu-bhubaneswar-bhubaneswar",
+      "code": "OD-BBA-002",
+      "name": "Birla Global University (BGU), Bhubaneswar",
+      "city": "Bhubaneswar",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA (Hons)",
+        "B.Com (Hons)"
+      ],
+      "entranceExam": "CUET / Institutional Merit",
+      "affiliation": "Birla Global University",
+      "approval": "UGC",
+      "officialWebsite": "https://bgu.ac.in/",
+      "category": "bba",
+      "state": "Odisha",
+      "stateSlug": "odisha",
+      "source_url": "https://bgu.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-od-003-soa-ibcs-bba",
+      "uid": "bba:odisha:bba-od-003-soa-ibcs-bba",
+      "slug": "institute-of-business-and-computer-studies-ibcs-soa-university-bhubaneswar-bhubaneswar",
+      "code": "OD-BBA-003",
+      "name": "Institute of Business and Computer Studies (IBCS), SOA University, Bhubaneswar",
+      "city": "Bhubaneswar",
+      "managementType": "Deemed / Private University",
+      "coursesOffered": [
+        "BBA",
+        "BCA"
+      ],
+      "entranceExam": "SAAT",
+      "affiliation": "Siksha 'O' Anusandhan (Deemed University)",
+      "approval": "UGC / AICTE",
+      "officialWebsite": "https://www.soa.ac.in/ibcs",
+      "category": "bba",
+      "state": "Odisha",
+      "stateSlug": "odisha",
+      "source_url": "https://www.soa.ac.in/ibcs",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-od-004-ravenshaw-bba",
+      "uid": "bba:odisha:bba-od-004-ravenshaw-bba",
+      "slug": "ravenshaw-university-department-of-business-administration-cuttack-cuttack",
+      "code": "OD-BBA-004",
+      "name": "Ravenshaw University — Department of Business Administration, Cuttack",
+      "city": "Cuttack",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "BBA",
+        "B.Com (Hons)"
+      ],
+      "entranceExam": "University Merit / CPET",
+      "affiliation": "Ravenshaw University",
+      "approval": "UGC",
+      "officialWebsite": "https://www.ravenshawuniversity.ac.in/",
+      "category": "bba",
+      "state": "Odisha",
+      "stateSlug": "odisha",
+      "source_url": "https://www.ravenshawuniversity.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-od-005-rims-rourkela-bba",
+      "uid": "bba:odisha:bba-od-005-rims-rourkela-bba",
+      "slug": "rourkela-institute-of-management-studies-rims-rourkela-rourkela",
+      "code": "OD-BBA-005",
+      "name": "Rourkela Institute of Management Studies (RIMS), Rourkela",
+      "city": "Rourkela",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "BBA",
+        "BCA"
+      ],
+      "entranceExam": "Institutional Merit",
+      "affiliation": "Sambalpur University",
+      "approval": "UGC / AICTE",
+      "officialWebsite": "https://www.rimsedu.ac.in/",
+      "category": "bba",
+      "state": "Odisha",
+      "stateSlug": "odisha",
+      "source_url": "https://www.rimsedu.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

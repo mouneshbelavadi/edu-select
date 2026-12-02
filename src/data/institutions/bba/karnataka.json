@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "count": 8,
+    "updatedAt": "2026-12-02T12:45:40.089Z"
+  },
+  "items": [
+    {
+      "id": "bba-ka-001-christ-university",
+      "uid": "bba:karnataka:bba-ka-001-christ-university",
+      "slug": "bba-ka-christ-university-school-of-business-and-management-bengaluru",
+      "code": "BBA-KA-01",
+      "name": "Christ University (School of Business and Management), Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Finance and International Business",
+        "BBA Business Analytics"
+      ],
+      "entranceExam": "Christ University ET / Personal Interview",
+      "officialWebsite": "https://christuniversity.in",
+      "category": "bba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "bba-ka-002-sjcc-bengaluru",
+      "uid": "bba:karnataka:bba-ka-002-sjcc-bengaluru",
+      "slug": "bba-ka-st-joseph-s-college-of-commerce-autonomous-bengaluru",
+      "code": "BBA-KA-02",
+      "name": "St. Joseph's College of Commerce (Autonomous), Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA Entrepreneurship"
+      ],
+      "entranceExam": "SJCC Entrance Test / Class 12 Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "bba-ka-003-mount-carmel-bengaluru",
+      "uid": "bba:karnataka:bba-ka-003-mount-carmel-bengaluru",
+      "slug": "bba-ka-mount-carmel-college-autonomous-bengaluru",
+      "code": "BBA-KA-03",
+      "name": "Mount Carmel College (Autonomous), Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA Business Analytics"
+      ],
+      "entranceExam": "Class 12 Merit / Interview",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "bba-ka-004-kristu-jayanti-bengaluru",
+      "uid": "bba:karnataka:bba-ka-004-kristu-jayanti-bengaluru",
+      "slug": "bba-ka-kristu-jayanti-college-bengaluru",
+      "code": "BBA-KA-04",
+      "name": "Kristu Jayanti College, Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Aviation Management",
+        "BBA Business Analytics"
+      ],
+      "entranceExam": "Class 12 Merit / Interview",
+      "officialWebsite": "https://kristujayanti.edu.in",
+      "category": "bba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "bba-ka-005-cms-jain-bengaluru",
+      "uid": "bba:karnataka:bba-ka-005-cms-jain-bengaluru",
+      "slug": "bba-ka-center-for-management-studies-cms-jain-deemed-to-be-university-bengaluru",
+      "code": "BBA-KA-05",
+      "name": "Center for Management Studies (CMS), Jain (Deemed-to-be University), Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Corporate",
+        "BBA Finance"
+      ],
+      "entranceExam": "JET (Jain Entrance Test)",
+      "officialWebsite": "https://cms.ac.in",
+      "category": "bba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "bba-ka-006-yuvarajas-mysuru",
+      "uid": "bba:karnataka:bba-ka-006-yuvarajas-mysuru",
+      "slug": "bba-ka-yuvaraja-s-college-autonomous-university-of-mysore-mysuru",
+      "code": "BBA-KA-06",
+      "name": "Yuvaraja's College (Autonomous), University of Mysore, Mysuru",
+      "city": "Mysuru",
+      "district": "Mysuru",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit / University Counselling",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "bba-ka-007-st-aloysius-mangaluru",
+      "uid": "bba:karnataka:bba-ka-007-st-aloysius-mangaluru",
+      "slug": "bba-ka-st-aloysius-college-autonomous-mangaluru",
+      "code": "BBA-KA-07",
+      "name": "St. Aloysius College (Autonomous), Mangaluru",
+      "city": "Mangaluru",
+      "district": "Dakshina Kannada",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Class 12 Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "bba-ka-008-pes-university-bba",
+      "uid": "bba:karnataka:bba-ka-008-pes-university-bba",
+      "slug": "bba-ka-pes-university-faculty-of-management-and-commerce-bengaluru",
+      "code": "BBA-KA-08",
+      "name": "PES University (Faculty of Management and Commerce), Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Hospitality and Event Management"
+      ],
+      "entranceExam": "PESSAT / CUET",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    }
+  ]
+}

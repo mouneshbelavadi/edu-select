@@ -4,7 +4,7 @@
     "label": "Engineering & Technology",
     "state": "Arunachal Pradesh",
     "stateSlug": "arunachal-pradesh",
-    "count": 2,
+    "count": 3,
     "updatedAt": "2026-12-01T12:37:05.225Z"
   },
   "items": [
@@ -93,7 +93,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "arunachal-pradesh",
-      "uid": "engineering:arunachal-pradesh:rc-arunachal-pradesh-1"
+      "uid": "engineering:arunachal-pradesh:rc-arunachal-pradesh-1",
+      "needsReview": true
     },
     {
       "id": "rc-arunachal-pradesh-2",
@@ -171,7 +172,7 @@
       "approval": "UGC / Ministry of Education",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "verificationStatus": "partially-verified",
       "imageUrl": "/images/states/arunachal-pradesh.webp",
       "sourceUrls": [
@@ -180,7 +181,50 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "arunachal-pradesh",
-      "uid": "engineering:arunachal-pradesh:rc-arunachal-pradesh-2"
+      "uid": "engineering:arunachal-pradesh:rc-arunachal-pradesh-2",
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+    },
+    {
+      "id": "eng-ar-stg-0001-national-institute-of-technology-arunachal-p",
+      "name": "National Institute of Technology, Arunachal Pradesh",
+      "category": "engineering",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "national-institute-of-technology-arunachal-pradesh-arunachal-pradesh",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "National Institute of Technology, Arunachal Pradesh in Arunachal Pradesh, Arunachal Pradesh. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:arunachal-pradesh:eng-ar-stg-0001-national-institute-of-technology-arunachal-p"
     }
   ]
 }

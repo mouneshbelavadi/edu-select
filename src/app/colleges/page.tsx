@@ -10,7 +10,7 @@ import { Pagination } from '@/components/ui/Pagination';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { CompassIcon, SearchIcon } from '@/components/ui/Icons';
-import { ALL_INDIAN_REGIONS, findStateSlug } from '@/lib/constants';
+import { ALL_INDIAN_STATES, findStateSlug } from '@/lib/constants';
 import engineeringBranchesData from '@/data/careers/engineeringBranches.json';
 
 const fetcher = (url: string) => fetch(url).then((res) => res.json());
@@ -167,7 +167,7 @@ function CollegeListingContent() {
             Explore Colleges
           </h1>
           <p className="text-sm text-surface-500 mt-1">
-            Search, filter, and compare {pagination.total > 0 ? `${pagination.total} ` : ''}verified engineering institutions across India
+            Search, filter, and compare {pagination.total > 0 ? `${pagination.total} ` : ''}engineering institutions across India (check source details on each profile)
           </p>
         </div>
 
@@ -199,15 +199,15 @@ function CollegeListingContent() {
           {/* State Filter */}
           <div className="flex flex-col gap-2">
             <label className="text-xs font-semibold uppercase tracking-wider text-surface-500">
-              State / Union Territory
+              State
             </label>
             <select
               value={paramState}
               onChange={(e) => updateUrl({ state: e.target.value, page: '1' })}
               className="w-full px-3 py-2 text-sm rounded-lg border border-surface-300 bg-white focus:outline-none focus:ring-2 focus:ring-brand-500"
             >
-              <option value="">All States &amp; UTs</option>
-              {ALL_INDIAN_REGIONS.map((s) => (
+              <option value="">All 28 States</option>
+              {ALL_INDIAN_STATES.map((s) => (
                 <option key={s} value={s}>
                   {s}
                 </option>
@@ -381,7 +381,7 @@ function CollegeListingContent() {
               <div className="flex items-center gap-2.5">
                 <CompassIcon className="w-5 h-5 text-blue-600 shrink-0" />
                 <span className="text-slate-800 font-medium">
-                  Looking into <strong>{matchedBranch.name}</strong>? Explore verified industry roles, CTC ranges, and GATE PSUs.
+                  Looking into <strong>{matchedBranch.name}</strong>? Explore curated industry roles, estimated CTC ranges, and GATE PSUs.
                 </span>
               </div>
               <Link

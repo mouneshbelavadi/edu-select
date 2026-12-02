@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Bihar",
+    "stateSlug": "bihar",
+    "count": 4,
+    "updatedAt": "2026-12-02T12:45:40.123Z"
+  },
+  "items": [
+    {
+      "id": "agri-br-001-bau-sabour",
+      "uid": "agriculture-veterinary:bihar:agri-br-001-bau-sabour",
+      "slug": "bihar-agricultural-university-bau-sabour-bhagalpur-bhagalpur",
+      "code": "BR-AGRI-001",
+      "name": "Bihar Agricultural University (BAU), Sabour, Bhagalpur",
+      "city": "Bhagalpur",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "BCECE / CUET (ICAR-UG)",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture",
+        "M.Sc. / Ph.D."
+      ],
+      "officialWebsite": "https://www.bausabour.ac.in/",
+      "category": "agriculture-veterinary",
+      "state": "Bihar",
+      "stateSlug": "bihar",
+      "source_url": "https://www.bausabour.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-br-002-rpcau-pusa",
+      "uid": "agriculture-veterinary:bihar:agri-br-002-rpcau-pusa",
+      "slug": "dr-rajendra-prasad-central-agricultural-university-rpcau-pusa-samastipur-samastipur",
+      "code": "BR-AGRI-002",
+      "name": "Dr. Rajendra Prasad Central Agricultural University (RPCAU), Pusa, Samastipur",
+      "city": "Samastipur",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Central Government (Central Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "CUET (ICAR-UG)",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Community Science",
+        "B.Tech (Biotechnology / Food Tech)",
+        "B.F.Sc."
+      ],
+      "officialWebsite": "https://rpcau.ac.in/",
+      "category": "agriculture-veterinary",
+      "state": "Bihar",
+      "stateSlug": "bihar",
+      "source_url": "https://rpcau.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-br-003-tirhut-dholi",
+      "uid": "agriculture-veterinary:bihar:agri-br-003-tirhut-dholi",
+      "slug": "tirhut-college-of-agriculture-rpcau-dholi-muzaffarpur-muzaffarpur",
+      "code": "BR-AGRI-003",
+      "name": "Tirhut College of Agriculture (RPCAU), Dholi, Muzaffarpur",
+      "city": "Muzaffarpur",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Central Government (Constituent College)",
+      "totalApprovedSeats": null,
+      "entranceExam": "CUET (ICAR-UG)",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "M.Sc. Agriculture"
+      ],
+      "officialWebsite": "https://rpcau.ac.in/",
+      "category": "agriculture-veterinary",
+      "state": "Bihar",
+      "stateSlug": "bihar",
+      "source_url": "https://rpcau.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "agri-br-004-basu-patna",
+      "uid": "agriculture-veterinary:bihar:agri-br-004-basu-patna",
+      "slug": "bihar-animal-sciences-university-basu-patna-patna",
+      "code": "BR-AGRI-004",
+      "name": "Bihar Animal Sciences University (BASU), Patna",
+      "city": "Patna",
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary & Dairy Sciences",
+      "managementType": "Government (State University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG (VCI) / BCECE / ICAR",
+      "coursesOffered": [
+        "B.V.Sc. & A.H. (Bihar Veterinary College)",
+        "B.Tech (Dairy Technology, SGIDT Patna)",
+        "M.V.Sc."
+      ],
+      "officialWebsite": "https://basu.org.in/",
+      "category": "agriculture-veterinary",
+      "state": "Bihar",
+      "stateSlug": "bihar",
+      "source_url": "https://basu.org.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

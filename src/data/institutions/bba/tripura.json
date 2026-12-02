@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Tripura",
+    "stateSlug": "tripura",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "bba-tr-1-tu-bba",
+      "name": "Tripura University - Department of Business Management",
+      "city": "Agartala",
+      "district": "West Tripura",
+      "managementType": "Central Government",
+      "totalApprovedSeats": 66,
+      "entranceExam": "CUET UG",
+      "affiliation": "Tripura University (Central University)",
+      "approval": "UGC",
+      "address": "Suryamaninagar, Agartala, West Tripura, Tripura",
+      "coursesOffered": [
+        "BBA (3 Years)"
+      ],
+      "overview": "Central university department offering an affordable 3-year BBA program with ~66 seats.",
+      "category": "bba",
+      "state": "Tripura",
+      "stateSlug": "tripura",
+      "uid": "bba:tripura:bba-tr-1-tu-bba",
+      "slug": "bba-tr-tripura-university-department-of-business-management-agartala",
+      "source_url": "https://tripurauniv.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "bba-tr-2-icfai-tripura-bba",
+      "name": "The ICFAI University, Tripura",
+      "city": "Agartala",
+      "district": "West Tripura",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "Merit & Personal Interview",
+      "affiliation": "The ICFAI University, Tripura",
+      "approval": "UGC",
+      "address": "Kamalghat, Mohanpur, Agartala, West Tripura, Tripura",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "overview": "Private university at Kamalghat, Agartala offering a 3-year full-time BBA program.",
+      "category": "bba",
+      "state": "Tripura",
+      "stateSlug": "tripura",
+      "uid": "bba:tripura:bba-tr-2-icfai-tripura-bba",
+      "slug": "bba-tr-the-icfai-university-tripura-agartala",
+      "source_url": "https://iutripura.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

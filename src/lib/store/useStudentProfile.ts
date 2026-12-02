@@ -35,7 +35,7 @@ export function useStudentProfile() {
       }
     }
 
-    // 2. Fall back to localStorage if URL params were not provided
+    // 2. Fall back to localStorage ('eduselect_student_profile' or onboarding 'student_profile')
     if (!initial.level && typeof window !== 'undefined') {
       try {
         const stored = localStorage.getItem(STORAGE_KEY);
@@ -43,6 +43,38 @@ export function useStudentProfile() {
           const parsed = JSON.parse(stored);
           if (parsed && parsed.level) {
             initial = { ...initial, ...parsed };
+          }
+        } else {
+          const legacyStored = localStorage.getItem('student_profile');
+          if (legacyStored) {
+            const parsed = JSON.parse(legacyStored);
+            const lvlMap: Record<string, StudentLevel> = {
+              CLASS_10: '10th',
+              CLASS_12: '12th',
+              ITI: 'iti',
+              DIPLOMA: 'diploma',
+              UG_ENGG: 'btech',
+              UG_OTHER: 'degree',
+            };
+            const strmMap: Record<string, StudentStream> = {
+              PCM: 'PCM',
+              PCB: 'PCB',
+              PCMB: 'PCMB',
+              COMMERCE: 'Commerce',
+              COMMERCE_MATHS: 'Commerce',
+              COMMERCE_NO_MATHS: 'Commerce',
+              ARTS: 'Arts',
+              SCIENCE: 'PCMB',
+            };
+            if (parsed?.level && lvlMap[parsed.level]) {
+              initial.level = lvlMap[parsed.level];
+            }
+            if (parsed?.stream && strmMap[parsed.stream]) {
+              initial.stream = strmMap[parsed.stream];
+            }
+            if (typeof parsed?.state === 'string' && parsed.state.trim()) {
+              initial.state = parsed.state.trim();
+            }
           }
         }
       } catch (e) {
@@ -64,6 +96,17 @@ export function useStudentProfile() {
         if (typeof window !== 'undefined') {
           try {
             localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+            // Keep onboarding 'student_profile' state in sync when edited from banner tools
+            const existingRaw = localStorage.getItem('student_profile');
+            if (existingRaw) {
+              const existing = JSON.parse(existingRaw);
+              if (existing && typeof existing === 'object') {
+                localStorage.setItem(
+                  'student_profile',
+                  JSON.stringify({ ...existing, state: next.state ?? existing.state })
+                );
+              }
+            }
           } catch (e) {
             console.warn('Could not write student profile to localStorage', e);
           }

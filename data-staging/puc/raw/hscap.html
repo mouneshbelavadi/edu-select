@@ -1,0 +1,1212 @@
+<html xmlns="//www.w3.org/1999/xhtml"><head>
+<meta name="keywords" content="">
+<meta name="description" content="">
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>H</title>
+<link href="css/style.css" rel="stylesheet" type="text/css" media="screen">
+<link rel="stylesheet" href="dhtml/dhtmlwindow.css" type="text/css">
+<link rel="stylesheet" href="css/accessibility.css" type="text/css">
+<style type="text/css">
+    #blinkText {
+  animation-duration: 400ms;
+  animation-name: blink;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+@keyframes blink {
+  0% {
+    /*opacity: 0;*/
+    color: green;
+  }
+
+  49.99% {
+    /*opacity: 0;*/
+   color: red;
+  }
+  50% {
+    /*opacity: 1;*/
+    color: blue;
+  }
+
+  99.99% {
+    /*opacity: 1;*/
+   color: red;
+  }
+  100% {
+    /*opacity: 0;*/
+    color: blue;
+  }
+}
+
+</style>
+<script language="javascript" type="text/javascript" src="Enc_password/NICencrypt.js"></script>
+<script language="javascript" type="text/javascript" src="Enc_password/sha256.js"></script>
+<script type="text/javascript" src="dhtml/dhtmlwindow.js"></script></head><body class="body"><div id="dhtmlwindowholder"><span style="display:none">.</span></div>
+<script type="text/javascript" src="js/jq.min.js"></script>
+<script type="text/javascript" src="js/accessibility.js"></script>
+
+
+        <script type="text/javascript">
+        function myFunction() {
+            document.getElementsByClassName("topnav")[0].classList.toggle("responsive");
+        }
+</script>
+<script type="text/javascript">
+function openschoolist()
+{
+ajaxwin=dhtmlwindow.open("ajaxbox", "ajax", "dhtml/schoollist.php", "Circulars", "width=120px,height=100px,left=250px,top=100px,resize=1,scrolling=1")
+}
+function makeUppercase(Obj)
+{
+var str=Obj.value;
+str=str.toUpperCase();
+document.getElementById(Obj.id).value=str;
+}
+
+function sendData(mrand)
+{
+var rand1=mrand;
+var pass= document.getElementById('txtpass').value;
+// var pass= SHA1(document.getElementById('txtpass').value);
+var pass1= SHA256(document.getElementById('txtpass1').value);
+var pass2= SHA256(document.getElementById('txtpass2').value);
+var randpluspass=rand1+pass;
+var randpluspass1=rand1+pass1;
+var randpluspass2=rand1+pass2;
+var encpass=SHA256(randpluspass);
+var encpass1=SHA256(randpluspass1);
+var encpass2=SHA256(randpluspass2);
+// document.getElementById('txtpass').value=encpass;
+// document.getElementById('txthid').value=encpass;
+// document.getElementById('txtpass1').value=encpass1;
+// document.getElementById('txtpass2').value=encpass2;
+
+document.getElementById('txtpass').value=SHA1(pass);
+document.getElementById('txthid').value=SHA1(pass);
+document.getElementById('txtpass1').value=SHA1(pass);
+document.getElementById('txtpass2').value=SHA1(pass);
+}
+function isempty()
+{
+if(document.getElementById('txtuser').value=="" || document.getElementById('txtpass').value=="")
+	{
+	alert("Please Fill the fields");
+	return false;
+	}
+
+}
+
+function loadContent_school(sourceUrl,stat) {
+	if(stat=='school_list')
+	{
+		document.getElementById('lipublic').style.display="block";
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('content').style.display="none";
+		document.getElementById('div_school_list').style.display="block";
+		document.getElementById('div_school_detailed_list').style.display="none";
+	}
+}
+function loadContent_school_detailed(sourceUrl,stat) {
+	if(stat=='school_detailed_list')
+	{
+		document.getElementById('lipublic').style.display="block";
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('content').style.display="none";
+		document.getElementById('div_school_list').style.display="none";
+		document.getElementById('div_school_detailed_list').style.display="block";
+	}
+}
+
+function loadContent(sourceUrl,stat) {
+
+	if(stat=='Public')
+	{
+		document.getElementById('lipublic').style.display="block";
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('licgac').style.display="none";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('div_school_list').style.display="none";
+		document.getElementById('div_school_detailed_list').style.display="none";
+		document.getElementById('div_course_list').style.display="none";
+		document.getElementById('content').style.display="block";
+		document.getElementById('div_award').style.display="none";
+		document.getElementById('div_contact').style.display="none";
+	}
+	if(stat=='school')
+	{
+		document.getElementById('lipublic').style.display="none";
+		document.getElementById('lischool').style.display="block";
+		document.getElementById('licgac').style.display="none";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('div_school_list').style.display="none";
+		document.getElementById('div_school_detailed_list').style.display="none";
+		document.getElementById('div_course_list').style.display="none";
+		document.getElementById('content').style.display="block";
+		document.getElementById('div_award').style.display="none";
+		document.getElementById('div_contact').style.display="none";
+		document.getElementById('txtuser').focus();
+	}
+	if(stat=='cgac')
+	{
+		document.getElementById('lipublic').style.display="none";
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('licgac').style.display="block";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('div_school_list').style.display="none";
+		document.getElementById('div_school_detailed_list').style.display="none";
+		document.getElementById('div_course_list').style.display="none";
+		document.getElementById('content').style.display="block";
+		document.getElementById('div_award').style.display="none";
+		document.getElementById('div_contact').style.display="none";
+		document.getElementById('txtuser').focus();
+	}
+	if(stat=='Dist')
+	{
+		document.getElementById('lipublic').style.display="none";
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('licgac').style.display="none";
+		document.getElementById('lidiscent').style.display="block";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('div_school_list').style.display="none";
+		document.getElementById('div_school_detailed_list').style.display="none";
+		document.getElementById('div_course_list').style.display="none";
+		document.getElementById('content').style.display="block";
+		document.getElementById('div_award').style.display="none";
+		document.getElementById('div_contact').style.display="none";
+		document.getElementById('txtuser1').focus();
+	}
+	if(stat=='Iedc')
+	{
+		document.getElementById('lipublic').style.display="none"
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('licgac').style.display="none";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('liiedc').style.display="block";
+		document.getElementById('div_school_list').style.display="none";
+		document.getElementById('div_school_detailed_list').style.display="none";
+		document.getElementById('div_course_list').style.display="none";
+		document.getElementById('content').style.display="block";
+		document.getElementById('div_award').style.display="none";
+		document.getElementById('div_contact').style.display="none";
+		document.getElementById('txtuser2').focus();
+	}
+
+	if(stat=='school_list')
+	{
+		document.getElementById('lipublic').style.display="block";
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('licgac').style.display="none";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('content').style.display="none";
+		document.getElementById('div_school_list').style.display="block";
+		document.getElementById('div_school_detailed_list').style.display="none";
+		document.getElementById('div_course_list').style.display="none";
+		document.getElementById('div_award').style.display="none";
+		document.getElementById('div_contact').style.display="none";
+	}
+
+	if(stat=='school_detailed_list')
+	{
+		document.getElementById('lipublic').style.display="block";
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('licgac').style.display="none";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('content').style.display="none";
+		document.getElementById('div_school_list').style.display="none";
+		document.getElementById('div_school_detailed_list').style.display="block";
+		document.getElementById('div_course_list').style.display="none";
+		document.getElementById('div_award').style.display="none";
+		document.getElementById('div_contact').style.display="none";
+	}
+
+	if(stat=='course_list')
+	{
+		document.getElementById('lipublic').style.display="block";
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('licgac').style.display="none";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('content').style.display="none";
+		document.getElementById('div_school_list').style.display="none";
+		document.getElementById('div_school_detailed_list').style.display="none";
+		document.getElementById('div_course_list').style.display="block";
+		document.getElementById('div_award').style.display="none";
+		document.getElementById('div_contact').style.display="none";
+
+	if (window.XMLHttpRequest)
+	  {// code for IE7+, Firefox, Chrome, Opera, Safari
+	  xmlhttp=new XMLHttpRequest();
+	  }
+	else
+	  {// code for IE6, IE5
+	  xmlhttp=new ActiveXObject("Microsoft.XMLHTTP");
+	  }
+
+	xmlhttp.onreadystatechange=function()
+	  {
+	  	if (xmlhttp.readyState==4 && xmlhttp.status==200)
+			{
+				data=xmlhttp.responseText;
+				//alert("The return data is "+data);
+				document.getElementById('div_course_list').innerHTML=data;
+
+			}
+	  	}
+xmlhttp.open("GET","course.php?random="+Math.random(),true);
+xmlhttp.send();
+
+	}
+
+	if(stat=='award')
+	{
+		document.getElementById('lipublic').style.display="block";
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('content').style.display="none";
+		document.getElementById('div_school_list').style.display="none";
+		document.getElementById('div_school_detailed_list').style.display="none";
+		document.getElementById('div_course_list').style.display="none";
+		document.getElementById('div_award').style.display="block";
+		document.getElementById('div_contact').style.display="none";
+
+		if (window.XMLHttpRequest)
+		  {// code for IE7+, Firefox, Chrome, Opera, Safari
+		  xmlhttp=new XMLHttpRequest();
+		  }
+		else
+		  {// code for IE6, IE5
+		  xmlhttp=new ActiveXObject("Microsoft.XMLHTTP");
+		  }
+
+		xmlhttp.onreadystatechange=function()
+		  {
+		  	if (xmlhttp.readyState==4 && xmlhttp.status==200)
+				{
+					data=xmlhttp.responseText;
+					//alert("The return data is "+data);
+					document.getElementById('div_award').innerHTML=data;
+
+				}
+		  	}
+	xmlhttp.open("GET","awards.php?random="+Math.random(),true);
+	xmlhttp.send();
+	}
+
+	if(stat=='contact')
+	{
+		document.getElementById('lipublic').style.display="block";
+		document.getElementById('lischool').style.display="none";
+		document.getElementById('lidiscent').style.display="none";
+		document.getElementById('liiedc').style.display="none";
+		document.getElementById('content').style.display="none";
+		document.getElementById('div_school_list').style.display="none";
+		document.getElementById('div_school_detailed_list').style.display="none";
+		document.getElementById('div_course_list').style.display="none";
+		document.getElementById('div_award').style.display="none";
+		document.getElementById('div_contact').style.display="block";
+	}
+
+}
+function activeTab(tab)
+{
+	var myCars=new Array("lipu","lisc","lidis","li_iedc","liscli","licoli","liaward","licont");
+	for(var i=0;i<myCars.length-1;i++)
+	{
+		if(i==tab)
+		{
+			document.getElementById(myCars[i]).className = 'current_page_item';
+		}
+		else
+			document.getElementById(myCars[i]).className = '';
+	}
+
+}
+function submitform(chkpage,stat)
+{
+	if(stat=='sch')
+	{
+		if(document.getElementById('txtuser').value=="" || document.getElementById('txtpass').value=="" || document.getElementById('cmbdist').value==0)
+		{
+			alert("Please Fill the fields");
+			return false;
+		}
+	}
+	if(stat=='cgac')
+	{
+		if(document.getElementById('txtuser_cgac').value=="" || document.getElementById('txtpass_cgac').value=="" || document.getElementById('cmbdist_cgac').value==0)
+		{
+			alert("Please Fill the fields");
+			return false;
+		}
+	}
+	if(stat=='dis')
+	{
+		if(document.getElementById('txtuser1').value=="" || document.getElementById('txtpass1').value=="" || document.getElementById('cmbdist1').value==0)
+		{
+			alert("Please Fill the fields");
+			return false;
+		}
+	}
+	if(stat=='iedc')
+	{
+		if(document.getElementById('txtuser2').value=="" || document.getElementById('txtpass2').value=="")
+		{
+			alert("Please Fill the fields");
+			return false;
+		}
+	}
+		document.login.action=chkpage;
+		document.login.submit();
+
+}
+</script>
+
+
+<form name="login" method="post" onsubmit="return sendData('1983147967');" autocomplete="off">
+<input name="txthid" id="txthid" value="0" type="hidden">
+
+<script language="JavaScript1.2">
+var message="HSCAP GATE WAY"     //specifys the title
+var message=message+"          " //gives a pause at the end,1 space=1 speed unit, here I used 10 spaces@150 each = 1.5seconds.
+i="0"			         //declares the variable and sets it to start at 0
+var temptitle=""                 //declares the variable and sets it to have no value yet.
+var speed="150"                  //the delay in milliseconds between letters
+
+function titler(){
+if (!document.all&&!document.getElementById)
+return
+document.title=temptitle+message.charAt(i)  //sets the initial title
+temptitle=temptitle+message.charAt(i)       //increases the title by one letter
+i++					    //increments the counter
+if(i==message.length)			    //determines the end of the message
+{
+i="0"					    //resets the counter at the end of the message
+temptitle=""				    //resets the title to a blank value
+}
+setTimeout("titler()",speed) 		   //Restarts. Remove line for no-repeat.
+}
+
+window.onload=titler
+</script>
+	<div id="header">
+
+<!--     <div id="header2"></div> -->
+<div id="header1">
+    <!--<div style="text-align: right; margin: 20px; font-weight: bolder; font-size: 20px;">Use Firefox Browser for Best Results</div>-->
+</div>
+<!--     <div id="header3"></div> -->
+<div id="mySidenav" class="sidenav"><a href="javascript:void(0)" class="closebtn">Accessibility Menu <i class="fa  fa-1x fa-close pull-right" style="float: right;margin-right: 12px;">x</i></a><table class="accessTable"><tr><td align="center"><div class=" keyboardNav toolAcc" style="height: 42px; width: 42px;"><svg xmlns="http://www.w3.org/2000/svg&quot; fill=" none"="" viewBox="0 0 26 26" fill="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg></div><br> Keyboard Navigation <input type="hidden" id="keyboardNavOff" value="1"></td><td align="center"> <div class=" myCursor toolAcc" style="height: 42px; width: 42px;"><svg xmlns="http://www.w3.org/2000/svg&quot; class=" h-5="" w-5"="" viewBox="0 0 26 26" fill="currentColor"><path fill-rule="evenodd" d="M6.672 1.911a1 1 0 10-1.932.518l.259.966a1 1 0 001.932-.518l-.26-.966zM2.429 4.74a1 1 0 10-.517 1.932l.966.259a1 1 0 00.517-1.932l-.966-.26zm8.814-.569a1 1 0 00-1.415-1.414l-.707.707a1 1 0 101.415 1.415l.707-.708zm-7.071 7.072l.707-.707A1 1 0 003.465 9.12l-.708.707a1 1 0 001.415 1.415zm3.2-5.171a1 1 0 00-1.3 1.3l4 10a1 1 0 001.823.075l1.38-2.759 3.018 3.02a1 1 0 001.414-1.415l-3.019-3.02 2.76-1.379a1 1 0 00-.076-1.822l-10-4z" clip-rule="evenodd"></path> </svg></div> <br>Cursor <input type="hidden" id="myCursorOff" value="1"></td></tr><tr><td align="center"> <div id="contrast" class="toolAcc" style="height: 42px; width: 42px;"><svg xmlns="http://www.w3.org/2000/svg&quot; class=" h-5="" w-5"="" viewBox="0 0 26 26" fill="currentColor"><path fill-rule="evenodd" d="M3 5a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2h-2.22l.123.489.804.804A1 1 0 0113 18H7a1 1 0 01-.707-1.707l.804-.804L7.22 15H5a2 2 0 01-2-2V5zm5.771 7H5V5h10v7H8.771z" clip-rule="evenodd"></path></svg> </div> <br>Contrast<input type="hidden" id="contrastOff" value="1"></td><td align="center"><div id="biggerText" class="toolAcc" style="height: 42px; width: 42px;"> <svg xmlns="http://www.w3.org/2000/svg&quot; class=" h-6="" w-6"="" fill="none" viewBox="0 0 30 30" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>  </svg> </div>  <br>Bigger Text <input type="hidden" id="biggerTextOff" value="1"></td></tr><tr><td align="center">  <div id="desaturate" class="toolAcc" style="height: 42px; width: 42px;">   <svg xmlns="http://www.w3.org/2000/svg&quot; class=" h-5="" w-5"="" viewBox="0 0 26 26" fill="currentColor"><path fill-rule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clip-rule="evenodd"></path></svg> </div> <br>Desaturate <input type="hidden" id="desaturateOff" value="1"></td><td align="center"> <div id="highlightLink" class="toolAcc" style="height: 42px; width: 42px;">  <svg xmlns="http://www.w3.org/2000/svg&quot; class=" h-6="" w-6"="" fill="none" viewBox="0 0 30 30" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg></div><br>Highlight Links <input type="hidden" id="highlightLinkOff" value="1"></td></tr><tr><td align="center"><div id="legiblefonts" class="toolAcc" style="height: 42px; width: 42px;"> <svg xmlns="http://www.w3.org/2000/svg&quot; class=" h-6="" w-6"="" fill="none" viewBox="0 0 26 26" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"></path></svg></div><br>Legible Fonts <input type="hidden" id="legiblefontsOff" value="1"></td><td align="center"> <div class="toolAcc" id="screenReader" style="height: 42px; width: 42px;"><svg xmlns="http://www.w3.org/2000/svg&quot; class=" h-5="" w-5"="" viewBox="0 0 26 26" fill="currentColor"><path fill-rule="evenodd" d="M18 3a1 1 0 00-1.447-.894L8.763 6H5a3 3 0 000 6h.28l1.771 5.316A1 1 0 008 18h1a1 1 0 001-1v-4.382l6.553 3.276A1 1 0 0018 15V3z" clip-rule="evenodd"></path></svg> </div><br>Read Page</td></tr></table></div>
+<div class="col-lg-1 icons" align="right"><div class="accessibilityIconDe accessLogo" style="height: 42px; width: 42px;background-color:white">  <svg xmlns="http://www.w3.org/2000/svg&quot; class=" h-5="" w-5"="" viewBox="0 0 20 20" fill="black"><path d="M10 12a2 2 0 100-4 2 2 0 000 4z"></path><path fill-rule="evenodd" d="M.458 10C1.732 5.943 5.522 3 10 3s8.268 2.943 9.542 7c-1.274 4.057-5.064 7-9.542 7S1.732 14.057.458 10zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"></path></svg> </div></div>
+
+  </div>  
+        <div id="ekmarq">
+    <marquee align="absmiddle" behavior="scroll" scrollamount="1" scrolldelay="25" truespeed="truespeed">
+		  <font color="#B53A3D" size="3"><b>ഏകജാലകം 2026 - First Year Revised Nominal List Published for Verification. Read Circular for more details. ...DGE</b></font>
+    </marquee></div>
+	<div id="menu">
+	<div id="menu1">PUBLIC</div>
+	<div id="menu2">
+	<ul class="topnav">
+			<li class="icon">
+    <a href="javascript:void(0);" onclick="myFunction()" style="text-align: left;">☰ Menu</a>
+  </li>
+			<li><a href="javascript:loadContent('../school/main/index.php','Public');" onclick="myFunction()">Home</a></li>
+			<li><a href="//school.hscap.kerala.gov.in/index.php/login" onclick="myFunction()" target="_blank">School</a></li>
+			<li><a href="//school.hscap.kerala.gov.in/index.php/bytransfer/index" onclick="myFunction()" target="_blank">ByTransfer</a></li>
+			<li><a href="//school.hscap.kerala.gov.in/index.php/Eap_details_entry" onclick="myFunction()" target="_blank">HSSTTP</a></li>
+			<!-- <li><a href="//school.hscap.kerala.gov.in/index.php/Training_details_entry" onclick="myFunction()" target="_blank">STAFF TRAINING</a></li> -->
+            <!-- <li><a href="#" onclick="myFunction()">HSSTTP</a></li> -->
+						<!--<li><a href="#" onclick="myFunction()" target="_blank">District(IEDC)</a></li>-->
+			<!-- <li><a href="http://iedc.hscap.kerala.gov.in" onclick="myFunction()" target="_blank">District(IEDC)</a></li> -->
+			<li><a href="javascript:loadContent('school.php','school_list');" onclick="myFunction(); sch_list_focus();">School List</a></li>
+			 <!--<li><a href="javascript:loadContent('school_detailed_list.php','school_detailed_list');" onclick="myFunction()">School List</a></li>--> 
+			<li><a href="javascript:loadContent('course.php','course_list');" onclick="myFunction()">Course List</a></li>
+
+      <li><a href="javascript:loadContent('Awards.php','award');" onclick="myFunction()">Awards</a></li>
+			<li><a href="http://community.hscap.kerala.gov.in" target="_blank" onclick="myFunction()">Community Quota</a></li>
+						<li><a href="javascript:loadContent('upfile/Contacts.pdf','contact');" onclick="myFunction()">Contact Us</a></li>
+			
+
+
+	</ul>
+	</div>
+
+
+
+	<!--     	<area shape="rect" coords="1000,1,1150,22" title="Community" href="javascript:loadContent('../school/main/index.php','school');" /> -->
+    
+
+	</div>
+
+<!--     <div id="public">PUBLIC</div> -->
+
+
+    
+	<div id="page">
+
+		<div id="sidebar">
+			<ul>
+
+   
+  
+
+			<li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>
+				<li>
+					<h2 id="mob_public">Public</h2>
+                    <div id="immm" style="height:auto;">
+                        <ul style="min-height:100px">
+<!--<ul style="min-height:250px">-->
+<!-- <ul style="min-height:470px"> -->
+
+
+
+<li>
+      <a href="prospectus2026.php" target="_blank"><font color="red" style="font-size: 18px"><b>VIEW PROSPECTUS</b></font></a>
+</li>
+ 
+
+<!-- <li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li> -->
+
+<!--
+<li>
+      <a href="//youtu.be/eInb6jc6i_4" target="_blank"><font color='blue' style='font-size: 14px'><b>How to Apply Online Official Video</b></font></a>
+</li>
+ -->
+
+<!-- <li>
+      <a href="upfile/usermanual_2026.pdf" target="_blank"><font color='blue' style='font-size: 18px'><b>How to Apply Online?</b></font><br> <font color='magenta' style='font-size: 16px' ><b><span style='margin:0;font-size: 16px' >(User Manual)</span></b></font></a>
+</li>-->
+
+
+
+
+<!--<li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>-->
+
+
+
+<!--<li><a href="vacancy.php" target="_blank"><font color='blue' style='font-size: 18px'><b>SCHOOLWISE VACANCIES</b></font></a></li>-->
+ 
+
+ 
+
+<!--  <li>
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_registration/" target="_blank"><font color='red' style='font-size: 14px' ><b>CREATE CANDIDATE LOGIN - SWS</b></font></a>
+</li> -->
+
+<!--<li>
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_login/" target="_blank"><font color='blue' style='font-size: 18px' ><b>CANDIDATE LOGIN - SWS</b></font></a>
+</li> -->
+
+<!--<li>
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_login/" target="_blank"><font color='blue' style='font-size: 14px' ><b>CANDIDATE LOGIN - MERIT/SPORTS</b></font></a>
+</li> -->
+<!--<li>
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_get_applno/" target="_blank"><font color='red' style='font-size: 14px' ><b>GET USERNAME / APPLICATION NO</b></font></a>
+</li> -->
+<!--   <li>
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_login/" target="_blank"><font color='red' style='font-size: 16px' ><b>CANDIDATE LOGIN</b></font></a>
+  </li> -->
+
+
+
+<!-- <li>
+      <a href="upfile/FAQSWS.pdf" target="_blank"><font color='blue' style='font-size: 20px'><b>Frequently Asked Doubts</b></font></a>
+</li> -->
+
+<!--<li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>-->
+   <!-- <li style="height:60px;"></li>
+<li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>
+
+<li style="margin-left: 28px;margin-bottom: 5px;margin-top: 5px;">
+      <a href="studentstatus.php" target="_blank"><font color='magenta' style='font-size: 16px'><b>SCHOOLWISE ADMITTED LIST - FIRST YEAR 2020-2021</b></font></a>
+</li> -->
+   
+
+<!-- <li>
+      <a href="upfile/Last_rankdetails_instructions.pdf" target="_blank"><font color='red' style='font-size: 16px'><b>Instruction for Viewing Last Rank</b></font></a>
+</li>-->
+
+<!--<li style="margin-bottom: 10px;margin-top: 10px;">
+      <a href="statreport/lastrank.php" target="_blank"><font color='#1338DD' style='font-size: 16px'><b>VIEW LAST RANK & WGPA</b></font></a>
+</li> -->
+
+
+<!--<li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>
+   <li>
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_login/" target="_blank"><font color='blue' style='font-size: 16px' ><b>CANDIDATE LOGIN</b></font></a>
+  </li> -->
+<!--<li>
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_get_applno/" target="_blank"><font color='red' style='font-size: 14px' ><b>GET USERNAME / APPLICATION NO</b></font></a>
+</li>-->
+
+  <!--<li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>-->   
+<!-- <li>
+      <a href="communityEnteredApplications.php" target="_blank"><font color='blue' style='font-size: 14px'><b>SchoolWise Community Applications</b></font></a>
+</li> -->
+
+ <!--<li><a href="communityRankList.php" target="_blank" title="To View Community Quota Rank List Prepared by Aided Schools. If not available, contact the Principal of the Concerned School."><font color='red' size='-1'><b>COMMUNITY RANK LIST</b></font></a></li>-->  
+   
+
+   
+
+      
+  
+ 
+
+
+         
+         <li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>
+   <li> 
+      <a href="student_status.php" target="_blank"><font color="magenta" style="font-size: 16px"><b>SCHOOLWISE ADMITTED LIST</b></font></a>
+ </li>  
+    
+
+</ul> 
+
+
+<ul>
+
+
+ <!--<li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>--> 
+ 
+
+
+<!--<li><a href="vacancy.php" target="_blank"><font color='red' style='font-size: 18px'><b>SCHOOLWISE VACANCIES</b></font></a></li>-->
+ 
+
+ 
+
+<!--  <li>
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_registration/" target="_blank"><font color='red' style='font-size: 14px' ><b>CREATE CANDIDATE LOGIN - SWS</b></font></a>
+</li> -->
+
+<!--<li>
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_login/" target="_blank"><font color='blue' style='font-size: 18px' ><b>CANDIDATE LOGIN - SWS</b></font></a>
+</li> -->
+<!--<li>
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_get_applno/" target="_blank"><font color='red' style='font-size: 14px' ><b>GET USERNAME / APPLICATION NO</b></font></a>
+</li> -->
+    
+
+</ul>
+
+
+<ul>
+
+
+ <!--<li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>--> 
+ 
+
+<!--<li><a href="vacancy_mrs.php" target="_blank"><font color='blue' style='font-size: 18px'><b>SCHOOLWISE VACANCIES - MRS</b></font></a></li>-->
+<!--<li>   
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_mrs_registration/" target="_blank"><font color='red' style='font-size: 14px' ><b>CREATE CANDIDATE LOGIN - MRS</b></font></a>
+</li>  -->
+
+<!--<li> 
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_mrs_login/" target="_blank"><font color='meganta' style='font-size: 16px' ><b>CANDIDATE LOGIN - MRS</b></font></a>
+ </li> -->
+<!-- <li>   
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_get_applno_mrs/" target="_blank"><font color='red' style='font-size: 12px' ><b>GET USERNAME / APPLICATION NO - MRS</b></font></a>
+</li>-->
+    
+
+</ul>
+
+
+<ul>
+
+
+ <!--<li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>--> 
+<!--  <li>
+      <a href="http://sports.hscap.kerala.gov.in" target="_blank" title="For Sports Quota Admission"><font color='#009cb4' style='font-size:13px'><b>SPORTS ACHIEVEMENT REGISTRATION</b></font></a>
+</li> -->
+
+ <!--<li><a href="vacancy_sports.php" target="_blank"><font color='blue' style='font-size: 16px'><b>SPORTS QUOTA VACANCIES</b></font></a></li>--> 
+
+
+ 
+<!--<li>   
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_registration_sports/" target="_blank"><font color='red' style='font-size: 14px' ><b>CREATE CANDIDATE LOGIN - SPORTS</b></font></a>
+</li> -->
+ 
+<!--<li> 
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_sports_login/" target="_blank"><font color='blue' style='font-size: 16px' ><b>CANDIDATE LOGIN - SPORTS</b></font></a>
+ </li> -->
+ 
+<!-- <li>   
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_get_applno_sports/" target="_blank"><font color='red' style='font-size: 12px' ><b>GET USERNAME / APPLICATION NO - SPORTS</b></font></a>
+</li>-->
+
+<!-- <li>
+      <a href="http://www.sports.hscap.kerala.gov.in/index.php/Rank_list" target="_blank"><font color='#009cb4' style='font-size: 16px'><b>SPORTS RANK LIST</b></font></a>
+</li> -->
+
+
+</ul>			
+                    </div>
+				</li>
+ 
+
+
+<!-- <li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">
+      <a href="prospectus2021.php" target="_blank"><font color='blue' style='font-size: 18px'><b>VIEW PROSPECTUS</b></font></a>
+</li>  
+
+
+<li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">
+      <a href="upfile/Manualonlinestudent.pdf" target="_blank"><font color='red' style='font-size: 18px'><b>How to Apply Online?</b></font><br> <font color='magenta' style='font-size: 16px' ><b><span style='margin:0;font-size: 16px' >(User Manual)</span></b></font></a>
+      </li>
+
+	  <li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">
+      <a href="//youtu.be/eInb6jc6i_4" target="_blank"><font color='blue' style='font-size: 14px'><b>How to Apply Online Official Video</b></font></a>
+</li> -->
+
+<!-- <li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">   
+  <a href="//192.168.1.163/~devalin/hscap_schoolsite/index.php/candidate_registration/" target="_blank"><font color='blue' style='font-size: 16px' ><b>CREATE CANDIDATE LOGIN - SWS</b></font></a>
+  </li>
+
+  <li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">   
+  <a href="//192.168.1.163/~devalin/hscap_schoolsite/index.php/candidate_login/" target="_blank"><font color='red' style='font-size: 16px' ><b>CANDIDATE LOGIN - SWS</b></font></a>
+  </li> -->
+
+
+<!-- <li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>  -->
+
+
+
+
+
+	  <!-- <li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">
+      <a href="upfile/Last_rankdetails_instructions.pdf" target="_blank"><font color='#1338DD' size='-1'><b>Instruction for Viewing Last Rank</b></font></a>
+</li>
+
+<li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">
+      <a href="statreport/lastrank.php" target="_blank"><font color='red' size='-1'><b>VIEW LAST RANK & WGPA</b></font></a>
+</li> -->
+<!-- <li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">
+  <a href="SpotRankList.php" target="_blank"><font color='red' style='font-size: 18px' ><b>SCHOOLWISE RANK LIST</b></font> <font color='magenta' style='font-size: 16px' ><b><span style='margin:0;font-size: 16px' >(Vacant Seat Admission)</span></b></font></a>
+  </li> -->
+ 
+	 <!-- <li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">   
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_login" target="_blank"><font color='blue' style='font-size: 18px' ><b>CANDIDATE LOGIN</b></font></a>
+  </li> -->
+
+  <!-- <li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;"><a href="vacancy.php" target="_blank"><font color='red' style='font-size: 18px'><b>SCHOOLWISE VACANCIES</b></font></a></li> -->
+ 
+
+ <!--  
+  <li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">        
+	<a href="//school.hscap.kerala.gov.in/index.php/application" target="_blank"><font color='red' style='font-size: 18px'><b>APPLY ONLINE - SWS</b></font></a>
+  </li>
+
+  
+  
+
+  <li style="margin-left: 28px;margin-bottom: 15px;margin-top: 15px;">   
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_registration" target="_blank"><font color='blue' style='font-size: 16px' ><b>CREATE CANDIDATE LOGIN - SWS</b></font></a>
+  </li> -->
+
+
+<!-- 	
+<li style="margin-left: 28px;margin-bottom: 5px;margin-top: 5px;">
+      <a href="http://sports.hscap.kerala.gov.in" target="_blank" title="For Sports Quota Admission"><font color='#009cb4' style='font-size:13px'><b>SPORTS ACHIEVEMENT REGISTRATION</b></font></a>
+</li> 
+
+<li style="margin-left: 28px;margin-bottom: 5px;margin-top: 5px;">
+	<a href="vacancy_sports.php" target="_blank"><font color='blue' style='font-size: 18px'><b>SPORTS QUOTA VACANCIES</b></font></a>
+</li>  
+
+
+<li style="margin-left: 28px;margin-bottom: 5px;margin-top: 5px;">
+      <a href="//school.hscap.kerala.gov.in/index.php/application_sports" target="_blank"><font color='red' style='font-size: 18px'><b>APPLY ONLINE - SPORTS</b></font></a>
+</li> -->
+
+<!-- <li style="margin-left: 28px;margin-bottom: 5px;margin-top: 5px;">   
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_registration_sports" target="_blank"><font color='blue' style='font-size: 14px' ><b>CREATE CANDIDATE LOGIN - SPORTS</b></font></a>
+  </li>
+  <li style="margin-left: 28px;margin-bottom: 5px;margin-top: 5px;">   
+  <a href="//school.hscap.kerala.gov.in/index.php/candidate_sports_login" target="_blank"><font color='red' style='font-size: 16px' ><b>CANDIDATE LOGIN - SPORTS</b></font></a>
+  </li>
+  
+
+
+  <li style="margin-left: 28px;margin-bottom: 5px;margin-top: 5px;">
+	<a href="http://www.sports.hscap.kerala.gov.in/index.php/Rank_list" target="_blank"><font color='blue' style='font-size: 14px'><b>SPORTS RANK LIST (Supplementary)</b></font></a>
+  </li> -->
+			
+
+
+
+
+                <li id="lipublic" style="display:block">
+					                    <div id="imm"></div>
+				</li>
+     </ul>
+              <ul>
+                <li id="lischool" style="display:none; width:100%; background: none; height:auto;">
+					                    <!--<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#FFFFFF"><b></b></font>-->
+                                    <ul id="ulschool" style="background-color: #EFDAD9;">
+                                        <li style="margin:0 0 10px;">
+                                            <div style="background-color: #7D3F3D; padding: 2px;"><font color="#FFFFFF"><b>Login [COMMUNITY QUOTA]</b></font></div>
+                                        </li>
+                                        <li style="margin:2px;">
+                                            <label style="float: left; width:35%;">User Name</label>
+                                            <input name="txtuser" id="txtuser" style="width:60%; height:30px" type="text" tabindex="1">
+                                            <div class="clear"></div>
+                                        </li>
+                                        <li style="margin:2px;">
+                                            <label style="float: left; width:35%;">Password</label>
+                                            <input name="txtpass" id="txtpass" type="password" style="width:60%; height:30px" tabindex="2">
+                                            <div class="clear"></div>
+                                        </li>
+                                        <li style="margin:2px;">
+                                            <label style="float: left; width:35%;">District</label>
+                                            <select name="cmbdist" id="cmbdist" style="width:60%;" tabindex="3">
+                                                <option value="0">[SELECT]</option>
+                                                <option value="1">THIRUVANANTHAPURAM</option>
+                                                <option value="2">KOLLAM</option>
+                                                <option value="3">PATHANAMTHITTA</option>
+                                                <option value="4">ALAPPUZHA</option>
+                                                <option value="5">KOTTAYAM</option>
+                                                <option value="6">IDUKKY</option>
+                                                <option value="7">ERNAKULAM</option>
+                                                <option value="8">THRISSUR</option>
+                                                <option value="9">PALAKKAD</option>
+                                                <option value="11">MALAPPURAM</option>
+                                                <option value="10">KOZHIKKODE</option>
+                                                <option value="12">WAYANAD</option>
+                                                <option value="13">KANNUR</option>
+                                                <option value="14">KASARGODE</option>
+                                                <option value="15">OTHERS</option>
+                                            </select>
+                                            <div class="clear"></div>
+                                        </li>
+                                        <li>
+                                            <div align="center" style="width: 100%;"><input type="image" name="Submit" src="images/btn_login_new.jpg" tabindex="3" onclick="return submitform('//103.251.43.121/hscap_cms/login/logincheck.php','sch');"></div>
+                                            <div align="left" style="width:100%;"><font color="#CC3300"><b></b></font></div>
+                                        </li>
+                                    </ul>
+				</li>
+
+				 
+		
+
+  
+		<!-- <li style="border-top: 2px solid #822e2e;margin-left: 0px;"></li>
+
+  <li style="margin-left: 28px;margin-bottom: 5px;margin-top: 5px;">   
+  <a href="//vhscap.kerala.gov.in" target="_blank"><font color='#035a9a' style='font-size: 14px' ><b>Admission for NSQF Courses (VHSE)</b></font></a>
+  </li> -->
+            </ul>
+
+            <ul>
+                <li id="licgac" style="display:none">
+					                    <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#FFFFFF"><b>[CGAC]</b></font>
+					<ul id="ulschool">
+           				<li>User Name&nbsp;<input name="txtuser_cgac" id="txtuser_cgac" style="width:60%; height:17px" type="text" tabindex="1"><br>Password&nbsp;&nbsp;&nbsp;<input name="txtpass_cgac" id="txtpass_cgac" type="password" style="width:60%; height:17px" tabindex="2"><br>District&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<select name="cmbdist_cgac" id="cmbdist_cgac" style="width:62%" tabindex="3">
+      <option value="0">[SELECT]</option>
+      <option value="1">THIRUVANANTHAPURAM</option>
+      <option value="2">KOLLAM</option>
+      <option value="3">PATHANAMTHITTA</option>
+      <option value="4">ALAPPUZHA</option>
+      <option value="5">KOTTAYAM</option>
+      <option value="6">IDUKKY</option>
+      <option value="7">ERNAKULAM</option>
+      <option value="8">THRISSUR</option>
+      <option value="9">PALAKKAD</option>
+      <option value="11">MALAPPURAM</option>
+      <option value="10">KOZHIKKODE</option>
+      <option value="12">WAYANAD</option>
+      <option value="13">KANNUR</option>
+      <option value="14">KASARGODE</option>
+      <option value="15">OTHERS</option>
+    </select><br><div align="center" style="width: 100%;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="image" name="Submit" src="images/btn_login_new.jpg" tabindex="3" onclick="return submitform('login/logincheck_cgac.php','cgac');"></div><div align="left" style="width:100%;"><font color="#CC3300"><b></b></font></div></li>
+					</ul>
+				</li>
+            </ul>
+
+
+                <ul>
+                <li id="lidiscent" style="display:none">
+					                    <br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#FFFFFF"><b>[DISTRIBUTION CENTRE]</b></font>
+					<ul id="uldist">
+           				<li>User Name&nbsp;<input name="txtuser1" id="txtuser1" style="width:60%; height:17px" type="text" tabindex="1"><br>Password&nbsp;&nbsp;&nbsp;<input name="txtpass1" id="txtpass1" type="password" style="width:60%; height:17px" tabindex="2"><br>District&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<select name="cmbdist1" id="cmbdist1" style="width:62%" tabindex="3">
+      <option value="0">[SELECT]</option>
+      <option value="1">THIRUVANANTHAPURAM</option>
+      <option value="2">KOLLAM</option>
+      <option value="3">PATHANAMTHITTA</option>
+      <option value="4">ALAPPUZHA</option>
+      <option value="5">KOTTAYAM</option>
+      <option value="6">IDUKKY</option>
+      <option value="7">ERNAKULAM</option>
+      <option value="8">THRISSUR</option>
+      <option value="9">PALAKKAD</option>
+      <option value="11">MALAPPURAM</option>
+      <option value="10">KOZHIKKODE</option>
+      <option value="12">WAYANAD</option>
+      <option value="13">KANNUR</option>
+      <option value="14">KASARGODE</option>
+      <option value="15">OTHERS</option>
+    </select><br><div align="center" style="width: 100%;"><font color="#CC3300"><b></b></font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="image" name="Submit1" src="images/btn_login_new.jpg" tabindex="3" onclick="return submitform('login/logincheck1.php','dis');"></div><div align="center" style="width:100%"></div></li>
+					</ul>
+				</li></ul>
+
+                <ul>
+                <li id="liiedc" style="display:none; width: 100%; background: none;">
+					<!--<h2>IEDC LOGIN</h2>-->
+                    <!--<br />-->
+                    <!--&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-->
+                    <ul id="uliedc" style="background-color: #EFDAD9;">
+                                            <li style="margin:0 0 10px;">
+                                                <div style="background-color: #7D3F3D; padding: 2px;"><font color="#FFFFFF"><b>Login [IEDC]</b></font></div>
+                                            </li>
+                                            <li style="margin:2px;">
+                                                <!--<div style="width:35%; float: left;">User Name</div>-->
+                                                <label style="float: left; width:35%;">User Name</label>
+                                                <input name="txtuser2" id="txtuser2" style="width:60%; height:30px" type="text" tabindex="1" onkeyup="makeUppercase(this);" onblur="makeUppercase(this);">
+                                                <div class="clear"></div>
+                                            </li>
+                                            <li style="margin:2px;">
+                                                <label style="float: left; width:35%;">Password</label>
+                                                <input name="txtpass2" id="txtpass2" type="password" style="width:60%; height:30px" tabindex="2">
+                                                <div class="clear"></div>
+                                            </li>
+                                            <li style="margin:2px;">
+                                                <div align="center" style="width: 100%;"><font color="#CC3300"><b></b></font>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="image" name="Submit2" src="images/btn_login_new.jpg" tabindex="3" onclick="return submitform('login/logincheck2.php','iedc');"></div>
+                                                <div align="center" style="width:100%"></div>
+                                            </li>
+					</ul>
+				</li></ul>
+
+		</div>
+		
+		<div id="content" style="max-width: 75%;border-left: 2px solid #AB3A3A;margin-left: -2px;">
+        <div id="announcements">
+			<ul>
+				<li>
+					<h2></h2>
+					<style type="text/css">
+
+#marqueecontainer{
+position: relative;
+/* width: 700px;  */
+	margin-left: 0;
+	height: auto;
+height: 100px;
+margin-left:20px;
+margin-top:10px;
+overflow: hidden;
+}
+</style>
+
+
+
+<div id="marqueecontainer">
+<h2 style="padding-left: 0px; color: #830000;">Announcements</h2>
+<marquee direction="up" behavior="scroll" scrolldelay="25" scrollamount="1" onmouseover="this.setAttribute('scrollamount', 0, 0);" onmouseout="this.setAttribute('scrollamount', 1, 0);" height="100px" width="100%">
+
+<!--YOUR SCROLL CONTENT HERE-->
+<font color="#B53A3D">ഏകജാലകം 2026 <br> First Year Revised Nominal List Published for Verification. Read Circular for more details.</font>
+<!--YOUR SCROLL CONTENT HERE-->
+</marquee>
+</div>
+		</li>
+
+     </ul>
+
+
+
+
+
+		</div>
+	    <div class="post">
+	    <h2 style="padding-left: 0px; color: #830000; margin-left: 20px;">Circulars</h2>
+                <ul>
+				                                 <li>
+                                    <a href="//control.hscap.kerala.gov.in/admin/uploads/cms/20261124120319.pdf?12" target="_blank">First Year Revised Nominal List Published : Instruction to Principals</a>
+                                    <img src="images/new1.gif">
+						                                </li> 
+                                                                <li>
+                                    <a href="//control.hscap.kerala.gov.in/admin/uploads/cms/20261105122644.pdf?12" target="_blank">First Year Nominal List Verification : Instruction to Principals</a>
+                                                                    </li> 
+                                                                <li>
+                                    <a href="//control.hscap.kerala.gov.in/admin/uploads/cms/20261105104755.pdf?12" target="_blank">Fee Remittance Details Entry : Instruction to Principals of Govt Aided UnAided HSS</a>
+                                                                    </li> 
+                                                                <li>
+                                    <a href="//control.hscap.kerala.gov.in/admin/uploads/cms/20260929152312.pdf?12" target="_blank">Special Order Admission-Inclusion in Central Admission Registry : Instruction to Principals</a>
+                                                                    </li> 
+                                                                <li>
+                                    <a href="//control.hscap.kerala.gov.in/admin/uploads/cms/20260808042453.pdf?12" target="_blank">Second Year School Transfer Readmission Lateral Entry Updation : Additional Instruction to Principals</a>
+                                                                    </li> 
+                                                                <li>
+                                    <a href="//control.hscap.kerala.gov.in/admin/uploads/cms/20260718120904.pdf?12" target="_blank">Second Year School Transfer Readmission Lateral Entry Updation : Instruction to Principals</a>
+                                                                    </li> 
+                                				</ul>
+			</div>
+<div align="justify" style="margin-left:20px"><a href="#" onclick="openschoolist(); return false"><img src="images/16-large-allblogtools.gif" border="0"></a>
+</div>
+		<div style="clear: both;">&nbsp;</div>
+		</div>
+
+
+		<div id="div_school_list" style="display:none">
+        <form name="frm1" method="post">
+  <table align="center">
+    <tbody><tr>
+      <td colspan="3" align="center"><h3>List of Schools</h3></td>
+      </tr><tr>
+        </tr><tr>
+          <td colspan="3" align="center"></td>
+          </tr><tr>
+            <td bgcolor="#993131" width="150px" style="height:15px;" align="center"><font color="#FFFFFF"><b>Select District</b></font></td>
+            <td>
+              <select name="cmbdist" style="width:200px" tabindex="3" onchange="frm1.submit();">
+                <option value="0">[SELECT]</option>
+                <option value="1">THIRUVANANTHAPURAM</option>
+                <option value="2">KOLLAM</option>
+                <option value="3">PATHANAMTHITTA</option>
+                <option value="4">ALAPPUZHA</option>
+                <option value="5">KOTTAYAM</option>
+                <option value="6">IDUKKY</option>
+                <option value="7">ERNAKULAM</option>
+                <option value="8">THRISSUR</option>
+                <option value="9">PALAKKAD</option>
+                <option value="10">KOZHIKKODE</option>
+                <option value="11">MALAPPURAM</option>
+                <option value="12">WAYANAD</option>
+                <option value="13">KANNUR</option>
+                <option value="14">KASARGODE</option>
+                <option value="15">OTHERS</option>
+              </select>
+            </td>
+            <td width="100px" align="center"></td>
+          </tr>
+        </tbody></table>
+      </form>
+      <br>
+              <script type="text/javascript">
+        //Change the selector if needed
+        var $table = $('table.schoolListClass'),
+        $bodyCells = $table.find('tbody tr:first').children(),
+        colWidth;
+
+        // Adjust the width of thead cells when window resizes
+        $(window).resize(function() {
+          // Get the tbody columns width array
+          colWidth = $bodyCells.map(function() {
+            return $(this).width();
+          }).get();
+
+          // Set the width of thead columns
+          $table.find('thead tr').children().each(function(i, v) {
+            $(v).width(colWidth[i]);
+          });
+        }).resize();
+        </script>
+		</div>
+
+		<div id="div_school_detailed_list" style="display:none">
+            </div>
+
+		<div id="div_course_list" style="display:none">
+		</div>
+
+		<div id="div_award" style="display:none">
+		<!--         <img src="images/award.jpg" align="middle" /> -->
+        </div>
+
+		<div id="div_contact" style="display:none">
+		<table style="font-size: 20px;margin: 0 auto;">
+
+		<tbody><tr><th colspan="2"><h3><u>CONTACT DETAILS:</u></h3></th></tr>
+		<tr><td height="5px"></td></tr>
+
+				<tr><td height="10px"></td></tr> 
+
+		<!-- <tr bgcolor="thistle"><th align="left">Contact Number (ByTransfer)</th><th align="left">:	0471 2325868</th></tr> -->
+		<tr bgcolor="#F4E9E9"><th align="left"></th><th align="left"></th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left"></th><th align="left"></th></tr>
+		<tr bgcolor="thistle"><th align="left">State Processing Centre</th><th align="left">:	0471 2529857</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left"></th><th align="left">:	0471 2529856</th></tr> 
+		<tr bgcolor="#F4E9E9"><th align="left"></th><th align="left">:	0471 2529855</th></tr>
+		<!-- <tr bgcolor="#F4E9E9"><th align="left"></th><th align="left">:	8281942344, 9895096026, 9489705296, 9495426327, 6282162876</th></tr> -->
+		<!-- <tr bgcolor="#F4E9E9"><th align="left"></th><th align="left">:	8281942344</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left"></th><th align="left">:	9895096026</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left"></th><th align="left">:	9489705296</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left"></th><th align="left">:	9495426327</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left"></th><th align="left">:	6282162876</th></tr> -->   
+ 
+ 
+		<!-- <tr><td height="10px"></td></tr>    
+		<tr bgcolor="thistle"><th align="left">THIRUVANANTHAPURAM</th><th align="left">: 8281942344</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left">KOLLAM</th><th align="left">: 9895096026</th></tr>
+		<tr bgcolor="thistle"><th align="left">PATHANAMTHITTA</th><th align="left">: 9495426327</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left">ALAPPUZHA</th><th align="left">: 9495426327</th></tr>
+		<tr bgcolor="thistle"><th align="left">KOTTAYAM</th><th align="left">: 6282162876</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left">IDUKKY</th><th align="left">: 9895096026</th></tr>
+		<tr bgcolor="thistle"><th align="left">ERNAKULAM</th><th align="left">: 9895096026</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left">THRISSUR</th><th align="left">: 9495426327</th></tr>
+		<tr bgcolor="thistle"><th align="left">PALAKKAD</th><th align="left">: 8281942344</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left">KOZHIKKODE</th><th align="left">: 6282162876</th></tr>
+		<tr bgcolor="thistle"><th align="left">MALAPPURAM</th><th align="left">: 9489705296</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left">WAYANAD</th><th align="left">: 9489705296</th></tr>
+		<tr bgcolor="thistle"><th align="left">KANNUR</th><th align="left">: 8281942344</th></tr>
+		<tr bgcolor="#F4E9E9"><th align="left">KASARGODE</th><th align="left">: 9489705296</th></tr>
+		<tr><td height="10px"></td></tr>   -->
+
+
+		<!-- <tr bgcolor="thistle" align="left"><th>Help Desk at Directorate</th><th align="left">:	0471 2323197</th></tr> -->
+				<tr><td height="10px"></td></tr>
+
+		<tr><td height="30px"></td></tr>
+		<tr><th colspan="2" align="left">Address for all Single Window Admission Related Communications:</th></tr>
+		<tr><td height="5px"></td></tr>
+		<tr><td colspan="2">The Co-ordinator,</td></tr>
+		<tr><td colspan="2">ICT Cell (Higher Secondary Wing),</td></tr>
+		<!-- <tr><td colspan="2">State Project Office, IT@School,</td></tr> -->
+		<tr><td colspan="2">SCERT Guest House Campus,</td></tr>
+		<tr><td colspan="2">Poojappura,</td></tr>
+		<tr><td colspan="2">Thiruvananthapuram- 695012</td></tr>
+		</tbody></table>
+        </div>
+
+
+		<div style="clear: both;"></div>
+	</div></form>
+		<div id="footer">
+      <!--<img src="images/6.png" width="1004px" height="96px" border="0" usemap="#Map" />-->
+        <map name="Map" id="Map">
+
+        <area shape="rect" coords="312,7,387,23" href="//www.india.gov.in/" title="India" target="_blank">
+        <area shape="rect" coords="481,7,565,25" href="//www.kerala.gov.in/" title="Kerala" target="_blank">
+        <area shape="rect" coords="621,6,735,25" href="//www.dhsekerala.gov.in/" title="DGE" target="_blank">
+
+        <area shape="rect" coords="401,33,777,46" href="//www.dhsekerala.gov.in/" title="Directorate of General Education (Higher Secondary Wing)" target="_blank"> 
+
+    	<area shape="rect" coords="430,51,750,63" href="//www.nic.in/" title="National Informatics Centre (NIC)" target="_blank">
+
+
+
+      </map>
+	  <div class="footer_text" style="font-weight: bold; margin-top: 8px;">
+    	<p style="text-align: center; margin: 20px; font-weight: bolder; line-height: 18px; font-size:12px;">Recommended Browser : <font color="#ffffff">87</font><img src="images/mozilla_firefox.png" width="25px" style="margin-bottom: -5px;"><font id="blinkText" color="#9d151a" style="font-weight: bold; text-transform: initial; line-height: 25px; font-size:18px;">MOZILLA FIREFOX (Version 46.0 or Above)</font></p>
+		<p style="color: #282828;">Brought to you by <font color="#9d151a" style="font-weight: bold; text-transform: initial; line-height: 25px; font-size:12px;"> Directorate of General Education (Higher Secondary Wing), Government of Keralam</font></p>
+		<p style="color: #282828;">IT Services from <font color="#9d151a" style="font-weight: bold; text-transform: initial; line-height: 18px; font-size:12px;">(87)  ICT Cell, Directorate of General Education (Higher Secondary Wing), Government of Keralam</font></p>
+	  </div>
+  </div>
+   
+
+
+
+<!-- <div id="boxes">
+<div style="top: 50%; left: 50%; display: none;" id="dialog" class="window"> 
+<div id="webcode">
+<a href="#" class="close agree">
+<img src="images/close-button.png" width="25" style="float:right; margin-right: -55px; margin-top: -50px;">
+</a>
+<img src="images/HSCAP_BANNER_COVID.jpeg" width="700px" height="600px" style="float:right; margin-right: -30px; margin-top: -50px;">
+
+</div>
+</div>
+<div style="width: 2478px; font-size: 32pt; color:white; height: 1202px; display: none; opacity: 0.4;" id="mask"></div>
+</div> -->
+
+
+
+
+<!-- <style type="text/css">
+#mask {
+  position:absolute;
+  left:0;
+  top:0;
+  z-index:9000;
+  background-color:#26262c;
+  display:none;
+}  
+#boxes .window {
+  position:absolute;
+  left:0;
+  top:0;
+  width:440px;
+  height:850px;
+  display:none;
+  z-index:9999;
+  padding:20px;
+  border-radius: 5px;
+  text-align: center;
+}
+#boxes #dialog {
+  width:450px; 
+  height:auto;
+  padding: 10px 10px 10px 10px;
+  /* background-color:#ffffff; */
+  font-size: 15pt;
+}
+ 
+.agree:hover{
+  background-color: #D1D1D1;
+}
+.popupoption:hover{
+ background-color:#D1D1D1;
+ color: green;
+}
+.popupoption2:hover{
+ color: red;
+}
+</style> -->
+
+
+
+<script type="text/javascript">
+$(document).ready(function() { 
+	var id = '#dialog';
+	var maskHeight = $(document).height();
+	var maskWidth = $(window).width();
+	$('#mask').css({'width':maskWidth,'height':maskHeight}); 
+	$('#mask').fadeIn(500); 
+	$('#mask').fadeTo("slow",0.9); 
+	var winH = $(window).height();
+	var winW = $(window).width();
+	$(id).css('top',  winH/2-$(id).height()/2);
+	$(id).css('left', winW/2-$(id).width()/2);
+	$(id).fadeIn(2000);  
+	$('.window .close').click(function (e) {
+		e.preventDefault();
+		$('#mask').hide();
+		$('.window').hide();
+	});  
+	$('#mask').click(function () {
+		$(this).hide();
+		$('.window').hide();
+	});  
+	setTimeout(function(){ 
+		$('#mask').hide();
+		$('.window').hide();
+	}, 15000);
+ 
+});
+</script>
+
+
+
+
+
+        <script type="text/javascript">
+        function sch_list_focus(){
+        	document.getElementById("div_school_list").focus();
+        }
+</script>
+</body></html>

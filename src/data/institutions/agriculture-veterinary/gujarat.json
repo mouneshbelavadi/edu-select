@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Gujarat",
+    "stateSlug": "gujarat",
+    "count": 7,
+    "updatedAt": "2026-12-02T12:45:40.124Z"
+  },
+  "items": [
+    {
+      "id": "agri-gj-001-aau",
+      "code": "GJ-AGRI-001",
+      "name": "Anand Agricultural University (AAU), Anand",
+      "city": "Anand",
+      "course": "B.Sc.(Hons) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "GUJCET / ICAR-CUET",
+      "coursesOffered": [
+        "B.Sc.(Hons) Agriculture",
+        "B.Tech Agricultural Engineering",
+        "B.Tech Food Processing Technology"
+      ],
+      "officialWebsite": "https://www.aau.in",
+      "category": "agriculture-veterinary",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "agriculture-veterinary:gujarat:agri-gj-001-aau",
+      "slug": "anand-agricultural-university-aau-anand-anand",
+      "needsReview": true,
+      "nirfRank2025": 27,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0123.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
+        }
+      },
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0123.pdf",
+      "lastVerified": "2026-12-02T20:20:25.894377+00:00",
+      "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
+    },
+    {
+      "id": "agri-gj-002-nau",
+      "code": "GJ-AGRI-002",
+      "name": "Navsari Agricultural University (NAU), Navsari",
+      "city": "Navsari",
+      "course": "B.Sc.(Hons) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "GUJCET / ICAR-CUET",
+      "coursesOffered": [
+        "B.Sc.(Hons) Agriculture",
+        "B.Sc.(Hons) Horticulture",
+        "B.Sc.(Hons) Forestry"
+      ],
+      "officialWebsite": "https://www.nau.in",
+      "category": "agriculture-veterinary",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "agriculture-veterinary:gujarat:agri-gj-002-nau",
+      "slug": "navsari-agricultural-university-nau-navsari-navsari",
+      "needsReview": true,
+      "nirfRank2025": 34,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0145.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
+        }
+      },
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0145.pdf",
+      "lastVerified": "2026-12-02T20:20:25.894377+00:00",
+      "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
+    },
+    {
+      "id": "agri-gj-003-sdau",
+      "code": "GJ-AGRI-003",
+      "name": "Sardarkrushinagar Dantiwada Agricultural University (SDAU)",
+      "city": "Sardarkrushinagar",
+      "course": "B.Sc.(Hons) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "GUJCET / ICAR-CUET",
+      "coursesOffered": [
+        "B.Sc.(Hons) Agriculture",
+        "B.Tech Food Technology",
+        "B.Sc.(Hons) Horticulture"
+      ],
+      "officialWebsite": "https://www.sdau.edu.in",
+      "category": "agriculture-veterinary",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "agriculture-veterinary:gujarat:agri-gj-003-sdau",
+      "slug": "sardarkrushinagar-dantiwada-agricultural-university-sdau-sardarkrushinagar",
+      "needsReview": true
+    },
+    {
+      "id": "agri-gj-004-jau",
+      "code": "GJ-AGRI-004",
+      "name": "Junagadh Agricultural University (JAU) - College of Agriculture",
+      "city": "Junagadh",
+      "course": "B.Sc.(Hons) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "GUJCET / ICAR-CUET",
+      "coursesOffered": [
+        "B.Sc.(Hons) Agriculture",
+        "B.Tech Agricultural Engineering"
+      ],
+      "officialWebsite": "https://www.jau.in",
+      "category": "agriculture-veterinary",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "agriculture-veterinary:gujarat:agri-gj-004-jau",
+      "slug": "junagadh-agricultural-university-jau-college-of-agriculture-junagadh",
+      "needsReview": true
+    },
+    {
+      "id": "agri-gj-005-kamdhenu",
+      "code": "GJ-AGRI-005",
+      "name": "Kamdhenu University (College of Veterinary Science & A.H.), Gandhinagar",
+      "city": "Gandhinagar",
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary",
+      "managementType": "Government (State Veterinary University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "B.V.Sc. & A.H.",
+        "B.Tech Dairy Technology",
+        "M.V.Sc."
+      ],
+      "officialWebsite": "https://kamdhenuni.edu.in",
+      "category": "agriculture-veterinary",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "agriculture-veterinary:gujarat:agri-gj-005-kamdhenu",
+      "slug": "kamdhenu-university-college-of-veterinary-science-and-a-h-gandhinagar-gandhinagar",
+      "needsReview": true
+    },
+    {
+      "id": "agri-gj-006-vetanand",
+      "code": "GJ-AGRI-006",
+      "name": "College of Veterinary Science & Animal Husbandry, Anand (Kamdhenu University)",
+      "city": "Anand",
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "B.V.Sc. & A.H.",
+        "M.V.Sc.",
+        "Ph.D."
+      ],
+      "officialWebsite": "https://www.kamdhenuuni.edu.in",
+      "category": "agriculture-veterinary",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "agriculture-veterinary:gujarat:agri-gj-006-vetanand",
+      "slug": "college-of-veterinary-science-and-animal-husbandry-anand-kamdhenu-university-anand",
+      "needsReview": true
+    },
+    {
+      "id": "agriculture-veterinary-official-f8274c64f84e2a5233",
+      "name": "College of Veterinary Science and Animal Husbandry, Bhuj, Kutch, Gujarat",
+      "state": "Gujarat",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "email": null,
+      "phone": null,
+      "affiliation": "Kamdhenu University, Gujarat",
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "VCI provisionally recognized colleges",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "fetchedAt": "2026-12-02T17:56:54.413Z",
+      "officialRecordId": "0-6.",
+      "sourcePage": 1,
+      "address": null,
+      "permissionStatus": null,
+      "category": "agriculture-veterinary",
+      "stateSlug": "gujarat",
+      "officialWebsite": null,
+      "lastVerified": "2026-12-02T17:56:54.413Z",
+      "verificationStatus": "pending_verification",
+      "code": "agriculture-veterinary-official-f8274c64f84e2a5233",
+      "managementType": null,
+      "course": "B.V.Sc & A.H.",
+      "discipline": "Veterinary",
+      "entranceExam": null,
+      "coursesOffered": [
+        "B.V.Sc & A.H."
+      ],
+      "totalApprovedSeats": null,
+      "seatCountVerified": false,
+      "seatSourceUrl": null,
+      "seatAcademicYear": null,
+      "uid": "agriculture-veterinary:gujarat:agriculture-veterinary-official-f8274c64f84e2a5233",
+      "slug": "college-of-veterinary-science-and-animal-husbandry-bhuj-kutch-gujarat-gj"
+    }
+  ]
+}

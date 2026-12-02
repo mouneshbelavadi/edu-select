@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Chhattisgarh",
+    "stateSlug": "chhattisgarh",
+    "count": 7,
+    "updatedAt": "2026-12-02T12:44:57.604Z"
+  },
+  "items": [
+    {
+      "id": "mba-cg-01-iim-raipur",
+      "uid": "mba:chhattisgarh:mba-cg-01-iim-raipur",
+      "slug": "indian-institute-of-management-iim-raipur-naya-raipur",
+      "code": "MBA-CG-01",
+      "name": "Indian Institute of Management (IIM) Raipur",
+      "city": "Naya Raipur",
+      "district": "Raipur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA",
+        "Executive MBA"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://iimraipur.ac.in/",
+      "category": "mba",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "source_url": "https://iimraipur.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "website": "https://iimraipur.ac.in",
+      "lat": 21.23332977294922,
+      "lng": 81.63333129882812,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I111245572",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "nirfRank2025": 15,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8868.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
+        }
+      }
+    },
+    {
+      "id": "mba-cg-02-iom-prsu-raipur",
+      "uid": "mba:chhattisgarh:mba-cg-02-iom-prsu-raipur",
+      "slug": "institute-of-management-pt-ravishankar-shukla-university-prsu-raipur-raipur",
+      "code": "MBA-CG-02",
+      "name": "Institute of Management, Pt. Ravishankar Shukla University (PRSU), Raipur",
+      "city": "Raipur",
+      "district": "Raipur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CMAT / ATMA / MAT",
+      "officialWebsite": "https://www.prsu.ac.in/",
+      "category": "mba",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "source_url": "https://www.prsu.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "mba-cg-03-amity-raipur",
+      "uid": "mba:chhattisgarh:mba-cg-03-amity-raipur",
+      "slug": "amity-business-school-amity-university-raipur-raipur",
+      "code": "MBA-CG-03",
+      "name": "Amity Business School, Amity University Raipur",
+      "city": "Raipur",
+      "district": "Raipur",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / XAT / Amity Test",
+      "officialWebsite": "https://www.amity.edu/raipur",
+      "category": "mba",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "source_url": "https://www.amity.edu/raipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "mba-cg-04-itm-raipur",
+      "uid": "mba:chhattisgarh:mba-cg-04-itm-raipur",
+      "slug": "mba-cg-itm-university-raipur-naya-raipur",
+      "code": "MBA-CG-04",
+      "name": "ITM University, Raipur",
+      "city": "Naya Raipur",
+      "district": "Raipur",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / CMAT / XAT",
+      "officialWebsite": "https://www.itmuniversity.org",
+      "category": "mba",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "source_url": "https://www.itmuniversity.org",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "mba-cg-05-kalinga-raipur",
+      "uid": "mba:chhattisgarh:mba-cg-05-kalinga-raipur",
+      "slug": "mba-cg-kalinga-university-naya-raipur-naya-raipur",
+      "code": "MBA-CG-05",
+      "name": "Kalinga University, Naya Raipur",
+      "city": "Naya Raipur",
+      "district": "Raipur",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / KALSEE",
+      "officialWebsite": "https://www.kalingauniversity.ac.in",
+      "category": "mba",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "source_url": "https://www.kalingauniversity.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "mba-cg-06-rungta-bhilai",
+      "uid": "mba:chhattisgarh:mba-cg-06-rungta-bhilai",
+      "slug": "rungta-college-of-engineering-and-technology-management-bhilai-bhilai",
+      "code": "MBA-CG-06",
+      "name": "Rungta College of Engineering & Technology (Management), Bhilai",
+      "city": "Bhilai",
+      "district": "Durg",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CMAT / CAT / MAT",
+      "officialWebsite": "https://rungta.ac.in",
+      "category": "mba",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "source_url": "https://rungta.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "mba-cg-stg-0002-maharishi-university-of-management-and-techn",
+      "name": "Maharishi University of Management and Technology",
+      "category": "mba",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "city": "Ratanpur",
+      "district": null,
+      "pincode": null,
+      "website": "http://www.mumt.com/index.jsp",
+      "officialWebsite": "http://www.mumt.com/index.jsp",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": 22.1040096282959,
+      "lng": 82.12035369873047,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4210133689",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "fetchedAt": "2026-12-02T15:48:19Z",
+      "code": "mba-cg-stg-0002-maharishi-university-of-management-and-techn",
+      "managementType": null,
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "needsReview": true,
+      "uid": "mba:chhattisgarh:mba-cg-stg-0002-maharishi-university-of-management-and-techn",
+      "slug": "maharishi-university-of-management-and-technology-ratanpur"
+    }
+  ]
+}

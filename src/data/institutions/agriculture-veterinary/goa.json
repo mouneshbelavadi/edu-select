@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Goa",
+    "stateSlug": "goa",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:45:40.124Z"
+  },
+  "items": [
+    {
+      "id": "agri-ga-001-ccari",
+      "code": "GA-AGRI-001",
+      "name": "ICAR - Central Coastal Agricultural Research Institute (CCARI), Ela, Old Goa",
+      "city": "Old Goa",
+      "course": "Agricultural Research & Training",
+      "discipline": "Agriculture",
+      "managementType": "Government (ICAR)",
+      "totalApprovedSeats": null,
+      "entranceExam": "ICAR AIEEA / State Quota",
+      "coursesOffered": [
+        "Coastal Agricultural Research",
+        "ICAR Training & Extension"
+      ],
+      "officialWebsite": "https://ccari.icar.gov.in",
+      "category": "agriculture-veterinary",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "agriculture-veterinary:goa:agri-ga-001-ccari",
+      "slug": "icar-central-coastal-agricultural-research-institute-ccari-ela-old-goa-old-goa",
+      "needsReview": true
+    },
+    {
+      "id": "agriculture-veterinary-official-a10260eebef5c501ad",
+      "name": "Goa College of Veterinary & Animal Sciences at Curli- Ponda, Goa",
+      "state": "Goa",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "email": null,
+      "phone": null,
+      "affiliation": "Goa University",
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "VCI provisionally recognized colleges",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "fetchedAt": "2026-12-02T17:56:54.413Z",
+      "officialRecordId": "0-4.",
+      "sourcePage": 1,
+      "address": null,
+      "permissionStatus": null,
+      "category": "agriculture-veterinary",
+      "stateSlug": "goa",
+      "officialWebsite": null,
+      "lastVerified": "2026-12-02T17:56:54.413Z",
+      "verificationStatus": "pending_verification",
+      "code": "agriculture-veterinary-official-a10260eebef5c501ad",
+      "managementType": null,
+      "course": "B.V.Sc & A.H.",
+      "discipline": "Veterinary",
+      "entranceExam": null,
+      "coursesOffered": [
+        "B.V.Sc & A.H."
+      ],
+      "totalApprovedSeats": null,
+      "seatCountVerified": false,
+      "seatSourceUrl": null,
+      "seatAcademicYear": null,
+      "uid": "agriculture-veterinary:goa:agriculture-veterinary-official-a10260eebef5c501ad",
+      "slug": "goa-college-of-veterinary-and-animal-sciences-at-curli-ponda-goa-ga"
+    }
+  ]
+}

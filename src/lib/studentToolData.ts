@@ -5,5 +5,6 @@ import national from '@/data/calendar/national.json';
 import { STATE_PROFILES } from '@/lib/stateProfiles';
 import s0 from '@/data/scholarships/central.json';
 import s1 from '@/data/scholarships/karnataka.json';
+import s2 from '@/data/scholarships/states.json';
 export const CALENDAR_ENTRIES = [...calendarSchema.array().parse(national), ...STATE_PROFILES.flatMap(p => p.calendar)];
-export const SCHOLARSHIPS = scholarshipSchema.array().parse([...s0, ...s1]);
+export const SCHOLARSHIPS = scholarshipSchema.array().parse([...s0, ...s1, ...s2]);

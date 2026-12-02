@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Sikkim",
+    "stateSlug": "sikkim",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "law-sk-1-sglc-burtuk",
+      "name": "Sikkim Government Law College (SGLC)",
+      "city": "Gangtok",
+      "district": "Gangtok",
+      "managementType": "Government",
+      "totalApprovedSeats": 60,
+      "entranceExam": "CUET UG / State Merit",
+      "affiliation": "Sikkim University",
+      "approval": "Bar Council of India (BCI)",
+      "address": "Burtuk, Gangtok, Sikkim",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.) (5 Years)"
+      ],
+      "overview": "State government law college at Burtuk, Gangtok affiliated with Sikkim University offering 60 seats in B.A. LL.B. (Hons.).",
+      "category": "law",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "law:sikkim:law-sk-1-sglc-burtuk",
+      "slug": "law-sk-sikkim-government-law-college-sglc-gangtok",
+      "source_url": "https://sikkim.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "law-sk-2-icfai-law-sikkim",
+      "name": "ICFAI Law School, The ICFAI University, Sikkim",
+      "city": "Gangtok",
+      "district": "Gangtok",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "CLAT / LSAT / ILSAT / Merit",
+      "affiliation": "The ICFAI University, Sikkim",
+      "approval": "Bar Council of India (BCI)",
+      "address": "Ranka Road, Lower Sichey, Gangtok, Sikkim",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.) (5 Years)",
+        "B.B.A. LL.B. (Hons.) (5 Years)",
+        "LL.B. (3 Years)"
+      ],
+      "overview": "BCI-approved Faculty of Law at ICFAI University Sikkim offering integrated 5-year and 3-year LL.B. programs.",
+      "category": "law",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "law:sikkim:law-sk-2-icfai-law-sikkim",
+      "slug": "law-sk-icfai-law-school-the-icfai-university-sikkim-gangtok",
+      "source_url": "https://iusikkim.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

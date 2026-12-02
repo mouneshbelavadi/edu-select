@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Madhya Pradesh",
+    "stateSlug": "madhya-pradesh",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:44:57.604Z"
+  },
+  "items": [
+    {
+      "id": "mba-mp-01-iim-indore",
+      "uid": "mba:madhya-pradesh:mba-mp-01-iim-indore",
+      "slug": "indian-institute-of-management-iim-indore-indore",
+      "code": "MBA-MP-01",
+      "name": "Indian Institute of Management (IIM) Indore",
+      "city": "Indore",
+      "district": "Indore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "PGP (MBA)",
+        "IPM"
+      ],
+      "entranceExam": "CAT / IPMAT",
+      "officialWebsite": "https://iimidr.ac.in",
+      "category": "mba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://iimidr.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-mp-02-ims-davv-indore",
+      "uid": "mba:madhya-pradesh:mba-mp-02-ims-davv-indore",
+      "slug": "devi-ahilya-vishwavidyalaya-davv-institute-of-management-studies-indore-indore",
+      "code": "MBA-MP-02",
+      "name": "Devi Ahilya Vishwavidyalaya (DAVV) - Institute of Management Studies, Indore",
+      "city": "Indore",
+      "district": "Indore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA",
+        "MBA Financial Administration",
+        "MBA Marketing Management"
+      ],
+      "entranceExam": "CMAT / CUET PG",
+      "officialWebsite": "https://www.dauniv.ac.in",
+      "category": "mba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://www.dauniv.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-mp-03-iips-davv-indore",
+      "uid": "mba:madhya-pradesh:mba-mp-03-iips-davv-indore",
+      "slug": "mba-mp-international-institute-of-professional-studies-iips-davv-indore-indore",
+      "code": "MBA-MP-03",
+      "name": "International Institute of Professional Studies (IIPS), DAVV Indore",
+      "city": "Indore",
+      "district": "Indore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA Management Science",
+        "MBA Tourism"
+      ],
+      "entranceExam": "CUET PG / CMAT",
+      "officialWebsite": "https://iips.edu.in",
+      "category": "mba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://iips.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-mp-04-sgsits-dms-indore",
+      "uid": "mba:madhya-pradesh:mba-mp-04-sgsits-dms-indore",
+      "slug": "sgsits-department-of-management-studies-indore-indore",
+      "code": "MBA-MP-04",
+      "name": "SGSITS - Department of Management Studies, Indore",
+      "city": "Indore",
+      "district": "Indore",
+      "managementType": "Government Aided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CMAT",
+      "officialWebsite": "https://www.sgsits.ac.in",
+      "category": "mba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://www.sgsits.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-mp-05-pimr-indore",
+      "uid": "mba:madhya-pradesh:mba-mp-05-pimr-indore",
+      "slug": "mba-mp-prestige-institute-of-management-and-research-pimr-indore-indore",
+      "code": "MBA-MP-05",
+      "name": "Prestige Institute of Management and Research (PIMR), Indore",
+      "city": "Indore",
+      "district": "Indore",
+      "managementType": "Deemed / Private University",
+      "coursesOffered": [
+        "MBA",
+        "MBA Marketing",
+        "MBA Financial Administration"
+      ],
+      "entranceExam": "CMAT / CAT",
+      "officialWebsite": "https://www.pimrindore.ac.in/",
+      "category": "mba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://www.pimrindore.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-mp-06-pimg-gwalior",
+      "uid": "mba:madhya-pradesh:mba-mp-06-pimg-gwalior",
+      "slug": "mba-mp-prestige-institute-of-management-and-research-pimg-gwalior-gwalior",
+      "code": "MBA-MP-06",
+      "name": "Prestige Institute of Management & Research (PIMG), Gwalior",
+      "city": "Gwalior",
+      "district": "Gwalior",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CMAT",
+      "officialWebsite": "https://www.prestigegwl.org",
+      "category": "mba",
+      "state": "Madhya Pradesh",
+      "stateSlug": "madhya-pradesh",
+      "source_url": "https://www.prestigegwl.org",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

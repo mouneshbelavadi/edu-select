@@ -1,0 +1,90 @@
+{
+  "beforeTotal": 15803,
+  "afterTotal": 18625,
+  "categoryTotals": {
+    "agriculture-veterinary": {
+      "before": 217,
+      "after": 277,
+      "added": 60
+    },
+    "architecture": {
+      "before": 389,
+      "after": 389,
+      "added": 0
+    },
+    "arts-science-commerce": {
+      "before": 11636,
+      "after": 11636,
+      "added": 0
+    },
+    "bba": {
+      "before": 426,
+      "after": 426,
+      "added": 0
+    },
+    "engineering": {
+      "before": 888,
+      "after": 888,
+      "added": 0
+    },
+    "law": {
+      "before": 222,
+      "after": 222,
+      "added": 0
+    },
+    "mba": {
+      "before": 371,
+      "after": 371,
+      "added": 0
+    },
+    "medical": {
+      "before": 803,
+      "after": 1910,
+      "added": 1107
+    },
+    "polytechnic": {
+      "before": 459,
+      "after": 459,
+      "added": 0
+    },
+    "puc": {
+      "before": 392,
+      "after": 2047,
+      "added": 1655
+    }
+  },
+  "fieldFill": {
+    "website": {
+      "before": 523,
+      "after": 523,
+      "beforePercent": 3.31,
+      "afterPercent": 2.81
+    },
+    "pincode": {
+      "before": 364,
+      "after": 2605,
+      "beforePercent": 2.3,
+      "afterPercent": 13.99
+    },
+    "phone": {
+      "before": 231,
+      "after": 1886,
+      "beforePercent": 1.46,
+      "afterPercent": 10.13
+    },
+    "email": {
+      "before": 232,
+      "after": 2076,
+      "beforePercent": 1.47,
+      "afterPercent": 11.15
+    },
+    "verifiedSeats": {
+      "before": 168,
+      "after": 1295,
+      "beforePercent": 1.06,
+      "afterPercent": 6.95
+    }
+  },
+  "karnatakaUnchanged": true,
+  "liveStateCount": 28
+}

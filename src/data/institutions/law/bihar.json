@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Bihar",
+    "stateSlug": "bihar",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:45:40.161Z"
+  },
+  "items": [
+    {
+      "id": "law-br-001-cnlu-patna",
+      "uid": "law:bihar:law-br-001-cnlu-patna",
+      "slug": "chanakya-national-law-university-cnlu-patna-patna",
+      "code": "BR-LAW-001",
+      "name": "Chanakya National Law University (CNLU), Patna",
+      "city": "Patna",
+      "managementType": "Government (National Law University)",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.M.",
+        "Ph.D."
+      ],
+      "entranceExam": "CLAT",
+      "affiliation": "Autonomous (CNLU Act)",
+      "approval": "BCI / UGC",
+      "officialWebsite": "https://www.cnlu.ac.in/",
+      "category": "law",
+      "state": "Bihar",
+      "stateSlug": "bihar",
+      "source_url": "https://www.cnlu.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "website": "http://www.cnlu.ac.in/index.php/en/",
+      "lat": 25.593542098999023,
+      "lng": 85.13276672363281,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I2800362346",
+      "lastVerified": "2026-12-02T15:48:44.936312+00:00",
+      "nirfRank2025": 17,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0063.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:23.523787+00:00"
+        }
+      }
+    },
+    {
+      "id": "law-br-002-patna-law-college",
+      "uid": "law:bihar:law-br-002-patna-law-college",
+      "slug": "patna-law-college-patna-patna",
+      "code": "BR-LAW-002",
+      "name": "Patna Law College, Patna",
+      "city": "Patna",
+      "managementType": "Government (Constituent College)",
+      "coursesOffered": [
+        "LL.B. (3-Year)",
+        "LL.M."
+      ],
+      "entranceExam": "Patna University Law Entrance Test (BLAT)",
+      "affiliation": "Patna University",
+      "approval": "BCI",
+      "officialWebsite": "https://patnalawcollege.ac.in/",
+      "category": "law",
+      "state": "Bihar",
+      "stateSlug": "bihar",
+      "source_url": "https://patnalawcollege.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "law-br-003-amity-patna-law",
+      "uid": "law:bihar:law-br-003-amity-patna-law",
+      "slug": "amity-law-school-amity-university-patna-patna",
+      "code": "BR-LAW-003",
+      "name": "Amity Law School, Amity University Patna",
+      "city": "Patna",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.B. (Hons.)",
+        "LL.M."
+      ],
+      "entranceExam": "CLAT / CUET / Institutional",
+      "affiliation": "Amity University Patna",
+      "approval": "BCI / UGC",
+      "officialWebsite": "https://patna.amity.edu/",
+      "category": "law",
+      "state": "Bihar",
+      "stateSlug": "bihar",
+      "source_url": "https://patna.amity.edu/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

@@ -3,7 +3,13 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { CareerCard as CareerCardType } from '@/types/careerData';
-import { HeartIcon } from '@/components/ui/Icons';
+import {
+  BuildingLibraryIcon,
+  CompassIcon,
+  GraduationCapIcon,
+  HeartIcon,
+  LightningIcon,
+} from '@/components/ui/Icons';
 import toast from 'react-hot-toast';
 
 interface CareerCardComponentProps {
@@ -37,7 +43,41 @@ export function formatCostInLakhs(cost?: { min: number; max: number } | null): s
   return `${minStr} – ${maxStr}`;
 }
 
-export function getCollegeDirectoryLink(card: CareerCardType) {
+export type DirectoryIconType = 'grad' | 'building' | 'compass' | 'medical';
+
+function DirectoryIcon({ type }: { type: DirectoryIconType }) {
+  switch (type) {
+    case 'grad':
+      return <GraduationCapIcon className="w-4 h-4 text-[#1D4ED8] shrink-0" aria-hidden="true" />;
+    case 'building':
+      return <BuildingLibraryIcon className="w-4 h-4 text-[#1E2A78] shrink-0" aria-hidden="true" />;
+    case 'compass':
+      return <CompassIcon className="w-4 h-4 text-[#1D4ED8] shrink-0" aria-hidden="true" />;
+    case 'medical':
+      return (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          className="w-4 h-4 text-rose-600 shrink-0"
+          aria-hidden="true"
+        >
+          <path d="M11 2a2 2 0 0 0-2 2v5H4a2 2 0 0 0-2 2v2c0 1.1.9 2 2 2h5v5c0 1.1.9 2 2 2h2a2 2 0 0 0 2-2v-5h5a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2h-5V4a2 2 0 0 0-2-2h-2z" />
+        </svg>
+      );
+  }
+}
+
+export function getCollegeDirectoryLink(card: CareerCardType): {
+  href: string;
+  label: string;
+  tag: string;
+  iconType: DirectoryIconType;
+} | null {
   const titleLower = card.title.toLowerCase();
   const subtitleLower = (card.subtitle || '').toLowerCase();
   const idLower = card.id.toLowerCase();
@@ -54,7 +94,7 @@ export function getCollegeDirectoryLink(card: CareerCardType) {
       href: `/colleges${branchParam}`,
       label: branchCode ? `Explore Colleges for ${cleanBranchName}` : 'Explore 455 Engineering Colleges',
       tag: 'NIRF & Cutoffs',
-      icon: '🎓',
+      iconType: 'grad',
     };
   }
 
@@ -77,8 +117,8 @@ export function getCollegeDirectoryLink(card: CareerCardType) {
       return {
         href: '/puc-colleges?stream=Science',
         label: 'Explore PU Colleges (Science / PCMC)',
-        tag: '6,417 PU Colleges',
-        icon: '🏛️',
+        tag: 'Pan India PU Colleges',
+        iconType: 'building',
       };
     }
     if (
@@ -90,8 +130,8 @@ export function getCollegeDirectoryLink(card: CareerCardType) {
       return {
         href: '/puc-colleges?stream=Science',
         label: 'Explore PU Colleges (Science / PCMB)',
-        tag: '6,417 PU Colleges',
-        icon: '🏛️',
+        tag: 'Pan India PU Colleges',
+        iconType: 'building',
       };
     }
     if (
@@ -102,16 +142,16 @@ export function getCollegeDirectoryLink(card: CareerCardType) {
       return {
         href: '/puc-colleges?stream=Science',
         label: 'Explore PU Colleges (Science / PCM)',
-        tag: '6,417 PU Colleges',
-        icon: '🏛️',
+        tag: 'Pan India PU Colleges',
+        iconType: 'building',
       };
     }
     if (titleLower.includes('commerce') || idLower.startsWith('a-comm')) {
       return {
         href: '/puc-colleges?stream=Commerce',
         label: 'Explore PU Colleges (Commerce)',
-        tag: '6,417 PU Colleges',
-        icon: '🏛️',
+        tag: 'Pan India PU Colleges',
+        iconType: 'building',
       };
     }
     if (
@@ -122,8 +162,8 @@ export function getCollegeDirectoryLink(card: CareerCardType) {
       return {
         href: '/puc-colleges?stream=Arts',
         label: 'Explore PU Colleges (Arts)',
-        tag: '6,417 PU Colleges',
-        icon: '🏛️',
+        tag: 'Pan India PU Colleges',
+        iconType: 'building',
       };
     }
     if (
@@ -135,7 +175,7 @@ export function getCollegeDirectoryLink(card: CareerCardType) {
         href: '/pathways',
         label: 'Explore Karnataka Polytechnic Pathways',
         tag: 'Karnataka DTE',
-        icon: '🧭',
+        iconType: 'compass',
       };
     }
   }
@@ -161,7 +201,7 @@ export function getCollegeDirectoryLink(card: CareerCardType) {
       href: '/medical-allied-health',
       label: 'Explore 788 Karnataka Medical & Allied Seats',
       tag: 'KEA Seat Matrix',
-      icon: '🩺',
+      iconType: 'medical',
     };
   }
 
@@ -176,7 +216,7 @@ export function getCollegeDirectoryLink(card: CareerCardType) {
       href: '/colleges',
       label: 'Explore 455 Engineering Colleges',
       tag: 'NIRF & Cutoffs',
-      icon: '🎓',
+      iconType: 'grad',
     };
   }
 
@@ -274,8 +314,9 @@ export const CareerCardComponent: React.FC<CareerCardComponentProps> = ({
               {outlookConfig.label}
             </span>
             {card.globalShortage && (
-              <span className="px-2 py-0.5 rounded-[6px] text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200">
-                Global Talent Deficit ⚡
+              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-[6px] text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200">
+                <span>Global Talent Deficit</span>
+                <LightningIcon className="w-3 h-3 shrink-0" aria-hidden="true" />
               </span>
             )}
             {card.globalMobility && (
@@ -399,7 +440,9 @@ export const CareerCardComponent: React.FC<CareerCardComponentProps> = ({
               title={collegeLink.label}
             >
               <div className="flex items-center gap-2 truncate">
-                <span className="text-sm shrink-0">{collegeLink.icon}</span>
+                <span className="w-6 h-6 rounded-md bg-white border border-indigo-200 flex items-center justify-center shrink-0">
+                  <DirectoryIcon type={collegeLink.iconType} />
+                </span>
                 <span className="truncate font-bold text-[11.5px]">{collegeLink.label}</span>
               </div>
               <span className="text-indigo-600 group-hover/puc:translate-x-1 transition-transform font-bold text-xs shrink-0 ml-1">

@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "category": "puc",
+    "label": "Pre-University (PU / 11th-12th)",
+    "state": "Goa",
+    "stateSlug": "goa",
+    "count": 8,
+    "updatedAt": "2026-12-02T12:45:39.996Z"
+  },
+  "items": [
+    {
+      "id": "puc-ga-001-mushtifund",
+      "code": "GA-HSSC-001",
+      "name": "Mushtifund Higher Secondary School, Panaji",
+      "district": "North Goa",
+      "city": "Panaji",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "Goa Board HSSC",
+      "category": "puc",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "puc:goa:puc-ga-001-mushtifund",
+      "slug": "mushtifund-higher-secondary-school-panaji-panaji"
+    },
+    {
+      "id": "puc-ga-002-peoples",
+      "code": "GA-HSSC-002",
+      "name": "People's Higher Secondary School, Panaji",
+      "district": "North Goa",
+      "city": "Panaji",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Goa Board HSSC",
+      "category": "puc",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "puc:goa:puc-ga-002-peoples",
+      "slug": "people-s-higher-secondary-school-panaji-panaji"
+    },
+    {
+      "id": "puc-ga-003-dempopace",
+      "code": "GA-HSSC-003",
+      "name": "Dempo PACE Higher Secondary School, Panaji",
+      "district": "North Goa",
+      "city": "Panaji",
+      "management": "Private Unaided",
+      "managementType": "Private Unaided",
+      "streams": [
+        "Science"
+      ],
+      "board": "Goa Board HSSC",
+      "category": "puc",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "puc:goa:puc-ga-003-dempopace",
+      "slug": "dempo-pace-higher-secondary-school-panaji-panaji"
+    },
+    {
+      "id": "puc-ga-004-stxaviers",
+      "code": "GA-HSSC-004",
+      "name": "St. Xavier's Higher Secondary School, Mapusa",
+      "district": "North Goa",
+      "city": "Mapusa",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Goa Board HSSC",
+      "category": "puc",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "puc:goa:puc-ga-004-stxaviers",
+      "slug": "st-xavier-s-higher-secondary-school-mapusa-mapusa"
+    },
+    {
+      "id": "puc-ga-005-walawalkar",
+      "code": "GA-HSSC-005",
+      "name": "Purushottam Walawalkar Higher Secondary School, Mapusa",
+      "district": "North Goa",
+      "city": "Mapusa",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Goa Board HSSC",
+      "category": "puc",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "puc:goa:puc-ga-005-walawalkar",
+      "slug": "purushottam-walawalkar-higher-secondary-school-mapusa-mapusa"
+    },
+    {
+      "id": "puc-ga-006-damodar",
+      "code": "GA-HSSC-006",
+      "name": "Shree Damodar Higher Secondary School of Science, Margao",
+      "district": "South Goa",
+      "city": "Margao",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "Goa Board HSSC",
+      "category": "puc",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "puc:goa:puc-ga-006-damodar",
+      "slug": "shree-damodar-higher-secondary-school-of-science-margao-margao"
+    },
+    {
+      "id": "puc-ga-007-chowgule",
+      "code": "GA-HSSC-007",
+      "name": "Parvatibai Chowgule Higher Secondary School, Margao",
+      "district": "South Goa",
+      "city": "Margao",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Goa Board HSSC",
+      "category": "puc",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "puc:goa:puc-ga-007-chowgule",
+      "slug": "parvatibai-chowgule-higher-secondary-school-margao-margao"
+    },
+    {
+      "id": "puc-ga-008-rosary",
+      "code": "GA-HSSC-008",
+      "name": "Rosary Higher Secondary School, Navelim",
+      "district": "South Goa",
+      "city": "Navelim",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Goa Board HSSC",
+      "category": "puc",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "puc:goa:puc-ga-008-rosary",
+      "slug": "rosary-higher-secondary-school-navelim-navelim"
+    }
+  ]
+}

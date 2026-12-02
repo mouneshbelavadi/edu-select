@@ -2,6 +2,14 @@
 
 import { DataTrustBadge } from '@/components/features/DataTrustBadge';
 import { ReportWrongData } from '@/components/features/ReportWrongData';
+import {
+  buildInstitutionProvenance,
+  formatCountDisplay,
+  formatFeeDisplay,
+  formatLpaDisplay,
+  formatRatingDisplay,
+  isOfficialVerified,
+} from '@/lib/provenance';
 
 import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
@@ -163,6 +171,13 @@ export default function CollegeDetailPage() {
 
   const primaryImage = college.imageUrl && !imgError ? college.imageUrl : FALLBACK_CAMPUS_IMAGE;
   const usingFallback = primaryImage === FALLBACK_CAMPUS_IMAGE;
+  const provenanceData = buildInstitutionProvenance(college);
+  const isVerifiedRecord = isOfficialVerified(provenanceData);
+  const feeInfo = formatFeeDisplay(college.fees, {
+    feesDisplay: college.feesDisplay,
+    feesIsEstimate: college.feesIsEstimate,
+  });
+  const ratingText = formatRatingDisplay(college.rating, { ratingDisplay: college.ratingDisplay });
   const branchJobEntries = college.courses
     .slice(0, 6)
     .map((course) => ({
@@ -226,7 +241,7 @@ export default function CollegeDetailPage() {
                   <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight leading-snug">
                     {college.name}
                   </h1>
-                  <DataTrustBadge data={college} />
+                  <DataTrustBadge data={provenanceData} />
                   <ReportWrongData entityType="institution" entityId={college.id} />
                 </div>
 
@@ -306,11 +321,11 @@ export default function CollegeDetailPage() {
               )}
               <span className="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 inline-flex items-center gap-1.5">
                 <GraduationCapIcon className="w-3.5 h-3.5 text-slate-600" />
-                <span>{college.totalBranchesOffered || college.courses.length} Active Branches</span>
+                <span>{formatCountDisplay(college.totalBranchesOffered || college.courses.length || null, 'Active Branch', 'Active Branches', { unknownLabel: 'Branches not listed' })}</span>
               </span>
               <span className="px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-lg border border-slate-200 flex items-center gap-1">
-                Tuition: {college.feesDisplay}
-                {college.feesIsEstimate !== false && (
+                Tuition: {feeInfo.text}
+                {feeInfo.isAvailable && feeInfo.isEstimate && (
                   <span className="ml-1 text-[10px] font-bold text-amber-700 bg-amber-100 px-1.5 py-0.2 rounded">
                     Est.
                   </span>
@@ -335,8 +350,8 @@ export default function CollegeDetailPage() {
 
             {/* Overview */}
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mt-1 bg-slate-50 p-3.5 rounded-xl border border-slate-200/60">
-              <strong className="text-slate-900 block mb-1">Official Overview:</strong>
-              {college.overview}
+              <strong className="text-slate-900 block mb-1">Institution Overview:</strong>
+              {college.overview || 'Overview details are not recorded for this institution yet.'}
             </p>
           </div>
         </div>
@@ -391,12 +406,16 @@ export default function CollegeDetailPage() {
                         <span>Institution Snapshot &amp; Overview</span>
                       </h2>
                       <p className="text-xs text-slate-500 mt-0.5">
-                        Verified academic profile, regulatory recognition, and admissions overview
+                        Academic profile, regulatory recognition, and admissions overview (confirm updates on the official portal)
                       </p>
                     </div>
-                    <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200 flex items-center gap-1">
+                    <span className={`text-xs font-bold px-2.5 py-1 rounded-full border flex items-center gap-1 ${
+                      isVerifiedRecord
+                        ? 'text-emerald-700 bg-emerald-50 border-emerald-200'
+                        : 'text-amber-800 bg-amber-50 border-amber-200'
+                    }`}>
                       <ShieldCheckIcon className="w-3.5 h-3.5" />
-                      <span>{college.dataSource}</span>
+                      <span>{college.dataSource || provenanceData.sourceName || 'Directory Record'}</span>
                     </span>
                   </div>
 
@@ -404,15 +423,15 @@ export default function CollegeDetailPage() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                     <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
                       <span className="text-[11px] font-semibold text-slate-500 block mb-1">Institution Type</span>
-                      <span className="font-bold text-slate-900 text-sm">{college.typeDetail || college.type}</span>
+                      <span className="font-bold text-slate-900 text-sm">{college.typeDetail || college.type || 'Not specified'}</span>
                     </div>
                     <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
                       <span className="text-[11px] font-semibold text-slate-500 block mb-1">Affiliated University / Body</span>
-                      <span className="font-bold text-slate-900 text-sm">{college.affiliation}</span>
+                      <span className="font-bold text-slate-900 text-sm">{college.affiliation || 'Not specified'}</span>
                     </div>
                     <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
                       <span className="text-[11px] font-semibold text-slate-500 block mb-1">Statutory Approval &amp; Recognition</span>
-                      <span className="font-bold text-slate-900 text-sm">{college.approval}</span>
+                      <span className="font-bold text-slate-900 text-sm">{college.approval || 'Check official regulator portal'}</span>
                     </div>
                     <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200/70">
                       <span className="text-[11px] font-semibold text-slate-500 block mb-1">NIRF 2025 Standing</span>
@@ -467,10 +486,10 @@ export default function CollegeDetailPage() {
                     </p>
                     <div className="flex flex-wrap gap-2 pt-1">
                       <span className="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold border border-slate-200">
-                        {college.totalBranchesOffered || college.courses.length} Active Programs
+                        {formatCountDisplay(college.totalBranchesOffered || college.courses.length || null, 'Listed Program', 'Listed Programs', { unknownLabel: 'Programs not listed' })}
                       </span>
                       <span className="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold border border-slate-200">
-                        Annual Fee: {college.feesDisplay}
+                        Annual Fee: {feeInfo.text}{feeInfo.isAvailable && feeInfo.isEstimate ? ' (Est.)' : ''}
                       </span>
                       {college.established && (
                         <span className="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold border border-slate-200">
@@ -521,7 +540,8 @@ export default function CollegeDetailPage() {
                         </span>
                       </div>
                       <p className="text-xs text-slate-600">
-                        Annual tuition: <strong className="text-slate-900">{college.feesDisplay}</strong>
+                        Annual tuition: <strong className="text-slate-900">{feeInfo.text}</strong>
+                        {feeInfo.isAvailable && feeInfo.isEstimate ? ' (Est.)' : ''}
                       </p>
                       <div className="flex flex-wrap gap-1">
                         {college.courses.slice(0, 3).map((c) => (
@@ -558,12 +578,12 @@ export default function CollegeDetailPage() {
                       {college.placementStats?.medianLPA ? (
                         <p className="text-xs text-slate-600">
                           Median package:{' '}
-                          <strong className="text-emerald-700">₹{college.placementStats.medianLPA} LPA</strong>{' '}
+                          <strong className="text-emerald-700">{formatLpaDisplay(college.placementStats.medianLPA)}</strong>{' '}
                           ({college.placementStats.year})
                         </p>
                       ) : (
                         <p className="text-xs text-slate-600 line-clamp-3">
-                          {college.placementText || 'Official placement statistics are published in NIRF DCS reports.'}
+                          {college.placementText || 'Placement statistics are not recorded here; check official NIRF DCS reports.'}
                         </p>
                       )}
                     </div>
@@ -609,7 +629,7 @@ export default function CollegeDetailPage() {
                       <span>Academic Engineering Programs</span>
                     </h2>
                     <p className="text-xs text-slate-500 mt-0.5">
-                      Programs verified as available in the authoritative database
+                      Listed programs in our directory — confirm current intake on the official institute site
                     </p>
                   </div>
                   <span className="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-full border border-indigo-100">
@@ -643,7 +663,7 @@ export default function CollegeDetailPage() {
                           <div>
                             <span className="text-[10px] text-slate-600 block font-medium">Annual Fees</span>
                             <span className="font-bold text-indigo-700">
-                              {course.feesDisplay}
+                              {course.feesDisplay || feeInfo.text}
                             </span>
                           </div>
                         </div>
@@ -746,8 +766,8 @@ export default function CollegeDetailPage() {
                     </div>
                   ) : (
                     <div className="p-5 rounded-2xl bg-amber-50/50 border border-amber-200/60 text-slate-800 text-xs sm:text-sm leading-relaxed">
-                      <strong className="text-amber-900 block mb-1.5">Official Placement Record:</strong>
-                      <p>{college.placementText || "Official placement statistics are published in the institute's NIRF Data Capturing System (DCS) file."}</p>
+                      <strong className="text-amber-900 block mb-1.5">Placement Notes:</strong>
+                      <p>{college.placementText || "Official placement statistics are published in the institute's NIRF Data Capturing System (DCS) file when reported."}</p>
                       <a
                         href="https://www.nirfindia.org"
                         target="_blank"
@@ -769,7 +789,7 @@ export default function CollegeDetailPage() {
                         <span>Jobs &amp; Career Outcomes After These Branches</span>
                       </h2>
                       <p className="text-xs text-slate-500 mt-0.5">
-                        Verified industry entry roles and market fresher CTC from the 2026 Career Data
+                        Indicative industry entry roles and estimated fresher CTC ranges from EduSelect Career Explorer
                       </p>
                     </div>
                     <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-300">
@@ -870,24 +890,30 @@ export default function CollegeDetailPage() {
                   <span className="font-bold text-slate-900">{college.type}</span>
                 </div>
                 <div className="flex justify-between items-center">
-                  <span className="text-slate-500 font-medium">Total Active Branches</span>
-                  <span className="font-bold text-indigo-700">{college.totalBranchesOffered} Branches</span>
+                  <span className="text-slate-500 font-medium">Total Listed Branches</span>
+                  <span className="font-bold text-indigo-700">{formatCountDisplay(college.totalBranchesOffered || college.courses.length || null, 'Branch', 'Branches', { unknownLabel: 'Not listed' })}</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-slate-500 font-medium">Tuition Fees</span>
-                  <span className="font-bold text-slate-900">{college.feesDisplay}</span>
+                  <span className="font-bold text-slate-900">{feeInfo.text}</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-slate-500 font-medium">Affiliation</span>
-                  <span className="font-bold text-slate-900 text-right max-w-[180px]">{college.affiliation}</span>
+                  <span className="font-bold text-slate-900 text-right max-w-[180px]">{college.affiliation || 'Not specified'}</span>
                 </div>
                 <div className="flex justify-between items-center pt-2 border-t border-slate-100">
                   <span className="text-slate-500 font-medium">Data Source</span>
-                  <span className="font-bold text-slate-900">{college.dataSource}</span>
+                  <span className="font-bold text-slate-900">{college.dataSource || provenanceData.sourceName || 'Not recorded'}</span>
                 </div>
                 <div className="flex justify-between items-center">
-                  <span className="text-slate-500 font-medium">Last Verified</span>
-                  <span className="font-bold text-emerald-700">{college.lastVerified}</span>
+                  <span className="text-slate-500 font-medium">Verification</span>
+                  <span className={`font-bold ${isVerifiedRecord ? 'text-emerald-700' : 'text-amber-800'}`}>
+                    {isVerifiedRecord ? (college.lastVerified || provenanceData.last_verified_at || 'Verified') : (college.lastVerified || 'Unverified')}
+                  </span>
+                </div>
+                <div className="flex justify-between items-center">
+                  <span className="text-slate-500 font-medium">Rating</span>
+                  <span className="font-bold text-slate-900">{ratingText}</span>
                 </div>
               </div>
             </div>

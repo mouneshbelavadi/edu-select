@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "category": "polytechnic",
+    "label": "Polytechnic & Diploma Institutes",
+    "state": "Manipur",
+    "stateSlug": "manipur",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:45:40.155Z"
+  },
+  "items": [
+    {
+      "id": "poly-mn-01-govt-poly-imphal",
+      "uid": "polytechnic:manipur:poly-mn-01-govt-poly-imphal",
+      "slug": "poly-mn-government-polytechnic-imphal-takyelpat-imphal",
+      "name": "Government Polytechnic, Imphal (Takyelpat)",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Electrical Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Electronics & Communication Engineering"
+      ],
+      "entranceExam": "State Polytechnic Entrance",
+      "affiliation": "Manipur University / Directorate of Technical Education Manipur",
+      "approval": "AICTE",
+      "source_url": "https://mtu.ac.in",
+      "category": "polytechnic",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "poly-mn-02-cipet-csts-imphal",
+      "uid": "polytechnic:manipur:poly-mn-02-cipet-csts-imphal",
+      "slug": "poly-mn-cipet-centre-for-skilling-and-technical-support-csts-imphal-imphal",
+      "name": "CIPET: Centre for Skilling and Technical Support (CSTS), Imphal",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "Central Government",
+      "coursesOffered": [
+        "Diploma in Plastics Technology (DPT)",
+        "Diploma in Plastics Mould Technology (DPMT)"
+      ],
+      "entranceExam": "CIPET JEE",
+      "affiliation": "Ministry of Chemicals & Fertilizers, Govt. of India",
+      "approval": "AICTE",
+      "source_url": "https://cipet.gov.in",
+      "category": "polytechnic",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "poly-mn-03-nielit-imphal",
+      "uid": "polytechnic:manipur:poly-mn-03-nielit-imphal",
+      "slug": "poly-mn-national-institute-of-electronics-and-information-technology-nielit-imphal-imphal",
+      "name": "National Institute of Electronics and Information Technology (NIELIT), Imphal",
+      "city": "Imphal",
+      "district": "Imphal West",
+      "managementType": "Central Government",
+      "coursesOffered": [
+        "Diploma in Computer Science & Engineering (DCSE)",
+        "Diploma in Electronics and Communication Engineering (DECE)"
+      ],
+      "entranceExam": "Institutional / Merit",
+      "affiliation": "Ministry of Electronics & Information Technology (MeitY)",
+      "approval": "AICTE",
+      "source_url": "https://nielit.gov.in",
+      "category": "polytechnic",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

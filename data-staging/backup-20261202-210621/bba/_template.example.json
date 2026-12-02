@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "category": "bba",
+    "state": "<State Name e.g. Karnataka or Maharashtra>",
+    "stateSlug": "<state-slug e.g. karnataka or maharashtra>",
+    "note": "Rename a copy of this file to <state-slug>.json (e.g. maharashtra.json) and add records to items[]. Files starting with _ are ignored."
+  },
+  "items": [
+    {
+      "id": "bba-ka-example-1",
+      "name": "Example BBA College",
+      "city": "Bengaluru",
+      "managementType": "Private",
+      "fees": 85000,
+      "coursesOffered": [
+        "BBA General",
+        "BBA Aviation",
+        "BBA Finance"
+      ],
+      "entranceExam": "CUET / Institutional",
+      "affiliation": "Bengaluru City University",
+      "approval": "UGC"
+    }
+  ]
+}

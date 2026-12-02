@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Karnataka",
+    "stateSlug": "karnataka",
+    "count": 8,
+    "updatedAt": "2026-12-02T12:45:40.163Z"
+  },
+  "items": [
+    {
+      "id": "law-ka-001-nlsiu-bengaluru",
+      "uid": "law:karnataka:law-ka-001-nlsiu-bengaluru",
+      "slug": "law-ka-national-law-school-of-india-university-nlsiu-bengaluru",
+      "code": "LAW-KA-01",
+      "name": "National Law School of India University (NLSIU), Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BA LLB (Hons)",
+        "LLB (Hons) 3-Year",
+        "LLM"
+      ],
+      "entranceExam": "CLAT / NLSAT",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "law-ka-002-ulc-bangalore-university",
+      "uid": "law:karnataka:law-ka-002-ulc-bangalore-university",
+      "slug": "law-ka-university-law-college-ulc-bangalore-university-bengaluru",
+      "code": "LAW-KA-02",
+      "name": "University Law College (ULC), Bangalore University, Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BA LLB",
+        "LLM"
+      ],
+      "entranceExam": "Class 12 Merit / University Selection",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "law-ka-003-kslu-law-school-hubballi",
+      "uid": "law:karnataka:law-ka-003-kslu-law-school-hubballi",
+      "slug": "law-ka-karnataka-state-law-university-kslu-law-school-hubballi",
+      "code": "LAW-KA-03",
+      "name": "Karnataka State Law University (KSLU) Law School, Hubballi",
+      "city": "Hubballi",
+      "district": "Dharwad",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BA LLB",
+        "BBA LLB",
+        "LLB",
+        "LLM"
+      ],
+      "entranceExam": "Class 12 / Graduation Merit (KSLU)",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "law-ka-004-kle-law-bengaluru",
+      "uid": "law:karnataka:law-ka-004-kle-law-bengaluru",
+      "slug": "law-ka-kle-society-s-law-college-bengaluru",
+      "code": "LAW-KA-04",
+      "name": "KLE Society's Law College, Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB",
+        "BBA LLB",
+        "LLB",
+        "LLM"
+      ],
+      "entranceExam": "CLAT / KSLU Merit",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "law-ka-005-bms-college-of-law",
+      "uid": "law:karnataka:law-ka-005-bms-college-of-law",
+      "slug": "law-ka-b-m-s-college-of-law-bengaluru",
+      "code": "LAW-KA-05",
+      "name": "B.M.S. College of Law, Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB",
+        "BCom LLB",
+        "LLB"
+      ],
+      "entranceExam": "KSLU Merit",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "law-ka-006-jss-law-mysuru",
+      "uid": "law:karnataka:law-ka-006-jss-law-mysuru",
+      "slug": "law-ka-jss-law-college-autonomous-mysuru",
+      "code": "LAW-KA-06",
+      "name": "JSS Law College (Autonomous), Mysuru",
+      "city": "Mysuru",
+      "district": "Mysuru",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB",
+        "BBA LLB",
+        "LLB",
+        "LLM"
+      ],
+      "entranceExam": "Institutional Merit",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "law-ka-007-sdm-law-mangaluru",
+      "uid": "law:karnataka:law-ka-007-sdm-law-mangaluru",
+      "slug": "law-ka-s-d-m-law-college-mangaluru",
+      "code": "LAW-KA-07",
+      "name": "S.D.M. Law College, Mangaluru",
+      "city": "Mangaluru",
+      "district": "Dakshina Kannada",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB",
+        "BBA LLB",
+        "LLB",
+        "LLM"
+      ],
+      "entranceExam": "KSLU Merit",
+      "officialWebsite": null,
+      "category": "law",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    },
+    {
+      "id": "law-ka-008-christ-school-of-law",
+      "uid": "law:karnataka:law-ka-008-christ-school-of-law",
+      "slug": "law-ka-school-of-law-christ-university-bengaluru",
+      "code": "LAW-KA-08",
+      "name": "School of Law, Christ University, Bengaluru",
+      "city": "Bengaluru",
+      "district": "Bengaluru Urban",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BA LLB (Hons)",
+        "BBA LLB (Hons)",
+        "LLM"
+      ],
+      "entranceExam": "Christ University ET / Interview",
+      "officialWebsite": "https://christuniversity.in",
+      "category": "law",
+      "state": "Karnataka",
+      "stateSlug": "karnataka"
+    }
+  ]
+}

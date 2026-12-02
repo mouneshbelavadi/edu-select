@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Sikkim",
+    "stateSlug": "sikkim",
+    "count": 4,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "mba-sk-1-smit-mba",
+      "name": "Sikkim Manipal Institute of Technology (SMIT) - Department of Management Studies",
+      "city": "Majitar",
+      "district": "Pakyong",
+      "managementType": "Private University",
+      "totalApprovedSeats": 120,
+      "entranceExam": "CAT / MAT / CMAT / SMIT Test",
+      "affiliation": "Sikkim Manipal University",
+      "approval": "AICTE / UGC",
+      "address": "Majitar, Rangpo, Pakyong District, Sikkim",
+      "coursesOffered": [
+        "MBA (Finance, HR, Digital Marketing, Operations, Business Analytics)"
+      ],
+      "overview": "AICTE-approved management department at SMIT Majitar offering dual-specialization MBA (~120 seats).",
+      "category": "mba",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "mba:sikkim:mba-sk-1-smit-mba",
+      "slug": "mba-sk-sikkim-manipal-institute-of-technology-smit-department-of-management-studies-majitar",
+      "source_url": "https://smu.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-sk-2-srm-sikkim-mba",
+      "name": "SRM University Sikkim",
+      "city": "Gangtok",
+      "district": "Gangtok",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "CAT / MAT / CMAT / PI",
+      "affiliation": "SRM University Sikkim",
+      "approval": "UGC",
+      "address": "5th Mile, Tadong, Gangtok, Sikkim",
+      "coursesOffered": [
+        "MBA (Dual Specialization & Hospitality Management)"
+      ],
+      "overview": "Private university in Gangtok offering MBA with dual specializations and Sikkim native fee concessions.",
+      "category": "mba",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "mba:sikkim:mba-sk-2-srm-sikkim-mba",
+      "slug": "mba-sk-srm-university-sikkim-gangtok",
+      "source_url": "https://srmus.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-sk-3-icfai-sikkim-mba",
+      "name": "The ICFAI University, Sikkim",
+      "city": "Gangtok",
+      "district": "Gangtok",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "MAT / ATMA / Institutional PI",
+      "affiliation": "The ICFAI University, Sikkim",
+      "approval": "UGC",
+      "address": "Ranka Road, Lower Sichey, Gangtok, Sikkim",
+      "coursesOffered": [
+        "MBA (Full-Time)",
+        "MBA for Working Professionals"
+      ],
+      "overview": "Case-based management school in Gangtok offering full-time and working-professional MBA tracks.",
+      "category": "mba",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "mba:sikkim:mba-sk-3-icfai-sikkim-mba",
+      "slug": "mba-sk-the-icfai-university-sikkim-gangtok",
+      "source_url": "https://iusikkim.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-sk-4-su-mba",
+      "name": "Sikkim University - Department of Management",
+      "city": "Gangtok",
+      "district": "Gangtok",
+      "managementType": "Central Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "CUET PG",
+      "affiliation": "Sikkim University (Central University)",
+      "approval": "UGC",
+      "address": "6th Mile, Samdur, Tadong, Gangtok, Sikkim",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "overview": "Central university postgraduate management program in Gangtok admitting students through CUET PG.",
+      "category": "mba",
+      "state": "Sikkim",
+      "stateSlug": "sikkim",
+      "uid": "mba:sikkim:mba-sk-4-su-mba",
+      "slug": "mba-sk-sikkim-university-department-of-management-gangtok",
+      "source_url": "https://cus.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

@@ -259,6 +259,42 @@ export const additionalTranslations: Record<string, [string, string]> = {
     "सामान्य",
     "ಸಾಮಾನ್ಯ"
   ],
+  "Filter institutions by NIRF 2025 standing where ranked, listed fees where available, and branches.": [
+    "जहाँ रैंक उपलब्ध हो वहाँ NIRF 2025 स्थिति, जहाँ उपलब्ध हो वहाँ शुल्क और शाखाओं के अनुसार संस्थान छाँटें।",
+    "ಶ್ರೇಣಿ ಲಭ್ಯವಿರುವೆಡೆ NIRF 2025 ಸ್ಥಾನ, ಲಭ್ಯವಿರುವೆಡೆ ಶುಲ್ಕ ಮತ್ತು ಶಾಖೆಗಳ ಪ್ರಕಾರ ಸಂಸ್ಥೆಗಳನ್ನು ಹುಡುಕಿ."
+  ],
+  "Uses NIRF 2025, official portals & curated guides (verify notices)": [
+    "NIRF 2025, आधिकारिक पोर्टल व संकलित गाइड पर आधारित (आधिकारिक सूचना सत्यापित करें)",
+    "NIRF 2025, ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ಗಳು ಮತ್ತು ಸಂಗ್ರಹಿತ ಮಾರ್ಗದರ್ಶಿ ಆಧಾರಿತ (ಪ್ರಕಟಣೆ ಪರಿಶೀಲಿಸಿ)"
+  ],
+  "Combines NIRF 2025 rankings, official state portals, regulatory directories, and reference estimates — confirm current rules on official sites.": [
+    "NIRF 2025 रैंकिंग, आधिकारिक राज्य पोर्टल, नियामक निर्देशिकाओं और संदर्भ अनुमानों का संग्रह — आधिकारिक वेबसाइट पर वर्तमान नियम अवश्य जाँचें।",
+    "NIRF 2025 ಶ್ರೇಣಿಗಳು, ಅಧಿಕೃತ ರಾಜ್ಯ ಪೋರ್ಟಲ್‌ಗಳು, ನಿಯಂತ್ರಕ ಪಟ್ಟಿಗಳು ಮತ್ತು ಉಲ್ಲೇಖ ಅಂದಾಜುಗಳ ಸಂಗ್ರಹ — ಅಧಿಕೃತ ತಾಣಗಳಲ್ಲಿ ಪ್ರಸ್ತುತ ನಿಯಮಗಳನ್ನು ದೃಢಪಡಿಸಿ."
+  ],
+  "Browse category-isolated directories across Engineering, Medical & Allied Health, PU Colleges, Architecture, Agriculture, Law, BBA, MBA, Polytechnic, and Degree colleges across 28 Indian states (verify current cycle rules via source links).": [
+    "भारत के 28 राज्यों में इंजीनियरिंग, मेडिकल, PU कॉलेज, आर्किटेक्चर, कृषि, लॉ, BBA, MBA, पॉलिटेक्निक और डिग्री कॉलेजों की अलग-अलग निर्देशिकाएँ देखें (स्रोत लिंक से वर्तमान नियम सत्यापित करें)।",
+    "ಭಾರತದ 28 ರಾಜ್ಯಗಳಲ್ಲಿ ಎಂಜಿನಿಯರಿಂಗ್, ವೈದ್ಯಕೀಯ, PU ಕಾಲೇಜುಗಳು, ಆರ್ಕಿಟೆಕ್ಚರ್, ಕೃಷಿ, ಕಾನೂನು, BBA, MBA, ಪಾಲಿಟೆಕ್ನಿಕ್ ಮತ್ತು ಪದವಿ ಕಾಲೇಜುಗಳ ಪ್ರತ್ಯೇಕ ಪಟ್ಟಿಗಳನ್ನು ನೋಡಿ (ಮೂಲ ಕೊಂಡಿಗಳಿಂದ ಪ್ರಸ್ತುತ ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ)."
+  ],
+  "Stored reference exam records are not yet individually verified.": [
+    "संग्रहीत संदर्भ परीक्षा रिकॉर्ड अभी अलग से सत्यापित नहीं हैं।",
+    "ಸಂಗ್ರಹಿತ ಉಲ್ಲೇಖ ಪರೀಕ್ಷಾ ದಾಖಲೆಗಳನ್ನು ಇನ್ನೂ ಪ್ರತ್ಯೇಕವಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ."
+  ],
+  "Historical reference record — check current official notifications": [
+    "ऐतिहासिक संदर्भ रिकॉर्ड — वर्तमान आधिकारिक सूचनाएँ देखें",
+    "ಹಿಂದಿನ ಉಲ್ಲೇಖ ದಾಖಲೆ — ಪ್ರಸ್ತುತ ಅಧಿಕೃತ ಪ್ರಕಟಣೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ"
+  ],
+  "This historical reference record has not yet been individually verified for the current admissions cycle. Always confirm current eligibility, dates, age limits, fees, and application instructions directly on the official conducting body portal.": [
+    "यह ऐतिहासिक संदर्भ रिकॉर्ड वर्तमान प्रवेश सत्र के लिए अभी अलग से सत्यापित नहीं किया गया है। हमेशा आयोजन संस्था के आधिकारिक पोर्टल पर वर्तमान पात्रता, तिथियों, आयु सीमा, शुल्क और आवेदन निर्देशों की पुष्टि करें।",
+    "ಈ ಹಿಂದಿನ ಉಲ್ಲೇಖ ದಾಖಲೆಯನ್ನು ಪ್ರಸ್ತುತ ಪ್ರವೇಶ ಅವಧಿಗಾಗಿ ಇನ್ನೂ ಪ್ರತ್ಯೇಕವಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ. ಪರೀಕ್ಷೆ ನಡೆಸುವ ಸಂಸ್ಥೆಯ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪ್ರಸ್ತುತ ಅರ್ಹತೆ, ದಿನಾಂಕಗಳು, ವಯೋಮಿತಿ, ಶುಲ್ಕ ಮತ್ತು ಅರ್ಜಿ ಸೂಚನೆಗಳನ್ನು ಯಾವಾಗಲೂ ದೃಢಪಡಿಸಿ."
+  ],
+  "Not recorded in this reference entry. Check verified state portals or national testing agency notices.": [
+    "इस संदर्भ प्रविष्टि में दर्ज नहीं है। सत्यापित राज्य पोर्टल या राष्ट्रीय परीक्षा एजेंसी की सूचनाएँ देखें।",
+    "ಈ ಉಲ್ಲೇಖ ನಮೂದಿನಲ್ಲಿ ದಾಖಲಾಗಿಲ್ಲ. ಪರಿಶೀಲಿಸಿದ ರಾಜ್ಯ ಪೋರ್ಟಲ್‌ಗಳು ಅಥವಾ ರಾಷ್ಟ್ರೀಯ ಪರೀಕ್ಷಾ ಸಂಸ್ಥೆಯ ಪ್ರಕಟಣೆಗಳನ್ನು ನೋಡಿ."
+  ],
+  "Earlier institution, cutoff and career records are retained for compatibility and must not be assumed verified. Missing new facts remain unavailable and unverified. A structural validation test checks data shape; it does not establish that a fee, salary or rule is accurate.": [
+    "पुराने संस्थान, कटऑफ और करियर रिकॉर्ड संगतता के लिए रखे गए हैं और उन्हें सत्यापित नहीं माना जाना चाहिए। अनुपलब्ध नए तथ्य उपलब्ध नहीं और असत्यापित रहते हैं। संरचनात्मक जाँच केवल डेटा के प्रारूप को परखती है; यह किसी शुल्क, वेतन या नियम की सटीकता सिद्ध नहीं करती।",
+    "ಹಿಂದಿನ ಸಂಸ್ಥೆ, ಕಟ್‌ಆಫ್ ಮತ್ತು ವೃತ್ತಿ ದಾಖಲೆಗಳನ್ನು ಹೊಂದಾಣಿಕೆಗಾಗಿ ಉಳಿಸಿಕೊಳ್ಳಲಾಗಿದೆ ಮತ್ತು ಅವುಗಳನ್ನು ಪರಿಶೀಲಿಸಿದವು ಎಂದು ಭಾವಿಸಬಾರದು. ಲಭ್ಯವಿಲ್ಲದ ಹೊಸ ಸಂಗತಿಗಳು ಲಭ್ಯವಿಲ್ಲದ ಮತ್ತು ಪರಿಶೀಲಿಸದ ಸ್ಥಿತಿಯಲ್ಲಿರುತ್ತವೆ. ರಚನಾत्मक ಪರೀಕ್ಷೆಯು ಕೇವಲ ಮಾಹಿತಿಯ ಸ್ವರೂಪವನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ; ಅದು ಶುಲ್ಕ, ವೇತನ ಅಥವಾ ನಿಯಮದ ನಿಖರತೆಯನ್ನು ದೃಢೀಕರಿಸುವುದಿಲ್ಲ."
+  ],
   "Other": [
     "अन्य",
     "ಇತರೆ"

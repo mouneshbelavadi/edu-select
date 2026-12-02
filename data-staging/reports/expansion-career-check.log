@@ -1,0 +1,32 @@
+--- Checking EduSelect Career Datasets Relational Integrity ---
+[Loaded] Taxonomy version: 1.0.0
+[Count] Clusters: 19
+[Count] Pathways: 108
+[Count] Exams: 97
+[Count] Engineering Branches: 31
+[Count] Graduate Careers: 28
+[Count] Government Jobs: 44
+[Count] Real Colleges: 1073
+
+❌ Found 730 relational errors in career datasets:
+  - College col-151 course crs-151-12 has unknown branchCode: CA
+  - College col-151 course crs-151-13 has unknown branchCode: CE
+  - College col-151 course crs-151-14 has unknown branchCode: CH
+  - College col-151 course crs-151-15 has unknown branchCode: CS
+  - College col-151 course crs-151-18 has unknown branchCode: EC
+  - College col-151 course crs-151-19 has unknown branchCode: EE
+  - College col-151 course crs-151-20 has unknown branchCode: ET
+  - College col-151 course crs-151-21 has unknown branchCode: IE
+  - College col-151 course crs-151-22 has unknown branchCode: IM
+  - College col-151 course crs-151-24 has unknown branchCode: SE
+  - College col-152 course crs-152-11 has unknown branchCode: AD
+  - College col-152 course crs-152-13 has unknown branchCode: AR
+  - College col-152 course crs-152-15 has unknown branchCode: CA
+  - College col-152 course crs-152-16 has unknown branchCode: CE
+  - College col-152 course crs-152-17 has unknown branchCode: CH
+  - College col-152 course crs-152-18 has unknown branchCode: CS
+  - College col-152 course crs-152-20 has unknown branchCode: EC
+  - College col-152 course crs-152-21 has unknown branchCode: EE
+  - College col-152 course crs-152-22 has unknown branchCode: EI
+  - College col-152 course crs-152-23 has unknown branchCode: ET
+  ... and 710 more errors.

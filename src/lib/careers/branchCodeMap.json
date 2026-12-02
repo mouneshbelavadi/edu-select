@@ -1,0 +1,470 @@
+{
+  "version": "1.0.0",
+  "description": "Single source of truth mapping KEA CET / COMEDK / VTU branch codes, non-engineering CET streams, and documented shifted college-code prefixes to the 31 canonical engineering branch codes in src/data/careers/engineeringBranches.json without mutating frozen Karnataka institution data.",
+  "canonicalCodes": [
+    "AERO",
+    "AGRI",
+    "AI",
+    "AUTO",
+    "BME",
+    "BT",
+    "CER",
+    "CHE",
+    "CIVIL",
+    "CSE",
+    "CY",
+    "DS",
+    "ECE",
+    "ECM",
+    "EEE",
+    "EIE",
+    "ENV",
+    "FT",
+    "IOT",
+    "IPE",
+    "ISE",
+    "IT",
+    "MAR",
+    "ME",
+    "MIN",
+    "MME",
+    "PE",
+    "QUANTUM",
+    "RAI",
+    "TEX",
+    "VLSI"
+  ],
+  "engineeringAliases": {
+    "AD": {
+      "canonicalCode": "AI",
+      "sourceLabels": ["Artificial Intelligence And Data Science"],
+      "note": "KEA/VTU AI & Data Science code mapped to AI (secondary affinity: DS)."
+    },
+    "AE": {
+      "canonicalCode": "AERO",
+      "sourceLabels": ["Aeronautical Engineering"],
+      "note": "KEA CET Aeronautical Engineering code; matches AERO (Aerospace / Aeronautical Engineering)."
+    },
+    "AM": {
+      "canonicalCode": "AI",
+      "sourceLabels": ["B TECH IN COMP SCI & ENGG (AI & ML)"],
+      "note": "Private/deemed university KEA code for CSE (AI & ML)."
+    },
+    "AU": {
+      "canonicalCode": "AUTO",
+      "sourceLabels": ["Automobile Engineering"],
+      "note": "KEA CET Automobile Engineering code."
+    },
+    "BB": {
+      "canonicalCode": "ECE",
+      "sourceLabels": ["B TECH IN ELECTRONICS & COMMUNICATION ENGINEERING"],
+      "note": "KEA private/state-private university B.Tech code for Electronics & Communication Engineering."
+    },
+    "BG": {
+      "canonicalCode": "AI",
+      "sourceLabels": ["B TECH IN ARTIFICIAL INTELLI AND DATA SCIENCE"],
+      "note": "KEA B.Tech code for Artificial Intelligence & Data Science."
+    },
+    "BH": {
+      "canonicalCode": "AI",
+      "sourceLabels": ["B TECH IN ARTIFICIAL INTELLIGENCE AND ML"],
+      "note": "KEA B.Tech code for Artificial Intelligence & Machine Learning."
+    },
+    "BJ": {
+      "canonicalCode": "EEE",
+      "sourceLabels": ["B TECH IN ELECTRICAL & ELECTRONICS ENGINEERING"],
+      "note": "KEA B.Tech code for Electrical & Electronics Engineering."
+    },
+    "BK": {
+      "canonicalCode": "EEE",
+      "sourceLabels": ["B TECH IN ENERGY ENGINEERING"],
+      "note": "KEA B.Tech Energy Engineering (power systems, renewables, storage) mapped to EEE rather than EHS/pollution-control ENV."
+    },
+    "BM": {
+      "canonicalCode": "BME",
+      "sourceLabels": ["Bio Medical Engineering"],
+      "note": "KEA CET Biomedical Engineering code."
+    },
+    "BP": {
+      "canonicalCode": "CIVIL",
+      "sourceLabels": ["B TECH IN CIVIL ENGINEERING"],
+      "note": "KEA B.Tech Civil Engineering code."
+    },
+    "BW": {
+      "canonicalCode": "CSE",
+      "sourceLabels": ["B TECH IN COMPUTER SCIENCE AND ENGINEERING"],
+      "note": "KEA B.Tech Computer Science & Engineering code."
+    },
+    "CA": {
+      "canonicalCode": "AI",
+      "sourceLabels": ["Computer Science Engineering-AI Machine Learning"],
+      "note": "KEA CET CSE (AI & ML) specialization code."
+    },
+    "CB": {
+      "canonicalCode": "CSE",
+      "sourceLabels": ["Computer Science and Business Systems"],
+      "note": "VTU/TCS CSBS (Computer Science & Business Systems) core computing degree mapped to CSE."
+    },
+    "CD": {
+      "canonicalCode": "CSE",
+      "sourceLabels": ["Computer Science and Design"],
+      "note": "VTU CSD (Computer Science & Design) engineering degree mapped to CSE."
+    },
+    "CE": {
+      "canonicalCode": "CIVIL",
+      "sourceLabels": ["Civil Engineering"],
+      "note": "Standard KEA/GATE Civil Engineering code."
+    },
+    "CF": {
+      "canonicalCode": "AI",
+      "sourceLabels": ["Computer Science Engineering-Artificial Intel."],
+      "note": "KEA CET CSE (Artificial Intelligence) code."
+    },
+    "CG": {
+      "canonicalCode": "CSE",
+      "sourceLabels": ["Computer Science and Technology"],
+      "note": "KEA CET Computer Science and Technology code."
+    },
+    "CH": {
+      "canonicalCode": "CHE",
+      "sourceLabels": ["Chemical Engineering"],
+      "note": "Standard KEA/GATE Chemical Engineering code."
+    },
+    "CK": {
+      "canonicalCode": "CIVIL",
+      "sourceLabels": ["Civil Engineering (Kannada Medium)"],
+      "note": "KEA CET Civil Engineering (Kannada Medium) code."
+    },
+    "CM": {
+      "canonicalCode": "VLSI",
+      "sourceLabels": ["ELECTRONICS ENGINEERING(VLSI DESIGN & TECH)"],
+      "note": "KEA CET Electronics Engineering (VLSI Design & Technology) code."
+    },
+    "CS": {
+      "canonicalCode": "CSE",
+      "sourceLabels": ["Computers Science And Engineering"],
+      "note": "Standard KEA/GATE Computer Science & Engineering code."
+    },
+    "DB": {
+      "canonicalCode": "ME",
+      "sourceLabels": ["B TECH IN MECHANICAL ENGINEERING"],
+      "note": "KEA B.Tech Mechanical Engineering code."
+    },
+    "EA": {
+      "canonicalCode": "AGRI",
+      "sourceLabels": ["Agriculture Engineering"],
+      "note": "KEA CET Agricultural Engineering code."
+    },
+    "EC": {
+      "canonicalCode": "ECE",
+      "sourceLabels": ["Electronics and Communication Engineering"],
+      "note": "Standard KEA/GATE Electronics & Communication Engineering code."
+    },
+    "EE": {
+      "canonicalCode": "EEE",
+      "sourceLabels": ["Electrical And Electronics Engineering"],
+      "note": "Standard KEA/GATE Electrical & Electronics Engineering code."
+    },
+    "EI": {
+      "canonicalCode": "EIE",
+      "sourceLabels": ["Electronics and Instrumentation Engineering"],
+      "note": "KEA CET Electronics & Instrumentation Engineering code."
+    },
+    "ES": {
+      "canonicalCode": "ECM",
+      "sourceLabels": ["Electronics and Computer Engineering"],
+      "note": "KEA CET Electronics & Computer Engineering code."
+    },
+    "ET": {
+      "canonicalCode": "ECE",
+      "sourceLabels": ["Electronics and Telecommunication Engineering"],
+      "note": "KEA CET Electronics & Telecommunication Engineering code; listed under ECE aliases in engineeringBranches.json."
+    },
+    "EV": {
+      "canonicalCode": "VLSI",
+      "sourceLabels": ["Electronics Engineering(VLSI Design Technology)"],
+      "note": "KEA CET Electronics Engineering (VLSI Design Technology) code."
+    },
+    "EZ": {
+      "canonicalCode": "ECM",
+      "sourceLabels": ["ELECTRONICS AND COMPUTER SCIENCE"],
+      "note": "KEA CET Electronics and Computer Science code."
+    },
+    "IC": {
+      "canonicalCode": "CY",
+      "secondaryCanonicalCodes": ["IOT"],
+      "sourceLabels": ["CS-Internet of things Cyber Security(Block Chain)"],
+      "note": "KEA CET CSE (IoT & Cyber Security including Blockchain Technology) mapped to CY with documented secondary affinity to IOT."
+    },
+    "IE": {
+      "canonicalCode": "ISE",
+      "sourceLabels": ["Information Science and Engineering"],
+      "note": "KEA CET Information Science & Engineering code."
+    },
+    "IM": {
+      "canonicalCode": "IPE",
+      "sourceLabels": ["Industrial Engineering and Management"],
+      "note": "KEA CET Industrial Engineering & Management code."
+    },
+    "IP": {
+      "canonicalCode": "IPE",
+      "sourceLabels": ["Industrial and Production Engineering"],
+      "note": "KEA CET Industrial & Production Engineering code."
+    },
+    "MD": {
+      "canonicalCode": "BME",
+      "sourceLabels": ["Medical Electronics"],
+      "note": "VTU/KEA Medical Electronics Engineering mapped to Biomedical Engineering (BME)."
+    },
+    "MM": {
+      "canonicalCode": "ME",
+      "sourceLabels": ["Mechanical and Smart Manufacturing"],
+      "note": "KEA CET Mechanical and Smart Manufacturing mapped to Mechanical Engineering (ME)."
+    },
+    "MR": {
+      "canonicalCode": "MAR",
+      "sourceLabels": ["Marine Engineering"],
+      "note": "KEA CET Marine Engineering code."
+    },
+    "MT": {
+      "canonicalCode": "RAI",
+      "sourceLabels": ["Mechatronics"],
+      "note": "KEA CET Mechatronics code; listed under RAI aliases in engineeringBranches.json."
+    },
+    "N1": {
+      "canonicalCode": "CY",
+      "secondaryCanonicalCodes": ["IOT"],
+      "sourceLabels": ["COMPUTER SCIENCE AND ENGINEERING (IOT AND CYBER SECURITY INCLUDING BLOCK CHAIN TECHNOLOGY)"],
+      "note": "KEA CET CSE (IoT, Cyber Security & Blockchain) intake code mapped to CY with documented secondary affinity to IOT."
+    },
+    "RA": {
+      "canonicalCode": "RAI",
+      "sourceLabels": ["Robotics and Automation"],
+      "note": "KEA CET Robotics & Automation code."
+    },
+    "RI": {
+      "canonicalCode": "RAI",
+      "sourceLabels": ["Robotics and Artificial Intelligence"],
+      "note": "KEA CET Robotics & Artificial Intelligence code."
+    },
+    "SE": {
+      "canonicalCode": "AERO",
+      "sourceLabels": ["Aero Space Engineering"],
+      "note": "KEA CET Aerospace Engineering code."
+    },
+    "TX": {
+      "canonicalCode": "TEX",
+      "sourceLabels": ["Textile Technology"],
+      "note": "KEA CET Textile Technology code."
+    },
+    "XX": {
+      "canonicalCode": "VLSI",
+      "sourceLabels": ["ELECTRONICS AND COMMUNICATION ENGINEERING (VLSI DESIGN AND TECHNOLOGY)"],
+      "note": "KEA CET ECE (VLSI Design and Technology) code."
+    },
+    "YV": {
+      "canonicalCode": "VLSI",
+      "sourceLabels": ["ELECTRONICS AND COMMUNICATION ENGG (VLSI DESIGN AND TECHNOLOGY)"],
+      "note": "KEA CET ECE (VLSI Design and Technology) variant code."
+    },
+    "ZC": {
+      "canonicalCode": "CSE",
+      "sourceLabels": ["COMPUTER SCIENCE"],
+      "note": "KEA CET Computer Science code."
+    },
+    "ZM": {
+      "canonicalCode": "CSE",
+      "sourceLabels": ["BTECH IN COMPUTER SCIENCE AND DESIGN"],
+      "note": "KEA B.Tech Computer Science and Design code mapped to CSE."
+    },
+    "ZR": {
+      "canonicalCode": "AI",
+      "sourceLabels": ["COMPUTER SCIENCE AND ENGINEERING(ARTIFICAL INTELLI"],
+      "note": "KEA CET CSE (Artificial Intelligence) truncated label code."
+    },
+    "ZU": {
+      "canonicalCode": "CY",
+      "sourceLabels": ["CYBER SECURITY"],
+      "note": "KEA CET Cyber Security code."
+    },
+    "ZW": {
+      "canonicalCode": "AI",
+      "sourceLabels": ["COMPUTER SCIENCE AND ENGINEERING (AIML)"],
+      "note": "KEA CET CSE (AI & ML) code."
+    },
+    "ZX": {
+      "canonicalCode": "DS",
+      "sourceLabels": ["COMPUTER SCIENCE AND ENGINEERING (DATA SCIENCE)"],
+      "note": "KEA CET CSE (Data Science) code."
+    }
+  },
+  "nonEngineeringPrograms": {
+    "AR": {
+      "discipline": "Architecture",
+      "programCategory": "architecture",
+      "sourceLabels": ["Architecture"],
+      "note": "B.Arch program listed alongside B.E./B.Tech courses in multi-discipline KEA CET institutions (NATA/KEA Architecture stream, not a B.Tech branch)."
+    },
+    "DG": {
+      "discipline": "Design",
+      "programCategory": "design",
+      "sourceLabels": ["DESIGN"],
+      "note": "B.Des program listed inside KEA CET multi-discipline institute sheet (Design stream, not a B.Tech branch)."
+    },
+    "YM": {
+      "discipline": "Communication Design",
+      "programCategory": "design",
+      "sourceLabels": ["COMMUNICATION DESIGN"],
+      "note": "B.Des Communication Design program listed inside KEA CET multi-discipline institute sheet (Design stream, not a B.Tech branch)."
+    },
+    "YQ": {
+      "discipline": "Fashion Design",
+      "programCategory": "design",
+      "sourceLabels": ["FASHION DESIGN"],
+      "note": "B.Des Fashion Design program listed inside KEA CET multi-discipline institute sheet (Design stream, not a B.Tech branch)."
+    },
+    "YR": {
+      "discipline": "Industrial Design",
+      "programCategory": "design",
+      "sourceLabels": ["INDUSTRIAL DESIGN"],
+      "note": "B.Des Industrial Design program listed inside KEA CET multi-discipline institute sheet (Design stream, not a B.Tech branch)."
+    },
+    "YS": {
+      "discipline": "Lifestyle & Accessory Design",
+      "programCategory": "design",
+      "sourceLabels": ["LIFE STYLE AND ACCESSORY DESIGN"],
+      "note": "B.Des Lifestyle & Accessory Design program listed inside KEA CET multi-discipline institute sheet (Design stream, not a B.Tech branch)."
+    }
+  },
+  "shiftedCollegePrefixes": {
+    "E00": {
+      "sourceQuirk": "KEA CET college code prefix (e.g. E001 UVCE) shifted into crs.branchCode during upstream Excel ingestion; crs.name holds the real course name. Original raw code is preserved.",
+      "exactCourseMappings": {
+        "Architecture": { "kind": "non-engineering", "programCode": "AR", "discipline": "Architecture" },
+        "Artificial Intelligence And Data Science": { "kind": "canonical", "canonicalCode": "AI" },
+        "Artificial Intelligence and Machine Learning": { "kind": "canonical", "canonicalCode": "AI" },
+        "Civil Engineering": { "kind": "canonical", "canonicalCode": "CIVIL" },
+        "Computers Science And Engineering": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Electrical And Electronics Engineering": { "kind": "canonical", "canonicalCode": "EEE" },
+        "Electronics and Communication Engineering": { "kind": "canonical", "canonicalCode": "ECE" },
+        "Information Science and Engineering": { "kind": "canonical", "canonicalCode": "ISE" },
+        "Mechanical Engineering": { "kind": "canonical", "canonicalCode": "ME" }
+      }
+    },
+    "E03": {
+      "sourceQuirk": "KEA CET college code prefix (e.g. E038 BLDEA) shifted into crs.branchCode during upstream Excel ingestion; crs.name holds the real course name. Original raw code is preserved.",
+      "exactCourseMappings": {
+        "Architecture": { "kind": "non-engineering", "programCode": "AR", "discipline": "Architecture" },
+        "Civil Engineering": { "kind": "canonical", "canonicalCode": "CIVIL" },
+        "Computer Science Engineering-AI Machine Learning": { "kind": "canonical", "canonicalCode": "AI" },
+        "Computer Science Engineering-Data Sciences": { "kind": "canonical", "canonicalCode": "DS" },
+        "Computers Science And Engineering": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Electrical And Electronics Engineering": { "kind": "canonical", "canonicalCode": "EEE" },
+        "Electronics and Communication Engineering": { "kind": "canonical", "canonicalCode": "ECE" },
+        "Information Science and Engineering": { "kind": "canonical", "canonicalCode": "ISE" },
+        "Mechanical Engineering": { "kind": "canonical", "canonicalCode": "ME" }
+      }
+    },
+    "E05": {
+      "sourceQuirk": "KEA CET college code prefix (E05x institutions) shifted into crs.branchCode during upstream Excel ingestion; crs.name holds the real course name. Original raw code is preserved.",
+      "exactCourseMappings": {
+        "Artificial Intelligence and Machine Learning": { "kind": "canonical", "canonicalCode": "AI" },
+        "Bio Technology": { "kind": "canonical", "canonicalCode": "BT" },
+        "COMPUTER SCIENCE AND ENGINEERING (AIML)": { "kind": "canonical", "canonicalCode": "AI" },
+        "COMPUTER SCIENCE AND TECHNOLOGY(EXCLUSIVELY FOR DIFFERENTLY ABLED)": { "kind": "canonical", "canonicalCode": "CSE" },
+        "CS-Internet of things Cyber Security(Block Chain)": { "kind": "canonical", "canonicalCode": "CY" },
+        "Civil Engineering": { "kind": "canonical", "canonicalCode": "CIVIL" },
+        "Computer Science Engineering-AI Machine Learning": { "kind": "canonical", "canonicalCode": "AI" },
+        "Computer Science and Business Systems": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Computer Science and Technology": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Computers Science And Engineering": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Construction Technology and Management": { "kind": "canonical", "canonicalCode": "CIVIL" },
+        "Electronics and Communication Engineering": { "kind": "canonical", "canonicalCode": "ECE" },
+        "Information Science and Engineering": { "kind": "canonical", "canonicalCode": "ISE" },
+        "Mechanical Engineering": { "kind": "canonical", "canonicalCode": "ME" }
+      }
+    },
+    "E09": {
+      "sourceQuirk": "KEA CET college code prefix (E09x institutions) shifted into crs.branchCode during upstream Excel ingestion; crs.name holds the real course name. Original raw code is preserved.",
+      "exactCourseMappings": {
+        "Artificial Intelligence And Data Science": { "kind": "canonical", "canonicalCode": "AI" },
+        "COMPUTER SCIENCE AND ENGINEERING (AIML)": { "kind": "canonical", "canonicalCode": "AI" },
+        "COMPUTER SCIENCE AND ENGINEERING (IOT AND CYBER SECURITY INCLUDING BLOCK CHAIN TECHNOLOGY)": { "kind": "canonical", "canonicalCode": "CY" },
+        "CS-Internet of things Cyber Security(Block Chain)": { "kind": "canonical", "canonicalCode": "CY" },
+        "Civil Engineering": { "kind": "canonical", "canonicalCode": "CIVIL" },
+        "Computer Science Engineering-AI Machine Learning": { "kind": "canonical", "canonicalCode": "AI" },
+        "Computer Science Engineering-Data Sciences": { "kind": "canonical", "canonicalCode": "DS" },
+        "Computers Science And Engineering": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Electronics and Communication Engineering": { "kind": "canonical", "canonicalCode": "ECE" },
+        "Information Science and Engineering": { "kind": "canonical", "canonicalCode": "ISE" },
+        "Mechanical Engineering": { "kind": "canonical", "canonicalCode": "ME" }
+      }
+    },
+    "E11": {
+      "sourceQuirk": "KEA CET college code prefix (E11x institutions) shifted into crs.branchCode during upstream Excel ingestion; crs.name holds the real course name. Original raw code is preserved.",
+      "exactCourseMappings": {
+        "Artificial Intelligence and Machine Learning": { "kind": "canonical", "canonicalCode": "AI" },
+        "Civil Engineering": { "kind": "canonical", "canonicalCode": "CIVIL" },
+        "Computers Science And Engineering": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Electrical And Electronics Engineering": { "kind": "canonical", "canonicalCode": "EEE" },
+        "Electronics and Communication Engineering": { "kind": "canonical", "canonicalCode": "ECE" },
+        "Information Science and Engineering": { "kind": "canonical", "canonicalCode": "ISE" },
+        "Mechanical Engineering": { "kind": "canonical", "canonicalCode": "ME" }
+      }
+    },
+    "E12": {
+      "sourceQuirk": "KEA CET college code prefix (E12x institutions) shifted into crs.branchCode during upstream Excel ingestion; crs.name holds the real course name. Original raw code is preserved.",
+      "exactCourseMappings": {
+        "Civil Engineering": { "kind": "canonical", "canonicalCode": "CIVIL" },
+        "Computers Science And Engineering": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Electronics and Communication Engineering": { "kind": "canonical", "canonicalCode": "ECE" },
+        "Information Science and Engineering": { "kind": "canonical", "canonicalCode": "ISE" },
+        "Mechanical Engineering": { "kind": "canonical", "canonicalCode": "ME" }
+      }
+    },
+    "E13": {
+      "sourceQuirk": "KEA CET college code prefix (E13x institutions) shifted into crs.branchCode during upstream Excel ingestion; crs.name holds the real course name. Original raw code is preserved.",
+      "exactCourseMappings": {
+        "Architecture": { "kind": "non-engineering", "programCode": "AR", "discipline": "Architecture" },
+        "Artificial Intelligence and Machine Learning": { "kind": "canonical", "canonicalCode": "AI" },
+        "Automation and Robotics Engineering": { "kind": "canonical", "canonicalCode": "RAI" },
+        "Civil Engineering": { "kind": "canonical", "canonicalCode": "CIVIL" },
+        "Computer Science Engineering-Cyber Security": { "kind": "canonical", "canonicalCode": "CY" },
+        "Computer Science Engineering-Data Sciences": { "kind": "canonical", "canonicalCode": "DS" },
+        "Computers Science And Engineering": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Electronics and Communication Engineering": { "kind": "canonical", "canonicalCode": "ECE" },
+        "Mechanical Engineering": { "kind": "canonical", "canonicalCode": "ME" }
+      }
+    },
+    "E17": {
+      "sourceQuirk": "KEA CET college code prefix (E17x institutions) shifted into crs.branchCode during upstream Excel ingestion; crs.name holds the real course name. Original raw code is preserved.",
+      "exactCourseMappings": {
+        "Computer Science Engineering-AI Machine Learning": { "kind": "canonical", "canonicalCode": "AI" },
+        "Computers Science And Engineering": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Information Science and Engineering": { "kind": "canonical", "canonicalCode": "ISE" }
+      }
+    },
+    "E20": {
+      "sourceQuirk": "KEA CET college code prefix (E20x institutions) shifted into crs.branchCode during upstream Excel ingestion; crs.name holds the real course name. Original raw code is preserved.",
+      "exactCourseMappings": {
+        "Artificial Intelligence And Data Science": { "kind": "canonical", "canonicalCode": "AI" },
+        "COMPUTER SCIENCE AND ENGINEERING (AIML)": { "kind": "canonical", "canonicalCode": "AI" },
+        "Civil Engineering": { "kind": "canonical", "canonicalCode": "CIVIL" },
+        "Computer Science Engineering-AI Machine Learning": { "kind": "canonical", "canonicalCode": "AI" },
+        "Computers Science And Engineering": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Electrical And Electronics Engineering": { "kind": "canonical", "canonicalCode": "EEE" },
+        "Electronics and Communication Engineering": { "kind": "canonical", "canonicalCode": "ECE" },
+        "Mechanical Engineering": { "kind": "canonical", "canonicalCode": "ME" }
+      }
+    },
+    "E31": {
+      "sourceQuirk": "KEA CET college code prefix (E31x Government Engineering Colleges) shifted into crs.branchCode during upstream Excel ingestion; crs.name holds the real course name. Original raw code is preserved.",
+      "exactCourseMappings": {
+        "Artificial Intelligence and Machine Learning": { "kind": "canonical", "canonicalCode": "AI" },
+        "Computers Science And Engineering": { "kind": "canonical", "canonicalCode": "CSE" },
+        "Electronics and Communication Engineering": { "kind": "canonical", "canonicalCode": "ECE" },
+        "Information Science and Engineering": { "kind": "canonical", "canonicalCode": "ISE" }
+      }
+    }
+  }
+}

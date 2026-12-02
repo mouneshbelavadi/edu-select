@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Meghalaya",
+    "stateSlug": "meghalaya",
+    "count": 4,
+    "updatedAt": "2026-12-02T12:45:40.165Z"
+  },
+  "items": [
+    {
+      "id": "law-ml-01-nehu-dept-law",
+      "uid": "law:meghalaya:law-ml-01-nehu-dept-law",
+      "slug": "law-ml-department-of-law-north-eastern-hill-university-nehu-shillong",
+      "name": "Department of Law, North-Eastern Hill University (NEHU)",
+      "city": "Shillong",
+      "district": "East Khasi Hills",
+      "managementType": "Central University",
+      "coursesOffered": [
+        "5-Year B.A. LL.B. (Hons.)",
+        "LL.M.",
+        "Ph.D."
+      ],
+      "entranceExam": "CUET / Institutional",
+      "affiliation": "North-Eastern Hill University (NEHU)",
+      "approval": "Bar Council of India (BCI)",
+      "source_url": "https://nehu.ac.in",
+      "category": "law",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-ml-02-shillong-law-college",
+      "uid": "law:meghalaya:law-ml-02-shillong-law-college",
+      "slug": "law-ml-the-shillong-law-college-shillong",
+      "name": "The Shillong Law College",
+      "city": "Shillong",
+      "district": "East Khasi Hills",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "3-Year LL.B.",
+        "5-Year B.A. LL.B."
+      ],
+      "entranceExam": "Institutional / Merit",
+      "affiliation": "North-Eastern Hill University (NEHU)",
+      "approval": "Bar Council of India (BCI)",
+      "source_url": "https://shillonglawcollege.in",
+      "category": "law",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-ml-03-tura-law-college",
+      "uid": "law:meghalaya:law-ml-03-tura-law-college",
+      "slug": "law-ml-tura-law-college-tura",
+      "name": "Tura Law College",
+      "city": "Tura",
+      "district": "West Garo Hills",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "3-Year LL.B."
+      ],
+      "entranceExam": "Institutional / Merit",
+      "affiliation": "North-Eastern Hill University (NEHU)",
+      "approval": "Bar Council of India (BCI)",
+      "source_url": "https://nehu.ac.in",
+      "category": "law",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-ml-04-ustm-school-legal-studies",
+      "uid": "law:meghalaya:law-ml-04-ustm-school-legal-studies",
+      "slug": "law-ml-school-of-legal-studies-university-of-science-and-technology-meghalaya-ustm-baridua",
+      "name": "School of Legal Studies, University of Science and Technology Meghalaya (USTM)",
+      "city": "Baridua",
+      "district": "Ri-Bhoi",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "LL.B.",
+        "B.A. LL.B.",
+        "B.B.A. LL.B.",
+        "LL.M."
+      ],
+      "entranceExam": "CUET / Institutional",
+      "affiliation": "University of Science and Technology Meghalaya (USTM)",
+      "approval": "Bar Council of India (BCI)",
+      "source_url": "https://ustm.ac.in",
+      "category": "law",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

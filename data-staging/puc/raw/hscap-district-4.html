@@ -1,0 +1,2447 @@
+<html><head></head><body><form name="frm1" method="post">
+  <table align="center">
+    <tbody><tr>
+      <td colspan="3" align="center"><h3>List of Schools</h3></td>
+      </tr><tr>
+        </tr><tr>
+          <td colspan="3" align="center"></td>
+          </tr><tr>
+            <td bgcolor="#993131" width="150px" style="height:15px;" align="center"><font color="#FFFFFF"><b>Select District</b></font></td>
+            <td>
+              <select name="cmbdist" style="width:200px" tabindex="3" onchange="frm1.submit();">
+                <option value="0">[SELECT]</option>
+                <option value="1">THIRUVANANTHAPURAM</option>
+                <option value="2">KOLLAM</option>
+                <option value="3">PATHANAMTHITTA</option>
+                <option value="4" selected="">ALAPPUZHA</option>
+                <option value="5">KOTTAYAM</option>
+                <option value="6">IDUKKY</option>
+                <option value="7">ERNAKULAM</option>
+                <option value="8">THRISSUR</option>
+                <option value="9">PALAKKAD</option>
+                <option value="10">KOZHIKKODE</option>
+                <option value="11">MALAPPURAM</option>
+                <option value="12">WAYANAD</option>
+                <option value="13">KANNUR</option>
+                <option value="14">KASARGODE</option>
+                <option value="15">OTHERS</option>
+              </select>
+            </td>
+            <td width="100px" align="center"></td>
+          </tr>
+        </tbody></table>
+      </form>
+      <br>
+      <script>loadContent_school('school.php','school_list');</script>        <div id="tabScroll">
+          <table border="1" align="center" class="schoolListClass" id="schoolListTab" cellpadding="0" cellspacing="1" style="cursor:default">
+            <thead>
+              <tr>
+                <th align="center" width="10%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>School Code</b></font></th>
+                <th align="center" width="20%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>School Name, Address, Pin, Phone No, Email</b></font> </th>
+                <!-- <th align="center" width="20%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>School Name, Address, Phone No & Management Community</b></font> </th> -->
+                <th align="center" width="10%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>School Type/ Management Category</b></font></th>
+                <th align="center" width="30%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>Local Body</b></font> <br><font color="#3333FF" style="text-shadow:2px 1px blue;color:white">Taluk Name</font></th>
+                <!-- <th align="center" width="10%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>Local Body</b></font></th> -->
+                <th align="center" width="10%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>Educational District</b></font></th>
+                <th align="center" width="10%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>Assembly Constituency</b></font></th>
+                <th align="center" width="10%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>Course Code</b></font></th>
+                <th align="center" width="10%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>School Gender</b></font></th>
+                <th align="center" width="10%" height="20px" bgcolor="#993131"><font color="#FFFFFF"><b>Second Language</b></font></th>
+
+              </tr>
+            </thead>
+            <tbody>
+                              
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4001</td>
+                  <td align="left">GOVT HSS, ALA, CHENGANNUR, ALAPPUZHA <br><font color="#680000">Pin: 689126 <br><font color="#3333FF">Phone No: 04792453167 <br><font color="#CC0000">Email ID: principalghssala@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Ala<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Ala</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+10 - History, Economics, Political Science, Geography [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,10,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4002</td>
+                  <td align="left">GOVT MHSS, AMBALAPPUZHA, ALAPPUZHA <br><font color="#680000">Pin: 688561 <br><font color="#3333FF">Phone No: 04772278181 <br><font color="#CC0000">Email ID: govtmhss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Ambalapuzha Thekku<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Ambalapuzha Thekku</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+10 - History, Economics, Political Science, Geography [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With AFS)
+">1,10,36</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4003</td>
+                  <td align="left">S N M GOVT BHSS, CHERTHALA, ALAPPUZHA <br><font color="#680000">Pin: 688524 <br><font color="#3333FF">Phone No: 9497636947 <br><font color="#CC0000">Email ID: 4003snm@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Cherthala(M)<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Cherthala(M)</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+">1,5,36</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4004</td>
+                  <td align="left">GOVT MBHSS, HARIPPAD, ALAPPUZHA <br><font color="#680000">Pin: 690514 <br><font color="#3333FF">Phone No: 04792415200 <br><font color="#CC0000">Email ID: principalgmbhssharipad@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Harippad(M)<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Harippad(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+10 - History, Economics, Political Science, Geography [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,10,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4005</td>
+                  <td align="left">GOVT HSS, KALAVOOR, ALAPPUZHA <br><font color="#680000">Pin: 688522 <br><font color="#3333FF">Phone No: 04772292507 <br><font color="#CC0000">Email ID: govthsskalavoor@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Mannancherri<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Mannancherri</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+">1</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4006</td>
+                  <td align="left">GOVT BOYS HSS, KAYAMKULAM, ALAPPUZHA <br><font color="#680000">Pin: 690502 <br><font color="#3333FF">Phone No: 04792443370 <br><font color="#CC0000">Email ID: gbhsskylm@yahoo.in</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Kayamkulam(M)<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Kayamkulam(M)</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [3 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+10 - History, Economics, Political Science, Geography [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [2 Batches] (With AFS)
+">1,5,10,36</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4007</td>
+                  <td align="left">GOVT HSS, KIDANGARA, ALAPPUZHA <br><font color="#680000">Pin: 686102 <br><font color="#3333FF">Phone No: 0477-2753232 <br><font color="#CC0000">Email ID: kidangarahss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Veliyanad<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Veliyanad</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+10 - History, Economics, Political Science, Geography [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+">1,10,36</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4008</td>
+                  <td align="left">GOVT HSS, KUNNAM, MAVELIKARA,ALAPPUZHA <br><font color="#680000">Pin: 690108 <br><font color="#3333FF">Phone No: 04792356582 <br><font color="#CC0000">Email ID: ghsskum@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Thazhakkara<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Thazhakkara</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+10 - History, Economics, Political Science, Geography [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+">1,10,36</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4009</td>
+                  <td align="left">GOVT HSS, PERUMPALAM, CHERTHALA,ALAPPUZHA <br><font color="#680000">Pin: 688570 <br><font color="#3333FF">Phone No: 0477-2970305 <br><font color="#CC0000">Email ID: principal04009@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Perumpalam<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Perumpalam</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+22 - History, Economics, Geography, Malayalam [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,22,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4010</td>
+                  <td align="left">GOVT HSS, CHANDIROOR, ALAPPUZHA <br><font color="#680000">Pin: 688537 <br><font color="#3333FF">Phone No: 04782875166 <br><font color="#CC0000">Email ID: ghsschandiroor@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Aroor<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Aroor</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+">1,11</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+3 - Arabic
+" align="left">1,2,3</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4011</td>
+                  <td align="left">GOVT DVHSS, CHARAMANGALAM, ALAPPUZHA <br><font color="#680000">Pin: 688539 <br><font color="#3333FF">Phone No: 04782820298 <br><font color="#CC0000">Email ID: gdvhsscharamangalam04011@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Kanjikuzhy<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Kanjikuzhy</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+10 - History, Economics, Political Science, Geography [2 Batches]
+">1,10</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4012</td>
+                  <td align="left">GOVT MUHAMADEN S BOYS HSS, ALAPPUZHA <br><font color="#680000">Pin: 688001 <br><font color="#3333FF">Phone No: 04772238270 <br><font color="#CC0000">Email ID: mbhss123@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="11 - History, Economics, Political Science, Sociology [2 Batches]
+">11</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4013</td>
+                  <td align="left">GOVT GHSS, MAVELIKKARA, ALAPPUZHA <br><font color="#680000">Pin: 690101 <br><font color="#3333FF">Phone No: 04792344455 <br><font color="#CC0000">Email ID: gghssmavelikara@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Mavelikkara(M)<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Mavelikkara(M)</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,11,39</td>
+                  <td align="left">Girls</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4014</td>
+                  <td align="left">GOVT HSS, THIRUVANVANDOOR, CHENGANNOOR, ALAPPUZHA <br><font color="#680000">Pin: 689109 <br><font color="#3333FF">Phone No: 04792429141 <br><font color="#CC0000">Email ID: ghss4014@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Thiruvanwandoor<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Thiruvanwandoor</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+10 - History, Economics, Political Science, Geography [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,10,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4015</td>
+                  <td align="left">GOVT HSS, BUDHANOOR, ALAPPUZHA <br><font color="#680000">Pin: 689510 <br><font color="#3333FF">Phone No: 04792465157 <br><font color="#CC0000">Email ID: budhanoor4015@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Budhanoor<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Budhanoor</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+10 - History, Economics, Political Science, Geography [1 Batches]
+">1,5,10</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4016</td>
+                  <td align="left">KKM GOVT HSS, ELIPPAKKULAM, ALAPPUZHA <br><font color="#680000">Pin: 690503 <br><font color="#3333FF">Phone No: 0479-2338761 <br><font color="#CC0000">Email ID: kkmgvhss.4016@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Vallikunnam<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Vallikunnam</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4017</td>
+                  <td align="left">GOVT HSS, ANGADIKKAL SOUTH,CHENGAANNUR, ALAPPUZHA <br><font color="#680000">Pin: 689122 <br><font color="#3333FF">Phone No: 04792468381 <br><font color="#CC0000">Email ID: ghss04017@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Chengannoor(M)<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Chengannoor(M)</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+10 - History, Economics, Political Science, Geography [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,10,36,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4018</td>
+                  <td align="left">GOVT HSS,CHUNAKKARA, MAVELIKKARA ALAPPUZHA <br><font color="#680000">Pin: 690534 <br><font color="#3333FF">Phone No: 04792377999 <br><font color="#CC0000">Email ID: ghsschunakara04018@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Chunakkara<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Chunakkara</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4019</td>
+                  <td align="left">GOVT HSS,MANGALAM,ALAPPUZHA <br><font color="#680000">Pin: 690515 <br><font color="#3333FF">Phone No: 04792480490 <br><font color="#CC0000">Email ID: ghssmangalam@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Arattupuzha<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Arattupuzha</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4020</td>
+                  <td align="left">GOVT HSS,AYAPARAMBU,CHERUTHANA,ALAPPUZHA <br><font color="#680000">Pin: 690517 <br><font color="#3333FF">Phone No: 04792415641 <br><font color="#CC0000">Email ID: ghssayaparampu4020@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Cheruthana<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Cheruthana</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4021</td>
+                  <td align="left">GOVT HSS,SL PURAM,KANJIKKUZHI,ALAPPUZHA <br><font color="#680000">Pin: 688523 <br><font color="#3333FF">Phone No: 04782864321 <br><font color="#CC0000">Email ID: govthssslpuram04021@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Mararikulam Vadakku<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Mararikulam Vadakku</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+15 - History, Economics, Political Science, Philosophy [1 Batches]
+">1,15</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4022</td>
+                  <td align="left">GOVT GIRLS HSS, CHERTHALA, ALAPPUZHA <br><font color="#680000">Pin: 688524 <br><font color="#3333FF">Phone No: 04782820946 <br><font color="#CC0000">Email ID: cherthalagghss6@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Cherthala(M)<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Cherthala(M)</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+">1,11</td>
+                  <td align="left">Girls</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4023</td>
+                  <td align="left">GOVT GIRLS HSS,HARIPPAD,ALAPPUZHA <br><font color="#680000">Pin: 690514 <br><font color="#3333FF">Phone No: 04792414400 <br><font color="#CC0000">Email ID: gghssharipad@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Harippad(M)<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Harippad(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With AFS)
+">1,11,38</td>
+                  <td align="left">Girls</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4024</td>
+                  <td align="left">GOVT GIRLS HSS,KAYAMKULAM,ALAPPUZHA <br><font color="#680000">Pin: 690502 <br><font color="#3333FF">Phone No: 04792441919 <br><font color="#CC0000">Email ID: gghsskayamkulam4024@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Kayamkulam(M)<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Kayamkulam(M)</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+15 - History, Economics, Political Science, Philosophy [1 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+">1,15,38</td>
+                  <td align="left">Girls</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4025</td>
+                  <td align="left"> SCU GVHSS,PATTANAKKAD,CHERTHALA,ALAPPUZHA <br><font color="#680000">Pin: 688531 <br><font color="#3333FF">Phone No: 04782595399 <br><font color="#CC0000">Email ID: scugvhssp@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Pattanakkad<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Pattanakkad</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4026</td>
+                  <td align="left">GOVT VHSS,MULAKKUZHA,ALAPPUZHA <br><font color="#680000">Pin: 689505 <br><font color="#3333FF">Phone No: 04792467550 <br><font color="#CC0000">Email ID: govthssmulakkuzha@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Mulakkuzha<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Mulakkuzha</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Aranmula</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+30 - History, Economics, Political Science, Statistics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,30,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4027</td>
+                  <td align="left">TD HSS, THURAVOOR, ALAPPUZHA <br><font color="#680000">Pin: 688540 <br><font color="#3333FF">Phone No: 04782561580 <br><font color="#CC0000">Email ID: 04027tdhss.thuravoor@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Kuthiyathode<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Kuthiyathode</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [4 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+30 - History, Economics, Political Science, Statistics [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,5,30,36,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4028</td>
+                  <td align="left">VADUTHALA JAMA ATH HSS, NADUVATH NAGAR, <br><font color="#680000">Pin: 688526 <br><font color="#3333FF">Phone No: 04782878555 <br><font color="#CC0000">Email ID: 04028vjhss.alappuzha@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Arookutty<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Arookutty</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,5,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+3 - Arabic
+" align="left">1,2,3</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4029</td>
+                  <td align="left">LAJANATHUL MUHAMMADIYA HSS, ALLAPPUZHA <br><font color="#680000">Pin: 688001 <br><font color="#3333FF">Phone No: 04772239240 <br><font color="#CC0000">Email ID: lajnath_04029_alappuzha@yahoo.in</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="Aided
+1 - Physics, Chemistry, Biology,Mathematics [3 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+Un-Aided
+1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+">1,5,11,39 [Aided]<br>1,5,11,38 [Un-Aided]</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+3 - Arabic
+" align="left">1,2,3</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4030</td>
+                  <td align="left">ST. JOSEPH S GHSS, ALLAPPUZHA <br><font color="#680000">Pin: 688001 <br><font color="#3333FF">Phone No: 04772241107 <br><font color="#CC0000">Email ID: stj.stella@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [3 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,11,39</td>
+                  <td align="left">Girls</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4031</td>
+                  <td align="left">AMRITA HSS, VALLIKKUNNAM, ALLAPPUZHA <br><font color="#680000">Pin: 690501 <br><font color="#3333FF">Phone No: 04792371399 <br><font color="#CC0000">Email ID: amritahss4031@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Vallikunnam<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Vallikunnam</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+">1,5,36,38</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+3 - Arabic
+" align="left">1,2,3</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4032</td>
+                  <td align="left">N S HSS, NEDUMUDI, ALAPPUZHA <br><font color="#680000">Pin: 688503 <br><font color="#3333FF">Phone No: 04772762992 <br><font color="#CC0000">Email ID: nshss04032nedumudy@rediffmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Nedumudi<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Nedumudi</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+33 - Economics, Gandhian Studies, Communicative English, Computer Applications [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,33,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4033</td>
+                  <td align="left">ST. MARY S HSS, CHAMPAKKULAM, ALAPPUZHA <br><font color="#680000">Pin: 688505 <br><font color="#3333FF">Phone No: 0477-2736708 <br><font color="#CC0000">Email ID: smhssckm@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Nedumudi<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Nedumudi</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4034</td>
+                  <td align="left">ARAVUKAD HSS, PUNNAPPRA, ALAPPUZHA <br><font color="#680000">Pin: 688004 <br><font color="#3333FF">Phone No: 04772288780 <br><font color="#CC0000">Email ID: aravukadhss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Punnapra Thekku<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Punnapra Thekku</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [3 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+33 - Economics, Gandhian Studies, Communicative English, Computer Applications [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+42 - History, Economics, Political Science, Malayalam [1 Batches]
+">1,5,11,33,39,42</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4035</td>
+                  <td align="left">S N D P HSS , KUTTAMANGALAM, ALAPPUZHA <br><font color="#680000">Pin: 688501 <br><font color="#3333FF">Phone No: 04772725155 <br><font color="#CC0000">Email ID: sndphsskuttamangalam@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Kainakari<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Kainakari</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+">1,5,11</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4036</td>
+                  <td align="left">ST. ALOYSIUS HSS, EDATHUA, ALLAPPUZHA <br><font color="#680000">Pin: 689573 <br><font color="#3333FF">Phone No: 04772210606 <br><font color="#CC0000">Email ID: sahssedathua@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Edathua<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Edathua</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [3 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [2 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+">1,5,38</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4037</td>
+                  <td align="left">N S S HSS, RAMANKARI, ALAPPUZHA <br><font color="#680000">Pin: 689595 <br><font color="#3333FF">Phone No: 04772707509 <br><font color="#CC0000">Email ID: nsshssramankary@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Ramankari<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Ramankari</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+">1,11</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4038</td>
+                  <td align="left">N S S HSS, KARUVATTA, ALAPPUZHA <br><font color="#680000">Pin: 690517 <br><font color="#3333FF">Phone No: 0479-2491880 <br><font color="#CC0000">Email ID: nsshsskaruvatta@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Karuvatta<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Karuvatta</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [3 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+37 - Business Studies, Accountancy, Economics,Statistics [1 Batches] (With CA)
+">1,11,37</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4039</td>
+                  <td align="left">M S M HSS, KAYAMKULAM, ALLAPPUZHA <br><font color="#680000">Pin: 690502 <br><font color="#3333FF">Phone No: 04792442078 <br><font color="#CC0000">Email ID: 04039msmhsskylm@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Kayamkulam(M)<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Kayamkulam(M)</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [4 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+18 - Islamic History, Economics, Political Science, Sociology [2 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,18,38,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+3 - Arabic
+" align="left">1,2,3</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4040</td>
+                  <td align="left">BISHOP HODGES HSS, MAVELIKKARA, ALLAPPUZHA <br><font color="#680000">Pin: 690101 <br><font color="#3333FF">Phone No: 04792340507 <br><font color="#CC0000">Email ID: bishophodgeshss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Mavelikkara(M)<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Mavelikkara(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+6 - Physics, Chemistry, Mathematics, Electronics [1 Batches]
+11 - History, Economics, Political Science, Sociology [2 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,5,6,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4041</td>
+                  <td align="left">POPE PIOUS XI HSS, BHARANIKKAVU, ALLAPPUZHA <br><font color="#680000">Pin: 690503 <br><font color="#3333FF">Phone No: 0479-2333575 <br><font color="#CC0000">Email ID: popepius04041@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Bharanikkavu<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Bharanikkavu</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,5,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4042</td>
+                  <td align="left">V V HSS, THAMARAKKULAM , ALLAPPUZHA <br><font color="#680000">Pin: 690505 <br><font color="#3333FF">Phone No: 04792384542 <br><font color="#CC0000">Email ID: vvhss.4042@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Mavelikkara Thamarakulam<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Mavelikkara Thamarakulam</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [2 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,38,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4043</td>
+                  <td align="left">NS BHSS, MANNAR, ALAPPUZHA <br><font color="#680000">Pin: 689622 <br><font color="#3333FF">Phone No: 04792316950 <br><font color="#CC0000">Email ID: nairsamajamhss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Mannar<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Mannar</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="Aided
+1 - Physics, Chemistry, Biology,Mathematics [3 Batches]
+2 - Physics, Chemistry, Biology, Home Science [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+Un-Aided
+1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+">1,2,5,11,36 [Aided]<br>1,5,36 [Un-Aided]</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4044</td>
+                  <td align="left">LEO XIII HSS, ALAPPUZHA <br><font color="#680000">Pin: 688001 <br><font color="#3333FF">Phone No: 04772242490 <br><font color="#CC0000">Email ID: leo13thhss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [2 Batches]
+11 - History, Economics, Political Science, Sociology [2 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,5,11,39</td>
+                  <td align="left">Boys</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4045</td>
+                  <td align="left">S N M HSS, PURAKKAD, ALAPPUZHA <br><font color="#680000">Pin: 688561 <br><font color="#3333FF">Phone No: 04772272743 <br><font color="#CC0000">Email ID: snmhsspurakkad4045@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Purakkad<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Purakkad</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [2 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+41 - History, Economics, Sociology, Malayalam [1 Batches]
+">1,5,36,39,41</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+3 - Arabic
+" align="left">1,2,3</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4046</td>
+                  <td align="left">S N HSS, SREEKANDESWARAM,POOCHACKAL, ALAPPUZHA <br><font color="#680000">Pin: 688526 <br><font color="#3333FF">Phone No: 0478-2522200 <br><font color="#CC0000">Email ID: snhss4046@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Panavalli<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Panavalli</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+2 - Physics, Chemistry, Biology, Home Science [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+33 - Economics, Gandhian Studies, Communicative English, Computer Applications [1 Batches]
+37 - Business Studies, Accountancy, Economics,Statistics [1 Batches] (With CA)
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,2,5,11,33,37,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+3 - Arabic
+4 - Sanskrit
+" align="left">1,2,3,4</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4047</td>
+                  <td align="left">ST. FRANCIS ASSISSI HSS, ARTHINKAL, ALAPPUZHA <br><font color="#680000">Pin: 688530 <br><font color="#3333FF">Phone No: 04782573971 <br><font color="#CC0000">Email ID: stfrancisassisihssarthunkal@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Cherthala Thekku<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Cherthala Thekku</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [2 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,5,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4048</td>
+                  <td align="left">ST. JOSEPH S HSS, PULINKUNNU, ALAPPUZHA <br><font color="#680000">Pin: 688504 <br><font color="#3333FF">Phone No: 0477-2707088 <br><font color="#CC0000">Email ID: sjpprincipal@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Pulinkunnu<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Pulinkunnu</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4049</td>
+                  <td align="left">LM HSS,PACHA,ALAPPUZHA <br><font color="#680000">Pin: 689573 <br><font color="#3333FF">Phone No: 04772210740 <br><font color="#CC0000">Email ID: lmhss04049@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Edathua<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Edathua</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+9 - Physics, Chemistry, Biology, Psychology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,9,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4050</td>
+                  <td align="left">ST JOHNS HSS,MATTOM,ALAPPUZHA <br><font color="#680000">Pin: 690103 <br><font color="#3333FF">Phone No: 04792344448 <br><font color="#CC0000">Email ID: mattomstjohns@yahoo.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Mavelikkara(M)<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Mavelikkara(M)</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,36,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4051</td>
+                  <td align="left">TD HSS,ALAPPUZHA <br><font color="#680000">Pin: 688011 <br><font color="#3333FF">Phone No: 04772239738 <br><font color="#CC0000">Email ID: tdhssalpy20@yahoo.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4052</td>
+                  <td align="left">SD VB HSS,ALAPPUZHA <br><font color="#680000">Pin: 688001 <br><font color="#3333FF">Phone No: 04772230221 <br><font color="#CC0000">Email ID: principalsdvbhss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4053</td>
+                  <td align="left">PADANILAM HSS,NOORANAD,ALAPPUZHA <br><font color="#680000">Pin: 690529 <br><font color="#3333FF">Phone No: 0479-2389222 <br><font color="#CC0000">Email ID: hsspadanilam@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Nooranad<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Nooranad</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="Aided
+1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [2 Batches] (With CA)
+Un-Aided
+1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+">1,36 [Aided]<br>1 [Un-Aided]</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4054</td>
+                  <td align="left">DBHSS,THAKAZHI,ALAPPUZHA <br><font color="#680000">Pin: 688562 <br><font color="#3333FF">Phone No: 04772275993 <br><font color="#CC0000">Email ID: dbhssthakazhy@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Thakazhy<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Thakazhy</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+22 - History, Economics, Geography, Malayalam [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,22,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4055</td>
+                  <td align="left">RVSM HSS,PRAYAR,OCHIRA,ALAPPUZHA <br><font color="#680000">Pin: 690547 <br><font color="#3333FF">Phone No: 04762698964 <br><font color="#CC0000">Email ID: principalrvsm@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Devikulangara<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Devikulangara</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4056</td>
+                  <td align="left">NRPM HSS,KAYAMKULAM,ALAPPUZHA <br><font color="#680000">Pin: 690502 <br><font color="#3333FF">Phone No: 04792433000 <br><font color="#CC0000">Email ID: nrpmhss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Pathiyoor<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Pathiyoor</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+15 - History, Economics, Political Science, Philosophy [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,15,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+3 - Arabic
+" align="left">1,2,3</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4057</td>
+                  <td align="left">MTM HSS,VENMANI,ALAPPUZHA <br><font color="#680000">Pin: 689509 <br><font color="#3333FF">Phone No: 04792353920 <br><font color="#CC0000">Email ID: mthssvnmny@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Venmony<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Venmony</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4058</td>
+                  <td align="left">METROPOLITAN HSS,PUTHENKAVU,ALAPPUZHA <br><font color="#680000">Pin: 689123 <br><font color="#3333FF">Phone No: 04792458690 <br><font color="#CC0000">Email ID: metrohssputhencavu@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Chengannoor(M)<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Chengannoor(M)</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4059</td>
+                  <td align="left">DBHSS,CHERIYANADU,ALAPPUZHA <br><font color="#680000">Pin: 689511 <br><font color="#3333FF">Phone No: 04792362559 <br><font color="#CC0000">Email ID: 4059.dbhss.cheriyanad@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Cheriyanadu<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Cheriyanadu</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+20 - History, Economics, Political Science, Psychology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,20,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4060</td>
+                  <td align="left">VHSS,KANICHUKULANGARA, ALAPPUZHA <br><font color="#680000">Pin: 688582 <br><font color="#3333FF">Phone No: 04782863651 <br><font color="#CC0000">Email ID: 04060principal@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Mararikulam Vadakku<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Mararikulam Vadakku</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4061</td>
+                  <td align="left">HOLY FAMILY HSS, MUTTAM,CHERTHALA, ALAPPUZHA <br><font color="#680000">Pin: 688524 <br><font color="#3333FF">Phone No: 0478 2820438 <br><font color="#CC0000">Email ID: holyfamilyhss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Cherthala(M)<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Cherthala(M)</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4062</td>
+                  <td align="left">NSS HSS,PANAVALLI,ALAPPUZHA <br><font color="#680000">Pin: 688526 <br><font color="#3333FF">Phone No: 04782878836 <br><font color="#CC0000">Email ID: nsshss4062@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Panavalli<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Panavalli</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4063</td>
+                  <td align="left">HSS,KANDAMANGALAM,AROOR,ALAPPUZHA <br><font color="#680000">Pin: 688529 <br><font color="#3333FF">Phone No: 04782821258 <br><font color="#CC0000">Email ID: hsskandamangalam@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Kadakkarapally<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Kadakkarapally</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4064</td>
+                  <td align="left">ST AUGESTINE S HSS,AROOR,ALAPPUZHA <br><font color="#680000">Pin: 688534 <br><font color="#3333FF">Phone No: 0478-2873787 <br><font color="#CC0000">Email ID: staugustineshss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Aroor<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Aroor</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+33 - Economics, Gandhian Studies, Communicative English, Computer Applications [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,33,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4065</td>
+                  <td align="left">AB VILASOM HSS,MUHAMMA,ALAPPUZHA <br><font color="#680000">Pin: 688525 <br><font color="#3333FF">Phone No: 04782862194 <br><font color="#CC0000">Email ID: abvhssmuhamma@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Muhamma<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Muhamma</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [2 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4066</td>
+                  <td align="left">NSS HSS,KAVALAM,ALAPPUZHA <br><font color="#680000">Pin: 688506 <br><font color="#3333FF">Phone No: 04772746100 <br><font color="#CC0000">Email ID: nsshsskavalam04066@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Kavalam<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Kavalam</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+28 - History, Economics, Sanskrit Sahitya, Sanskrit Sastra [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,28,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4067</td>
+                  <td align="left">ST GEORGE HSS, MUTTAR, ALAPPUZHA <br><font color="#680000">Pin: 689574 <br><font color="#3333FF">Phone No: 04772219566 <br><font color="#CC0000">Email ID: sgmuttar@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Muttar<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Muttar</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4068</td>
+                  <td align="left">HSS,THIRUVAMBADI,ALAPPUZHA <br><font color="#680000">Pin: 688009 <br><font color="#3333FF">Phone No: 04772230043 <br><font color="#CC0000">Email ID: hss.thiruvampady4068@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [2 Batches] (With CA)
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,36,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4069</td>
+                  <td align="left">HOLY FAMILY HSS,KATTOOR,ALAPPUZHA <br><font color="#680000">Pin: 688522 <br><font color="#3333FF">Phone No: 04772248366 <br><font color="#CC0000">Email ID: holyfamilykattoor@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Mararikulam Thekku<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Mararikulam Thekku</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+">1,11</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4070</td>
+                  <td align="left">KV SANSKRIT HSS,MUTHUKULAM,ALAPPUZHA <br><font color="#680000">Pin: 690506 <br><font color="#3333FF">Phone No: 04792472005 <br><font color="#CC0000">Email ID: kvshss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Muthukulam<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Muthukulam</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="Aided
+1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+28 - History, Economics, Sanskrit Sahitya, Sanskrit Sastra [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+Un-Aided
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,28,39 [Aided]<br>39 [Un-Aided]</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+4 - Sanskrit
+" align="left">1,2,4</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4071</td>
+                  <td align="left">PKKSM HSS,KAYAMKULAM,ALAPPUZHA <br><font color="#680000">Pin: 690502 <br><font color="#3333FF">Phone No: 04792447011 <br><font color="#CC0000">Email ID: pkksmkylm@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Kayamkulam(M)<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Kayamkulam(M)</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+3 - Arabic
+" align="left">1,2,3</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4072</td>
+                  <td align="left">SN TRUST HSS,MARARIKULAM NORTH,ALAPPUZHA <br><font color="#680000">Pin: 688582 <br><font color="#3333FF">Phone No: 04782861986 <br><font color="#CC0000">Email ID: snthsscherthala@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Mararikulam Vadakku<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Mararikulam Vadakku</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+">1,5,11</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4073</td>
+                  <td align="left">SAMAJAM HSS,MUTHUKULAM,ALAPPUZHA <br><font color="#680000">Pin: 690506 <br><font color="#3333FF">Phone No: 04792475588 <br><font color="#CC0000">Email ID: 04073hssmklm@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Muthukulam<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Muthukulam</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+30 - History, Economics, Political Science, Statistics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,30,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+3 - Arabic
+4 - Sanskrit
+" align="left">1,2,3,4</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4074</td>
+                  <td align="left">SREE BHUVANESWARI  HSS, MANNAR, 689622 <br><font color="#680000">Pin: 689622 <br><font color="#3333FF">Phone No: 7902551212 <br><font color="#CC0000">Email ID: 36068alappuzha@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Mannar<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Mannar</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+">1,5</td>
+                  <td align="left">Co-Education</td>
+                  <td title="2 - Hindi
+1 - Malayalam
+" align="left">2,1</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4075</td>
+                  <td align="left">OUR LADY OF MERCY EM HSS, AROOR, 688534 <br><font color="#680000">Pin: 688534 <br><font color="#3333FF">Phone No: 04782875017 <br><font color="#CC0000">Email ID: schoolmercy@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Aroor<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Aroor</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4076</td>
+                  <td align="left">ST. THOMAS HSS, NEERETTUPURAM, 689571 <br><font color="#680000">Pin:  <br><font color="#3333FF">Phone No: 04772219573 <br><font color="#CC0000">Email ID: stneerattupuram@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Thalavadi<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Thalavadi</td> -->
+                  <td align="left"></td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+">1</td>
+                  <td align="left">Co-Education</td>
+                  <td title="2 - Hindi
+1 - Malayalam
+" align="left">2,1</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4077</td>
+                  <td align="left">BISHOP MOORE HSS, AKANATTUKARA, MAVELIKARA, 690110 <br><font color="#680000">Pin: 690110 <br><font color="#3333FF">Phone No: 04792303981 <br><font color="#CC0000">Email ID: bmhss04077@yahoo.co.in</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Thazhakkara<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Thazhakkara</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+">1</td>
+                  <td align="left">Co-Education</td>
+                  <td title="2 - Hindi
+1 - Malayalam
+" align="left">2,1</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4078</td>
+                  <td align="left">CARMEL ACADEMY EM HSS, PAZHAVANGADY, ALAPPUZHA, 688011 <br><font color="#680000">Pin: 688011 <br><font color="#3333FF">Phone No: 0477-2261145 <br><font color="#CC0000">Email ID: 35016alappuzha@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+">1</td>
+                  <td align="left">Co-Education</td>
+                  <td title="2 - Hindi
+1 - Malayalam
+" align="left">2,1</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4079</td>
+                  <td align="left">BETHANY BALIKAMATOM HSS, NANGIARKULANGARA, 690513 <br><font color="#680000">Pin: 690513 <br><font color="#3333FF">Phone No: 04793249692 <br><font color="#CC0000">Email ID: bbghssngra@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Cheppad<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Cheppad</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+">1</td>
+                  <td align="left">Girls</td>
+                  <td title="2 - Hindi
+1 - Malayalam
+" align="left">2,1</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4080</td>
+                  <td align="left">ST. MARY'S GHSS, KAYAMKULAM, 690502 <br><font color="#680000">Pin: 690502 <br><font color="#3333FF">Phone No: 04792446610 <br><font color="#CC0000">Email ID: stmaryshsskylm7@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Kayamkulam(M)<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Kayamkulam(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+9 - Physics, Chemistry, Biology, Psychology [1 Batches]
+">1,9</td>
+                  <td align="left">Girls</td>
+                  <td title="2 - Hindi
+1 - Malayalam
+" align="left">2,1</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4081</td>
+                  <td align="left">SREE VITOBHA HSS, KAYAMKULAM <br><font color="#680000">Pin: 690502 <br><font color="#3333FF">Phone No: 04792447790 <br><font color="#CC0000">Email ID: sreevitobahss04081@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Kayamkulam(M)<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Kayamkulam(M)</td> -->
+                  <td align="left"></td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="2 - Hindi
+1 - Malayalam
+" align="left">2,1</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4082</td>
+                  <td align="left">VHSS, CHATHIYARA, THAMARAKULAM, 690530 <br><font color="#680000">Pin: 690530 <br><font color="#3333FF">Phone No: 04792370677 <br><font color="#CC0000">Email ID: 4082hsschathiyara@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Mavelikkara Thamarakulam<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Mavelikkara Thamarakulam</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+">1</td>
+                  <td align="left">Co-Education</td>
+                  <td title="2 - Hindi
+4 - Sanskrit
+1 - Malayalam
+" align="left">2,4,1</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4084</td>
+                  <td align="left">ST. ANNE'S GHSS, ANGADIKKAL, CHENGANNUR, 689123 <br><font color="#680000">Pin: 689123 <br><font color="#3333FF">Phone No: 04792450823 <br><font color="#CC0000">Email ID: stanneshsschengannur@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Chengannoor(M)<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Chengannoor(M)</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+">1</td>
+                  <td align="left">Girls</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4085</td>
+                  <td align="left">NADUVATTOM HSS, PALLIPADU, 690512 <br><font color="#680000">Pin: 690512 <br><font color="#3333FF">Phone No: 04792406451 <br><font color="#CC0000">Email ID: naduvattomhss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Pallipad<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Pallipad</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+">1</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4088</td>
+                  <td align="left">GOVT. HSS, THIRUNELOOR, CHERTHALA, ALAPPUZHA <br><font color="#680000">Pin: 688541 <br><font color="#3333FF">Phone No: 04782820938 <br><font color="#CC0000">Email ID: ghssthirunalloor4088@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Chennam Pallipuram<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Chennam Pallipuram</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4089</td>
+                  <td align="left">GOVT. HSS, CHERTHALA SOUTH, ALAPPUZHA <br><font color="#680000">Pin: 688539 <br><font color="#3333FF">Phone No: 9446637215 <br><font color="#CC0000">Email ID: ghsscherthalasouth@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Cherthala Thekku<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Cherthala Thekku</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4090</td>
+                  <td align="left">VAYALAR RAMA VARMA MEMORIAL  GOVT. HSS, VAYALAR, ALAPPUZHA <br><font color="#680000">Pin: 688536 <br><font color="#3333FF">Phone No: 04782595013 <br><font color="#CC0000">Email ID: vrvmghss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Vayalar<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Vayalar</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With AFS)
+">1,38</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4091</td>
+                  <td align="left">GOVT. VVHSS, KODENTHURUTHU, ALAPPUZHA <br><font color="#680000">Pin: 688533 <br><font color="#3333FF">Phone No: 04782560540 <br><font color="#CC0000">Email ID: gvvhsskodamthuruth@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Kodamthuruthu<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Kodamthuruthu</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With AFS)
+">1,38</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4092</td>
+                  <td align="left">GOVT. HSS, RAMAPURAM, KEERIKKAD, ALAPPUZHA <br><font color="#680000">Pin: 690508 <br><font color="#3333FF">Phone No: 04792476075 <br><font color="#CC0000">Email ID: principalghssrpm@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Pathiyoor<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Pathiyoor</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+">1,38</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4093</td>
+                  <td align="left">GOVT. BHSS, MAVELIKKARA, ALAPPUZHA <br><font color="#680000">Pin: 690101 <br><font color="#3333FF">Phone No: 04792341063 <br><font color="#CC0000">Email ID: govt.boys.hss.mavelikkara@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Mavelikkara(M)<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Mavelikkara(M)</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+36 - Business Studies, Accountancy, Economics, Mathematics [1 Batches] (With CA)
+">1,5,36</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4094</td>
+                  <td align="left">K.K.KUNCHU PILLAI MEMORIAL HSS, AMBALAPPUZHA, ALAPPUZHA <br><font color="#680000">Pin: 688561 <br><font color="#3333FF">Phone No: 9446465243 <br><font color="#CC0000">Email ID: ghss4094@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Ambalapuzha Thekku<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Ambalapuzha Thekku</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4095</td>
+                  <td align="left">GOVT. GIRLS HSS, ALAPPUZHA <br><font color="#680000">Pin: 688011 <br><font color="#3333FF">Phone No: 047722239325 <br><font color="#CC0000">Email ID: govtghssalp@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+37 - Business Studies, Accountancy, Economics,Statistics [1 Batches] (With CA)
+">1,37</td>
+                  <td align="left">Girls</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4096</td>
+                  <td align="left">GOVT. VHSS, ARYAD, ALAPPUZHA <br><font color="#680000">Pin: 688006 <br><font color="#3333FF">Phone No: 04772235694 <br><font color="#CC0000">Email ID: aryadgvhss04096@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+">1,38</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4097</td>
+                  <td align="left">GOVT. HSS, THALAVADY, KUTTANAD, ALAPPUZHA <br><font color="#680000">Pin: 689572 <br><font color="#3333FF">Phone No: 04772210972 <br><font color="#CC0000">Email ID: ghsstdy@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Thalavadi<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Thalavadi</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+">1,38</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4098</td>
+                  <td align="left">GOVT. MOHAMMADENS GIRLS HSS, ALAPPUZHA <br><font color="#680000">Pin: 688001 <br><font color="#3333FF">Phone No: 04772238177 <br><font color="#CC0000">Email ID: govtmuhammaden@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+37 - Business Studies, Accountancy, Economics,Statistics [1 Batches] (With CA)
+">1,37</td>
+                  <td align="left">Girls</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4099</td>
+                  <td align="left">GOVT. HSS, THANNEERMUKKAM, ALAPPUZHA <br><font color="#680000">Pin: 688527 <br><font color="#3333FF">Phone No: 04782584440 <br><font color="#CC0000">Email ID: ghssthanneermukkom@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Thanneermukkom<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Thanneermukkom</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+">1,5,11</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4100</td>
+                  <td align="left"> GOVT SVHSS, KUDASANAD,ALAPPUZHA <br><font color="#680000">Pin: 689501 <br><font color="#3333FF">Phone No: 04734-250777 <br><font color="#CC0000">Email ID: 04100school@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Palamel<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Palamel</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4101</td>
+                  <td align="left">GOVT. HSS, VALIAZHEEKAL ALAPPUZHA <br><font color="#680000">Pin: 690535 <br><font color="#3333FF">Phone No: 9995963312 <br><font color="#CC0000">Email ID: principalvaliazheekal4101@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Arattupuzha<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Arattupuzha</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+">1,38</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4102</td>
+                  <td align="left">SN TRUST HSS, CHERIYANAD, ALAPPUZHA <br><font color="#680000">Pin: 689508 <br><font color="#3333FF">Phone No: 04792362716 <br><font color="#CC0000">Email ID: snthsschengannurala@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Cheriyanadu<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Cheriyanadu</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4103</td>
+                  <td align="left">SN TRUST HSS, PALLIPPAD, ALAPPUZHA <br><font color="#680000">Pin: 690513 <br><font color="#3333FF">Phone No: 04792412521 <br><font color="#CC0000">Email ID: 04103principal@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Backward</td>
+                  <td align="left">Pallipad<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Pallipad</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [2 Batches]
+11 - History, Economics, Political Science, Sociology [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,11,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4104</td>
+                  <td align="left">TECHNICAL HSS, IHRD,PALLIPURAM P.O,CHERTHALA,ALAPP, 688541 <br><font color="#680000">Pin: 688541 <br><font color="#3333FF">Phone No: 04782552828 <br><font color="#CC0000">Email ID: thsscherthala.ihrd@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Technical</td>
+                  <td align="left">Cherthala(M)<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Cherthala(M)</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+40 - Physics,Chemistry,Mathematics,Electronic Systems [2 Batches]
+">1,40</td>
+                  <td align="left">Co-Education</td>
+                  <td title="13 - Computer Science and Information Technology
+" align="left">13</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4105</td>
+                  <td align="left">CBM HSS, NOORANAD, ALAPPUZHA <br><font color="#680000">Pin: 690504 <br><font color="#3333FF">Phone No: 04792387582 <br><font color="#CC0000">Email ID: cbmhssnrnd@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Palamel<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Palamel</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4107</td>
+                  <td align="left">MODEL RESIDENTIAL HSS, VADACKAL(PO), PUNNAPRA, Ist yr only, 688 003 <br><font color="#680000">Pin: 688003 <br><font color="#3333FF">Phone No: 04772268018 <br><font color="#CC0000">Email ID: 4107alappuzha@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Residential</td>
+                  <td align="left">Alappuzha(M)<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Alappuzha(M)</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+">1</td>
+                  <td align="left">Girls</td>
+                  <td title="1 - Malayalam
+" align="left">1</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4108</td>
+                  <td align="left">Mahatma Higher Secondary School for Boys, Chennithala, Alappuzha <br><font color="#680000">Pin: 690105 <br><font color="#3333FF">Phone No: 04792324423 <br><font color="#CC0000">Email ID: mbhss12@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Chennithala Thriperunthara<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Chennithala Thriperunthara</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4109</td>
+                  <td align="left">Govt.HSS, Kakkazhom <br><font color="#680000">Pin: 688005 <br><font color="#3333FF">Phone No: 9061723528 <br><font color="#CC0000">Email ID: 4109ghsskakkazham@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Ambalapuzha Vadakku<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Ambalapuzha Vadakku</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4110</td>
+                  <td align="left">GOVT HSS , PULIYOOR <br><font color="#680000">Pin: 689510 <br><font color="#3333FF">Phone No: 04792361105 <br><font color="#CC0000">Email ID: ghspuliyoor@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Puliyoor<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Puliyoor</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+" align="left">1</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4111</td>
+                  <td align="left">Govt.HSS, Paravoor <br><font color="#680000">Pin: 688014 <br><font color="#3333FF">Phone No: 9446708114 <br><font color="#CC0000">Email ID: govthssparavoor4111@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Punnapra Vadakku<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Punnapra Vadakku</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Ambalapuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4112</td>
+                  <td align="left">Govt.HSS, Thevarvattom Poochakkal <br><font color="#680000">Pin: 688526 <br><font color="#3333FF">Phone No: 04782532046 <br><font color="#CC0000">Email ID: ghssthevarvattom4112@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Thyckattusseri<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Thyckattusseri</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+" align="left">1</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4113</td>
+                  <td align="left">GHSS Veeyapuram <br><font color="#680000">Pin: 690514 <br><font color="#3333FF">Phone No: 04792319770 <br><font color="#CC0000">Email ID: princpalghss04113@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Government</td>
+                  <td align="left">Veeyapuram<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Veeyapuram</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4114</td>
+                  <td align="left">Lutheran HSS, South Aryad <br><font color="#680000">Pin: 688006 <br><font color="#3333FF">Phone No: 04772258118 <br><font color="#CC0000">Email ID: 04114alappuzha@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Ariyad<br><font color="#3333FF">Ambalappuzha</font></td>
+                  <!-- <td align="left">Ariyad</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Alappuzha</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4115</td>
+                  <td align="left">Devi Vilasom HSS, Kandankeri <br><font color="#680000">Pin: 689573 <br><font color="#3333FF">Phone No: 9447781779 <br><font color="#CC0000">Email ID: dvhss4115@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Champakkulam<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Champakkulam</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4116</td>
+                  <td align="left">CKHSS, Cheppad <br><font color="#680000">Pin: 690507 <br><font color="#3333FF">Phone No: 04792474684 <br><font color="#CC0000">Email ID: 4116ckhss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Cheppad<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Cheppad</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4117</td>
+                  <td align="left">HIGHER SECONDARY SCHOOL, Chettikulangara  <br><font color="#680000">Pin: 690106 <br><font color="#3333FF">Phone No: 7510444260 <br><font color="#CC0000">Email ID: hssctk2014@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Chettikulangara<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Chettikulangara</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4118</td>
+                  <td align="left">St.Thomas HSS, Karthikappally <br><font color="#680000">Pin: 690516 <br><font color="#3333FF">Phone No: 04792485488 <br><font color="#CC0000">Email ID: stthomashss4118@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Chingoli<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Chingoli</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">5,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4119</td>
+                  <td align="left">St.Raphel's HSS ,Ezhupunna <br><font color="#680000">Pin: 688537 <br><font color="#3333FF">Phone No: 04782879282 <br><font color="#CC0000">Email ID: 4119alappuzha@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Ezhupunna<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Ezhupunna</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4120</td>
+                  <td align="left">Kopparathu HSS, Puthiyavila <br><font color="#680000">Pin: 690531 <br><font color="#3333FF">Phone No: 04792433730 <br><font color="#CC0000">Email ID: khssp2014@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Kandalloor<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Kandalloor</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4121</td>
+                  <td align="left">Viswabharathi Model HSS, Krishnapuram <br><font color="#680000">Pin: 690533 <br><font color="#3333FF">Phone No: 04792438801 <br><font color="#CC0000">Email ID: vbmhsskylm@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Krishnapuram<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Krishnapuram</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Kayamkulam</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4122</td>
+                  <td align="left">KKK VM HSS, Pothappally <br><font color="#680000">Pin: 690548 <br><font color="#3333FF">Phone No: 9447506084 <br><font color="#CC0000">Email ID: 4122hss@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Kumarapuram<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Kumarapuram</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="5 - Physics, Chemistry, Mathematics, Computer Science [1 Batches]
+38 - Business Studies, Accountancy, Economics,Political Science [1 Batches] (With CA)
+">5,38</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4123</td>
+                  <td align="left">AJ Memorial HSS, Kainady <br><font color="#680000">Pin: 686534 <br><font color="#3333FF">Phone No: 04772710153 <br><font color="#CC0000">Email ID: ajjohnmhsskainady@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided Minority</td>
+                  <td align="left">Neelamperoor<br><font color="#3333FF">Kuttanad</font></td>
+                  <!-- <td align="left">Neelamperoor</td> -->
+                  <td align="left">Kuttanadu</td>
+                  <td align="left">Kuttanad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4124</td>
+                  <td align="left">SV HSS, Pandanadu <br><font color="#680000">Pin: 689506 <br><font color="#3333FF">Phone No: 04792464642 <br><font color="#CC0000">Email ID: svhsspnd@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Pandanad<br><font color="#3333FF">Chengannoor</font></td>
+                  <!-- <td align="left">Pandanad</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Chengannur</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4125</td>
+                  <td align="left">MKAM HSS Pallana <br><font color="#680000">Pin: 690515 <br><font color="#3333FF">Phone No: 04772297006 <br><font color="#CC0000">Email ID: mkamhss4125@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Thrikkunnapuzha<br><font color="#3333FF">Karthikappally</font></td>
+                  <!-- <td align="left">Thrikkunnapuzha</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Haripad</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4126</td>
+                  <td align="left">Valamangalam Service Co-op.society HSS  <br><font color="#680000">Pin: 688532 <br><font color="#3333FF">Phone No: 04782562608 <br><font color="#CC0000">Email ID: scshss4126@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Thuravoor<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Thuravoor</td> -->
+                  <td align="left">Cherthala</td>
+                  <td align="left">Aroor</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#F0EBF1" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#F0EBF1'">
+                  <td align="center">4127</td>
+                  <td align="left">NSS HSS, KURATHIKAD , ALAPPUZHA <br><font color="#680000">Pin: 690107 <br><font color="#3333FF">Phone No: 04792328444 <br><font color="#CC0000">Email ID: nsshsskurathikadu@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Aided General</td>
+                  <td align="left">Mavelikkara Thekkekara<br><font color="#3333FF">Mavelikkara</font></td>
+                  <!-- <td align="left">Mavelikkara Thekkekara</td> -->
+                  <td align="left">Mavelikkara</td>
+                  <td align="left">Mavelikara</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                                
+                <tr bgcolor="#f4f4f4" onmouseover="this.style.backgroundColor='#FDCFC4'" onmouseout="this.style.backgroundColor='#f4f4f4'">
+                  <td align="center">4301</td>
+                  <td align="left">MOTHER TERESA HIGHER SECONDARY SCHOOL, MUHAMMA P.O., ALAPPUZHA - 688525 <br><font color="#680000">Pin: 688525 <br><font color="#3333FF">Phone No: 7594054394 <br><font color="#CC0000">Email ID: mthssmuhamma@gmail.com</font><br></font></font></td>
+                  
+                  <td align="left">Un-Aided</td>
+                  <td align="left">Muhamma<br><font color="#3333FF">Cherthala</font></td>
+                  <!-- <td align="left">Muhamma</td> -->
+                  <td align="left">Alappuzha</td>
+                  <td align="left">Cherthala</td>
+                  <td align="left" title="1 - Physics, Chemistry, Biology,Mathematics [1 Batches]
+39 - Business Studies, Accountancy, Economics,Computer Applications [1 Batches] (With CA)
+">1,39</td>
+                  <td align="left">Co-Education</td>
+                  <td title="1 - Malayalam
+2 - Hindi
+" align="left">1,2</td>
+                </tr>
+                              </tbody>
+            </table>
+          </div>
+                  <script type="text/javascript">
+        //Change the selector if needed
+        var $table = $('table.schoolListClass'),
+        $bodyCells = $table.find('tbody tr:first').children(),
+        colWidth;
+
+        // Adjust the width of thead cells when window resizes
+        $(window).resize(function() {
+          // Get the tbody columns width array
+          colWidth = $bodyCells.map(function() {
+            return $(this).width();
+          }).get();
+
+          // Set the width of thead columns
+          $table.find('thead tr').children().each(function(i, v) {
+            $(v).width(colWidth[i]);
+          });
+        }).resize();
+        </script>
+</body></html>

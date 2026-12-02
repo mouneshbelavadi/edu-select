@@ -23,6 +23,8 @@ export const translations: Record<string, [string, string]> = {
   'My Dashboard & Saved Colleges': ['मेरा डैशबोर्ड और सहेजे गए कॉलेज', 'ನನ್ನ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ಮತ್ತು ಉಳಿಸಿದ ಕಾಲೇಜುಗಳು'],
   'PUC Colleges (6,400+)': ['PUC कॉलेज (6,400+)', 'PUC ಕಾಲೇಜುಗಳು (6,400+)'],
   'Karnataka PUC Colleges (6,400+)': ['Karnataka PUC कॉलेज (6,400+)', 'Karnataka PUC ಕಾಲೇಜುಗಳು (6,400+)'],
+  'Pan India PU Colleges (6,600+)': ['पैन इंडिया PU कॉलेज (6,600+)', 'ಪ್ಯಾನ್ ಇಂಡಿಯಾ PU ಕಾಲೇಜುಗಳು (6,600+)'],
+  'Pan India PU Colleges': ['पैन इंडिया PU कॉलेज', 'ಪ್ಯಾನ್ ಇಂಡಿಯಾ PU ಕಾಲೇಜುಗಳು'],
   'Medical & Allied Seats': ['चिकित्सा और संबद्ध सीटें', 'ವೈದ್ಯಕೀಯ ಮತ್ತು ಸಂಬಂಧಿತ ಸೀಟುಗಳು'],
   'Medical & Allied Health Seats': ['चिकित्सा और संबद्ध स्वास्थ्य सीटें', 'ವೈದ್ಯಕೀಯ ಮತ್ತು ಸಂಬಂಧಿತ ಆರೋಗ್ಯ ಸೀಟುಗಳು'],
   'State admissions guides': ['राज्य प्रवेश मार्गदर्शिकाएँ', 'ರಾಜ್ಯ ಪ್ರವೇಶ ಮಾರ್ಗದರ್ಶಿಗಳು'],
@@ -337,6 +339,16 @@ export const translations: Record<string, [string, string]> = {
   ],
   'Privacy and deletion requests': ['गोपनीयता और डेटा हटाने के अनुरोध', 'ಗೌಪ್ಯತೆ ಮತ್ತು ಅಳಿಸುವಿಕೆ ವಿನಂತಿಗಳು'],
   'Prediction disclaimer': ['अनुमान अस्वीकरण', 'ಅಂದಾಜು ಹಕ್ಕು ನಿರಾಕರಣೆ'],
+  '28 State Guides': ['28 राज्य गाइड', '28 ರಾಜ್ಯ ಮಾರ್ಗದರ್ಶಿಗಳು'],
+  'State Admissions Guides (28)': ['राज्य प्रवेश गाइड (28)', 'ರಾಜ್ಯ ಪ್ರವೇಶ ಮಾರ್ಗದರ್ಶಿಗಳು (28)'],
+  'All 28 States': ['सभी 28 राज्य', 'ಎಲ್ಲಾ 28 ರಾಜ್ಯಗಳು'],
+  'All 28 State Guides': ['सभी 28 राज्य गाइड', 'ಎಲ್ಲಾ 28 ರಾಜ್ಯ ಮಾರ್ಗದರ್ಶಿಗಳು'],
+  'Indian State': ['भारतीय राज्य', 'ಭಾರತೀಯ ರಾಜ್ಯ'],
+  'Home State': ['गृह राज्य', 'ತವರು ರಾಜ್ಯ'],
+  'State': ['राज्य', 'ರಾಜ್ಯ'],
+  'Search Indian State': ['भारतीय राज्य खोजें', 'ಭಾರತೀಯ ರಾಜ್ಯವನ್ನು ಹುಡುಕಿ'],
+  'Find State': ['राज्य खोजें', 'ರಾಜ್ಯವನ್ನು ಹುಡುಕಿ'],
+  'Open State Guide →': ['राज्य गाइड खोलें →', 'ರಾಜ್ಯ ಮಾರ್ಗದರ್ಶಿ ತೆರೆಯಿರಿ →'],
 };
 
 export function translate(text: string, locale: Locale): string {

@@ -1,0 +1,62 @@
+{
+  "items": [
+    {
+      "id": "law-rj-stg-0001-national-law-university-jodhpur",
+      "name": "National Law University Jodhpur",
+      "category": "law",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "city": "Jodhpur",
+      "district": null,
+      "pincode": null,
+      "type": null,
+      "affiliation": null,
+      "website": "https://nlujodhpur.ac.in",
+      "email": null,
+      "phone": null,
+      "establishedYear": null,
+      "coursesOffered": [
+        "LLB",
+        "LLM"
+      ],
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "lat": 26.26841,
+      "lng": 73.00594,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4210111489",
+      "fetchedAt": "2026-12-02T15:48:44.936312+00:00"
+    },
+    {
+      "id": "law-official-b7d52bf83763fe5593",
+      "name": "Manipal University Jaipur",
+      "category": "law",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "city": "Jaipur",
+      "district": null,
+      "pincode": null,
+      "type": null,
+      "affiliation": null,
+      "website": null,
+      "email": null,
+      "phone": null,
+      "establishedYear": null,
+      "coursesOffered": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "lat": null,
+      "lng": null,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0749.pdf",
+      "fetchedAt": "2026-12-02T20:20:23.523787+00:00",
+      "officialRecordId": "IR-L-U-0749",
+      "nirfRank2025": 32,
+      "nirfBand2025": null,
+      "enrichOnly": true,
+      "officialEvidence": true
+    }
+  ]
+}

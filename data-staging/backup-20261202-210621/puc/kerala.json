@@ -1,0 +1,552 @@
+{
+  "meta": {
+    "category": "puc",
+    "label": "Pre-University (PU / 11th-12th)",
+    "state": "Kerala",
+    "stateSlug": "kerala",
+    "count": 27,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "puc-kl-001-cottonhill",
+      "code": "KL-DHSE-001",
+      "name": "Government Girls Higher Secondary School, Cotton Hill",
+      "district": "Thiruvananthapuram",
+      "city": "Thiruvananthapuram",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-001-cottonhill",
+      "slug": "government-girls-higher-secondary-school-cotton-hill-thiruvananthapuram"
+    },
+    {
+      "id": "puc-kl-002-smv",
+      "code": "KL-DHSE-002",
+      "name": "Sree Moola Vilasam (SMV) Government Model Higher Secondary School",
+      "district": "Thiruvananthapuram",
+      "city": "Thiruvananthapuram",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-002-smv",
+      "slug": "sree-moola-vilasam-smv-government-model-higher-secondary-school-thiruvananthapuram"
+    },
+    {
+      "id": "puc-kl-003-stmarys",
+      "code": "KL-DHSE-003",
+      "name": "St. Mary's Higher Secondary School, Pattom",
+      "district": "Thiruvananthapuram",
+      "city": "Thiruvananthapuram",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-003-stmarys",
+      "slug": "st-mary-s-higher-secondary-school-pattom-thiruvananthapuram"
+    },
+    {
+      "id": "puc-kl-004-srv",
+      "code": "KL-DHSE-004",
+      "name": "SRV Government Higher Secondary School, Ernakulam",
+      "district": "Ernakulam",
+      "city": "Ernakulam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-004-srv",
+      "slug": "srv-government-higher-secondary-school-ernakulam"
+    },
+    {
+      "id": "puc-kl-005-thrissur",
+      "code": "KL-DHSE-005",
+      "name": "Government Model Higher Secondary School for Boys, Thrissur",
+      "district": "Thrissur",
+      "city": "Thrissur",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-005-thrissur",
+      "slug": "government-model-higher-secondary-school-for-boys-thrissur-thrissur"
+    },
+    {
+      "id": "puc-kl-006-nadakkavu",
+      "code": "KL-DHSE-006",
+      "name": "Government Vocational Higher Secondary School for Girls, Nadakkavu",
+      "district": "Kozhikode",
+      "city": "Kozhikode",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-006-nadakkavu",
+      "slug": "government-vocational-higher-secondary-school-for-girls-nadakkavu-kozhikode"
+    },
+    {
+      "id": "puc-kl-007-pmghss",
+      "code": "KL-DHSE-007",
+      "name": "Pandit Motilal Government Higher Secondary School (PMGHSS), Palakkad",
+      "district": "Palakkad",
+      "city": "Palakkad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-007-pmghss",
+      "slug": "pandit-motilal-government-higher-secondary-school-pmghss-palakkad-palakkad"
+    },
+    {
+      "id": "puc-kl-008-kannur",
+      "code": "KL-DHSE-008",
+      "name": "Government Town Higher Secondary School, Kannur",
+      "district": "Kannur",
+      "city": "Kannur",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-008-kannur",
+      "slug": "government-town-higher-secondary-school-kannur-kannur"
+    },
+    {
+      "id": "puc-kl-009-baker",
+      "code": "KL-DHSE-009",
+      "name": "Baker Memorial Girls Higher Secondary School, Kottayam",
+      "district": "Kottayam",
+      "city": "Kottayam",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-009-baker",
+      "slug": "baker-memorial-girls-higher-secondary-school-kottayam-kottayam"
+    },
+    {
+      "id": "puc-kl-010-model-boys-thevally",
+      "code": "KL-DHSE-010",
+      "name": "Government Model Boys Higher Secondary School, Thevally",
+      "district": "Kollam",
+      "city": "Kollam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-010-model-boys-thevally",
+      "slug": "government-model-boys-higher-secondary-school-thevally-kollam"
+    },
+    {
+      "id": "puc-kl-011-ghss-karunagappally",
+      "code": "KL-DHSE-011",
+      "name": "Government Higher Secondary School, Karunagappally",
+      "district": "Kollam",
+      "city": "Kollam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-011-ghss-karunagappally",
+      "slug": "government-higher-secondary-school-karunagappally-kollam"
+    },
+    {
+      "id": "puc-kl-012-gmhss-ambalappuzha",
+      "code": "KL-DHSE-012",
+      "name": "Government Model Higher Secondary School, Ambalappuzha",
+      "district": "Alappuzha",
+      "city": "Alappuzha",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-012-gmhss-ambalappuzha",
+      "slug": "government-model-higher-secondary-school-ambalappuzha-alappuzha"
+    },
+    {
+      "id": "puc-kl-013-gmbhss-harippad",
+      "code": "KL-DHSE-013",
+      "name": "Government Model Boys Higher Secondary School, Harippad",
+      "district": "Alappuzha",
+      "city": "Alappuzha",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-013-gmbhss-harippad",
+      "slug": "government-model-boys-higher-secondary-school-harippad-alappuzha"
+    },
+    {
+      "id": "puc-kl-014-gbhss-pathanamthitta",
+      "code": "KL-DHSE-014",
+      "name": "Government Boys Higher Secondary School, Pathanamthitta",
+      "district": "Pathanamthitta",
+      "city": "Pathanamthitta",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-014-gbhss-pathanamthitta",
+      "slug": "government-boys-higher-secondary-school-pathanamthitta"
+    },
+    {
+      "id": "puc-kl-015-ghss-adoor",
+      "code": "KL-DHSE-015",
+      "name": "Government Higher Secondary School, Adoor",
+      "district": "Pathanamthitta",
+      "city": "Pathanamthitta",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-015-ghss-adoor",
+      "slug": "government-higher-secondary-school-adoor-pathanamthitta"
+    },
+    {
+      "id": "puc-kl-016-ghss-munnar",
+      "code": "KL-DHSE-016",
+      "name": "Government Higher Secondary School, Munnar",
+      "district": "Idukki",
+      "city": "Idukki",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-016-ghss-munnar",
+      "slug": "government-higher-secondary-school-munnar-idukki"
+    },
+    {
+      "id": "puc-kl-017-ghss-kattappana",
+      "code": "KL-DHSE-017",
+      "name": "Government Higher Secondary School, Kattappana",
+      "district": "Idukki",
+      "city": "Idukki",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-017-ghss-kattappana",
+      "slug": "government-higher-secondary-school-kattappana-idukki"
+    },
+    {
+      "id": "puc-kl-018-ghss-manjeri",
+      "code": "KL-DHSE-018",
+      "name": "Government Higher Secondary School, Manjeri",
+      "district": "Malappuram",
+      "city": "Malappuram",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-018-ghss-manjeri",
+      "slug": "government-higher-secondary-school-manjeri-malappuram"
+    },
+    {
+      "id": "puc-kl-019-ghss-perinthalmanna",
+      "code": "KL-DHSE-019",
+      "name": "Government Higher Secondary School, Perinthalmanna",
+      "district": "Malappuram",
+      "city": "Malappuram",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-019-ghss-perinthalmanna",
+      "slug": "government-higher-secondary-school-perinthalmanna-malappuram"
+    },
+    {
+      "id": "puc-kl-020-ghss-meenangadi",
+      "code": "KL-DHSE-020",
+      "name": "Government Higher Secondary School, Meenangadi",
+      "district": "Wayanad",
+      "city": "Wayanad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-020-ghss-meenangadi",
+      "slug": "government-higher-secondary-school-meenangadi-wayanad"
+    },
+    {
+      "id": "puc-kl-021-ghss-kalpetta",
+      "code": "KL-DHSE-021",
+      "name": "Government Higher Secondary School, Kalpetta",
+      "district": "Wayanad",
+      "city": "Wayanad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-021-ghss-kalpetta",
+      "slug": "government-higher-secondary-school-kalpetta-wayanad"
+    },
+    {
+      "id": "puc-kl-022-ghss-mananthavady",
+      "code": "KL-DHSE-022",
+      "name": "Government Higher Secondary School, Mananthavady",
+      "district": "Wayanad",
+      "city": "Wayanad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-022-ghss-mananthavady",
+      "slug": "government-higher-secondary-school-mananthavady-wayanad"
+    },
+    {
+      "id": "puc-kl-023-ghss-kasaragod",
+      "code": "KL-DHSE-023",
+      "name": "Government Higher Secondary School, Kasaragod",
+      "district": "Kasaragod",
+      "city": "Kasaragod",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-023-ghss-kasaragod",
+      "slug": "government-higher-secondary-school-kasaragod"
+    },
+    {
+      "id": "puc-kl-024-ghss-periye",
+      "code": "KL-DHSE-024",
+      "name": "Government Higher Secondary School, Periye",
+      "district": "Kasaragod",
+      "city": "Kasaragod",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-024-ghss-periye",
+      "slug": "government-higher-secondary-school-periye-kasaragod"
+    },
+    {
+      "id": "puc-kl-025-ghss-punalur",
+      "code": "KL-DHSE-025",
+      "name": "Government Higher Secondary School, Punalur",
+      "district": "Kollam",
+      "city": "Kollam",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-025-ghss-punalur",
+      "slug": "government-higher-secondary-school-punalur-kollam"
+    },
+    {
+      "id": "puc-kl-026-ghss-konni",
+      "code": "KL-DHSE-026",
+      "name": "Government Higher Secondary School, Konni",
+      "district": "Pathanamthitta",
+      "city": "Pathanamthitta",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-026-ghss-konni",
+      "slug": "government-higher-secondary-school-konni-pathanamthitta"
+    },
+    {
+      "id": "puc-kl-027-ghss-sultan-bathery",
+      "code": "KL-DHSE-027",
+      "name": "Government Higher Secondary School, Sultan Bathery",
+      "district": "Wayanad",
+      "city": "Wayanad",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Kerala DHSE (+2)",
+      "category": "puc",
+      "state": "Kerala",
+      "stateSlug": "kerala",
+      "uid": "puc:kerala:puc-kl-027-ghss-sultan-bathery",
+      "slug": "government-higher-secondary-school-sultan-bathery-wayanad"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:45:40.127Z"
+  },
+  "items": [
+    {
+      "id": "agri-mh-001-mpkv",
+      "code": "MH-AGRI-001",
+      "name": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri",
+      "city": "Rahuri",
+      "course": "B.Sc.(Hons) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "MHT-CET / MCAER",
+      "coursesOffered": [
+        "B.Sc.(Hons) Agriculture",
+        "B.Sc.(Hons) Horticulture",
+        "B.Tech Agricultural Engineering"
+      ],
+      "officialWebsite": "https://mpkv.ac.in",
+      "category": "agriculture-veterinary",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "agriculture-veterinary:maharashtra:agri-mh-001-mpkv",
+      "slug": "mahatma-phule-krishi-vidyapeeth-mpkv-rahuri-rahuri"
+    },
+    {
+      "id": "agri-mh-002-pdkv",
+      "code": "MH-AGRI-002",
+      "name": "Dr. Panjabrao Deshmukh Krishi Vidyapeeth (PDKV), Akola",
+      "city": "Akola",
+      "course": "B.Sc.(Hons) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "MHT-CET / MCAER",
+      "coursesOffered": [
+        "B.Sc.(Hons) Agriculture",
+        "B.Sc.(Hons) Forestry",
+        "B.Tech Agricultural Engineering"
+      ],
+      "officialWebsite": "https://www.pdkv.ac.in",
+      "category": "agriculture-veterinary",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "agriculture-veterinary:maharashtra:agri-mh-002-pdkv",
+      "slug": "dr-panjabrao-deshmukh-krishi-vidyapeeth-pdkv-akola-akola"
+    },
+    {
+      "id": "agri-mh-003-vnmkv",
+      "code": "MH-AGRI-003",
+      "name": "Vasantrao Naik Marathwada Krishi Vidyapeeth (VNMKV), Parbhani",
+      "city": "Parbhani",
+      "course": "B.Sc.(Hons) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "MHT-CET / MCAER",
+      "coursesOffered": [
+        "B.Sc.(Hons) Agriculture",
+        "B.Tech Food Technology",
+        "B.Sc.(Hons) Horticulture"
+      ],
+      "officialWebsite": "https://www.vnmkv.ac.in",
+      "category": "agriculture-veterinary",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "agriculture-veterinary:maharashtra:agri-mh-003-vnmkv",
+      "slug": "vasantrao-naik-marathwada-krishi-vidyapeeth-vnmkv-parbhani-parbhani"
+    },
+    {
+      "id": "agri-mh-004-bskkv",
+      "code": "MH-AGRI-004",
+      "name": "Dr. Balasaheb Sawant Konkan Krishi Vidyapeeth (DBSKKV), Dapoli",
+      "city": "Dapoli",
+      "course": "B.Sc.(Hons) Agriculture",
+      "discipline": "Agriculture",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "MHT-CET / MCAER",
+      "coursesOffered": [
+        "B.Sc.(Hons) Agriculture",
+        "B.F.Sc. Fisheries",
+        "B.Tech Agricultural Engineering"
+      ],
+      "officialWebsite": "https://www.dbskkv.org",
+      "category": "agriculture-veterinary",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "agriculture-veterinary:maharashtra:agri-mh-004-bskkv",
+      "slug": "dr-balasaheb-sawant-konkan-krishi-vidyapeeth-dbskkv-dapoli-dapoli"
+    },
+    {
+      "id": "agri-mh-005-mafsu",
+      "code": "MH-AGRI-005",
+      "name": "Maharashtra Animal and Fishery Sciences University (MAFSU), Nagpur",
+      "city": "Nagpur",
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary",
+      "managementType": "Government (State Veterinary University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "B.V.Sc. & A.H.",
+        "B.Tech Dairy Technology",
+        "B.F.Sc."
+      ],
+      "officialWebsite": "https://mafsu.ac.in",
+      "category": "agriculture-veterinary",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "agriculture-veterinary:maharashtra:agri-mh-005-mafsu",
+      "slug": "maharashtra-animal-and-fishery-sciences-university-mafsu-nagpur-nagpur"
+    },
+    {
+      "id": "agri-mh-006-mvc",
+      "code": "MH-AGRI-006",
+      "name": "Mumbai Veterinary College (MAFSU), Parel, Mumbai",
+      "city": "Mumbai",
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "B.V.Sc. & A.H.",
+        "M.V.Sc.",
+        "Ph.D."
+      ],
+      "officialWebsite": "https://admissions.mafsu.ac.in",
+      "category": "agriculture-veterinary",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "agriculture-veterinary:maharashtra:agri-mh-006-mvc",
+      "slug": "mumbai-veterinary-college-mafsu-parel-mumbai-mumbai"
+    }
+  ]
+}

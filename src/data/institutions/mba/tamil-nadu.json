@@ -1,0 +1,1034 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Tamil Nadu",
+    "stateSlug": "tamil-nadu",
+    "count": 47,
+    "updatedAt": "2026-12-02T14:20:00.000Z"
+  },
+  "items": [
+    {
+      "id": "mba-tn-001-iim-trichy",
+      "uid": "mba:tamil-nadu:mba-tn-001-iim-trichy",
+      "slug": "mba-tn-indian-institute-of-management-iim-tiruchirappalli",
+      "code": "MBA-TN-01",
+      "name": "Indian Institute of Management (IIM) Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Central Govt",
+      "coursesOffered": [
+        "PGPM (MBA)",
+        "PGPM-HR"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://www.iimtrichy.ac.in",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "website": "https://www.iimtrichy.ac.in",
+      "lat": 10.815500259399414,
+      "lng": 78.6965103149414,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I2802990396",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "nirfRank2025": 16,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8948.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
+        }
+      }
+    },
+    {
+      "id": "mba-tn-002-doms-iit-madras",
+      "uid": "mba:tamil-nadu:mba-tn-002-doms-iit-madras",
+      "slug": "mba-tn-department-of-management-studies-doms-iit-madras-chennai",
+      "code": "MBA-TN-02",
+      "name": "Department of Management Studies (DoMS), IIT Madras, Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Central Govt",
+      "coursesOffered": [
+        "MBA",
+        "EMBA"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://doms.iitm.ac.in",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-003-doms-nit-trichy",
+      "uid": "mba:tamil-nadu:mba-tn-003-doms-nit-trichy",
+      "slug": "mba-tn-department-of-management-studies-nit-tiruchirappalli",
+      "code": "MBA-TN-03",
+      "name": "Department of Management Studies, NIT Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Central Govt",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://www.nitt.edu",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-004-doms-anna-university",
+      "uid": "mba:tamil-nadu:mba-tn-004-doms-anna-university",
+      "slug": "mba-tn-department-of-management-studies-doms-anna-university-ceg-campus-chennai",
+      "code": "MBA-TN-04",
+      "name": "Department of Management Studies (DOMS), Anna University (CEG Campus), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET",
+      "officialWebsite": "https://www.annauniv.edu",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-005-great-lakes-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-005-great-lakes-chennai",
+      "slug": "mba-tn-great-lakes-institute-of-management-chennai",
+      "code": "MBA-TN-05",
+      "name": "Great Lakes Institute of Management, Chennai",
+      "city": "Chennai",
+      "district": "Chengalpattu",
+      "managementType": "Private",
+      "coursesOffered": [
+        "PGDM",
+        "PGPM"
+      ],
+      "entranceExam": "CAT / XAT / GMAT / NMAT",
+      "officialWebsite": "https://www.greatlakes.edu.in/chennai",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "website": "http://www.greatlakes.edu.in/",
+      "lat": 12.573471069335938,
+      "lng": 80.13983917236328,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I81020251",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "nirfRank2025": 37,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-N-16.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
+        }
+      }
+    },
+    {
+      "id": "mba-tn-006-liba-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-006-liba-chennai",
+      "slug": "mba-tn-loyola-institute-of-business-administration-liba-chennai",
+      "code": "MBA-TN-06",
+      "name": "Loyola Institute of Business Administration (LIBA), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private",
+      "coursesOffered": [
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT",
+      "officialWebsite": "https://liba.edu",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true,
+      "nirfRank2025": 55,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-331.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
+        }
+      },
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-331.pdf",
+      "lastVerified": "2026-12-02T20:20:20.839892+00:00",
+      "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
+    },
+    {
+      "id": "mba-tn-007-psgim-coimbatore",
+      "uid": "mba:tamil-nadu:mba-tn-007-psgim-coimbatore",
+      "slug": "mba-tn-psg-institute-of-management-psgim-coimbatore",
+      "code": "MBA-TN-07",
+      "name": "PSG Institute of Management (PSGIM), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "MBA",
+        "PGDM"
+      ],
+      "entranceExam": "CAT / MAT / TANCET",
+      "officialWebsite": "https://psgim.ac.in",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-008-bim-trichy",
+      "uid": "mba:tamil-nadu:mba-tn-008-bim-trichy",
+      "slug": "mba-tn-bharathidasan-institute-of-management-bim-tiruchirappalli",
+      "code": "MBA-TN-08",
+      "name": "Bharathidasan Institute of Management (BIM), Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / XAT / GMAT",
+      "officialWebsite": "https://bim.edu",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-009-amrita-sob-coimbatore",
+      "uid": "mba:tamil-nadu:mba-tn-009-amrita-sob-coimbatore",
+      "slug": "mba-tn-amrita-school-of-business-coimbatore",
+      "code": "MBA-TN-09",
+      "name": "Amrita School of Business, Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / XAT / MAT / CMAT",
+      "officialWebsite": "https://www.amrita.edu",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-010-kvimis-coimbatore",
+      "uid": "mba:tamil-nadu:mba-tn-010-kvimis-coimbatore",
+      "slug": "mba-tn-kv-institute-of-management-and-information-studies-coimbatore",
+      "code": "MBA-TN-10",
+      "name": "KV Institute of Management and Information Studies (KVIMIS), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET / CAT / MAT",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "website": "https://kvimis.co.in",
+      "lat": 11.00555,
+      "lng": 76.96612,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4405257656",
+      "lastVerified": "2026-12-02T15:48:19Z"
+    },
+    {
+      "id": "mba-tn-011-sankara-coimbatore",
+      "uid": "mba:tamil-nadu:mba-tn-011-sankara-coimbatore",
+      "slug": "mba-tn-sankara-institute-of-management-science-coimbatore",
+      "code": "MBA-TN-11",
+      "name": "Sankara Institute of Management Science, Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET / MAT",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-012-svpistm-coimbatore",
+      "uid": "mba:tamil-nadu:mba-tn-012-svpistm-coimbatore",
+      "slug": "mba-tn-sardar-vallabhbhai-patel-international-school-of-textiles-and-management-coimbatore",
+      "code": "MBA-TN-12",
+      "name": "Sardar Vallabhbhai Patel International School of Textiles and Management, Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Central Govt",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / CMAT / Institutional Test",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-013-tsm-madurai",
+      "uid": "mba:tamil-nadu:mba-tn-013-tsm-madurai",
+      "slug": "mba-tn-thiagarajar-school-of-management-tsm-madurai",
+      "code": "MBA-TN-13",
+      "name": "Thiagarajar School of Management (TSM), Madurai",
+      "city": "Madurai",
+      "district": "Madurai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "MBA",
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT / TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-014-vistas-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-014-vistas-chennai",
+      "slug": "mba-tn-school-of-management-studies-vistas-chennai",
+      "code": "MBA-TN-14",
+      "name": "School of Management Studies, Vels Institute of Science, Technology & Advanced Studies (VISTAS), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "VEE / CAT / MAT / TANCET",
+      "officialWebsite": "https://vistas.ac.in",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-015-vmrf-salem",
+      "uid": "mba:tamil-nadu:mba-tn-015-vmrf-salem",
+      "slug": "mba-tn-school-of-management-vinayaka-missions-research-foundation-salem",
+      "code": "MBA-TN-15",
+      "name": "School of Management, Vinayaka Mission's Research Foundation, Salem",
+      "city": "Salem",
+      "district": "Salem",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-016-ssn-som-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-016-ssn-som-chennai",
+      "slug": "mba-tn-ssn-school-of-management-chennai",
+      "code": "MBA-TN-16",
+      "name": "SSN School of Management, Kalavakkam, Chennai",
+      "city": "Chennai",
+      "district": "Chengalpattu",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT / TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-017-xime-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-017-xime-chennai",
+      "slug": "mba-tn-xime-xavier-institute-of-management-and-entrepreneurship-chennai",
+      "code": "MBA-TN-17",
+      "name": "Xavier Institute of Management and Entrepreneurship (XIME), Chennai",
+      "city": "Chennai",
+      "district": "Kanchipuram",
+      "managementType": "Private",
+      "coursesOffered": [
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT / ATMA",
+      "officialWebsite": "https://ximechennai.org",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-018-rsb-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-018-rsb-chennai",
+      "slug": "mba-tn-rajalakshmi-school-of-business-chennai",
+      "code": "MBA-TN-18",
+      "name": "Rajalakshmi School of Business (RSB), Chennai",
+      "city": "Chennai",
+      "district": "Tiruvallur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAT",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-019-srm-som-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-019-srm-som-chennai",
+      "slug": "mba-tn-srm-school-of-management-srmist-kattankulathur",
+      "code": "MBA-TN-19",
+      "name": "SRM School of Management, SRMIST, Kattankulathur",
+      "city": "Chennai",
+      "district": "Chengalpattu",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "SRMJEEM / CAT / MAT / TANCET",
+      "officialWebsite": "https://www.srmist.edu.in",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-020-vitbs-vellore",
+      "uid": "mba:tamil-nadu:mba-tn-020-vitbs-vellore",
+      "slug": "mba-tn-vit-business-school-vitbs-vellore",
+      "code": "MBA-TN-20",
+      "name": "VIT Business School (VITBS), Vellore",
+      "city": "Vellore",
+      "district": "Vellore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / XAT / MAT / NMAT / CMAT",
+      "officialWebsite": "https://vit.ac.in",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-021-sastra-som-thanjavur",
+      "uid": "mba:tamil-nadu:mba-tn-021-sastra-som-thanjavur",
+      "slug": "mba-tn-school-of-management-sastra-deemed-university-thanjavur",
+      "code": "MBA-TN-21",
+      "name": "School of Management, SASTRA Deemed University, Thanjavur",
+      "city": "Thanjavur",
+      "district": "Thanjavur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / XAT / MAT / CMAT",
+      "officialWebsite": "https://sastra.edu",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-022-ethiraj-mba-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-022-ethiraj-mba-chennai",
+      "slug": "mba-tn-ethiraj-college-for-women-department-of-business-administration-chennai",
+      "code": "MBA-TN-22",
+      "name": "Ethiraj College for Women (Department of Business Administration), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET / MAT / CMAT",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-023-mop-vaishnav-mba-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-023-mop-vaishnav-mba-chennai",
+      "slug": "mba-tn-mop-vaishnav-college-for-women-department-of-management-studies-chennai",
+      "code": "MBA-TN-23",
+      "name": "M.O.P. Vaishnav College for Women (Department of Management Studies), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET / MAT",
+      "officialWebsite": "https://mopvc.edu.in",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-024-kct-bs-coimbatore",
+      "uid": "mba:tamil-nadu:mba-tn-024-kct-bs-coimbatore",
+      "slug": "mba-tn-kct-business-school-kumaraguru-college-of-technology-coimbatore",
+      "code": "MBA-TN-24",
+      "name": "KCT Business School, Kumaraguru College of Technology, Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET / CAT / MAT",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-025-skcet-som-coimbatore",
+      "uid": "mba:tamil-nadu:mba-tn-025-skcet-som-coimbatore",
+      "slug": "mba-tn-sri-krishna-college-of-engineering-and-technology-school-of-management-coimbatore",
+      "code": "MBA-TN-25",
+      "name": "Sri Krishna College of Engineering and Technology (School of Management), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET / CAT / MAT",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-026-kongu-doms-erode",
+      "uid": "mba:tamil-nadu:mba-tn-026-kongu-doms-erode",
+      "slug": "mba-tn-kongu-engineering-college-department-of-management-studies-perundurai",
+      "code": "MBA-TN-26",
+      "name": "Kongu Engineering College (Department of Management Studies), Perundurai, Erode",
+      "city": "Erode",
+      "district": "Erode",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET / CMAT",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-027-grgsms-coimbatore",
+      "uid": "mba:tamil-nadu:mba-tn-027-grgsms-coimbatore",
+      "slug": "mba-tn-grg-school-of-management-studies-grgsms-coimbatore",
+      "code": "MBA-TN-27",
+      "name": "GRG School of Management Studies (GRGSMS), Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET / CAT / MAT / CMAT",
+      "officialWebsite": "https://grgsms.com",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-028-sona-salem",
+      "uid": "mba:tamil-nadu:mba-tn-028-sona-salem",
+      "slug": "mba-tn-sona-school-of-business-and-management-salem",
+      "code": "MBA-TN-28",
+      "name": "Sona School of Business and Management, Salem",
+      "city": "Salem",
+      "district": "Salem",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET / CAT / MAT / CMAT",
+      "officialWebsite": "https://sonabusinessschool.com",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-029-mepco-sivakasi",
+      "uid": "mba:tamil-nadu:mba-tn-029-mepco-sivakasi",
+      "slug": "mba-tn-mepco-schlenk-engineering-college-department-of-management-studies-sivakasi",
+      "code": "MBA-TN-29",
+      "name": "Mepco Schlenk Engineering College (Department of Management Studies), Sivakasi",
+      "city": "Sivakasi",
+      "district": "Virudhunagar",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-030-saveetha-som-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-030-saveetha-som-chennai",
+      "slug": "mba-tn-saveetha-school-of-management-simats-chennai",
+      "code": "MBA-TN-30",
+      "name": "Saveetha School of Management (SIMATS), Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-031-sathyabama-som-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-031-sathyabama-som-chennai",
+      "slug": "mba-tn-sathyabama-school-of-management-studies-chennai",
+      "code": "MBA-TN-31",
+      "name": "School of Management Studies, Sathyabama Institute of Science and Technology, Chennai",
+      "city": "Chennai",
+      "district": "Chennai",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / TANCET",
+      "officialWebsite": "https://www.sathyabama.ac.in",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-032-sairam-mba-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-032-sairam-mba-chennai",
+      "slug": "mba-tn-sri-sairam-institute-of-management-studies-chennai",
+      "code": "MBA-TN-32",
+      "name": "Sri Sairam Institute of Management Studies, West Tambaram, Chennai",
+      "city": "Chennai",
+      "district": "Kanchipuram",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET / MAT",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-033-crescent-sob-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-033-crescent-sob-chennai",
+      "slug": "mba-tn-crescent-school-of-business-bs-abdur-rahman-crescent-institute-chennai",
+      "code": "MBA-TN-33",
+      "name": "Crescent School of Business, B.S. Abdur Rahman Crescent Institute, Chennai",
+      "city": "Chennai",
+      "district": "Chengalpattu",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / XAT / MAT / TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-034-hindustan-som-chennai",
+      "uid": "mba:tamil-nadu:mba-tn-034-hindustan-som-chennai",
+      "slug": "mba-tn-school-of-management-hindustan-institute-of-technology-and-science-chennai",
+      "code": "MBA-TN-34",
+      "name": "School of Management, Hindustan Institute of Technology and Science (HITS), Chennai",
+      "city": "Chennai",
+      "district": "Chengalpattu",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / HITSCAT",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-035-karunya-som-coimbatore",
+      "uid": "mba:tamil-nadu:mba-tn-035-karunya-som-coimbatore",
+      "slug": "mba-tn-karunya-school-of-management-coimbatore",
+      "code": "MBA-TN-35",
+      "name": "Karunya School of Management, Karunya Institute of Technology and Sciences, Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / KMAT",
+      "officialWebsite": "https://www.karunya.edu",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-036-bharathiar-bsmed-coimbatore",
+      "uid": "mba:tamil-nadu:mba-tn-036-bharathiar-bsmed-coimbatore",
+      "slug": "mba-tn-bharathiar-school-of-management-and-entrepreneur-development-bharathiar-university-coimbatore",
+      "code": "MBA-TN-36",
+      "name": "Bharathiar School of Management and Entrepreneur Development (BSMED), Bharathiar University, Coimbatore",
+      "city": "Coimbatore",
+      "district": "Coimbatore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-037-mku-doms-madurai",
+      "uid": "mba:tamil-nadu:mba-tn-037-mku-doms-madurai",
+      "slug": "mba-tn-department-of-management-studies-madurai-kamaraj-university-madurai",
+      "code": "MBA-TN-37",
+      "name": "Department of Management Studies, Madurai Kamaraj University, Madurai",
+      "city": "Madurai",
+      "district": "Madurai",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-038-alagappa-aim-karaikudi",
+      "uid": "mba:tamil-nadu:mba-tn-038-alagappa-aim-karaikudi",
+      "slug": "mba-tn-alagappa-institute-of-management-alagappa-university-karaikudi",
+      "code": "MBA-TN-38",
+      "name": "Alagappa Institute of Management, Alagappa University, Karaikudi",
+      "city": "Karaikudi",
+      "district": "Sivagangai",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-039-periyar-prims-salem",
+      "uid": "mba:tamil-nadu:mba-tn-039-periyar-prims-salem",
+      "slug": "mba-tn-periyar-institute-of-management-studies-periyar-university-salem",
+      "code": "MBA-TN-39",
+      "name": "Periyar Institute of Management Studies (PRIMS), Periyar University, Salem",
+      "city": "Salem",
+      "district": "Salem",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-040-bharathidasan-bsm-trichy",
+      "uid": "mba:tamil-nadu:mba-tn-040-bharathidasan-bsm-trichy",
+      "slug": "mba-tn-bharathidasan-school-of-management-bharathidasan-university-tiruchirappalli",
+      "code": "MBA-TN-40",
+      "name": "Bharathidasan School of Management, Bharathidasan University, Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET",
+      "officialWebsite": "https://www.bdu.ac.in",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-041-msu-doms-tirunelveli",
+      "uid": "mba:tamil-nadu:mba-tn-041-msu-doms-tirunelveli",
+      "slug": "mba-tn-department-of-management-studies-manonmaniam-sundaranar-university-tirunelveli",
+      "code": "MBA-TN-41",
+      "name": "Department of Management Studies, Manonmaniam Sundaranar University, Tirunelveli",
+      "city": "Tirunelveli",
+      "district": "Tirunelveli",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "TANCET",
+      "officialWebsite": null,
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "needsReview": true
+    },
+    {
+      "id": "mba-tn-stg-0003-national-institute-of-food-technology-entrep",
+      "name": "National Institute of Food Technology, Entrepreneurship and Management - Thanjavur",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "city": "Thanjavur",
+      "district": null,
+      "pincode": null,
+      "website": "https://niftem-t.ac.in",
+      "officialWebsite": "https://niftem-t.ac.in",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": 10.78523,
+      "lng": 79.13909,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I116132077",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "fetchedAt": "2026-12-02T15:48:19Z",
+      "code": "mba-tn-stg-0003-national-institute-of-food-technology-entrep",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "needsReview": true,
+      "uid": "mba:tamil-nadu:mba-tn-stg-0003-national-institute-of-food-technology-entrep",
+      "slug": "national-institute-of-food-technology-entrepreneurship-and-management-thanjavur-thanjavur"
+    },
+    {
+      "id": "mba-tn-stg-0004-national-centre-for-sustainable-coastal-mana",
+      "name": "National Centre for Sustainable Coastal Management",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "city": "Chennai",
+      "district": null,
+      "pincode": null,
+      "website": "http://www.ncscm.res.in/",
+      "officialWebsite": "http://www.ncscm.res.in/",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": 13.013426780700684,
+      "lng": 80.2328109741211,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4210152768",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "fetchedAt": "2026-12-02T15:48:19Z",
+      "code": "mba-tn-stg-0004-national-centre-for-sustainable-coastal-mana",
+      "managementType": null,
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "needsReview": true,
+      "uid": "mba:tamil-nadu:mba-tn-stg-0004-national-centre-for-sustainable-coastal-mana",
+      "slug": "national-centre-for-sustainable-coastal-management-chennai"
+    },
+    {
+      "id": "mba-tn-stg-0005-measi-institute-of-management",
+      "name": "MEASI Institute of Management",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "city": "Chennai",
+      "district": null,
+      "pincode": null,
+      "website": "https://measiim.edu.in",
+      "officialWebsite": "https://measiim.edu.in",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": 13.08784,
+      "lng": 80.27847,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4405265375",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "fetchedAt": "2026-12-02T15:48:19Z",
+      "code": "mba-tn-stg-0005-measi-institute-of-management",
+      "managementType": null,
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "needsReview": true,
+      "uid": "mba:tamil-nadu:mba-tn-stg-0005-measi-institute-of-management",
+      "slug": "measi-institute-of-management-chennai"
+    },
+    {
+      "id": "mba-tn-stg-0006-national-centre-for-coastal-research",
+      "name": "National Centre for Coastal Research",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "city": "Chennai",
+      "district": null,
+      "pincode": null,
+      "website": "https://www.nccr.gov.in",
+      "officialWebsite": "https://www.nccr.gov.in",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": 13.08784,
+      "lng": 80.27847,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4210117185",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "fetchedAt": "2026-12-02T15:48:19Z",
+      "code": "mba-tn-stg-0006-national-centre-for-coastal-research",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "needsReview": true,
+      "uid": "mba:tamil-nadu:mba-tn-stg-0006-national-centre-for-coastal-research",
+      "slug": "national-centre-for-coastal-research-chennai"
+    },
+    {
+      "id": "mba-tn-stg-0008-irrigation-management-training-institute",
+      "name": "Irrigation Management Training Institute",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "city": "Tiruchchirappalli",
+      "district": null,
+      "pincode": null,
+      "website": "http://www.tamilnaduimti.org/",
+      "officialWebsite": "http://www.tamilnaduimti.org/",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": 10.751213073730469,
+      "lng": 78.82915496826172,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4210150526",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "fetchedAt": "2026-12-02T15:48:19Z",
+      "code": "mba-tn-stg-0008-irrigation-management-training-institute",
+      "managementType": null,
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "needsReview": true,
+      "uid": "mba:tamil-nadu:mba-tn-stg-0008-irrigation-management-training-institute",
+      "slug": "irrigation-management-training-institute-tiruchchirappalli"
+    },
+    {
+      "id": "mba-tn-stg-0009-happy-valley-business-school",
+      "name": "Happy Valley Business School",
+      "category": "mba",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu",
+      "city": "Coimbatore",
+      "district": null,
+      "pincode": null,
+      "website": "https://www.happyvalley.in",
+      "officialWebsite": "https://www.happyvalley.in",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": 11.00555,
+      "lng": 76.96612,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4405263751",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "fetchedAt": "2026-12-02T15:48:19Z",
+      "code": "mba-tn-stg-0009-happy-valley-business-school",
+      "managementType": null,
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "needsReview": true,
+      "uid": "mba:tamil-nadu:mba-tn-stg-0009-happy-valley-business-school",
+      "slug": "happy-valley-business-school-coimbatore"
+    }
+  ]
+}

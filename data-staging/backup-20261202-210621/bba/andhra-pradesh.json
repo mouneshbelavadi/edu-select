@@ -1,0 +1,527 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Andhra Pradesh",
+    "stateSlug": "andhra-pradesh",
+    "count": 28,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "bba-ap-001-andhra-loyola",
+      "uid": "bba:andhra-pradesh:bba-ap-001-andhra-loyola",
+      "slug": "bba-ap-andhra-loyola-college-autonomous-vijayawada",
+      "code": "BBA-AP-01",
+      "name": "Andhra Loyola College (Autonomous), Vijayawada",
+      "city": "Vijayawada",
+      "district": "NTR",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC / Institutional Merit",
+      "officialWebsite": "https://www.andhraloyolacollege.ac.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-002-pb-siddhartha",
+      "uid": "bba:andhra-pradesh:bba-ap-002-pb-siddhartha",
+      "slug": "bba-ap-parvathaneni-brahmayya-siddhartha-college-of-arts-and-science-vijayawada",
+      "code": "BBA-AP-02",
+      "name": "Parvathaneni Brahmayya Siddhartha College of Arts and Science, Vijayawada",
+      "city": "Vijayawada",
+      "district": "NTR",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA Business Analytics"
+      ],
+      "entranceExam": "AP OAMDC / Institutional Merit",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-003-govt-college-rajahmundry",
+      "uid": "bba:andhra-pradesh:bba-ap-003-govt-college-rajahmundry",
+      "slug": "bba-ap-government-college-autonomous-rajahmundry",
+      "code": "BBA-AP-03",
+      "name": "Government College (Autonomous), Rajahmundry",
+      "city": "Rajahmundry",
+      "district": "East Godavari",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": "https://gcrjy.ac.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-004-gitam-business-vizag",
+      "uid": "bba:andhra-pradesh:bba-ap-004-gitam-business-vizag",
+      "slug": "bba-ap-gitam-school-of-business-visakhapatnam",
+      "code": "BBA-AP-04",
+      "name": "GITAM School of Business, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Financial Markets"
+      ],
+      "entranceExam": "GAT / CUET",
+      "officialWebsite": "https://www.gitam.edu",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-005-klu-business",
+      "uid": "bba:andhra-pradesh:bba-ap-005-klu-business",
+      "slug": "bba-ap-kl-business-school-klef-vaddeswaram",
+      "code": "BBA-AP-05",
+      "name": "KL Business School (KLEF), Vaddeswaram",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Business Analytics"
+      ],
+      "entranceExam": "CUET / Institutional Entrance",
+      "officialWebsite": "https://www.kluniversity.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-006-srr-cvr-vijayawada",
+      "uid": "bba:andhra-pradesh:bba-ap-006-srr-cvr-vijayawada",
+      "slug": "bba-ap-s-r-r-and-c-v-r-government-degree-college-autonomous-vijayawada",
+      "code": "BBA-AP-06",
+      "name": "S.R.R. & C.V.R. Government Degree College (Autonomous), Vijayawada",
+      "city": "Vijayawada",
+      "district": "NTR",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": "https://srrcvr.ac.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-007-vit-ap-business",
+      "uid": "bba:andhra-pradesh:bba-ap-007-vit-ap-business",
+      "slug": "bba-ap-vit-ap-school-of-business-amaravati",
+      "code": "BBA-AP-07",
+      "name": "VIT-AP School of Business, Amaravati",
+      "city": "Amaravati",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Business Analytics",
+        "BBA Fintech"
+      ],
+      "entranceExam": "Institutional Merit",
+      "officialWebsite": "https://vitap.ac.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-008-srm-ap-paari",
+      "uid": "bba:andhra-pradesh:bba-ap-008-srm-ap-paari",
+      "slug": "bba-ap-paari-school-of-business-srm-university-ap-amaravati",
+      "code": "BBA-AP-08",
+      "name": "Paari School of Business, SRM University-AP, Amaravati",
+      "city": "Amaravati",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Hons)"
+      ],
+      "entranceExam": "Institutional Entrance / CUET",
+      "officialWebsite": "https://srmap.edu.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-009-krea-ifmr-sri-city",
+      "uid": "bba:andhra-pradesh:bba-ap-009-krea-ifmr-sri-city",
+      "slug": "bba-ap-krea-university-ifmr-gsb-sri-city",
+      "code": "BBA-AP-09",
+      "name": "Krea University (IFMR GSB), Sri City",
+      "city": "Sri City",
+      "district": "Tirupati",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Hons)",
+        "Integrated BBA+MBA"
+      ],
+      "entranceExam": "KAT / SAT / ACT",
+      "officialWebsite": "https://krea.edu.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-010-vignans-vfstr-vadlamudi",
+      "uid": "bba:andhra-pradesh:bba-ap-010-vignans-vfstr-vadlamudi",
+      "slug": "bba-ap-vignans-foundation-for-science-technology-and-research-vadlamudi",
+      "code": "BBA-AP-10",
+      "name": "Vignan's Foundation for Science, Technology and Research (VFSTR), Vadlamudi",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "Institutional Merit",
+      "officialWebsite": "https://www.vignan.ac.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-011-maris-stella-vijayawada",
+      "uid": "bba:andhra-pradesh:bba-ap-011-maris-stella-vijayawada",
+      "slug": "bba-ap-maris-stella-college-autonomous-vijayawada",
+      "code": "BBA-AP-11",
+      "name": "Maris Stella College (Autonomous), Vijayawada",
+      "city": "Vijayawada",
+      "district": "NTR",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-012-dr-l-bullayya-vizag",
+      "uid": "bba:andhra-pradesh:bba-ap-012-dr-l-bullayya-vizag",
+      "slug": "bba-ap-dr-lankapalli-bullayya-college-visakhapatnam",
+      "code": "BBA-AP-12",
+      "name": "Dr. Lankapalli Bullayya College, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-013-gvp-degree-vizag",
+      "uid": "bba:andhra-pradesh:bba-ap-013-gvp-degree-vizag",
+      "slug": "bba-ap-gayatri-vidya-parishad-college-for-degree-and-pg-courses-visakhapatnam",
+      "code": "BBA-AP-13",
+      "name": "Gayatri Vidya Parishad College for Degree and PG Courses (Autonomous), Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": "https://www.gvpcdpgc.edu.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-014-aditya-degree-kakinada",
+      "uid": "bba:andhra-pradesh:bba-ap-014-aditya-degree-kakinada",
+      "slug": "bba-ap-aditya-degree-college-kakinada",
+      "code": "BBA-AP-14",
+      "name": "Aditya Degree College, Kakinada",
+      "city": "Kakinada",
+      "district": "Kakinada",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Digital Marketing"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": "https://www.aditya.ac.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-015-aditya-degree-vizag",
+      "uid": "bba:andhra-pradesh:bba-ap-015-aditya-degree-vizag",
+      "slug": "bba-ap-aditya-degree-college-visakhapatnam",
+      "code": "BBA-AP-15",
+      "name": "Aditya Degree College, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": "https://www.aditya.ac.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-016-aditya-degree-rajahmundry",
+      "uid": "bba:andhra-pradesh:bba-ap-016-aditya-degree-rajahmundry",
+      "slug": "bba-ap-aditya-degree-college-rajahmundry",
+      "code": "BBA-AP-16",
+      "name": "Aditya Degree College, Rajahmundry",
+      "city": "Rajahmundry",
+      "district": "East Godavari",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": "https://www.aditya.ac.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-017-sv-arts-tirupati",
+      "uid": "bba:andhra-pradesh:bba-ap-017-sv-arts-tirupati",
+      "slug": "bba-ap-sri-venkateswara-arts-college-ttd-tirupati",
+      "code": "BBA-AP-17",
+      "name": "Sri Venkateswara Arts College (TTD), Tirupati",
+      "city": "Tirupati",
+      "district": "Tirupati",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-018-kbn-college-vijayawada",
+      "uid": "bba:andhra-pradesh:bba-ap-018-kbn-college-vijayawada",
+      "slug": "bba-ap-kakaraparti-bhavanarayana-kbn-college-autonomous-vijayawada",
+      "code": "BBA-AP-18",
+      "name": "Kakaraparti Bhavanarayana (KBN) College (Autonomous), Vijayawada",
+      "city": "Vijayawada",
+      "district": "NTR",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA Logistics"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-019-sdmsm-vijayawada",
+      "uid": "bba:andhra-pradesh:bba-ap-019-sdmsm-vijayawada",
+      "slug": "bba-ap-sri-durga-malleswara-siddhartha-mahila-kalasala-vijayawada",
+      "code": "BBA-AP-19",
+      "name": "Sri Durga Malleswara Siddhartha Mahila Kalasala, Vijayawada",
+      "city": "Vijayawada",
+      "district": "NTR",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-020-st-anns-vizag",
+      "uid": "bba:andhra-pradesh:bba-ap-020-st-anns-vizag",
+      "slug": "bba-ap-st-anns-college-for-women-visakhapatnam",
+      "code": "BBA-AP-20",
+      "name": "St. Ann's College for Women, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-021-iiam-vizag",
+      "uid": "bba:andhra-pradesh:bba-ap-021-iiam-vizag",
+      "slug": "bba-ap-integral-institute-of-advanced-management-iiam-visakhapatnam",
+      "code": "BBA-AP-21",
+      "name": "Integral Institute of Advanced Management (IIAM), Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC / Institutional Merit",
+      "officialWebsite": "https://iiamvizag.com",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-022-st-josephs-kurnool",
+      "uid": "bba:andhra-pradesh:bba-ap-022-st-josephs-kurnool",
+      "slug": "bba-ap-st-josephs-degree-college-kurnool",
+      "code": "BBA-AP-22",
+      "name": "St. Joseph's Degree College, Kurnool",
+      "city": "Kurnool",
+      "district": "Kurnool",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": "https://sjcknl.edu.in",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-023-kvr-gdc-kurnool",
+      "uid": "bba:andhra-pradesh:bba-ap-023-kvr-gdc-kurnool",
+      "slug": "bba-ap-k-v-r-government-degree-college-for-women-autonomous-kurnool",
+      "code": "BBA-AP-23",
+      "name": "K.V.R. Government Degree College for Women (Autonomous), Kurnool",
+      "city": "Kurnool",
+      "district": "Kurnool",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-024-dkw-gdc-nellore",
+      "uid": "bba:andhra-pradesh:bba-ap-024-dkw-gdc-nellore",
+      "slug": "bba-ap-d-k-w-government-degree-college-for-women-autonomous-nellore",
+      "code": "BBA-AP-24",
+      "name": "D.K.W. Government Degree College for Women (Autonomous), Nellore",
+      "city": "Nellore",
+      "district": "SPSR Nellore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-025-hindu-college-guntur",
+      "uid": "bba:andhra-pradesh:bba-ap-025-hindu-college-guntur",
+      "slug": "bba-ap-hindu-college-guntur",
+      "code": "BBA-AP-25",
+      "name": "Hindu College, Guntur",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-026-jkc-college-guntur",
+      "uid": "bba:andhra-pradesh:bba-ap-026-jkc-college-guntur",
+      "slug": "bba-ap-j-k-c-college-guntur",
+      "code": "BBA-AP-26",
+      "name": "J.K.C. College, Guntur",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-027-sgs-arts-tirupati",
+      "uid": "bba:andhra-pradesh:bba-ap-027-sgs-arts-tirupati",
+      "slug": "bba-ap-s-g-s-arts-college-ttd-tirupati",
+      "code": "BBA-AP-27",
+      "name": "S.G.S. Arts College (TTD), Tirupati",
+      "city": "Tirupati",
+      "district": "Tirupati",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "AP OAMDC",
+      "officialWebsite": null,
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    },
+    {
+      "id": "bba-ap-028-mbu-bba-tirupati",
+      "uid": "bba:andhra-pradesh:bba-ap-028-mbu-bba-tirupati",
+      "slug": "bba-ap-mohan-babu-university-school-of-commerce-and-management-tirupati",
+      "code": "BBA-AP-28",
+      "name": "Mohan Babu University School of Commerce and Management, Tirupati",
+      "city": "Tirupati",
+      "district": "Tirupati",
+      "managementType": "Private",
+      "coursesOffered": [
+        "BBA",
+        "BBA Business Analytics"
+      ],
+      "entranceExam": "Institutional Merit",
+      "officialWebsite": "https://www.mbu.asia",
+      "category": "bba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh"
+    }
+  ]
+}

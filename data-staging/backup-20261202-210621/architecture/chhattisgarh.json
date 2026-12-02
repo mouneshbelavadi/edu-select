@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Chhattisgarh",
+    "stateSlug": "chhattisgarh",
+    "count": 4,
+    "updatedAt": "2026-12-02T12:44:57.604Z"
+  },
+  "items": [
+    {
+      "id": "arch-cg-01-nit-raipur",
+      "uid": "architecture:chhattisgarh:arch-cg-01-nit-raipur",
+      "slug": "national-institute-of-technology-nit-raipur-raipur",
+      "code": "ARCH-CG-01",
+      "name": "National Institute of Technology (NIT) Raipur",
+      "city": "Raipur",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "JEE Main Paper 2 (JoSAA)",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.nitrr.ac.in/",
+      "category": "architecture",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "source_url": "https://www.nitrr.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-cg-02-bit-durg",
+      "uid": "architecture:chhattisgarh:arch-cg-02-bit-durg",
+      "slug": "bhilai-institute-of-technology-bit-durg-durg",
+      "code": "ARCH-CG-02",
+      "name": "Bhilai Institute of Technology (BIT), Durg",
+      "city": "Durg",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": null,
+      "entranceExam": "NATA / JEE Main Paper 2 (CG DTE)",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://bitdurg.ac.in",
+      "category": "architecture",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "source_url": "https://bitdurg.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-cg-03-rit-raipur",
+      "uid": "architecture:chhattisgarh:arch-cg-03-rit-raipur",
+      "slug": "raipur-institute-of-technology-ritee-raipur-raipur",
+      "code": "ARCH-CG-03",
+      "name": "Raipur Institute of Technology (RITEE), Raipur",
+      "city": "Raipur",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": null,
+      "entranceExam": "NATA / JEE Main Paper 2 (CG DTE)",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://rit.edu.in",
+      "category": "architecture",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "source_url": "https://rit.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-cg-04-amity-raipur",
+      "uid": "architecture:chhattisgarh:arch-cg-04-amity-raipur",
+      "slug": "amity-school-of-architecture-and-planning-amity-university-raipur-raipur",
+      "code": "ARCH-CG-04",
+      "name": "Amity School of Architecture & Planning, Amity University Raipur",
+      "city": "Raipur",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.amity.edu/raipur",
+      "category": "architecture",
+      "state": "Chhattisgarh",
+      "stateSlug": "chhattisgarh",
+      "source_url": "https://www.amity.edu/raipur",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

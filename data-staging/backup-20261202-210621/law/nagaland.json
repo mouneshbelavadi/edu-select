@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Nagaland",
+    "stateSlug": "nagaland",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "law-nl-1-kohima-law",
+      "name": "Kohima Law College",
+      "city": "Kohima",
+      "district": "Kohima",
+      "managementType": "Private Aided",
+      "totalApprovedSeats": null,
+      "entranceExam": "Merit / Institutional Screening",
+      "affiliation": "Nagaland University",
+      "approval": "Bar Council of India (BCI)",
+      "address": "Kohima, Nagaland",
+      "coursesOffered": [
+        "LL.B. (3 Years)"
+      ],
+      "overview": "BCI-approved law college in Kohima affiliated with Nagaland University offering the 3-year LL.B. degree.",
+      "category": "law",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "law:nagaland:law-nl-1-kohima-law",
+      "slug": "law-nl-kohima-law-college-kohima",
+      "source_url": "https://nagalanduniversity.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-nl-2-city-law-dimapur",
+      "name": "City Law College, Dimapur",
+      "city": "Dimapur",
+      "district": "Dimapur",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": null,
+      "entranceExam": "Merit / Institutional Screening",
+      "affiliation": "Nagaland University",
+      "approval": "Bar Council of India (BCI)",
+      "address": "Burma Camp, Dimapur, Nagaland",
+      "coursesOffered": [
+        "LL.B. (3 Years)"
+      ],
+      "overview": "BCI-approved law college in Burma Camp, Dimapur affiliated with Nagaland University offering 3-year LL.B.",
+      "category": "law",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "law:nagaland:law-nl-2-city-law-dimapur",
+      "slug": "law-nl-city-law-college-dimapur-dimapur",
+      "source_url": "https://citylawcollege.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-nl-3-mokokchung-law",
+      "name": "Mokokchung Law College",
+      "city": "Mokokchung",
+      "district": "Mokokchung",
+      "managementType": "Private Aided",
+      "totalApprovedSeats": null,
+      "entranceExam": "Merit / Institutional Screening",
+      "affiliation": "Nagaland University",
+      "approval": "Bar Council of India (BCI)",
+      "address": "Mokokchung, Nagaland",
+      "coursesOffered": [
+        "LL.B. (3 Years)"
+      ],
+      "overview": "Established in 1981 and managed by Ao Kaketshir Mungdang, offering BCI-approved 3-year LL.B. under Nagaland University.",
+      "category": "law",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "law:nagaland:law-nl-3-mokokchung-law",
+      "slug": "law-nl-mokokchung-law-college-mokokchung",
+      "source_url": "https://nagalanduniversity.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

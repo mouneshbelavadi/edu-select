@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Gujarat",
+    "stateSlug": "gujarat",
+    "count": 8,
+    "updatedAt": "2026-12-02T12:45:40.101Z"
+  },
+  "items": [
+    {
+      "id": "mba-gj-001-iima",
+      "code": "GJ-MBA-001",
+      "name": "Indian Institute of Management (IIM) Ahmedabad",
+      "city": "Ahmedabad",
+      "district": "Ahmedabad",
+      "managementType": "Government (INI)",
+      "coursesOffered": [
+        "MBA (PGP)",
+        "MBA-FABM",
+        "PGPX",
+        "Ph.D."
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://www.iima.ac.in",
+      "category": "mba",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "mba:gujarat:mba-gj-001-iima",
+      "slug": "indian-institute-of-management-iim-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "mba-gj-002-mica",
+      "code": "GJ-MBA-002",
+      "name": "MICA, Ahmedabad",
+      "city": "Ahmedabad",
+      "district": "Ahmedabad",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "PGDM (Communications)",
+        "PGDM"
+      ],
+      "entranceExam": "CAT / XAT / MICAT",
+      "officialWebsite": "https://www.mica.ac.in",
+      "category": "mba",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "mba:gujarat:mba-gj-002-mica",
+      "slug": "mica-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "mba-gj-003-irma",
+      "code": "GJ-MBA-003",
+      "name": "Institute of Rural Management Anand (IRMA)",
+      "city": "Anand",
+      "district": "Anand",
+      "managementType": "Private Aided (Autonomous)",
+      "coursesOffered": [
+        "PGDM (Rural Management)"
+      ],
+      "entranceExam": "CAT / XAT / CMAT",
+      "officialWebsite": "https://www.irma.ac.in",
+      "category": "mba",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "mba:gujarat:mba-gj-003-irma",
+      "slug": "institute-of-rural-management-anand-irma-anand"
+    },
+    {
+      "id": "mba-gj-004-nirma",
+      "code": "GJ-MBA-004",
+      "name": "Institute of Management, Nirma University (IMNU), Ahmedabad",
+      "city": "Ahmedabad",
+      "district": "Ahmedabad",
+      "managementType": "Private Unaided (University)",
+      "coursesOffered": [
+        "MBA",
+        "Integrated BBA-MBA",
+        "Ph.D."
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://imnu.ac.in",
+      "category": "mba",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "mba:gujarat:mba-gj-004-nirma",
+      "slug": "institute-of-management-nirma-university-imnu-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "mba-gj-005-pdeu",
+      "code": "GJ-MBA-005",
+      "name": "School of Management (formerly SPM), Pandit Deendayal Energy University (PDEU)",
+      "city": "Gandhinagar",
+      "district": "Gandhinagar",
+      "managementType": "Private Unaided (University)",
+      "coursesOffered": [
+        "MBA (General)",
+        "MBA (Energy & Infrastructure)"
+      ],
+      "entranceExam": "CAT / XAT / NMAT",
+      "officialWebsite": "https://www.pdeu.ac.in",
+      "category": "mba",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "mba:gujarat:mba-gj-005-pdeu",
+      "slug": "school-of-management-formerly-spm-pandit-deendayal-energy-university-pdeu-gandhinagar"
+    },
+    {
+      "id": "mba-gj-006-bkschool",
+      "code": "GJ-MBA-006",
+      "name": "B.K. School of Professional and Management Studies (Gujarat University), Ahmedabad",
+      "city": "Ahmedabad",
+      "district": "Ahmedabad",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CMAT / ACPC",
+      "officialWebsite": "https://www.bkschool.org.in",
+      "category": "mba",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "mba:gujarat:mba-gj-006-bkschool",
+      "slug": "b-k-school-of-professional-and-management-studies-gujarat-university-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "mba-gj-007-msubaroda",
+      "code": "GJ-MBA-007",
+      "name": "Faculty of Management Studies, The Maharaja Sayajirao University of Baroda",
+      "city": "Vadodara",
+      "district": "Vadodara",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CMAT / ACPC",
+      "officialWebsite": "https://www.msubaroda.ac.in",
+      "category": "mba",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "mba:gujarat:mba-gj-007-msubaroda",
+      "slug": "faculty-of-management-studies-the-maharaja-sayajirao-university-of-baroda-vadodara"
+    },
+    {
+      "id": "mba-gj-008-slims",
+      "code": "GJ-MBA-008",
+      "name": "Som-Lalit Institute of Management Studies (SLIMS), Ahmedabad",
+      "city": "Ahmedabad",
+      "district": "Ahmedabad",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CMAT / ACPC",
+      "officialWebsite": "https://mba.somlalit.org",
+      "category": "mba",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "mba:gujarat:mba-gj-008-slims",
+      "slug": "som-lalit-institute-of-management-studies-slims-ahmedabad-ahmedabad"
+    }
+  ]
+}

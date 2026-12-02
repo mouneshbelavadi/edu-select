@@ -4,7 +4,7 @@
     "label": "Engineering & Technology",
     "state": "Punjab",
     "stateSlug": "punjab",
-    "count": 12,
+    "count": 14,
     "updatedAt": "2026-12-01T12:37:05.236Z"
   },
   "items": [
@@ -98,7 +98,7 @@
       "approval": "UGC (Deemed-to-be University)",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "verificationStatus": "partially-verified",
       "imageUrl": "/images/states/punjab.webp",
       "sourceUrls": [
@@ -107,7 +107,10 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-1"
+      "uid": "engineering:punjab:rc-punjab-1",
+      "website": "https://thapar.edu",
+      "source": "openalex",
+      "sourceUrl": "https://api.openalex.org/institutions"
     },
     {
       "id": "rc-punjab-2",
@@ -199,7 +202,7 @@
       "approval": "UGC (State Private University)",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T20:20:17.326862+00:00",
       "verificationStatus": "partially-verified",
       "imageUrl": "/images/states/punjab.webp",
       "sourceUrls": [
@@ -208,7 +211,11 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-2"
+      "uid": "engineering:punjab:rc-punjab-2",
+      "needsReview": true,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0747.pdf",
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
     },
     {
       "id": "rc-punjab-3",
@@ -295,7 +302,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-3"
+      "uid": "engineering:punjab:rc-punjab-3",
+      "needsReview": true
     },
     {
       "id": "rc-punjab-4",
@@ -387,7 +395,7 @@
       "approval": "UGC (State Private University)",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T20:20:17.326862+00:00",
       "verificationStatus": "partially-verified",
       "imageUrl": "/images/states/punjab.webp",
       "sourceUrls": [
@@ -396,7 +404,11 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-4"
+      "uid": "engineering:punjab:rc-punjab-4",
+      "needsReview": true,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0379.pdf",
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
     },
     {
       "id": "rc-punjab-5",
@@ -490,7 +502,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-5"
+      "uid": "engineering:punjab:rc-punjab-5",
+      "needsReview": true
     },
     {
       "id": "rc-punjab-6",
@@ -568,7 +581,7 @@
       "approval": "UGC / Ministry of Education",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T20:20:17.326862+00:00",
       "verificationStatus": "partially-verified",
       "imageUrl": "/images/states/punjab.webp",
       "sourceUrls": [
@@ -577,7 +590,11 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-6"
+      "uid": "engineering:punjab:rc-punjab-6",
+      "needsReview": true,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0384.pdf",
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
     },
     {
       "id": "rc-punjab-7",
@@ -669,7 +686,7 @@
       "approval": "UGC (State Private University)",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T20:20:17.326862+00:00",
       "verificationStatus": "partially-verified",
       "imageUrl": "/images/states/punjab.webp",
       "sourceUrls": [
@@ -678,7 +695,11 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-7"
+      "uid": "engineering:punjab:rc-punjab-7",
+      "needsReview": true,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0373.pdf",
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
     },
     {
       "id": "rc-punjab-8",
@@ -765,7 +786,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-8"
+      "uid": "engineering:punjab:rc-punjab-8",
+      "needsReview": true
     },
     {
       "id": "rc-punjab-9",
@@ -852,7 +874,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-9"
+      "uid": "engineering:punjab:rc-punjab-9",
+      "needsReview": true
     },
     {
       "id": "rc-punjab-10",
@@ -939,7 +962,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-10"
+      "uid": "engineering:punjab:rc-punjab-10",
+      "needsReview": true
     },
     {
       "id": "rc-punjab-11",
@@ -1026,7 +1050,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-11"
+      "uid": "engineering:punjab:rc-punjab-11",
+      "needsReview": true
     },
     {
       "id": "rc-punjab-12",
@@ -1085,7 +1110,99 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "punjab",
-      "uid": "engineering:punjab:rc-punjab-12"
+      "uid": "engineering:punjab:rc-punjab-12",
+      "needsReview": true
+    },
+    {
+      "id": "eng-pb-stg-0002-dr-b-r-ambedkar-national-institute-of-techno",
+      "name": "Dr. B. R. Ambedkar National Institute of Technology Jalandhar",
+      "category": "engineering",
+      "state": "Punjab",
+      "stateSlug": "punjab",
+      "city": "Jalandhar",
+      "district": null,
+      "pincode": null,
+      "website": "https://nitj.ac.in",
+      "officialWebsite": "https://nitj.ac.in",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://api.openalex.org/institutions",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "dr-b-r-ambedkar-national-institute-of-technology-jalandhar-jalandhar",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Dr. B. R. Ambedkar National Institute of Technology Jalandhar in Jalandhar, Punjab. Source: openalex.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://nitj.ac.in",
+        "https://api.openalex.org/institutions"
+      ],
+      "needsReview": true,
+      "uid": "engineering:punjab:eng-pb-stg-0002-dr-b-r-ambedkar-national-institute-of-techno",
+      "nirfRank2025": 55,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0374.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
+        }
+      }
+    },
+    {
+      "id": "eng-pb-stg-0003-indian-institute-of-technology-ropar",
+      "name": "Indian Institute of Technology Ropar",
+      "category": "engineering",
+      "state": "Punjab",
+      "stateSlug": "punjab",
+      "city": "Ropar",
+      "district": null,
+      "pincode": null,
+      "website": "https://iitrpr.ac.in",
+      "officialWebsite": "https://iitrpr.ac.in",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://api.openalex.org/institutions",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "indian-institute-of-technology-ropar-ropar",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Indian Institute of Technology Ropar in Ropar, Punjab. Source: openalex.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://iitrpr.ac.in",
+        "https://api.openalex.org/institutions"
+      ],
+      "needsReview": true,
+      "uid": "engineering:punjab:eng-pb-stg-0003-indian-institute-of-technology-ropar"
     }
   ]
 }

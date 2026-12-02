@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Goa",
+    "stateSlug": "goa",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:45:40.086Z"
+  },
+  "items": [
+    {
+      "id": "bba-ga-001-donbosco",
+      "code": "GA-BBA-001",
+      "name": "Don Bosco College, Panaji",
+      "city": "Panaji",
+      "district": "North Goa",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Travel & Tourism)"
+      ],
+      "entranceExam": "Institutional Merit",
+      "officialWebsite": "https://donboscogoa.ac.in",
+      "category": "bba",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "bba:goa:bba-ga-001-donbosco",
+      "slug": "don-bosco-college-panaji-panaji"
+    },
+    {
+      "id": "bba-ga-002-dempo",
+      "code": "GA-BBA-002",
+      "name": "Srinivassa Sinai Dempo College of Commerce & Economics, Cujira",
+      "city": "Panaji",
+      "district": "North Goa",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "B.Com"
+      ],
+      "entranceExam": "Goa University / Institutional Merit",
+      "officialWebsite": "https://dempocollege.edu.in",
+      "category": "bba",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "bba:goa:bba-ga-002-dempo",
+      "slug": "srinivassa-sinai-dempo-college-of-commerce-and-economics-cujira-panaji"
+    },
+    {
+      "id": "bba-ga-003-damodar",
+      "code": "GA-BBA-003",
+      "name": "Vidya Vikas Mandal's Shree Damodar College of Commerce & Economics, Margao",
+      "city": "Margao",
+      "district": "South Goa",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA (Financial Services)",
+        "B.Com"
+      ],
+      "entranceExam": "Goa University / Institutional Merit",
+      "officialWebsite": "https://www.damodarcollege.edu.in",
+      "category": "bba",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "bba:goa:bba-ga-003-damodar",
+      "slug": "vidya-vikas-mandal-s-shree-damodar-college-of-commerce-and-economics-margao-margao"
+    },
+    {
+      "id": "bba-ga-004-stxaviers",
+      "code": "GA-BBA-004",
+      "name": "St. Xavier's College, Mapusa",
+      "city": "Mapusa",
+      "district": "North Goa",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Travel & Tourism)"
+      ],
+      "entranceExam": "Goa University / Institutional Merit",
+      "officialWebsite": "https://xavierscollegegoa.ac.in",
+      "category": "bba",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "bba:goa:bba-ga-004-stxaviers",
+      "slug": "st-xavier-s-college-mapusa-mapusa"
+    },
+    {
+      "id": "bba-ga-005-rosary",
+      "code": "GA-BBA-005",
+      "name": "Rosary College of Commerce and Arts, Navelim",
+      "city": "Navelim",
+      "district": "South Goa",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Travel & Tourism)"
+      ],
+      "entranceExam": "Goa University / Institutional Merit",
+      "officialWebsite": "https://rosarycollege.ac.in",
+      "category": "bba",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "bba:goa:bba-ga-005-rosary",
+      "slug": "rosary-college-of-commerce-and-arts-navelim-navelim"
+    },
+    {
+      "id": "bba-ga-006-mes",
+      "code": "GA-BBA-006",
+      "name": "M.E.S. Vasant Joshi College of Arts & Commerce, Zuarinagar",
+      "city": "Vasco da Gama",
+      "district": "South Goa",
+      "managementType": "Private Aided",
+      "coursesOffered": [
+        "BBA",
+        "BBA (Shipping Management)"
+      ],
+      "entranceExam": "Goa University / Institutional Merit",
+      "officialWebsite": "https://mescollege.edu.in",
+      "category": "bba",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "bba:goa:bba-ga-006-mes",
+      "slug": "m-e-s-vasant-joshi-college-of-arts-and-commerce-zuarinagar-vasco-da-gama"
+    }
+  ]
+}

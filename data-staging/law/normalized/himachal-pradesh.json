@@ -1,0 +1,62 @@
+{
+  "items": [
+    {
+      "id": "law-hp-stg-0001-himachal-pradesh-national-law-university-shi",
+      "name": "Himachal Pradesh National Law University, Shimla",
+      "category": "law",
+      "state": "Himachal Pradesh",
+      "stateSlug": "himachal-pradesh",
+      "city": "Shimla",
+      "district": null,
+      "pincode": null,
+      "type": null,
+      "affiliation": null,
+      "website": "https://hpnlu.ac.in",
+      "email": null,
+      "phone": null,
+      "establishedYear": null,
+      "coursesOffered": [
+        "LLB",
+        "LLM"
+      ],
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "lat": 31.104419708251953,
+      "lng": 77.16661834716797,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4402554158",
+      "fetchedAt": "2026-12-02T15:48:44.936312+00:00"
+    },
+    {
+      "id": "law-official-eaba9d9226c6233169",
+      "name": "Himachal Pradesh National Law University, Shimla",
+      "category": "law",
+      "state": "Himachal Pradesh",
+      "stateSlug": "himachal-pradesh",
+      "city": "Select City",
+      "district": null,
+      "pincode": null,
+      "type": null,
+      "affiliation": null,
+      "website": null,
+      "email": null,
+      "phone": null,
+      "establishedYear": null,
+      "coursesOffered": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "lat": null,
+      "lng": null,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-1035.pdf",
+      "fetchedAt": "2026-12-02T20:20:23.523787+00:00",
+      "officialRecordId": "IR-L-U-1035",
+      "nirfRank2025": 34,
+      "nirfBand2025": null,
+      "enrichOnly": true,
+      "officialEvidence": true
+    }
+  ]
+}

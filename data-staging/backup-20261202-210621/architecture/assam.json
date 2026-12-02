@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Assam",
+    "stateSlug": "assam",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:45:40.112Z"
+  },
+  "items": [
+    {
+      "id": "arch-as-01-gcap-guwahati",
+      "uid": "architecture:assam:arch-as-01-gcap-guwahati",
+      "slug": "arch-as-guwahati-college-of-architecture-and-planning-gcap-guwahati",
+      "name": "Guwahati College of Architecture and Planning (GCAP)",
+      "city": "Guwahati",
+      "district": "Kamrup Metropolitan",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private Unaided",
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch",
+        "M.Plan"
+      ],
+      "affiliation": "Assam Science and Technology University (ASTU)",
+      "approval": "Council of Architecture (CoA)",
+      "source_url": "https://astu.ac.in",
+      "category": "architecture",
+      "state": "Assam",
+      "stateSlug": "assam",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-as-02-royal-school-arch",
+      "uid": "architecture:assam:arch-as-02-royal-school-arch",
+      "slug": "arch-as-royal-school-of-architecture-the-assam-royal-global-university-guwahati",
+      "name": "Royal School of Architecture, The Assam Royal Global University",
+      "city": "Guwahati",
+      "district": "Kamrup Metropolitan",
+      "code": "AS02",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private University",
+      "totalApprovedSeats": 40,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "affiliation": "The Assam Royal Global University",
+      "approval": "Council of Architecture (CoA)",
+      "source_url": "https://rgu.ac",
+      "category": "architecture",
+      "state": "Assam",
+      "stateSlug": "assam",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Meghalaya",
+    "stateSlug": "meghalaya",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:45:40.118Z"
+  },
+  "items": [
+    {
+      "id": "arch-ml-01-nehu-architecture",
+      "uid": "architecture:meghalaya:arch-ml-01-nehu-architecture",
+      "slug": "arch-ml-department-of-architecture-north-eastern-hill-university-nehu-shillong",
+      "name": "Department of Architecture, North-Eastern Hill University (NEHU)",
+      "city": "Shillong",
+      "district": "East Khasi Hills",
+      "code": "ML01",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Central University",
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "affiliation": "North-Eastern Hill University (NEHU)",
+      "approval": "Council of Architecture (CoA)",
+      "source_url": "https://nehu.ac.in",
+      "category": "architecture",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-ml-02-caup-tura",
+      "uid": "architecture:meghalaya:arch-ml-02-caup-tura",
+      "slug": "arch-ml-college-of-architecture-and-urban-planning-caup-tura-tura",
+      "name": "College of Architecture and Urban Planning (CAUP), Tura",
+      "city": "Tura",
+      "district": "West Garo Hills",
+      "course": "Urban Planning",
+      "discipline": "Architecture & Planning",
+      "managementType": "State University",
+      "totalApprovedSeats": 30,
+      "entranceExam": "Institutional / CUET",
+      "coursesOffered": [
+        "Degree Course in Urban Planning"
+      ],
+      "affiliation": "Captain Williamson Sangma State University (CWSSU)",
+      "approval": "AICTE",
+      "source_url": "https://megeducation.gov.in",
+      "category": "architecture",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

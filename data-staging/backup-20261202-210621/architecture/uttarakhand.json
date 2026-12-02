@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "category": "architecture",
+    "label": "Architecture & Planning",
+    "state": "Uttarakhand",
+    "stateSlug": "uttarakhand",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:30:00.000Z"
+  },
+  "items": [
+    {
+      "id": "arch-uk-01-iit-roorkee",
+      "uid": "architecture:uttarakhand:arch-uk-01-iit-roorkee",
+      "slug": "department-of-architecture-and-planning-indian-institute-of-technology-iit-roorkee-roorkee",
+      "code": "ARCH-UK-01",
+      "name": "Department of Architecture & Planning, Indian Institute of Technology (IIT) Roorkee",
+      "city": "Roorkee",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Central Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "JEE Advanced + AAT",
+      "coursesOffered": [
+        "B.Arch",
+        "M.Arch",
+        "M.U.R.P."
+      ],
+      "officialWebsite": "https://www.iitr.ac.in",
+      "category": "architecture",
+      "state": "Uttarakhand",
+      "stateSlug": "uttarakhand",
+      "source_url": "https://www.iitr.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-uk-02-dit-dehradun",
+      "uid": "architecture:uttarakhand:arch-uk-02-dit-dehradun",
+      "slug": "faculty-of-architecture-and-design-dit-university-dehradun-dehradun",
+      "code": "ARCH-UK-02",
+      "name": "Faculty of Architecture & Design, DIT University, Dehradun",
+      "city": "Dehradun",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private University",
+      "totalApprovedSeats": 60,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.coa.gov.in",
+      "category": "architecture",
+      "state": "Uttarakhand",
+      "stateSlug": "uttarakhand",
+      "source_url": "https://www.coa.gov.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "arch-uk-03-dbuu-dehradun",
+      "uid": "architecture:uttarakhand:arch-uk-03-dbuu-dehradun",
+      "slug": "dev-bhoomi-uttarakhand-university-school-of-architecture-and-design-dehradun-dehradun",
+      "code": "ARCH-UK-03",
+      "name": "Dev Bhoomi Uttarakhand University (School of Architecture & Design), Dehradun",
+      "city": "Dehradun",
+      "course": "B.Arch",
+      "discipline": "Architecture",
+      "managementType": "Private University",
+      "totalApprovedSeats": 30,
+      "entranceExam": "NATA / JEE Main Paper 2",
+      "coursesOffered": [
+        "B.Arch"
+      ],
+      "officialWebsite": "https://www.coa.gov.in",
+      "category": "architecture",
+      "state": "Uttarakhand",
+      "stateSlug": "uttarakhand",
+      "source_url": "https://www.coa.gov.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

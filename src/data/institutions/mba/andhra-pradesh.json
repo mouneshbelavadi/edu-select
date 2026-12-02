@@ -1,0 +1,776 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Andhra Pradesh",
+    "stateSlug": "andhra-pradesh",
+    "count": 37,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "mba-ap-001-iim-visakhapatnam",
+      "uid": "mba:andhra-pradesh:mba-ap-001-iim-visakhapatnam",
+      "slug": "mba-ap-indian-institute-of-management-iim-visakhapatnam",
+      "code": "MBA-AP-01",
+      "name": "Indian Institute of Management (IIM) Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Central Govt",
+      "coursesOffered": [
+        "MBA",
+        "EMBA"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://www.iimv.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "website": "https://iimv.ac.in",
+      "lat": 17.68009,
+      "lng": 83.20161,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4210156205",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "nirfRank2025": 29,
+      "fieldSources": {
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1007.pdf": {
+          "source": "NIRF 2025 official ranking",
+          "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
+        }
+      }
+    },
+    {
+      "id": "mba-ap-002-andhra-university-mba",
+      "uid": "mba:andhra-pradesh:mba-ap-002-andhra-university-mba",
+      "slug": "mba-ap-andhra-university-department-of-commerce-and-management-studies-visakhapatnam",
+      "code": "MBA-AP-02",
+      "name": "Andhra University Department of Commerce and Management Studies, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://andhrauniversity.edu.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-003-svu-mba",
+      "uid": "mba:andhra-pradesh:mba-ap-003-svu-mba",
+      "slug": "mba-ap-sri-venkateswara-university-college-of-commerce-management-and-computer-science-tirupati",
+      "code": "MBA-AP-03",
+      "name": "Sri Venkateswara University College of Commerce, Management and Computer Science, Tirupati",
+      "city": "Tirupati",
+      "district": "Tirupati",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.svuniversity.edu.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-004-jntuk-mba",
+      "uid": "mba:andhra-pradesh:mba-ap-004-jntuk-mba",
+      "slug": "mba-ap-jntuk-school-of-management-studies-kakinada",
+      "code": "MBA-AP-04",
+      "name": "JNTUK School of Management Studies, Kakinada",
+      "city": "Kakinada",
+      "district": "Kakinada",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://jntuk.edu.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-005-gitam-mba",
+      "uid": "mba:andhra-pradesh:mba-ap-005-gitam-mba",
+      "slug": "mba-ap-gitam-school-of-business-visakhapatnam",
+      "code": "MBA-AP-05",
+      "name": "GITAM School of Business, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / XAT / MAT / GAT",
+      "officialWebsite": "https://www.gitam.edu",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-006-klu-mba",
+      "uid": "mba:andhra-pradesh:mba-ap-006-klu-mba",
+      "slug": "mba-ap-kl-business-school-klef-vaddeswaram",
+      "code": "MBA-AP-06",
+      "name": "KL Business School (KLEF), Vaddeswaram",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / AP ICET",
+      "officialWebsite": "https://www.kluniversity.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-ext-007-institute-for-financial-management-and-research",
+      "uid": "mba:andhra-pradesh:mba-ap-ext-007-institute-for-financial-management-and-research",
+      "slug": "mba-ap-ifmr-graduate-school-of-business-krea-university-sri-city",
+      "code": "MBA-AP-E007",
+      "name": "IFMR Graduate School of Business (Krea University), Sri City",
+      "city": "Sri City",
+      "district": "Tirupati",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA",
+        "Integrated BBA+MBA"
+      ],
+      "entranceExam": "CAT / XAT / GMAT / CMAT",
+      "officialWebsite": "https://krea.edu.in/ifmrgsb/",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "website": "https://krea.edu.in/ifmrgsb/",
+      "lat": 13.78049,
+      "lng": 79.83503,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I3130082100",
+      "lastVerified": "2026-12-02T15:48:19Z"
+    },
+    {
+      "id": "mba-ap-008-anu-mba-guntur",
+      "uid": "mba:andhra-pradesh:mba-ap-008-anu-mba-guntur",
+      "slug": "mba-ap-acharya-nagarjuna-university-department-of-commerce-and-business-administration-guntur",
+      "code": "MBA-AP-08",
+      "name": "Acharya Nagarjuna University Department of Commerce and Business Administration, Guntur",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.nagarjunauniversity.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-009-jntua-sms-anantapur",
+      "uid": "mba:andhra-pradesh:mba-ap-009-jntua-sms-anantapur",
+      "slug": "mba-ap-jntua-school-of-management-studies-ananthapuramu",
+      "code": "MBA-AP-09",
+      "name": "JNTUA School of Management Studies, Ananthapuramu",
+      "city": "Ananthapuramu",
+      "district": "Ananthapuramu",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.jntua.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-010-yvu-kadapa",
+      "uid": "mba:andhra-pradesh:mba-ap-010-yvu-kadapa",
+      "slug": "mba-ap-yogi-vemana-university-department-of-business-management-kadapa",
+      "code": "MBA-AP-10",
+      "name": "Yogi Vemana University Department of Business Management, Kadapa",
+      "city": "Kadapa",
+      "district": "YSR Kadapa",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.yvu.edu.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-011-aknu-rajamahendravaram",
+      "uid": "mba:andhra-pradesh:mba-ap-011-aknu-rajamahendravaram",
+      "slug": "mba-ap-adikavi-nannaya-university-department-of-management-studies-rajamahendravaram",
+      "code": "MBA-AP-11",
+      "name": "Adikavi Nannaya University Department of Management Studies, Rajamahendravaram",
+      "city": "Rajamahendravaram",
+      "district": "East Godavari",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.aknu.edu.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-012-vsu-nellore",
+      "uid": "mba:andhra-pradesh:mba-ap-012-vsu-nellore",
+      "slug": "mba-ap-vikrama-simhapuri-university-department-of-business-management-nellore",
+      "code": "MBA-AP-12",
+      "name": "Vikrama Simhapuri University Department of Business Management, Nellore",
+      "city": "Nellore",
+      "district": "SPSR Nellore",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.vsu.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-013-rayalaseema-kurnool",
+      "uid": "mba:andhra-pradesh:mba-ap-013-rayalaseema-kurnool",
+      "slug": "mba-ap-rayalaseema-university-department-of-business-management-kurnool",
+      "code": "MBA-AP-13",
+      "name": "Rayalaseema University Department of Business Management, Kurnool",
+      "city": "Kurnool",
+      "district": "Kurnool",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.ruk.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-014-krishna-univ-machilipatnam",
+      "uid": "mba:andhra-pradesh:mba-ap-014-krishna-univ-machilipatnam",
+      "slug": "mba-ap-krishna-university-department-of-business-management-machilipatnam",
+      "code": "MBA-AP-14",
+      "name": "Krishna University Department of Business Management, Machilipatnam",
+      "city": "Machilipatnam",
+      "district": "Krishna",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://kru.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-015-dravidian-kuppam",
+      "uid": "mba:andhra-pradesh:mba-ap-015-dravidian-kuppam",
+      "slug": "mba-ap-dravidian-university-department-of-business-management-kuppam",
+      "code": "MBA-AP-15",
+      "name": "Dravidian University Department of Business Management, Kuppam",
+      "city": "Kuppam",
+      "district": "Chittoor",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.dravidianuniversity.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-016-skim-sku-anantapur",
+      "uid": "mba:andhra-pradesh:mba-ap-016-skim-sku-anantapur",
+      "slug": "mba-ap-sri-krishnadevaraya-institute-of-management-skim-ananthapuramu",
+      "code": "MBA-AP-16",
+      "name": "Sri Krishnadevaraya Institute of Management (SKIM), Sri Krishnadevaraya University, Ananthapuramu",
+      "city": "Ananthapuramu",
+      "district": "Ananthapuramu",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://skuniversity.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-017-spmvv-tirupati",
+      "uid": "mba:andhra-pradesh:mba-ap-017-spmvv-tirupati",
+      "slug": "mba-ap-sri-padmavati-mahila-visvavidyalayam-department-of-business-management-tirupati",
+      "code": "MBA-AP-17",
+      "name": "Sri Padmavati Mahila Visvavidyalayam (SPMVV) Department of Business Management, Tirupati",
+      "city": "Tirupati",
+      "district": "Tirupati",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.spmvv.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-018-vit-ap-business",
+      "uid": "mba:andhra-pradesh:mba-ap-018-vit-ap-business",
+      "slug": "mba-ap-vit-ap-school-of-business-amaravati",
+      "code": "MBA-AP-18",
+      "name": "VIT-AP School of Business (VSB), Amaravati",
+      "city": "Amaravati",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / XAT / MAT / NMAT / AP ICET",
+      "officialWebsite": "https://vitap.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-019-srm-ap-paari",
+      "uid": "mba:andhra-pradesh:mba-ap-019-srm-ap-paari",
+      "slug": "mba-ap-paari-school-of-business-srm-university-ap-amaravati",
+      "code": "MBA-AP-19",
+      "name": "Paari School of Business, SRM University-AP, Amaravati",
+      "city": "Amaravati",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / XAT / NMAT",
+      "officialWebsite": "https://srmap.edu.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-020-vr-siddhartha-vijayawada",
+      "uid": "mba:andhra-pradesh:mba-ap-020-vr-siddhartha-vijayawada",
+      "slug": "mba-ap-velagapudi-ramakrishna-siddhartha-engineering-college-mba-vijayawada",
+      "code": "MBA-AP-20",
+      "name": "Velagapudi Ramakrishna Siddhartha Engineering College (SAHE) Department of Management Studies, Vijayawada",
+      "city": "Vijayawada",
+      "district": "NTR",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.vrsiddhartha.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-021-rvr-jc-guntur",
+      "uid": "mba:andhra-pradesh:mba-ap-021-rvr-jc-guntur",
+      "slug": "mba-ap-r-v-r-and-j-c-college-of-engineering-department-of-management-studies-guntur",
+      "code": "MBA-AP-21",
+      "name": "R.V.R. & J.C. College of Engineering Department of Management Studies, Guntur",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.rvrjcce.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-022-gvp-mba-visakhapatnam",
+      "uid": "mba:andhra-pradesh:mba-ap-022-gvp-mba-visakhapatnam",
+      "slug": "mba-ap-gayatri-vidya-parishad-college-for-degree-and-pg-courses-mba-visakhapatnam",
+      "code": "MBA-AP-22",
+      "name": "Gayatri Vidya Parishad College for Degree and PG Courses (MBA), Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.gvpcdpgc.edu.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-023-vignans-vfstr-vadlamudi",
+      "uid": "mba:andhra-pradesh:mba-ap-023-vignans-vfstr-vadlamudi",
+      "slug": "mba-ap-vignans-foundation-for-science-technology-and-research-school-of-management-vadlamudi",
+      "code": "MBA-AP-23",
+      "name": "Vignan's Foundation for Science, Technology and Research (VFSTR) School of Management, Vadlamudi",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "CAT / MAT / AP ICET",
+      "officialWebsite": "https://www.vignan.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-024-pragati-surampalem",
+      "uid": "mba:andhra-pradesh:mba-ap-024-pragati-surampalem",
+      "slug": "mba-ap-pragati-engineering-college-department-of-management-studies-surampalem",
+      "code": "MBA-AP-24",
+      "name": "Pragati Engineering College Department of Management Studies, Surampalem",
+      "city": "Surampalem",
+      "district": "Kakinada",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://pragati.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-025-aditya-surampalem",
+      "uid": "mba:andhra-pradesh:mba-ap-025-aditya-surampalem",
+      "slug": "mba-ap-aditya-university-school-of-business-surampalem",
+      "code": "MBA-AP-25",
+      "name": "Aditya University (Aditya School of Business), Surampalem",
+      "city": "Surampalem",
+      "district": "Kakinada",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET / CAT / MAT",
+      "officialWebsite": "https://www.aditya.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-026-srkr-bhimavaram",
+      "uid": "mba:andhra-pradesh:mba-ap-026-srkr-bhimavaram",
+      "slug": "mba-ap-srkr-engineering-college-department-of-management-studies-bhimavaram",
+      "code": "MBA-AP-26",
+      "name": "Sagi Rama Krishnam Raju (SRKR) Engineering College Department of Management Studies, Bhimavaram",
+      "city": "Bhimavaram",
+      "district": "West Godavari",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://srkrec.edu.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-027-pvpsit-vijayawada",
+      "uid": "mba:andhra-pradesh:mba-ap-027-pvpsit-vijayawada",
+      "slug": "mba-ap-prasad-v-potluri-siddhartha-institute-of-technology-mba-vijayawada",
+      "code": "MBA-AP-27",
+      "name": "Prasad V. Potluri Siddhartha Institute of Technology (PVPSIT) Department of Management Studies, Vijayawada",
+      "city": "Vijayawada",
+      "district": "NTR",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.pvpsiddhartha.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-028-lbrce-mylavaram",
+      "uid": "mba:andhra-pradesh:mba-ap-028-lbrce-mylavaram",
+      "slug": "mba-ap-lakireddy-bali-reddy-college-of-engineering-school-of-management-studies-mylavaram",
+      "code": "MBA-AP-28",
+      "name": "Lakireddy Bali Reddy College of Engineering (LBRCE) School of Management Studies, Mylavaram",
+      "city": "Mylavaram",
+      "district": "NTR",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://lbrce.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-029-vvit-nambur",
+      "uid": "mba:andhra-pradesh:mba-ap-029-vvit-nambur",
+      "slug": "mba-ap-vasireddy-venkatadri-institute-of-technology-mba-nambur",
+      "code": "MBA-AP-29",
+      "name": "Vasireddy Venkatadri Institute of Technology (VVIT) Department of Management Studies, Nambur",
+      "city": "Guntur",
+      "district": "Guntur",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.vvitguntur.com",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-030-mbu-tirupati",
+      "uid": "mba:andhra-pradesh:mba-ap-030-mbu-tirupati",
+      "slug": "mba-ap-mohan-babu-university-school-of-commerce-and-management-tirupati",
+      "code": "MBA-AP-30",
+      "name": "Mohan Babu University School of Commerce and Management, Tirupati",
+      "city": "Tirupati",
+      "district": "Tirupati",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET / CAT / MAT",
+      "officialWebsite": "https://www.mbu.asia",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-031-mits-madanapalle",
+      "uid": "mba:andhra-pradesh:mba-ap-031-mits-madanapalle",
+      "slug": "mba-ap-madanapalle-institute-of-technology-and-science-mba-madanapalle",
+      "code": "MBA-AP-31",
+      "name": "Madanapalle Institute of Technology & Science (MITS) Department of Management Studies, Madanapalle",
+      "city": "Madanapalle",
+      "district": "Annamayya",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://mits.ac.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-032-mvgr-vizianagaram",
+      "uid": "mba:andhra-pradesh:mba-ap-032-mvgr-vizianagaram",
+      "slug": "mba-ap-mvgr-college-of-engineering-department-of-management-studies-vizianagaram",
+      "code": "MBA-AP-32",
+      "name": "MVGR College of Engineering Department of Management Studies, Vizianagaram",
+      "city": "Vizianagaram",
+      "district": "Vizianagaram",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://www.mvgrce.com",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-033-gmrit-rajam",
+      "uid": "mba:andhra-pradesh:mba-ap-033-gmrit-rajam",
+      "slug": "mba-ap-gmr-institute-of-technology-department-of-management-studies-rajam",
+      "code": "MBA-AP-33",
+      "name": "GMR Institute of Technology (GMRIT) Department of Management Studies, Rajam",
+      "city": "Rajam",
+      "district": "Vizianagaram",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://gmrit.edu.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-034-viit-visakhapatnam",
+      "uid": "mba:andhra-pradesh:mba-ap-034-viit-visakhapatnam",
+      "slug": "mba-ap-vignans-institute-of-information-technology-mba-visakhapatnam",
+      "code": "MBA-AP-34",
+      "name": "Vignan's Institute of Information Technology (VIIT) Department of Management Studies, Visakhapatnam",
+      "city": "Visakhapatnam",
+      "district": "Visakhapatnam",
+      "managementType": "Private",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "entranceExam": "AP ICET",
+      "officialWebsite": "https://vignaniit.edu.in",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ap-stg-0001-aditya-institute-of-technology-and-managemen",
+      "name": "Aditya Institute of Technology and Management",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "city": "Tekkali",
+      "district": null,
+      "pincode": null,
+      "website": "https://adityatekkali.edu.in",
+      "officialWebsite": "https://adityatekkali.edu.in",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": 18.6057,
+      "lng": 84.23546,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4405270565",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "fetchedAt": "2026-12-02T15:48:19Z",
+      "code": "mba-ap-stg-0001-aditya-institute-of-technology-and-managemen",
+      "managementType": null,
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "needsReview": true,
+      "uid": "mba:andhra-pradesh:mba-ap-stg-0001-aditya-institute-of-technology-and-managemen",
+      "slug": "mba-ap-aditya-institute-of-technology-and-management-tekkali"
+    },
+    {
+      "id": "mba-ap-stg-0003-gitam-university",
+      "name": "GITAM University",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "city": "Visakhapatnam",
+      "district": null,
+      "pincode": null,
+      "website": "https://www.gitam.edu",
+      "officialWebsite": "https://www.gitam.edu",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": 17.68009,
+      "lng": 83.20161,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I885392262",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "fetchedAt": "2026-12-02T15:48:19Z",
+      "code": "mba-ap-stg-0003-gitam-university",
+      "managementType": null,
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "needsReview": true,
+      "uid": "mba:andhra-pradesh:mba-ap-stg-0003-gitam-university",
+      "slug": "gitam-university-visakhapatnam"
+    },
+    {
+      "id": "mba-ap-stg-0005-international-institute-of-technology-design",
+      "name": "International Institute of Technology, Design and Management, Visakhapatnam",
+      "category": "mba",
+      "state": "Andhra Pradesh",
+      "stateSlug": "andhra-pradesh",
+      "city": "Visakhapatnam",
+      "district": null,
+      "pincode": null,
+      "website": "https://www.iitdm.edu.in",
+      "officialWebsite": "https://www.iitdm.edu.in",
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": 17.68009,
+      "lng": 83.20161,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4405279014",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "fetchedAt": "2026-12-02T15:48:19Z",
+      "code": "mba-ap-stg-0005-international-institute-of-technology-design",
+      "managementType": null,
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "needsReview": true,
+      "uid": "mba:andhra-pradesh:mba-ap-stg-0005-international-institute-of-technology-design",
+      "slug": "international-institute-of-technology-design-and-management-visakhapatnam-visakhapatnam"
+    }
+  ]
+}

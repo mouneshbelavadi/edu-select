@@ -38,6 +38,7 @@ export function AdminReportActions({ id, currentStatus }: AdminReportActionsProp
   const router = useRouter();
   const [loadingAction, setLoadingAction] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
+  const [resolutionNote, setResolutionNote] = useState('');
   const [error, setError] = useState<string | null>(null);
 
   const isBusy = loadingAction !== null;
@@ -52,7 +53,10 @@ export function AdminReportActions({ id, currentStatus }: AdminReportActionsProp
       const res = await fetch(`/api/admin/reports/${encodeURIComponent(id)}`, {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ status }),
+        body: JSON.stringify({
+          status,
+          ...(resolutionNote.trim() ? { resolutionNote: resolutionNote.trim() } : {}),
+        }),
       });
 
       const json = await res.json().catch(() => ({}));
@@ -64,6 +68,7 @@ export function AdminReportActions({ id, currentStatus }: AdminReportActionsProp
       }
 
       toast.success(`Report marked as ${status}`);
+      setResolutionNote('');
       router.refresh();
     } catch {
       const message = 'Network error while updating report status';
@@ -106,6 +111,15 @@ export function AdminReportActions({ id, currentStatus }: AdminReportActionsProp
 
   return (
     <div className="flex flex-col items-start sm:items-end gap-2">
+      <input
+        type="text"
+        value={resolutionNote}
+        onChange={(e) => setResolutionNote(e.target.value)}
+        placeholder="Resolution / review note (optional)"
+        aria-label={`Resolution note for report ${id}`}
+        maxLength={500}
+        className="w-full sm:w-64 rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs text-slate-800 placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none"
+      />
       <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label={`Moderation actions for report ${id}`}>
         {STATUS_ACTIONS.map((action) => {
           const isCurrent = currentStatus === action.status;

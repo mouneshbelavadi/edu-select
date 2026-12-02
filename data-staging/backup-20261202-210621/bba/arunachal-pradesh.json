@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "category": "bba",
+    "label": "BBA & Undergraduate Management",
+    "state": "Arunachal Pradesh",
+    "stateSlug": "arunachal-pradesh",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:45:40.084Z"
+  },
+  "items": [
+    {
+      "id": "bba-ar-01-apex-prof-univ-pasighat",
+      "uid": "bba:arunachal-pradesh:bba-ar-01-apex-prof-univ-pasighat",
+      "slug": "bba-ar-apex-professional-university-pasighat",
+      "name": "Apex Professional University",
+      "city": "Pasighat",
+      "district": "East Siang",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "CUET / Institutional",
+      "affiliation": "Apex Professional University",
+      "approval": "UGC",
+      "source_url": "https://apexuniversity.edu.in",
+      "category": "bba",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-ar-02-himalayan-univ-itanagar",
+      "uid": "bba:arunachal-pradesh:bba-ar-02-himalayan-univ-itanagar",
+      "slug": "bba-ar-himalayan-university-itanagar",
+      "name": "Himalayan University",
+      "city": "Itanagar",
+      "district": "Papum Pare",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "CUET / Institutional",
+      "affiliation": "Himalayan University",
+      "approval": "UGC",
+      "source_url": "https://apdhte.nic.in",
+      "category": "bba",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "bba-ar-03-arunachal-univ-studies-namsai",
+      "uid": "bba:arunachal-pradesh:bba-ar-03-arunachal-univ-studies-namsai",
+      "slug": "bba-ar-arunachal-university-of-studies-namsai",
+      "name": "Arunachal University of Studies",
+      "city": "Namsai",
+      "district": "Namsai",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "BBA"
+      ],
+      "entranceExam": "CUET / Institutional",
+      "affiliation": "Arunachal University of Studies",
+      "approval": "UGC",
+      "source_url": "https://apdhte.nic.in",
+      "category": "bba",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

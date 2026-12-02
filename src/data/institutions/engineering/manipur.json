@@ -4,7 +4,7 @@
     "label": "Engineering & Technology",
     "state": "Manipur",
     "stateSlug": "manipur",
-    "count": 4,
+    "count": 6,
     "updatedAt": "2026-12-01T12:37:05.233Z"
   },
   "items": [
@@ -93,7 +93,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "manipur",
-      "uid": "engineering:manipur:rc-manipur-1"
+      "uid": "engineering:manipur:rc-manipur-1",
+      "needsReview": true
     },
     {
       "id": "rc-manipur-2",
@@ -159,7 +160,8 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "manipur",
-      "uid": "engineering:manipur:rc-manipur-2"
+      "uid": "engineering:manipur:rc-manipur-2",
+      "needsReview": true
     },
     {
       "id": "rc-manipur-3",
@@ -237,7 +239,7 @@
       "approval": "UGC / AICTE (verify)",
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
-      "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "verificationStatus": "needs-verification",
       "imageUrl": "/images/states/manipur.webp",
       "sourceUrls": [
@@ -246,7 +248,9 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "manipur",
-      "uid": "engineering:manipur:rc-manipur-3"
+      "uid": "engineering:manipur:rc-manipur-3",
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
     },
     {
       "id": "rc-manipur-4",
@@ -338,7 +342,90 @@
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "manipur",
-      "uid": "engineering:manipur:rc-manipur-4"
+      "uid": "engineering:manipur:rc-manipur-4",
+      "needsReview": true
+    },
+    {
+      "id": "eng-mn-stg-0001-indian-institute-of-information-technology-m",
+      "name": "Indian Institute of Information Technology, Manipur",
+      "category": "engineering",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "indian-institute-of-information-technology-manipur-manipur",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "Indian Institute of Information Technology, Manipur in Manipur, Manipur. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:manipur:eng-mn-stg-0001-indian-institute-of-information-technology-m"
+    },
+    {
+      "id": "eng-mn-stg-0003-national-institute-of-technology-manipur",
+      "name": "National Institute of Technology, Manipur",
+      "category": "engineering",
+      "state": "Manipur",
+      "stateSlug": "manipur",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
+      "slug": "national-institute-of-technology-manipur-manipur",
+      "type": null,
+      "typeDetail": "Engineering Institution",
+      "rating": null,
+      "ratingDisplay": null,
+      "fees": null,
+      "feesDisplay": "Verify tuition fees on official counselling portal",
+      "feesIsEstimate": true,
+      "overview": "National Institute of Technology, Manipur in Manipur, Manipur. Source: wikipedia.",
+      "entranceExams": [],
+      "courses": [],
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      ],
+      "needsReview": true,
+      "uid": "engineering:manipur:eng-mn-stg-0003-national-institute-of-technology-manipur"
     }
   ]
 }

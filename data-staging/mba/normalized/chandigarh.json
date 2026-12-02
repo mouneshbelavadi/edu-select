@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": "mba-ch-stg-0001-dr-ambedkar-institute-of-hotel-management-ca",
+      "name": "Dr. Ambedkar Institute of Hotel Management, Catering, and Nutrition",
+      "category": "mba",
+      "state": "Chandigarh",
+      "stateSlug": "chandigarh",
+      "city": "Chandigarh",
+      "district": null,
+      "pincode": null,
+      "type": null,
+      "affiliation": null,
+      "website": "https://www.ihmchandigarh.org",
+      "email": null,
+      "phone": null,
+      "establishedYear": null,
+      "coursesOffered": [
+        "MBA/PGDM"
+      ],
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "lat": 30.73629,
+      "lng": 76.7884,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I4405263703",
+      "fetchedAt": "2026-12-02T15:48:19Z"
+    },
+    {
+      "id": "mba-official-9e69530286eb49026a",
+      "name": "Panjab University",
+      "category": "mba",
+      "state": "Chandigarh",
+      "stateSlug": "chandigarh",
+      "city": "Chandigarh",
+      "district": null,
+      "pincode": null,
+      "type": null,
+      "affiliation": null,
+      "website": null,
+      "email": null,
+      "phone": null,
+      "establishedYear": null,
+      "coursesOffered": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "lat": null,
+      "lng": null,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-0078.pdf",
+      "fetchedAt": "2026-12-02T20:20:20.839892+00:00",
+      "officialRecordId": "IR-M-U-0078",
+      "nirfRank2025": 92,
+      "nirfBand2025": null,
+      "enrichOnly": true,
+      "officialEvidence": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "category": "medical",
+    "label": "Medical & Allied Health",
+    "state": "Nagaland",
+    "stateSlug": "nagaland",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "med-nl-1-nimsr-kohima",
+      "name": "Nagaland Institute of Medical Sciences and Research (NIMSR)",
+      "city": "Kohima",
+      "district": "Kohima",
+      "managementType": "Government",
+      "totalApprovedSeats": 100,
+      "entranceExam": "NEET UG",
+      "affiliation": "Nagaland University",
+      "approval": "National Medical Commission (NMC)",
+      "address": "Phriebagei, Kohima, Nagaland",
+      "coursesOffered": [
+        "MBBS"
+      ],
+      "course": "MBBS",
+      "discipline": "Medical",
+      "overview": "First and only medical college in Nagaland under the state government with 100 NMC-approved MBBS seats.",
+      "category": "medical",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "medical:nagaland:med-nl-1-nimsr-kohima",
+      "slug": "med-nl-nagaland-institute-of-medical-sciences-and-research-nimsr-kohima",
+      "source_url": "https://nagaland.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "establishedYear": 2022,
+      "source": "wikipedia",
+      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "nmcId": "NL/001/G/1",
+      "fieldSources": {
+        "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5": {
+          "source": "NMC public college search",
+          "fetchedAt": "2026-12-02T17:52:45.232939+00:00"
+        }
+      }
+    },
+    {
+      "id": "med-nl-2-cihsr-nursing",
+      "name": "College of Nursing, Christian Institute of Health Sciences and Research (CIHSR)",
+      "city": "Dimapur",
+      "district": "Chümoukedima",
+      "managementType": "Private Aided",
+      "totalApprovedSeats": null,
+      "entranceExam": "Institutional / Merit",
+      "affiliation": "Nagaland University",
+      "approval": "Indian Nursing Council (INC)",
+      "address": "4th Mile, Chümoukedima, Dimapur, Nagaland",
+      "coursesOffered": [
+        "B.Sc. Nursing",
+        "Post Basic B.Sc. Nursing",
+        "GNM"
+      ],
+      "course": "B.Sc. Nursing",
+      "discipline": "Nursing",
+      "overview": "First nursing college in Nagaland established in 2011 at CIHSR 4th Mile, offering INC-recognized B.Sc. Nursing and GNM.",
+      "category": "medical",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "medical:nagaland:med-nl-2-cihsr-nursing",
+      "slug": "med-nl-college-of-nursing-christian-institute-of-health-sciences-and-research-cihsr-dimapur",
+      "source_url": "https://concihsr.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "med-nl-3-nhak-nursing",
+      "name": "School of Nursing, Naga Hospital Authority Kohima (NHAK)",
+      "city": "Kohima",
+      "district": "Kohima",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "entranceExam": "State Nursing Merit",
+      "affiliation": "Nagaland Nursing Council",
+      "approval": "Indian Nursing Council (INC)",
+      "address": "Naga Hospital Authority Complex, Kohima, Nagaland",
+      "coursesOffered": [
+        "GNM"
+      ],
+      "course": "GNM",
+      "discipline": "Nursing",
+      "overview": "Government nursing training school attached to Naga Hospital Authority Kohima under DoHFW Nagaland.",
+      "category": "medical",
+      "state": "Nagaland",
+      "stateSlug": "nagaland",
+      "uid": "medical:nagaland:med-nl-3-nhak-nursing",
+      "slug": "med-nl-school-of-nursing-naga-hospital-authority-kohima-nhak-kohima",
+      "source_url": "https://nagaland.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    }
+  ]
+}

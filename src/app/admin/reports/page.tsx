@@ -34,6 +34,51 @@ function normalizeStatusFilter(rawStatus?: string): StatusFilter {
   return 'all';
 }
 
+function getEntityHref(entityType: string, entityId: string): string | null {
+  const cleanId = encodeURIComponent(entityId);
+  switch (entityType) {
+    case 'institution':
+      return `/colleges/${cleanId}`;
+    case 'state':
+      return `/states/${cleanId}`;
+    case 'cutoff':
+      return '/kcet-2026-predictor';
+    case 'scholarship':
+      return '/scholarships';
+    case 'calendar':
+      return '/calendar';
+    case 'privacy':
+      return '/privacy';
+    default:
+      return null;
+  }
+}
+
+function parseReportBody(rawSuggested: string) {
+  const lines = rawSuggested.split(/\r?\n/);
+  const moderationLines: string[] = [];
+  const mainLines: string[] = [];
+  let evidenceUrl: string | null = null;
+
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (trimmed.startsWith('[Moderation ')) {
+      moderationLines.push(trimmed);
+    } else if (/^Official evidence:\s*https?:\/\//i.test(trimmed)) {
+      const url = trimmed.replace(/^Official evidence:\s*/i, '').trim();
+      if (/^https?:\/\//i.test(url)) evidenceUrl = url;
+    } else {
+      mainLines.push(line);
+    }
+  }
+
+  return {
+    proposalText: mainLines.join('\n').trim() || rawSuggested,
+    evidenceUrl,
+    moderationLines,
+  };
+}
+
 export default async function ReportsPage({
   searchParams,
 }: {
@@ -164,6 +209,8 @@ export default async function ReportsPage({
               const badgeClass =
                 STATUS_BADGE_STYLES[report.status] ||
                 'bg-slate-100 text-slate-800 border-slate-300';
+              const targetHref = getEntityHref(report.entityType, report.entityId);
+              const { proposalText, evidenceUrl, moderationLines } = parseReportBody(report.suggestedValue);
               return (
                 <li key={report.id}>
                   <Card className="p-5 bg-white border-slate-200 rounded-2xl shadow-sm flex flex-col gap-4 break-words">
@@ -181,6 +228,14 @@ export default async function ReportsPage({
                           <h2 className="font-bold text-sm sm:text-base text-slate-900 break-all">
                             {report.entityId}
                           </h2>
+                          {targetHref && (
+                            <Link
+                              href={targetHref}
+                              className="text-xs font-semibold text-indigo-600 hover:underline"
+                            >
+                              Inspect entity →
+                            </Link>
+                          )}
                         </div>
 
                         <div className="text-xs text-slate-600">
@@ -191,8 +246,33 @@ export default async function ReportsPage({
                         </div>
 
                         <p className="text-sm text-slate-800 bg-slate-50 border border-slate-200 rounded-xl p-3 whitespace-pre-wrap break-words">
-                          {report.suggestedValue}
+                          {proposalText}
                         </p>
+
+                        {evidenceUrl && (
+                          <div className="text-xs flex items-center gap-2">
+                            <span className="font-semibold text-slate-700">Supporting Source:</span>
+                            <a
+                              href={evidenceUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-blue-700 font-semibold underline break-all"
+                            >
+                              {evidenceUrl} ↗
+                            </a>
+                          </div>
+                        )}
+
+                        {moderationLines.length > 0 && (
+                          <div className="rounded-xl border border-indigo-100 bg-indigo-50/50 p-2.5 text-xs text-slate-700 space-y-1">
+                            <div className="font-bold text-indigo-900">Moderation History</div>
+                            {moderationLines.map((m, idx) => (
+                              <div key={idx} className="font-mono text-[11px] text-slate-600 break-words">
+                                {m}
+                              </div>
+                            ))}
+                          </div>
+                        )}
 
                         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-slate-500">
                           <span>

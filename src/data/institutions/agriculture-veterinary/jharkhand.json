@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "category": "agriculture-veterinary",
+    "label": "Agriculture & Veterinary Sciences",
+    "state": "Jharkhand",
+    "stateSlug": "jharkhand",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:45:40.125Z"
+  },
+  "items": [
+    {
+      "id": "agri-jh-001-bau-ranchi",
+      "uid": "agriculture-veterinary:jharkhand:agri-jh-001-bau-ranchi",
+      "slug": "birsa-agricultural-university-bau-kanke-ranchi-ranchi",
+      "code": "JH-AGRI-001",
+      "name": "Birsa Agricultural University (BAU), Kanke, Ranchi",
+      "city": "Ranchi",
+      "course": "B.Sc. (Hons.) Agriculture",
+      "discipline": "Agriculture & Forestry",
+      "managementType": "Government (State Agricultural University)",
+      "totalApprovedSeats": null,
+      "entranceExam": "JCECE / CUET (ICAR-UG)",
+      "coursesOffered": [
+        "B.Sc. (Hons.) Agriculture",
+        "B.Sc. (Hons.) Horticulture",
+        "B.Sc. (Hons.) Forestry",
+        "M.Sc. / Ph.D."
+      ],
+      "officialWebsite": "https://www.bauranchi.org/",
+      "category": "agriculture-veterinary",
+      "state": "Jharkhand",
+      "stateSlug": "jharkhand",
+      "source_url": "https://www.bauranchi.org/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "agri-jh-002-rvc-kanke",
+      "uid": "agriculture-veterinary:jharkhand:agri-jh-002-rvc-kanke",
+      "slug": "ranchi-college-of-veterinary-science-and-animal-husbandry-bau-kanke-ranchi-ranchi",
+      "code": "JH-AGRI-002",
+      "name": "Ranchi College of Veterinary Science and Animal Husbandry (BAU), Kanke, Ranchi",
+      "city": "Ranchi",
+      "course": "B.V.Sc. & A.H.",
+      "discipline": "Veterinary Sciences",
+      "managementType": "Government (Constituent College)",
+      "totalApprovedSeats": null,
+      "entranceExam": "NEET UG (VCI) / JCECE",
+      "coursesOffered": [
+        "B.V.Sc. & A.H.",
+        "M.V.Sc.",
+        "Ph.D."
+      ],
+      "officialWebsite": "https://www.bauranchi.org/",
+      "category": "agriculture-veterinary",
+      "state": "Jharkhand",
+      "stateSlug": "jharkhand",
+      "source_url": "https://www.bauranchi.org/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true,
+      "affiliation": "Birsa Agricultural University, Ranchi",
+      "fieldSources": {
+        "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf": {
+          "source": "VCI recognized colleges",
+          "fetchedAt": "2026-12-02T17:56:54.837Z"
+        }
+      },
+      "source": "VCI recognized colleges",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "lastVerified": "2026-12-02T17:56:54.837Z",
+      "fetchedAt": "2026-12-02T17:56:54.837Z"
+    }
+  ]
+}

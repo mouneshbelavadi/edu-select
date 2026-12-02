@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "category": "polytechnic",
+    "label": "Polytechnic & Diploma Institutes",
+    "state": "Meghalaya",
+    "stateSlug": "meghalaya",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:45:40.155Z"
+  },
+  "items": [
+    {
+      "id": "poly-ml-01-shillong-polytechnic",
+      "uid": "polytechnic:meghalaya:poly-ml-01-shillong-polytechnic",
+      "slug": "poly-ml-shillong-polytechnic-shillong",
+      "name": "Shillong Polytechnic",
+      "city": "Shillong",
+      "district": "East Khasi Hills",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Civil Engineering",
+        "Diploma in Electrical Engineering",
+        "Diploma in Mechanical Engineering",
+        "Diploma in Electronics & Communication",
+        "Diploma in Computer Science & Engineering"
+      ],
+      "entranceExam": "State Polytechnic Entrance / Merit",
+      "affiliation": "Meghalaya State Council for Technical Education (MSCTE)",
+      "approval": "AICTE",
+      "source_url": "https://shillongpolytechnic.com",
+      "category": "polytechnic",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "poly-ml-02-tura-polytechnic",
+      "uid": "polytechnic:meghalaya:poly-ml-02-tura-polytechnic",
+      "slug": "poly-ml-tura-polytechnic-tura",
+      "name": "Tura Polytechnic",
+      "city": "Tura",
+      "district": "West Garo Hills",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Medical Electronics",
+        "Diploma in Computer Application",
+        "Diploma in Food Processing & Preservation"
+      ],
+      "entranceExam": "State Polytechnic Entrance / Merit",
+      "affiliation": "Meghalaya State Council for Technical Education (MSCTE)",
+      "approval": "AICTE",
+      "source_url": "https://megeducation.gov.in",
+      "category": "polytechnic",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "poly-ml-03-jowai-polytechnic",
+      "uid": "polytechnic:meghalaya:poly-ml-03-jowai-polytechnic",
+      "slug": "poly-ml-jowai-polytechnic-jowai",
+      "name": "Jowai Polytechnic",
+      "city": "Jowai",
+      "district": "West Jaintia Hills",
+      "managementType": "Government",
+      "coursesOffered": [
+        "Diploma in Automobile Engineering",
+        "Diploma in Architectural Assistantship",
+        "Diploma in Costume Design & Garment Technology"
+      ],
+      "entranceExam": "State Polytechnic Entrance / Merit",
+      "affiliation": "Meghalaya State Council for Technical Education (MSCTE)",
+      "approval": "AICTE",
+      "source_url": "https://megeducation.gov.in",
+      "category": "polytechnic",
+      "state": "Meghalaya",
+      "stateSlug": "meghalaya",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

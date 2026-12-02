@@ -1,0 +1,306 @@
+{
+  "meta": {
+    "category": "puc",
+    "label": "Pre-University (PU / 11th-12th)",
+    "state": "Arunachal Pradesh",
+    "stateSlug": "arunachal-pradesh",
+    "count": 10,
+    "updatedAt": "2026-12-02T12:45:39.989Z"
+  },
+  "items": [
+    {
+      "id": "puc-ar-01-ghss-itanagar",
+      "uid": "puc:arunachal-pradesh:puc-ar-01-ghss-itanagar",
+      "slug": "puc-ar-government-higher-secondary-school-itanagar-itanagar",
+      "name": "Government Higher Secondary School, Itanagar",
+      "city": "Itanagar",
+      "district": "Papum Pare",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Commerce",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "CBSE",
+      "approval": "Department of Secondary Education, Arunachal Pradesh",
+      "source_url": "https://itanagar.nic.in",
+      "category": "puc",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ar-02-ghss-naharlagun",
+      "uid": "puc:arunachal-pradesh:puc-ar-02-ghss-naharlagun",
+      "slug": "puc-ar-government-higher-secondary-school-naharlagun-naharlagun",
+      "name": "Government Higher Secondary School, Naharlagun",
+      "city": "Naharlagun",
+      "district": "Papum Pare",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Commerce",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "CBSE",
+      "approval": "Department of Secondary Education, Arunachal Pradesh",
+      "source_url": "https://itanagar.nic.in",
+      "category": "puc",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ar-03-ghss-polo-colony",
+      "uid": "puc:arunachal-pradesh:puc-ar-03-ghss-polo-colony",
+      "slug": "puc-ar-government-higher-secondary-school-polo-colony-naharlagun",
+      "name": "Government Higher Secondary School, Polo Colony",
+      "city": "Naharlagun",
+      "district": "Papum Pare",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "CBSE",
+      "approval": "Department of Secondary Education, Arunachal Pradesh",
+      "source_url": "https://itanagar.nic.in",
+      "category": "puc",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ar-04-ghss-pasighat",
+      "uid": "puc:arunachal-pradesh:puc-ar-04-ghss-pasighat",
+      "slug": "puc-ar-government-higher-secondary-school-pasighat-pasighat",
+      "name": "Government Higher Secondary School, Pasighat",
+      "city": "Pasighat",
+      "district": "East Siang",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Commerce",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "CBSE",
+      "approval": "Department of Secondary Education, Arunachal Pradesh",
+      "source_url": "https://eastsiang.nic.in",
+      "category": "puc",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ar-05-ghss-tawang",
+      "uid": "puc:arunachal-pradesh:puc-ar-05-ghss-tawang",
+      "slug": "puc-ar-government-higher-secondary-school-tawang-tawang",
+      "name": "Government Higher Secondary School, Tawang",
+      "city": "Tawang",
+      "district": "Tawang",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "CBSE",
+      "approval": "Department of Secondary Education, Arunachal Pradesh",
+      "source_url": "https://tawang.nic.in",
+      "category": "puc",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ar-06-ghss-ziro",
+      "uid": "puc:arunachal-pradesh:puc-ar-06-ghss-ziro",
+      "slug": "puc-ar-government-higher-secondary-school-ziro-ziro",
+      "name": "Government Higher Secondary School, Ziro",
+      "city": "Ziro",
+      "district": "Lower Subansiri",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "CBSE",
+      "approval": "Department of Secondary Education, Arunachal Pradesh",
+      "source_url": "https://itanagar.nic.in",
+      "category": "puc",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ar-07-ghss-bomdila",
+      "uid": "puc:arunachal-pradesh:puc-ar-07-ghss-bomdila",
+      "slug": "puc-ar-government-higher-secondary-school-bomdila-bomdila",
+      "name": "Government Higher Secondary School, Bomdila",
+      "city": "Bomdila",
+      "district": "West Kameng",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "CBSE",
+      "approval": "Department of Secondary Education, Arunachal Pradesh",
+      "source_url": "https://itanagar.nic.in",
+      "category": "puc",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ar-08-ghss-aalo",
+      "uid": "puc:arunachal-pradesh:puc-ar-08-ghss-aalo",
+      "slug": "puc-ar-government-higher-secondary-school-aalo-aalo",
+      "name": "Government Higher Secondary School, Aalo",
+      "city": "Aalo",
+      "district": "West Siang",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Commerce",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "CBSE",
+      "approval": "Department of Secondary Education, Arunachal Pradesh",
+      "source_url": "https://eastsiang.nic.in",
+      "category": "puc",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ar-09-ghss-tezu",
+      "uid": "puc:arunachal-pradesh:puc-ar-09-ghss-tezu",
+      "slug": "puc-ar-government-higher-secondary-school-tezu-tezu",
+      "name": "Government Higher Secondary School, Tezu",
+      "city": "Tezu",
+      "district": "Lohit",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Commerce",
+        "Class 11-12 Arts"
+      ],
+      "affiliation": "CBSE",
+      "approval": "Department of Secondary Education, Arunachal Pradesh",
+      "source_url": "https://itanagar.nic.in",
+      "category": "puc",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified",
+      "needsReview": true
+    },
+    {
+      "id": "puc-ar-stg-0001-independent-golden-jubilee-government-higher",
+      "name": "Independent Golden Jubilee Government Higher Secondary School, Pasighat",
+      "category": "puc",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "city": null,
+      "district": null,
+      "pincode": null,
+      "website": null,
+      "officialWebsite": null,
+      "email": null,
+      "phone": null,
+      "affiliation": null,
+      "establishedYear": null,
+      "lat": null,
+      "lng": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "source": "wikipedia-category",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Arunachal_Pradesh",
+      "lastVerified": "2026-12-02T15:49:20+00:00",
+      "fetchedAt": "2026-12-02T15:49:20+00:00",
+      "code": "puc-ar-stg-0001-independent-golden-jubilee-government-higher",
+      "management": null,
+      "managementType": null,
+      "streams": [],
+      "needsReview": true,
+      "uid": "puc:arunachal-pradesh:puc-ar-stg-0001-independent-golden-jubilee-government-higher",
+      "slug": "independent-golden-jubilee-government-higher-secondary-school-pasighat-arunachal-pradesh"
+    }
+  ]
+}

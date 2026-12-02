@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Gujarat",
+    "stateSlug": "gujarat",
+    "count": 5,
+    "updatedAt": "2026-12-02T12:45:40.162Z"
+  },
+  "items": [
+    {
+      "id": "law-gj-001-gnlu",
+      "code": "GJ-LAW-001",
+      "name": "Gujarat National Law University (GNLU), Gandhinagar",
+      "city": "Gandhinagar",
+      "district": "Gandhinagar",
+      "managementType": "Government (National Law University)",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "B.Com. LL.B. (Hons.)",
+        "B.Sc. LL.B. (Hons.)",
+        "LL.M."
+      ],
+      "entranceExam": "CLAT",
+      "officialWebsite": "https://www.gnlu.ac.in",
+      "category": "law",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "law:gujarat:law-gj-001-gnlu",
+      "slug": "gujarat-national-law-university-gnlu-gandhinagar-gandhinagar"
+    },
+    {
+      "id": "law-gj-002-ilnu",
+      "code": "GJ-LAW-002",
+      "name": "Institute of Law, Nirma University (ILNU), Ahmedabad",
+      "city": "Ahmedabad",
+      "district": "Ahmedabad",
+      "managementType": "Private Unaided (University)",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "B.Com. LL.B. (Hons.)",
+        "LL.M."
+      ],
+      "entranceExam": "CLAT",
+      "officialWebsite": "https://law.nirmauni.ac.in",
+      "category": "law",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "law:gujarat:law-gj-002-ilnu",
+      "slug": "institute-of-law-nirma-university-ilnu-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "law-gj-003-msubaroda",
+      "code": "GJ-LAW-003",
+      "name": "Faculty of Law, The Maharaja Sayajirao University of Baroda",
+      "city": "Vadodara",
+      "district": "Vadodara",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "LL.B. (3-Year)",
+        "LL.M."
+      ],
+      "entranceExam": "GCAS / MSU Law Entrance",
+      "officialWebsite": "https://www.msubaroda.ac.in",
+      "category": "law",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "law:gujarat:law-gj-003-msubaroda",
+      "slug": "faculty-of-law-the-maharaja-sayajirao-university-of-baroda-vadodara"
+    },
+    {
+      "id": "law-gj-004-glslaw",
+      "code": "GJ-LAW-004",
+      "name": "GLS Law College (GLS University), Ahmedabad",
+      "city": "Ahmedabad",
+      "district": "Ahmedabad",
+      "managementType": "Private Unaided (University)",
+      "coursesOffered": [
+        "B.A. LL.B.",
+        "LL.B. (3-Year)"
+      ],
+      "entranceExam": "Institutional Merit / GCAS",
+      "officialWebsite": "https://www.glslaw.org",
+      "category": "law",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "law:gujarat:law-gj-004-glslaw",
+      "slug": "gls-law-college-gls-university-ahmedabad-ahmedabad"
+    },
+    {
+      "id": "law-gj-005-uwsl",
+      "code": "GJ-LAW-005",
+      "name": "Unitedworld School of Law (UWSL), Karnavati University, Gandhinagar",
+      "city": "Gandhinagar",
+      "district": "Gandhinagar",
+      "managementType": "Private Unaided (University)",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.M."
+      ],
+      "entranceExam": "KUAT / CLAT",
+      "officialWebsite": "https://karnavatiuniversity.edu.in",
+      "category": "law",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "law:gujarat:law-gj-005-uwsl",
+      "slug": "unitedworld-school-of-law-uwsl-karnavati-university-gandhinagar-gandhinagar"
+    }
+  ]
+}

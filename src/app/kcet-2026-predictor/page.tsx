@@ -133,7 +133,7 @@ export default function KCET2026PredictorPage() {
                 Planning Ahead for After B.Tech?
               </div>
               <p className="text-sm text-surface-200">
-                Explore placement packages, PSU eligibility through GATE, master's pathways, and job profiles across 29 engineering branches.
+                Explore career progression, PSU pathways through GATE, master&apos;s options, and indicative salary estimates across 31 engineering branches.
               </p>
             </div>
           </div>

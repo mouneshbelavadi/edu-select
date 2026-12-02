@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "count": 9,
+    "updatedAt": "2026-12-02T12:45:40.105Z"
+  },
+  "items": [
+    {
+      "id": "mba-mh-001-iimmumbai",
+      "code": "MH-MBA-001",
+      "name": "Indian Institute of Management (IIM) Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai Suburban",
+      "managementType": "Government (INI)",
+      "coursesOffered": [
+        "MBA",
+        "MBA (OSCM)",
+        "MBA (Sustainability Management)"
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://iimmumbai.ac.in",
+      "category": "mba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "mba:maharashtra:mba-mh-001-iimmumbai",
+      "slug": "indian-institute-of-management-iim-mumbai-mumbai"
+    },
+    {
+      "id": "mba-mh-002-iimnagpur",
+      "code": "MH-MBA-002",
+      "name": "Indian Institute of Management (IIM) Nagpur",
+      "city": "Nagpur",
+      "district": "Nagpur",
+      "managementType": "Government (INI)",
+      "coursesOffered": [
+        "MBA",
+        "Executive MBA",
+        "Ph.D."
+      ],
+      "entranceExam": "CAT",
+      "officialWebsite": "https://iimnagpur.ac.in",
+      "category": "mba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "mba:maharashtra:mba-mh-002-iimnagpur",
+      "slug": "indian-institute-of-management-iim-nagpur-nagpur"
+    },
+    {
+      "id": "mba-mh-003-jbims",
+      "code": "MH-MBA-003",
+      "name": "Jamnalal Bajaj Institute of Management Studies (JBIMS), Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai City",
+      "managementType": "Government (University Dept.)",
+      "coursesOffered": [
+        "MMS",
+        "M.Sc. Finance",
+        "MHRD"
+      ],
+      "entranceExam": "MAH MBA CET / CAT / CMAT",
+      "officialWebsite": "https://jbims.edu",
+      "category": "mba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "mba:maharashtra:mba-mh-003-jbims",
+      "slug": "jamnalal-bajaj-institute-of-management-studies-jbims-mumbai-mumbai"
+    },
+    {
+      "id": "mba-mh-004-simsree",
+      "code": "MH-MBA-004",
+      "name": "Sydenham Institute of Management Studies (SIMSREE), Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai City",
+      "managementType": "Government",
+      "coursesOffered": [
+        "MMS",
+        "PGDBM"
+      ],
+      "entranceExam": "MAH MBA CET / CAT / CMAT",
+      "officialWebsite": "https://simsree.org",
+      "category": "mba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "mba:maharashtra:mba-mh-004-simsree",
+      "slug": "sydenham-institute-of-management-studies-simsree-mumbai-mumbai"
+    },
+    {
+      "id": "mba-mh-005-sibmpune",
+      "code": "MH-MBA-005",
+      "name": "Symbiosis Institute of Business Management (SIBM), Pune",
+      "city": "Pune",
+      "district": "Pune",
+      "managementType": "Private Deemed",
+      "coursesOffered": [
+        "MBA",
+        "MBA (Innovation & Entrepreneurship)",
+        "Executive MBA"
+      ],
+      "entranceExam": "SNAP",
+      "officialWebsite": "https://www.sibm.edu",
+      "category": "mba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "mba:maharashtra:mba-mh-005-sibmpune",
+      "slug": "symbiosis-institute-of-business-management-sibm-pune-pune"
+    },
+    {
+      "id": "mba-mh-006-nmims",
+      "code": "MH-MBA-006",
+      "name": "NMIMS School of Business Management (SBM), Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai Suburban",
+      "managementType": "Private Deemed",
+      "coursesOffered": [
+        "MBA",
+        "MBA (HR)",
+        "MBA (Pharmaceutical Management)"
+      ],
+      "entranceExam": "NMAT",
+      "officialWebsite": "https://sbm.nmims.edu",
+      "category": "mba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "mba:maharashtra:mba-mh-006-nmims",
+      "slug": "nmims-school-of-business-management-sbm-mumbai-mumbai"
+    },
+    {
+      "id": "mba-mh-007-welingkar",
+      "code": "MH-MBA-007",
+      "name": "Prin. L.N. Welingkar Institute of Management Development & Research (WeSchool), Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai City",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "PGDM",
+        "MMS"
+      ],
+      "entranceExam": "CAT / XAT / CMAT / MAH MBA CET",
+      "officialWebsite": "https://www.welingkar.org",
+      "category": "mba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "mba:maharashtra:mba-mh-007-welingkar",
+      "slug": "prin-l-n-welingkar-institute-of-management-development-and-research-weschool-mumbai-mumbai"
+    },
+    {
+      "id": "mba-mh-008-pumba",
+      "code": "MH-MBA-008",
+      "name": "Department of Management Sciences (PUMBA), Savitribai Phule Pune University",
+      "city": "Pune",
+      "district": "Pune",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "MBA",
+        "MBA (Pharma-Biotech)"
+      ],
+      "entranceExam": "MAH MBA CET / CAT / CMAT",
+      "officialWebsite": "https://www.pumba.in",
+      "category": "mba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "mba:maharashtra:mba-mh-008-pumba",
+      "slug": "department-of-management-sciences-pumba-savitribai-phule-pune-university-pune"
+    },
+    {
+      "id": "mba-mh-009-ximr",
+      "code": "MH-MBA-009",
+      "name": "Xavier Institute of Management and Research (XIMR), Mumbai",
+      "city": "Mumbai",
+      "district": "Mumbai City",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "MMS"
+      ],
+      "entranceExam": "MAH MBA CET / CAT / CMAT",
+      "officialWebsite": "https://www.ximr.ac.in",
+      "category": "mba",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "mba:maharashtra:mba-mh-009-ximr",
+      "slug": "xavier-institute-of-management-and-research-ximr-mumbai-mumbai"
+    }
+  ]
+}

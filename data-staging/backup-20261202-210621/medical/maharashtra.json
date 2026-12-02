@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "category": "medical",
+    "label": "Medical & Allied Health",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "count": 10,
+    "updatedAt": "2026-12-02T12:45:39.977Z"
+  },
+  "items": [
+    {
+      "id": "med-mh-001-aiims",
+      "code": "MH-MED-001",
+      "name": "All India Institute of Medical Sciences (AIIMS), Nagpur",
+      "city": "Nagpur",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government (INI)",
+      "totalApprovedSeats": 125,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "B.Sc Nursing",
+        "MD/MS"
+      ],
+      "officialWebsite": "https://aiimsnagpur.edu.in",
+      "category": "medical",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "medical:maharashtra:med-mh-001-aiims",
+      "slug": "all-india-institute-of-medical-sciences-aiims-nagpur-nagpur"
+    },
+    {
+      "id": "med-mh-002-grant",
+      "code": "MH-MED-002",
+      "name": "Grant Government Medical College & Sir J.J. Group of Hospitals",
+      "city": "Mumbai",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government",
+      "totalApprovedSeats": 250,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "MD/MS"
+      ],
+      "officialWebsite": "https://gmcjjh.edu.in",
+      "category": "medical",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "medical:maharashtra:med-mh-002-grant",
+      "slug": "grant-government-medical-college-and-sir-j-j-group-of-hospitals-mumbai"
+    },
+    {
+      "id": "med-mh-003-sethgs",
+      "code": "MH-MED-003",
+      "name": "Seth G.S. Medical College & KEM Hospital",
+      "city": "Mumbai",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government (Municipal)",
+      "totalApprovedSeats": 250,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "B.Sc Nursing",
+        "MD/MS"
+      ],
+      "officialWebsite": "https://www.kem.edu",
+      "category": "medical",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "medical:maharashtra:med-mh-003-sethgs",
+      "slug": "seth-g-s-medical-college-and-kem-hospital-mumbai"
+    },
+    {
+      "id": "med-mh-004-bjmc",
+      "code": "MH-MED-004",
+      "name": "B.J. Government Medical College, Pune",
+      "city": "Pune",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government",
+      "totalApprovedSeats": 250,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "MD/MS"
+      ],
+      "officialWebsite": "http://www.bjmcpune.org",
+      "category": "medical",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "medical:maharashtra:med-mh-004-bjmc",
+      "slug": "b-j-government-medical-college-pune-pune"
+    },
+    {
+      "id": "med-mh-005-tnmc",
+      "code": "MH-MED-005",
+      "name": "Topiwala National Medical College & B.Y.L. Nair Hospital",
+      "city": "Mumbai",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government (Municipal)",
+      "totalApprovedSeats": 150,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "MD/MS"
+      ],
+      "officialWebsite": "https://tnmcnair.edu.in",
+      "category": "medical",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "medical:maharashtra:med-mh-005-tnmc",
+      "slug": "topiwala-national-medical-college-and-b-y-l-nair-hospital-mumbai"
+    },
+    {
+      "id": "med-mh-006-ltmmc",
+      "code": "MH-MED-006",
+      "name": "Lokmanya Tilak Municipal Medical College & General Hospital, Sion",
+      "city": "Mumbai",
+      "course": "MBBS",
+      "discipline": "Medical",
+      "managementType": "Government (Municipal)",
+      "totalApprovedSeats": 200,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "MBBS",
+        "MD/MS",
+        "DM/M.Ch"
+      ],
+      "officialWebsite": "https://www.ltmgh.com",
+      "category": "medical",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "medical:maharashtra:med-mh-006-ltmmc",
+      "slug": "lokmanya-tilak-municipal-medical-college-and-general-hospital-sion-mumbai"
+    },
+    {
+      "id": "med-mh-007-gdcm",
+      "code": "MH-MED-007",
+      "name": "Government Dental College and Hospital, Mumbai",
+      "city": "Mumbai",
+      "course": "BDS",
+      "discipline": "Dental",
+      "managementType": "Government",
+      "totalApprovedSeats": 125,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "BDS",
+        "MDS"
+      ],
+      "officialWebsite": "https://gdcmumbai.edu.in",
+      "category": "medical",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "medical:maharashtra:med-mh-007-gdcm",
+      "slug": "government-dental-college-and-hospital-mumbai-mumbai"
+    },
+    {
+      "id": "med-mh-008-nair",
+      "code": "MH-MED-008",
+      "name": "Nair Hospital Dental College, Mumbai",
+      "city": "Mumbai",
+      "course": "BDS",
+      "discipline": "Dental",
+      "managementType": "Government (Municipal)",
+      "totalApprovedSeats": 75,
+      "entranceExam": "NEET UG",
+      "coursesOffered": [
+        "BDS",
+        "MDS"
+      ],
+      "officialWebsite": "https://www.nairhospitaldentalcollege.edu.in",
+      "category": "medical",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "medical:maharashtra:med-mh-008-nair",
+      "slug": "nair-hospital-dental-college-mumbai-mumbai"
+    },
+    {
+      "id": "med-mh-009-ict",
+      "code": "MH-MED-009",
+      "name": "Institute of Chemical Technology (ICT), Mumbai (Department of Pharmaceutical Sciences)",
+      "city": "Mumbai",
+      "course": "B.Pharm",
+      "discipline": "Pharmacy",
+      "managementType": "Government Aided (Deemed)",
+      "totalApprovedSeats": null,
+      "entranceExam": "MHT-CET / NEET UG",
+      "coursesOffered": [
+        "B.Pharm",
+        "M.Pharm"
+      ],
+      "officialWebsite": "https://www.ictmumbai.edu.in",
+      "category": "medical",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "medical:maharashtra:med-mh-009-ict",
+      "slug": "institute-of-chemical-technology-ict-mumbai-department-of-pharmaceutical-sciences-mumbai"
+    },
+    {
+      "id": "med-mh-010-pcp",
+      "code": "MH-MED-010",
+      "name": "Poona College of Pharmacy, Bharati Vidyapeeth",
+      "city": "Pune",
+      "course": "B.Pharm",
+      "discipline": "Pharmacy",
+      "managementType": "Private Deemed / Aided",
+      "totalApprovedSeats": 100,
+      "entranceExam": "MHT-CET / NEET UG",
+      "coursesOffered": [
+        "B.Pharm",
+        "M.Pharm",
+        "Pharm.D"
+      ],
+      "officialWebsite": "https://www.bvuniversity.edu.in",
+      "category": "medical",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "medical:maharashtra:med-mh-010-pcp",
+      "slug": "poona-college-of-pharmacy-bharati-vidyapeeth-pune"
+    }
+  ]
+}

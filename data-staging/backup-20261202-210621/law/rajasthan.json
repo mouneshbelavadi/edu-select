@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Rajasthan",
+    "stateSlug": "rajasthan",
+    "count": 6,
+    "updatedAt": "2026-12-02T12:44:57.604Z"
+  },
+  "items": [
+    {
+      "id": "law-rj-01-nlu-jodhpur",
+      "uid": "law:rajasthan:law-rj-01-nlu-jodhpur",
+      "slug": "national-law-university-nlu-jodhpur-jodhpur",
+      "code": "LAW-RJ-01",
+      "name": "National Law University (NLU), Jodhpur",
+      "city": "Jodhpur",
+      "district": "Jodhpur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.M."
+      ],
+      "entranceExam": "CLAT",
+      "officialWebsite": "https://nlujodhpur.ac.in",
+      "category": "law",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://nlujodhpur.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-rj-02-ufylc-jaipur",
+      "uid": "law:rajasthan:law-rj-02-ufylc-jaipur",
+      "slug": "university-five-year-law-college-ufylc-university-of-rajasthan-jaipur",
+      "code": "LAW-RJ-02",
+      "name": "University Five Year Law College (UFYLC), University of Rajasthan",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Government",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)"
+      ],
+      "entranceExam": "RULET",
+      "officialWebsite": "https://www.uniraj.ac.in",
+      "category": "law",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://www.uniraj.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-rj-03-mody-law-lakshmangarh",
+      "uid": "law:rajasthan:law-rj-03-mody-law-lakshmangarh",
+      "slug": "mody-university-of-science-and-technology-school-of-law-lakshmangarh-lakshmangarh",
+      "code": "LAW-RJ-03",
+      "name": "Mody University of Science and Technology - School of Law, Lakshmangarh",
+      "city": "Lakshmangarh",
+      "district": "Sikar",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "B.A. LL.B.",
+        "B.B.A. LL.B.",
+        "LL.B."
+      ],
+      "entranceExam": "CLAT / Institutional",
+      "officialWebsite": "https://www.modyuniversity.ac.in",
+      "category": "law",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://www.modyuniversity.ac.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-rj-04-muj-law-jaipur",
+      "uid": "law:rajasthan:law-rj-04-muj-law-jaipur",
+      "slug": "manipal-university-jaipur-school-of-law-jaipur",
+      "code": "LAW-RJ-04",
+      "name": "Manipal University Jaipur - School of Law",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.B."
+      ],
+      "entranceExam": "CLAT / Institutional",
+      "officialWebsite": "https://jaipur.manipal.edu",
+      "category": "law",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://jaipur.manipal.edu",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-rj-05-icfai-law-jaipur",
+      "uid": "law:rajasthan:law-rj-05-icfai-law-jaipur",
+      "slug": "the-icfai-university-jaipur-icfai-law-school-jaipur",
+      "code": "LAW-RJ-05",
+      "name": "The ICFAI University, Jaipur - ICFAI Law School",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)"
+      ],
+      "entranceExam": "CLAT / ILSAT",
+      "officialWebsite": "https://www.iujaipur.edu.in",
+      "category": "law",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://www.iujaipur.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-rj-06-jecrc-law-jaipur",
+      "uid": "law:rajasthan:law-rj-06-jecrc-law-jaipur",
+      "slug": "jecrc-university-school-of-law-jaipur-jaipur",
+      "code": "LAW-RJ-06",
+      "name": "JECRC University - School of Law, Jaipur",
+      "city": "Jaipur",
+      "district": "Jaipur",
+      "managementType": "Private University",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.B."
+      ],
+      "entranceExam": "CLAT / Institutional",
+      "officialWebsite": "https://jecrcuniversity.edu.in",
+      "category": "law",
+      "state": "Rajasthan",
+      "stateSlug": "rajasthan",
+      "source_url": "https://jecrcuniversity.edu.in",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

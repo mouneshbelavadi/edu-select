@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Tripura",
+    "stateSlug": "tripura",
+    "count": 3,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "mba-tr-1-nita-mba",
+      "name": "National Institute of Technology (NIT) Agartala - Department of MHSS",
+      "city": "Agartala",
+      "district": "West Tripura",
+      "managementType": "Central Government",
+      "totalApprovedSeats": 38,
+      "entranceExam": "CAT / CMAT / MAT / GMAT",
+      "affiliation": "Autonomous - Institute of National Importance",
+      "approval": "Ministry of Education, Govt. of India",
+      "address": "Barjala, Jirania, Agartala, West Tripura, Tripura",
+      "coursesOffered": [
+        "MBA (Full-Time)"
+      ],
+      "overview": "Department of Management, Humanities & Social Sciences at NIT Agartala offering ~38 MBA seats via CAT/CMAT/MAT/GMAT.",
+      "category": "mba",
+      "state": "Tripura",
+      "stateSlug": "tripura",
+      "uid": "mba:tripura:mba-tr-1-nita-mba",
+      "slug": "mba-tr-national-institute-of-technology-nit-agartala-department-of-mhss-agartala",
+      "source_url": "https://nita.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-tr-2-tu-mba",
+      "name": "Tripura University - Department of Business Management",
+      "city": "Agartala",
+      "district": "West Tripura",
+      "managementType": "Central Government",
+      "totalApprovedSeats": 60,
+      "entranceExam": "CUET PG / CAT / CMAT",
+      "affiliation": "Tripura University (Central University)",
+      "approval": "UGC / AICTE",
+      "address": "Suryamaninagar, Agartala, West Tripura, Tripura",
+      "coursesOffered": [
+        "MBA"
+      ],
+      "overview": "Central university MBA program at Tripura University with 60 approved seats.",
+      "category": "mba",
+      "state": "Tripura",
+      "stateSlug": "tripura",
+      "uid": "mba:tripura:mba-tr-2-tu-mba",
+      "slug": "mba-tr-tripura-university-department-of-business-management-agartala",
+      "source_url": "https://tripurauniv.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "mba-tr-3-icfai-tripura-mba",
+      "name": "The ICFAI University, Tripura",
+      "city": "Agartala",
+      "district": "West Tripura",
+      "managementType": "Private University",
+      "totalApprovedSeats": null,
+      "entranceExam": "IUTAT / CAT / MAT / PI",
+      "affiliation": "The ICFAI University, Tripura",
+      "approval": "UGC",
+      "address": "Kamalghat, Mohanpur, Agartala, West Tripura, Tripura",
+      "coursesOffered": [
+        "MBA (Marketing, Finance, HR, Business Analytics, Rural Management)"
+      ],
+      "overview": "Private university at Kamalghat, Agartala offering 2-year full-time MBA specializations.",
+      "category": "mba",
+      "state": "Tripura",
+      "stateSlug": "tripura",
+      "uid": "mba:tripura:mba-tr-3-icfai-tripura-mba",
+      "slug": "mba-tr-the-icfai-university-tripura-agartala",
+      "source_url": "https://iutripura.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

@@ -11,27 +11,61 @@ export async function GET(request: NextRequest) {
     const management = (searchParams.get('management') || '').trim();
     const stream = (searchParams.get('stream') || '').trim();
     const state = (searchParams.get('state') || '').trim();
-    const page = Math.max(1, parseInt(searchParams.get('page') || '1', 10));
-    const limit = Math.min(100, Math.max(10, parseInt(searchParams.get('limit') || '30', 10)));
+    const parsedPage = parseInt(searchParams.get('page') || '1', 10);
+    const parsedLimit = parseInt(searchParams.get('limit') || '30', 10);
+    const page = Number.isFinite(parsedPage) && parsedPage >= 1 ? parsedPage : 1;
+    const limit = Number.isFinite(parsedLimit) ? Math.min(100, Math.max(10, parsedLimit)) : 30;
 
-    const allPuc = getInstitutionsByScope('puc', state && state !== 'All' ? state : undefined);
-    const districtsSet = new Set(allPuc.map((c) => c.district).filter(Boolean));
+    const panIndiaPuc = getInstitutionsByScope('puc');
+    const states = Array.from(
+      new Set(
+        panIndiaPuc
+          .map((c) => (typeof c.state === 'string' ? c.state.trim() : ''))
+          .filter(Boolean)
+      )
+    ).sort((a, b) => a.localeCompare(b));
+
+    const allPuc =
+      state && state.toLowerCase() !== 'all'
+        ? getInstitutionsByScope('puc', state)
+        : panIndiaPuc;
+
+    const districts = Array.from(
+      new Set(
+        allPuc
+          .map((c) => (typeof c.district === 'string' ? c.district.trim() : ''))
+          .filter(Boolean)
+      )
+    ).sort((a, b) => a.localeCompare(b));
+
+    const cities = Array.from(
+      new Set(
+        allPuc
+          .map((c) => (typeof c.city === 'string' ? c.city.trim() : ''))
+          .filter((cityName) => {
+            if (!cityName) return false;
+            return !states.some((s) => s.toLowerCase() === cityName.toLowerCase());
+          })
+      )
+    ).sort((a, b) => a.localeCompare(b));
 
     let filtered = allPuc;
 
-    if (district && district !== 'All') {
+    if (district && district.toLowerCase() !== 'all') {
       filtered = filtered.filter(
-        (c) => (c.district || '').toLowerCase() === district.toLowerCase()
+        (c) => (c.district || c.city || '').toLowerCase() === district.toLowerCase()
       );
     }
 
-    if (management && management !== 'All') {
+    if (management && management.toLowerCase() !== 'all') {
       filtered = filtered.filter((c) =>
-        (c.management || c.managementType || '').toLowerCase().includes(management.toLowerCase())
+        (c.management || c.managementType || c.type || '')
+          .toLowerCase()
+          .includes(management.toLowerCase())
       );
     }
 
-    if (stream && stream !== 'All') {
+    if (stream && stream.toLowerCase() !== 'all') {
       filtered = filtered.filter(
         (c) =>
           Array.isArray(c.streams) &&
@@ -46,6 +80,7 @@ export async function GET(request: NextRequest) {
           (c.code || '').toLowerCase().includes(search) ||
           (c.address || '').toLowerCase().includes(search) ||
           (c.district || '').toLowerCase().includes(search) ||
+          (c.city || '').toLowerCase().includes(search) ||
           (c.state || '').toLowerCase().includes(search)
       );
     }
@@ -64,10 +99,15 @@ export async function GET(request: NextRequest) {
         totalPages,
       },
       metadata: {
-        title: 'Pre-University (PU) Colleges Directory',
+        title: 'Pre-University (PU / +2) Colleges Directory',
         academicYear: '2025-2026',
         totalColleges: allPuc.length,
-        districtsCount: districtsSet.size,
+        panIndiaTotal: panIndiaPuc.length,
+        statesCount: states.length,
+        states,
+        districtsCount: districts.length,
+        districts,
+        cities,
       },
     });
   } catch (error) {

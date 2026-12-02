@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Arunachal Pradesh",
+    "stateSlug": "arunachal-pradesh",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:45:40.160Z"
+  },
+  "items": [
+    {
+      "id": "law-ar-01-arunachal-law-academy",
+      "uid": "law:arunachal-pradesh:law-ar-01-arunachal-law-academy",
+      "slug": "law-ar-arunachal-law-academy-naharlagun",
+      "name": "Arunachal Law Academy",
+      "city": "Naharlagun",
+      "district": "Papum Pare",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "3-Year LL.B.",
+        "5-Year B.A. LL.B.",
+        "LL.M."
+      ],
+      "entranceExam": "Institutional / Merit",
+      "affiliation": "Rajiv Gandhi University (RGU)",
+      "approval": "Bar Council of India (BCI)",
+      "source_url": "https://arunachallawacademy.com",
+      "category": "law",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-ar-02-rgu-dept-law",
+      "uid": "law:arunachal-pradesh:law-ar-02-rgu-dept-law",
+      "slug": "law-ar-department-of-law-rajiv-gandhi-university-rgu-doimukh",
+      "name": "Department of Law, Rajiv Gandhi University (RGU)",
+      "city": "Doimukh",
+      "district": "Papum Pare",
+      "managementType": "Central University",
+      "coursesOffered": [
+        "LL.M.",
+        "Ph.D. in Law"
+      ],
+      "entranceExam": "RGUCET / CUET PG",
+      "affiliation": "Rajiv Gandhi University (RGU)",
+      "approval": "UGC",
+      "source_url": "https://rgu.ac.in",
+      "category": "law",
+      "state": "Arunachal Pradesh",
+      "stateSlug": "arunachal-pradesh",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "category": "mba",
+    "label": "MBA & PG Management",
+    "state": "Goa",
+    "stateSlug": "goa",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:45:40.101Z"
+  },
+  "items": [
+    {
+      "id": "mba-ga-001-gim",
+      "code": "GA-MBA-001",
+      "name": "Goa Institute of Management (GIM), Sanquelim",
+      "city": "Sanquelim",
+      "district": "North Goa",
+      "managementType": "Private Unaided",
+      "coursesOffered": [
+        "PGDM",
+        "PGDM-HCM",
+        "PGDM-BDA",
+        "PGDM-BFS"
+      ],
+      "entranceExam": "CAT / XAT / GMAT / CMAT",
+      "officialWebsite": "https://www.gim.ac.in",
+      "category": "mba",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "mba:goa:mba-ga-001-gim",
+      "slug": "goa-institute-of-management-gim-sanquelim-sanquelim",
+      "needsReview": true
+    },
+    {
+      "id": "mba-ga-002-gbs",
+      "code": "GA-MBA-002",
+      "name": "Goa Business School, Goa University",
+      "city": "Taleigao",
+      "district": "North Goa",
+      "managementType": "Government (State University)",
+      "coursesOffered": [
+        "MBA",
+        "Integrated MBA",
+        "MBA (Financial Services)"
+      ],
+      "entranceExam": "CMAT / GU-ART",
+      "officialWebsite": "https://www.unigoa.ac.in/dept/goa-business-school.html",
+      "category": "mba",
+      "state": "Goa",
+      "stateSlug": "goa",
+      "uid": "mba:goa:mba-ga-002-gbs",
+      "slug": "goa-business-school-goa-university-taleigao",
+      "needsReview": true
+    }
+  ]
+}

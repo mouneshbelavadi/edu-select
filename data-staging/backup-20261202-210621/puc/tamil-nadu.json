@@ -1,0 +1,570 @@
+{
+  "meta": {
+    "category": "puc",
+    "label": "Pre-University (PU / 11th-12th)",
+    "state": "Tamil Nadu",
+    "stateSlug": "tamil-nadu",
+    "count": 28,
+    "updatedAt": "2026-12-02T14:15:00.000Z"
+  },
+  "items": [
+    {
+      "id": "puc-tn-001-presidency-girls-egmore",
+      "uid": "puc:tamil-nadu:puc-tn-001-presidency-girls-egmore",
+      "slug": "puc-tn-presidency-girls-higher-secondary-school-egmore",
+      "code": "PUC-TN-01",
+      "name": "Presidency Girls Higher Secondary School, Egmore",
+      "district": "Chennai",
+      "city": "Chennai",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-002-lady-willingdon-triplicane",
+      "uid": "puc:tamil-nadu:puc-tn-002-lady-willingdon-triplicane",
+      "slug": "puc-tn-lady-willingdon-government-model-girls-higher-secondary-school-triplicane",
+      "code": "PUC-TN-02",
+      "name": "Lady Willingdon Government Model Girls Higher Secondary School, Triplicane",
+      "district": "Chennai",
+      "city": "Chennai",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-003-gghss-ashok-nagar",
+      "uid": "puc:tamil-nadu:puc-tn-003-gghss-ashok-nagar",
+      "slug": "puc-tn-government-girls-higher-secondary-school-ashok-nagar",
+      "code": "PUC-TN-03",
+      "name": "Government Girls Higher Secondary School, Ashok Nagar",
+      "district": "Chennai",
+      "city": "Chennai",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-004-gmhss-saidapet",
+      "uid": "puc:tamil-nadu:puc-tn-004-gmhss-saidapet",
+      "slug": "puc-tn-government-model-higher-secondary-school-saidapet",
+      "code": "PUC-TN-04",
+      "name": "Government Model Higher Secondary School, Saidapet",
+      "district": "Chennai",
+      "city": "Chennai",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-005-ccma-gghss-coimbatore",
+      "uid": "puc:tamil-nadu:puc-tn-005-ccma-gghss-coimbatore",
+      "slug": "puc-tn-ccma-government-girls-higher-secondary-school-raja-street",
+      "code": "PUC-TN-05",
+      "name": "CCMA Government Girls Higher Secondary School, Raja Street",
+      "district": "Coimbatore",
+      "city": "Coimbatore",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-006-gghss-mahaboobpalayam-madurai",
+      "uid": "puc:tamil-nadu:puc-tn-006-gghss-mahaboobpalayam-madurai",
+      "slug": "puc-tn-government-girls-higher-secondary-school-mahaboobpalayam",
+      "code": "PUC-TN-06",
+      "name": "Government Girls Higher Secondary School, Mahaboobpalayam",
+      "district": "Madurai",
+      "city": "Madurai",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-007-avvai-corp-ghss-madurai",
+      "uid": "puc:tamil-nadu:puc-tn-007-avvai-corp-ghss-madurai",
+      "slug": "puc-tn-avvai-corporation-girls-higher-secondary-school-east-avani-moola-street",
+      "code": "PUC-TN-07",
+      "name": "Avvai Corporation Girls Higher Secondary School, East Avani Moola Street",
+      "district": "Madurai",
+      "city": "Madurai",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-008-kap-viswanathan-trichy",
+      "uid": "puc:tamil-nadu:puc-tn-008-kap-viswanathan-trichy",
+      "slug": "puc-tn-k-a-p-viswanathan-higher-secondary-school-thillai-nagar",
+      "code": "PUC-TN-08",
+      "name": "K.A.P. Viswanathan Higher Secondary School, Thillai Nagar",
+      "district": "Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-009-ghss-valappadi-salem",
+      "uid": "puc:tamil-nadu:puc-tn-009-ghss-valappadi-salem",
+      "slug": "puc-tn-government-boys-higher-secondary-school-valappadi",
+      "code": "PUC-TN-09",
+      "name": "Government Boys Higher Secondary School, Valappadi",
+      "district": "Salem",
+      "city": "Salem",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-010-mcc-hss-chetpet",
+      "uid": "puc:tamil-nadu:puc-tn-010-mcc-hss-chetpet",
+      "slug": "puc-tn-madras-christian-college-higher-secondary-school-chetpet",
+      "code": "PUC-TN-10",
+      "name": "Madras Christian College Higher Secondary School, Chetpet",
+      "district": "Chennai",
+      "city": "Chennai",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-011-ps-hss-mylapore",
+      "uid": "puc:tamil-nadu:puc-tn-011-ps-hss-mylapore",
+      "slug": "puc-tn-p-s-higher-secondary-school-mylapore",
+      "code": "PUC-TN-11",
+      "name": "P.S. Higher Secondary School, Mylapore",
+      "district": "Chennai",
+      "city": "Chennai",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-012-santhome-hss-mylapore",
+      "uid": "puc:tamil-nadu:puc-tn-012-santhome-hss-mylapore",
+      "slug": "puc-tn-santhome-higher-secondary-school-mylapore",
+      "code": "PUC-TN-12",
+      "name": "Santhome Higher Secondary School, Mylapore",
+      "district": "Chennai",
+      "city": "Chennai",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-013-st-bedes-santhome",
+      "uid": "puc:tamil-nadu:puc-tn-013-st-bedes-santhome",
+      "slug": "puc-tn-st-bede-s-anglo-indian-higher-secondary-school-santhome",
+      "code": "PUC-TN-13",
+      "name": "St. Bede's Anglo Indian Higher Secondary School, Santhome",
+      "district": "Chennai",
+      "city": "Chennai",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-014-gmhss-surampatti-erode",
+      "uid": "puc:tamil-nadu:puc-tn-014-gmhss-surampatti-erode",
+      "slug": "puc-tn-government-model-higher-secondary-school-surampatti",
+      "code": "PUC-TN-14",
+      "name": "Government Model Higher Secondary School, Surampatti",
+      "district": "Erode",
+      "city": "Erode",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-015-gmhss-munchirai-kanyakumari",
+      "uid": "puc:tamil-nadu:puc-tn-015-gmhss-munchirai-kanyakumari",
+      "slug": "puc-tn-government-model-higher-secondary-school-munchirai",
+      "code": "PUC-TN-15",
+      "name": "Government Model Higher Secondary School, Munchirai",
+      "district": "Kanniyakumari",
+      "city": "Kanniyakumari",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-016-arignar-anna-ghss-kumbakonam",
+      "uid": "puc:tamil-nadu:puc-tn-016-arignar-anna-ghss-kumbakonam",
+      "slug": "puc-tn-arignar-anna-government-higher-secondary-school-kumbakonam",
+      "code": "PUC-TN-16",
+      "name": "Arignar Anna Government Higher Secondary School, Kumbakonam",
+      "district": "Thanjavur",
+      "city": "Thanjavur",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-017-gmhss-thanjavur",
+      "uid": "puc:tamil-nadu:puc-tn-017-gmhss-thanjavur",
+      "slug": "puc-tn-government-model-higher-secondary-school-thanjavur",
+      "code": "PUC-TN-17",
+      "name": "Government Model Higher Secondary School, Thanjavur",
+      "district": "Thanjavur",
+      "city": "Thanjavur",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-018-syed-murthuza-mhss-trichy",
+      "uid": "puc:tamil-nadu:puc-tn-018-syed-murthuza-mhss-trichy",
+      "slug": "puc-tn-government-syed-murthuza-model-higher-secondary-school-tiruchirappalli",
+      "code": "PUC-TN-18",
+      "name": "Government Syed Murthuza Model Higher Secondary School, Tiruchirappalli",
+      "district": "Tiruchirappalli",
+      "city": "Tiruchirappalli",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-019-gmhss-p-ammapatti-madurai",
+      "uid": "puc:tamil-nadu:puc-tn-019-gmhss-p-ammapatti-madurai",
+      "slug": "puc-tn-government-model-higher-secondary-school-p-ammapatti",
+      "code": "PUC-TN-19",
+      "name": "Government Model Higher Secondary School, P. Ammapatti",
+      "district": "Madurai",
+      "city": "Madurai",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-020-vm-gghss-sankaranpalayam-vellore",
+      "uid": "puc:tamil-nadu:puc-tn-020-vm-gghss-sankaranpalayam-vellore",
+      "slug": "puc-tn-vinayaga-mudaliar-government-girls-higher-secondary-school-sankaranpalayam",
+      "code": "PUC-TN-20",
+      "name": "Vinayaga Mudaliar Government Girls Higher Secondary School, Sankaranpalayam",
+      "district": "Vellore",
+      "city": "Vellore",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-021-ghss-mudaliarpatti-tirunelveli",
+      "uid": "puc:tamil-nadu:puc-tn-021-ghss-mudaliarpatti-tirunelveli",
+      "slug": "puc-tn-government-higher-secondary-school-mudaliarpatti",
+      "code": "PUC-TN-21",
+      "name": "Government Higher Secondary School, Mudaliarpatti",
+      "district": "Tirunelveli",
+      "city": "Tirunelveli",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-022-voc-gbhss-thoothukudi",
+      "uid": "puc:tamil-nadu:puc-tn-022-voc-gbhss-thoothukudi",
+      "slug": "puc-tn-v-o-c-government-boys-higher-secondary-school-thoothukudi",
+      "code": "PUC-TN-22",
+      "name": "V.O.C. Government Boys Higher Secondary School, Thoothukudi",
+      "district": "Thoothukudi",
+      "city": "Thoothukudi",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-023-ksc-ghss-tiruppur",
+      "uid": "puc:tamil-nadu:puc-tn-023-ksc-ghss-tiruppur",
+      "slug": "puc-tn-k-s-c-government-higher-secondary-school-tiruppur",
+      "code": "PUC-TN-23",
+      "name": "K.S.C. Government Higher Secondary School, Tiruppur",
+      "district": "Tiruppur",
+      "city": "Tiruppur",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-024-adhiyaman-gbhss-dharmapuri",
+      "uid": "puc:tamil-nadu:puc-tn-024-adhiyaman-gbhss-dharmapuri",
+      "slug": "puc-tn-adhiyaman-government-boys-higher-secondary-school-dharmapuri",
+      "code": "PUC-TN-24",
+      "name": "Adhiyaman Government Boys Higher Secondary School, Dharmapuri",
+      "district": "Dharmapuri",
+      "city": "Dharmapuri",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-025-gbhss-krishnagiri",
+      "uid": "puc:tamil-nadu:puc-tn-025-gbhss-krishnagiri",
+      "slug": "puc-tn-government-boys-higher-secondary-school-krishnagiri",
+      "code": "PUC-TN-25",
+      "name": "Government Boys Higher Secondary School, Krishnagiri",
+      "district": "Krishnagiri",
+      "city": "Krishnagiri",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-026-gghss-namakkal",
+      "uid": "puc:tamil-nadu:puc-tn-026-gghss-namakkal",
+      "slug": "puc-tn-government-girls-higher-secondary-school-namakkal",
+      "code": "PUC-TN-26",
+      "name": "Government Girls Higher Secondary School, Namakkal",
+      "district": "Namakkal",
+      "city": "Namakkal",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-027-ghss-kurinjipadi-cuddalore",
+      "uid": "puc:tamil-nadu:puc-tn-027-ghss-kurinjipadi-cuddalore",
+      "slug": "puc-tn-government-higher-secondary-school-kurinjipadi",
+      "code": "PUC-TN-27",
+      "name": "Government Higher Secondary School, Kurinjipadi",
+      "district": "Cuddalore",
+      "city": "Cuddalore",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    },
+    {
+      "id": "puc-tn-028-prahadambal-ghss-pudukkottai",
+      "uid": "puc:tamil-nadu:puc-tn-028-prahadambal-ghss-pudukkottai",
+      "slug": "puc-tn-prahadambal-government-higher-secondary-school-pudukkottai",
+      "code": "PUC-TN-28",
+      "name": "Prahadambal Government Higher Secondary School, Pudukkottai",
+      "district": "Pudukkottai",
+      "city": "Pudukkottai",
+      "management": "Government",
+      "managementType": "Government",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "TNDGE Higher Secondary",
+      "category": "puc",
+      "state": "Tamil Nadu",
+      "stateSlug": "tamil-nadu"
+    }
+  ]
+}

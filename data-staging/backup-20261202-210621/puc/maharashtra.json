@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "category": "puc",
+    "label": "Pre-University (PU / 11th-12th)",
+    "state": "Maharashtra",
+    "stateSlug": "maharashtra",
+    "count": 9,
+    "updatedAt": "2026-12-02T12:45:40.076Z"
+  },
+  "items": [
+    {
+      "id": "puc-mh-001-xaviers",
+      "code": "MH-HSC-001",
+      "name": "St. Xavier's College (Junior College Section)",
+      "district": "Mumbai City",
+      "city": "Mumbai",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Maharashtra HSC",
+      "category": "puc",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "puc:maharashtra:puc-mh-001-xaviers",
+      "slug": "st-xavier-s-college-junior-college-section-mumbai"
+    },
+    {
+      "id": "puc-mh-002-nm",
+      "code": "MH-HSC-002",
+      "name": "Narsee Monjee College of Commerce and Economics (Junior College)",
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Commerce"
+      ],
+      "board": "Maharashtra HSC",
+      "category": "puc",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "puc:maharashtra:puc-mh-002-nm",
+      "slug": "narsee-monjee-college-of-commerce-and-economics-junior-college-mumbai"
+    },
+    {
+      "id": "puc-mh-003-mithibai",
+      "code": "MH-HSC-003",
+      "name": "Mithibai College of Arts, Science & Commerce (Junior College)",
+      "district": "Mumbai Suburban",
+      "city": "Mumbai",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Maharashtra HSC",
+      "category": "puc",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "puc:maharashtra:puc-mh-003-mithibai",
+      "slug": "mithibai-college-of-arts-science-and-commerce-junior-college-mumbai"
+    },
+    {
+      "id": "puc-mh-004-jaihind",
+      "code": "MH-HSC-004",
+      "name": "Jai Hind College (Junior College)",
+      "district": "Mumbai City",
+      "city": "Mumbai",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Maharashtra HSC",
+      "category": "puc",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "puc:maharashtra:puc-mh-004-jaihind",
+      "slug": "jai-hind-college-junior-college-mumbai"
+    },
+    {
+      "id": "puc-mh-005-fergusson",
+      "code": "MH-HSC-005",
+      "name": "Fergusson College (Junior College)",
+      "district": "Pune",
+      "city": "Pune",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Arts"
+      ],
+      "board": "Maharashtra HSC",
+      "category": "puc",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "puc:maharashtra:puc-mh-005-fergusson",
+      "slug": "fergusson-college-junior-college-pune"
+    },
+    {
+      "id": "puc-mh-006-sp",
+      "code": "MH-HSC-006",
+      "name": "Sir Parashurambhau (S.P.) College (Junior College)",
+      "district": "Pune",
+      "city": "Pune",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Maharashtra HSC",
+      "category": "puc",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "puc:maharashtra:puc-mh-006-sp",
+      "slug": "sir-parashurambhau-s-p-college-junior-college-pune"
+    },
+    {
+      "id": "puc-mh-007-garware",
+      "code": "MH-HSC-007",
+      "name": "Abasaheb Garware College (Junior College)",
+      "district": "Pune",
+      "city": "Pune",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Arts"
+      ],
+      "board": "Maharashtra HSC",
+      "category": "puc",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "puc:maharashtra:puc-mh-007-garware",
+      "slug": "abasaheb-garware-college-junior-college-pune"
+    },
+    {
+      "id": "puc-mh-008-hislop",
+      "code": "MH-HSC-008",
+      "name": "Hislop College (Junior College)",
+      "district": "Nagpur",
+      "city": "Nagpur",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Maharashtra HSC",
+      "category": "puc",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "puc:maharashtra:puc-mh-008-hislop",
+      "slug": "hislop-college-junior-college-nagpur"
+    },
+    {
+      "id": "puc-mh-009-dharampeth",
+      "code": "MH-HSC-009",
+      "name": "Dharampeth Science College (Junior College)",
+      "district": "Nagpur",
+      "city": "Nagpur",
+      "management": "Private Aided",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science"
+      ],
+      "board": "Maharashtra HSC",
+      "category": "puc",
+      "state": "Maharashtra",
+      "stateSlug": "maharashtra",
+      "uid": "puc:maharashtra:puc-mh-009-dharampeth",
+      "slug": "dharampeth-science-college-junior-college-nagpur"
+    }
+  ]
+}

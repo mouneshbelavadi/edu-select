@@ -1,0 +1,174 @@
+{
+  "meta": {
+    "category": "puc",
+    "label": "Pre-University (PU / 11th-12th)",
+    "state": "Gujarat",
+    "stateSlug": "gujarat",
+    "count": 8,
+    "updatedAt": "2026-12-02T12:45:39.996Z"
+  },
+  "items": [
+    {
+      "id": "puc-gj-001-cnvidyalaya",
+      "code": "GJ-GSEB-001",
+      "name": "Sheth C.N. Vidyalaya (Higher Secondary Section)",
+      "district": "Ahmedabad",
+      "city": "Ahmedabad",
+      "management": "Private Aided (Grant-in-Aid)",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Gujarat GSEB (11-12)",
+      "category": "puc",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "puc:gujarat:puc-gj-001-cnvidyalaya",
+      "slug": "sheth-c-n-vidyalaya-higher-secondary-section-ahmedabad",
+      "needsReview": true
+    },
+    {
+      "id": "puc-gj-002-diwan",
+      "code": "GJ-GSEB-002",
+      "name": "Diwan Ballubhai Madhyamik and Higher Secondary Shala",
+      "district": "Ahmedabad",
+      "city": "Ahmedabad",
+      "management": "Private Aided (Grant-in-Aid)",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "Gujarat GSEB (11-12)",
+      "category": "puc",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "puc:gujarat:puc-gj-002-diwan",
+      "slug": "diwan-ballubhai-madhyamik-and-higher-secondary-shala-ahmedabad",
+      "needsReview": true
+    },
+    {
+      "id": "puc-gj-003-vidhyanagar",
+      "code": "GJ-GSEB-003",
+      "name": "Shree Vidyanagar High School (Higher Secondary)",
+      "district": "Ahmedabad",
+      "city": "Ahmedabad",
+      "management": "Private Aided (Grant-in-Aid)",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "Gujarat GSEB (11-12)",
+      "category": "puc",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "puc:gujarat:puc-gj-003-vidhyanagar",
+      "slug": "shree-vidyanagar-high-school-higher-secondary-ahmedabad",
+      "needsReview": true
+    },
+    {
+      "id": "puc-gj-004-barodahigh",
+      "code": "GJ-GSEB-004",
+      "name": "Baroda High School (Alkapuri)",
+      "district": "Vadodara",
+      "city": "Vadodara",
+      "management": "Private Aided (Grant-in-Aid)",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "Gujarat GSEB (11-12)",
+      "category": "puc",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "puc:gujarat:puc-gj-004-barodahigh",
+      "slug": "baroda-high-school-alkapuri-vadodara",
+      "needsReview": true
+    },
+    {
+      "id": "puc-gj-005-chimnabai",
+      "code": "GJ-GSEB-005",
+      "name": "Maharani Chimnabai High School (Higher Secondary)",
+      "district": "Vadodara",
+      "city": "Vadodara",
+      "management": "Private Aided (Grant-in-Aid)",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "Gujarat GSEB (11-12)",
+      "category": "puc",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "puc:gujarat:puc-gj-005-chimnabai",
+      "slug": "maharani-chimnabai-high-school-higher-secondary-vadodara",
+      "needsReview": true
+    },
+    {
+      "id": "puc-gj-006-ttvsarva",
+      "code": "GJ-GSEB-006",
+      "name": "T & TV Sarvajanik High School (Higher Secondary)",
+      "district": "Surat",
+      "city": "Surat",
+      "management": "Private Aided (Grant-in-Aid)",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "Gujarat GSEB (11-12)",
+      "category": "puc",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "puc:gujarat:puc-gj-006-ttvsarva",
+      "slug": "t-and-tv-sarvajanik-high-school-higher-secondary-surat",
+      "needsReview": true
+    },
+    {
+      "id": "puc-gj-007-ccshah",
+      "code": "GJ-GSEB-007",
+      "name": "C.C. Shah Sarvajanik High School (Higher Secondary)",
+      "district": "Surat",
+      "city": "Surat",
+      "management": "Private Aided (Grant-in-Aid)",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "Gujarat GSEB (11-12)",
+      "category": "puc",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "puc:gujarat:puc-gj-007-ccshah",
+      "slug": "c-c-shah-sarvajanik-high-school-higher-secondary-surat",
+      "needsReview": true
+    },
+    {
+      "id": "puc-gj-008-virani",
+      "code": "GJ-GSEB-008",
+      "name": "S.V. Virani Multipurpose High School (Higher Secondary)",
+      "district": "Rajkot",
+      "city": "Rajkot",
+      "management": "Private Aided (Grant-in-Aid)",
+      "managementType": "Private Aided",
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "Gujarat GSEB (11-12)",
+      "category": "puc",
+      "state": "Gujarat",
+      "stateSlug": "gujarat",
+      "uid": "puc:gujarat:puc-gj-008-virani",
+      "slug": "s-v-virani-multipurpose-high-school-higher-secondary-rajkot",
+      "needsReview": true
+    }
+  ]
+}

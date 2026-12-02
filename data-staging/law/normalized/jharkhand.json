@@ -1,0 +1,62 @@
+{
+  "items": [
+    {
+      "id": "law-jh-stg-0001-national-university-of-study-and-research-in",
+      "name": "National University of Study and Research in Law",
+      "category": "law",
+      "state": "Jharkhand",
+      "stateSlug": "jharkhand",
+      "city": "Ranchi",
+      "district": null,
+      "pincode": null,
+      "type": null,
+      "affiliation": null,
+      "website": "https://nusrlranchi.ac.in",
+      "email": null,
+      "phone": null,
+      "establishedYear": null,
+      "coursesOffered": [
+        "LLB",
+        "LLM"
+      ],
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "lat": 23.34316,
+      "lng": 85.3094,
+      "source": "openalex",
+      "sourceUrl": "https://openalex.org/I3129248420",
+      "fetchedAt": "2026-12-02T15:48:44.936312+00:00"
+    },
+    {
+      "id": "law-official-4d4911b8ee00041755",
+      "name": "National University of Study & Research in Law, Ranchi",
+      "category": "law",
+      "state": "Jharkhand",
+      "stateSlug": "jharkhand",
+      "city": "Ranchi",
+      "district": null,
+      "pincode": null,
+      "type": null,
+      "affiliation": null,
+      "website": null,
+      "email": null,
+      "phone": null,
+      "establishedYear": null,
+      "coursesOffered": null,
+      "aicteId": null,
+      "nmcId": null,
+      "aisheCode": null,
+      "lat": null,
+      "lng": null,
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0600.pdf",
+      "fetchedAt": "2026-12-02T20:20:23.523787+00:00",
+      "officialRecordId": "IR-L-U-0600",
+      "nirfRank2025": 30,
+      "nirfBand2025": null,
+      "enrichOnly": true,
+      "officialEvidence": true
+    }
+  ]
+}

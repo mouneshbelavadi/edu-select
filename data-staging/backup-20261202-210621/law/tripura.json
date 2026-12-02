@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Tripura",
+    "stateSlug": "tripura",
+    "count": 2,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "law-tr-1-tglc-agartala",
+      "name": "Tripura Government Law College",
+      "city": "Agartala",
+      "district": "West Tripura",
+      "managementType": "Government",
+      "totalApprovedSeats": 60,
+      "entranceExam": "Merit / University Entrance",
+      "affiliation": "Tripura University",
+      "approval": "Bar Council of India (BCI)",
+      "address": "Agartala, West Tripura, Tripura",
+      "coursesOffered": [
+        "LL.B. (3 Years)"
+      ],
+      "overview": "Government law college established in 1986 in Agartala affiliated with Tripura University with 60 BCI-approved seats.",
+      "category": "law",
+      "state": "Tripura",
+      "stateSlug": "tripura",
+      "uid": "law:tripura:law-tr-1-tglc-agartala",
+      "slug": "law-tr-tripura-government-law-college-agartala",
+      "source_url": "https://tripurauniv.ac.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "law-tr-2-icfai-law-tripura",
+      "name": "ICFAI Law School, The ICFAI University, Tripura",
+      "city": "Agartala",
+      "district": "West Tripura",
+      "managementType": "Private University",
+      "totalApprovedSeats": 120,
+      "entranceExam": "CLAT / LSAT / IUTAT / Merit",
+      "affiliation": "The ICFAI University, Tripura",
+      "approval": "Bar Council of India (BCI)",
+      "address": "Kamalghat, Mohanpur, Agartala, West Tripura, Tripura",
+      "coursesOffered": [
+        "B.A. LL.B. (Hons.)",
+        "B.B.A. LL.B. (Hons.)",
+        "LL.B. (3 Years)",
+        "LL.M."
+      ],
+      "overview": "BCI-approved law school at ICFAI University Tripura offering 5-year integrated, 3-year LL.B., and LL.M. programs.",
+      "category": "law",
+      "state": "Tripura",
+      "stateSlug": "tripura",
+      "uid": "law:tripura:law-tr-2-icfai-law-tripura",
+      "slug": "law-tr-icfai-law-school-the-icfai-university-tripura-agartala",
+      "source_url": "https://iutripura.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

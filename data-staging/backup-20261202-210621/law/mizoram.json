@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "category": "law",
+    "label": "Law & Legal Studies",
+    "state": "Mizoram",
+    "stateSlug": "mizoram",
+    "count": 1,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "law-mz-1-gmlc-aizawl",
+      "name": "Government Mizoram Law College (GMLC)",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Government",
+      "totalApprovedSeats": 60,
+      "entranceExam": "College / University Entrance Test",
+      "affiliation": "Mizoram University",
+      "approval": "Bar Council of India (BCI) / UGC",
+      "address": "Luangmual, Aizawl, Mizoram",
+      "coursesOffered": [
+        "LL.B. (3 Years)"
+      ],
+      "overview": "Sole government law college in Mizoram (formerly Aizawl Law College) offering a BCI-approved 3-year LL.B. with 60 seats.",
+      "category": "law",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "law:mizoram:law-mz-1-gmlc-aizawl",
+      "slug": "law-mz-government-mizoram-law-college-gmlc-aizawl",
+      "source_url": "https://mizoram.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}

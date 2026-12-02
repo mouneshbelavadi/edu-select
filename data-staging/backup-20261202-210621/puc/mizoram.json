@@ -1,0 +1,455 @@
+{
+  "meta": {
+    "category": "puc",
+    "label": "Pre-University (PU / 11th-12th)",
+    "state": "Mizoram",
+    "stateSlug": "mizoram",
+    "count": 15,
+    "updatedAt": "2026-12-02T12:35:00.000Z"
+  },
+  "items": [
+    {
+      "id": "puc-mz-1-govt-mizo-hss",
+      "name": "Government Mizo Higher Secondary School",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "Zarkawt / MacDonald Hill, Aizawl, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Commerce",
+        "Class 11-12 Arts"
+      ],
+      "streams": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "board": "MBSE",
+      "overview": "Premier flagship government higher secondary school in Aizawl affiliated with MBSE offering Science, Commerce, and Arts.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-1-govt-mizo-hss",
+      "slug": "puc-mz-government-mizo-higher-secondary-school-aizawl",
+      "source_url": "https://mizohss.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-2-st-pauls-hss",
+      "name": "St. Paul's Higher Secondary School",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Private Aided",
+      "totalApprovedSeats": null,
+      "address": "Tlangnuam, Aizawl, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Commerce"
+      ],
+      "streams": [
+        "Science",
+        "Commerce"
+      ],
+      "board": "MBSE",
+      "overview": "Montfort Brothers Catholic higher secondary school at Tlangnuam, Aizawl affiliated with MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-2-st-pauls-hss",
+      "slug": "puc-mz-st-paul-s-higher-secondary-school-aizawl",
+      "source_url": "https://stpaulsaizawl.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-3-synod-hss",
+      "name": "Synod Higher Secondary School",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Private Aided",
+      "totalApprovedSeats": null,
+      "address": "Mission Vengthlang, Aizawl, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Arts"
+      ],
+      "streams": [
+        "Science",
+        "Arts"
+      ],
+      "board": "MBSE",
+      "overview": "Managed by the Synod Education Board of the Mizoram Presbyterian Church, offering Science and Arts under MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-3-synod-hss",
+      "slug": "puc-mz-synod-higher-secondary-school-aizawl",
+      "source_url": "https://synodhss.com/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-4-govt-central-hss",
+      "name": "Government Central Higher Secondary School",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "College Veng, Aizawl, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts",
+        "Class 11-12 Science",
+        "Class 11-12 Commerce"
+      ],
+      "streams": [
+        "Arts",
+        "Science",
+        "Commerce"
+      ],
+      "board": "MBSE",
+      "overview": "Government higher secondary school in College Veng, Aizawl under MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-4-govt-central-hss",
+      "slug": "puc-mz-government-central-higher-secondary-school-aizawl",
+      "source_url": "https://mbse.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-5-govt-chaltlang-hss",
+      "name": "Government Chaltlang Higher Secondary School",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "Chaltlang, Aizawl, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts",
+        "Class 11-12 Science"
+      ],
+      "streams": [
+        "Arts",
+        "Science"
+      ],
+      "board": "MBSE",
+      "overview": "State government higher secondary school in Chaltlang, Aizawl affiliated with MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-5-govt-chaltlang-hss",
+      "slug": "puc-mz-government-chaltlang-higher-secondary-school-aizawl",
+      "source_url": "https://mbse.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-6-govt-jl-hss",
+      "name": "Government J.L. Higher Secondary School",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "Khatla, Aizawl, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts",
+        "Class 11-12 Commerce"
+      ],
+      "streams": [
+        "Arts",
+        "Commerce"
+      ],
+      "board": "MBSE",
+      "overview": "Government higher secondary school in Khatla, Aizawl under MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-6-govt-jl-hss",
+      "slug": "puc-mz-government-j-l-higher-secondary-school-aizawl",
+      "source_url": "https://mbse.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-7-helen-lowry-hss",
+      "name": "Helen Lowry Higher Secondary School",
+      "city": "Aizawl",
+      "district": "Aizawl",
+      "managementType": "Private Unaided",
+      "totalApprovedSeats": null,
+      "address": "Vaivakawn, Aizawl, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts",
+        "Class 11-12 Science",
+        "Class 11-12 Commerce"
+      ],
+      "streams": [
+        "Arts",
+        "Science",
+        "Commerce"
+      ],
+      "board": "MBSE",
+      "overview": "Private higher secondary school in Vaivakawn, Aizawl affiliated with MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-7-helen-lowry-hss",
+      "slug": "puc-mz-helen-lowry-higher-secondary-school-aizawl",
+      "source_url": "https://mbse.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-8-govt-lunglei-hss",
+      "name": "Government Lunglei Higher Secondary School",
+      "city": "Lunglei",
+      "district": "Lunglei",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "Lunglei, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts",
+        "Class 11-12 Science",
+        "Class 11-12 Commerce"
+      ],
+      "streams": [
+        "Arts",
+        "Science",
+        "Commerce"
+      ],
+      "board": "MBSE",
+      "overview": "Major government higher secondary school serving Lunglei district under MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-8-govt-lunglei-hss",
+      "slug": "puc-mz-government-lunglei-higher-secondary-school-lunglei",
+      "source_url": "https://mizoram.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-9-baptist-hss-serkawn",
+      "name": "Baptist Higher Secondary School, Serkawn",
+      "city": "Lunglei",
+      "district": "Lunglei",
+      "managementType": "Private Aided",
+      "totalApprovedSeats": null,
+      "address": "Serkawn, Lunglei, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Science",
+        "Class 11-12 Arts",
+        "Class 11-12 Commerce"
+      ],
+      "streams": [
+        "Science",
+        "Arts",
+        "Commerce"
+      ],
+      "board": "MBSE",
+      "overview": "Mission higher secondary school managed by the Baptist Church of Mizoram at Serkawn, Lunglei.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-9-baptist-hss-serkawn",
+      "slug": "puc-mz-baptist-higher-secondary-school-serkawn-lunglei",
+      "source_url": "https://mbse.edu.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-10-govt-gm-hss-champhai",
+      "name": "Government G.M. Higher Secondary School",
+      "city": "Champhai",
+      "district": "Champhai",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "Champhai, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts",
+        "Class 11-12 Science"
+      ],
+      "streams": [
+        "Arts",
+        "Science"
+      ],
+      "board": "MBSE",
+      "overview": "Government higher secondary school in Champhai affiliated with MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-10-govt-gm-hss-champhai",
+      "slug": "puc-mz-government-g-m-higher-secondary-school-champhai",
+      "source_url": "https://mizoram.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-11-govt-kolasib-hss",
+      "name": "Government Kolasib Higher Secondary School",
+      "city": "Kolasib",
+      "district": "Kolasib",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "Kolasib, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts",
+        "Class 11-12 Science"
+      ],
+      "streams": [
+        "Arts",
+        "Science"
+      ],
+      "board": "MBSE",
+      "overview": "Government higher secondary school in Kolasib district under MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-11-govt-kolasib-hss",
+      "slug": "puc-mz-government-kolasib-higher-secondary-school-kolasib",
+      "source_url": "https://mizoram.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-12-govt-serchhip-hss",
+      "name": "Government Serchhip Higher Secondary School",
+      "city": "Serchhip",
+      "district": "Serchhip",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "P&E Veng, Serchhip, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts",
+        "Class 11-12 Science"
+      ],
+      "streams": [
+        "Arts",
+        "Science"
+      ],
+      "board": "MBSE",
+      "overview": "Primary government higher secondary school in Serchhip under MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-12-govt-serchhip-hss",
+      "slug": "puc-mz-government-serchhip-higher-secondary-school-serchhip",
+      "source_url": "https://serchhip.nic.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-13-govt-region-hss-lawngtlai",
+      "name": "Government Region Higher Secondary School",
+      "city": "Lawngtlai",
+      "district": "Lawngtlai",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "Lawngtlai, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts",
+        "Class 11-12 Science"
+      ],
+      "streams": [
+        "Arts",
+        "Science"
+      ],
+      "board": "MBSE",
+      "overview": "Government higher secondary school serving Lawngtlai district under MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-13-govt-region-hss-lawngtlai",
+      "slug": "puc-mz-government-region-higher-secondary-school-lawngtlai",
+      "source_url": "https://mizoram.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-14-govt-siaha-hss",
+      "name": "Government Siaha Higher Secondary School",
+      "city": "Saiha",
+      "district": "Siaha",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "Siaha, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts",
+        "Class 11-12 Science"
+      ],
+      "streams": [
+        "Arts",
+        "Science"
+      ],
+      "board": "MBSE",
+      "overview": "Government higher secondary school in Siaha (Saiha) district under MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-14-govt-siaha-hss",
+      "slug": "puc-mz-government-siaha-higher-secondary-school-saiha",
+      "source_url": "https://mizoram.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    },
+    {
+      "id": "puc-mz-15-govt-mamit-hss",
+      "name": "Government Mamit Higher Secondary School",
+      "city": "Mamit",
+      "district": "Mamit",
+      "managementType": "Government",
+      "totalApprovedSeats": null,
+      "address": "Chhimveng, Mamit, Mizoram",
+      "coursesOffered": [
+        "Class 11-12 Arts"
+      ],
+      "streams": [
+        "Arts"
+      ],
+      "board": "MBSE",
+      "overview": "Government higher secondary school serving Mamit district under MBSE.",
+      "category": "puc",
+      "state": "Mizoram",
+      "stateSlug": "mizoram",
+      "uid": "puc:mizoram:puc-mz-15-govt-mamit-hss",
+      "slug": "puc-mz-government-mamit-higher-secondary-school-mamit",
+      "source_url": "https://mizoram.gov.in/",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "confidence": "official",
+      "status": "verified"
+    }
+  ]
+}
