@@ -6,7 +6,7 @@ Mobile Lighthouse runs against a local production build using headless Edge on 2
 
 - Home: performance 87, accessibility 96, SEO 100 initially; accessibility 100 after correcting the directory-label contrast.
 - `/states`: performance 100, accessibility 100, SEO 100.
-- R. V. College of Engineering detail: performance 82, accessibility 96, SEO 100 initially. Muted slate labels were darkened; a second run identified two emerald labels, which were also darkened. Final regression checks cover these styles.
+- R. V. College of Engineering detail: performance 82, accessibility 96, SEO 100 initially. Muted slate labels were darkened; a second run identified two emerald labels, which were also darkened. Final Lighthouse accessibility retest: 100.
 
 These are local lab observations, not field Core Web Vitals or a guarantee of production scores. The college page still loads profile data through the existing client/API flow; improving that architecture is deferred. No additional production dependency was added for Lighthouse. Initial runs that stalled were replaced with bounded 20-second load waits.
 

@@ -2,12 +2,12 @@
 
 import { useId, useState } from 'react';
 
-export function ReportWrongData({ entityType, entityId }: { entityType: 'institution' | 'cutoff' | 'state' | 'scholarship' | 'calendar'; entityId: string }) {
+export function ReportWrongData({ entityType, entityId }: { entityType: 'institution' | 'cutoff' | 'state' | 'scholarship' | 'calendar' | 'privacy'; entityId: string }) {
   const id = useId();
   const [message, setMessage] = useState('');
   const [busy, setBusy] = useState(false);
   return <details className="my-3 text-sm print:hidden">
-    <summary className="cursor-pointer py-3 font-semibold text-blue-800 underline">Report wrong data</summary>
+    <summary className="cursor-pointer py-3 font-semibold text-blue-800 underline">{entityType === 'privacy' ? 'Request deletion or correction' : 'Report wrong data'}</summary>
     <form className="mt-2 max-w-xl space-y-3 rounded-lg border border-slate-300 p-4" onSubmit={async (event) => {
       event.preventDefault();
       const form = event.currentTarget;
@@ -21,9 +21,9 @@ export function ReportWrongData({ entityType, entityId }: { entityType: 'institu
       } catch (error) { setMessage(error instanceof Error ? error.message : 'Report was not saved. Please try again.'); }
       finally { setBusy(false); }
     }}>
-      <label className="block" htmlFor={`${id}-field`}>Which field is wrong?</label>
+      <label className="block" htmlFor={`${id}-field`}>{entityType === 'privacy' ? 'What should be deleted or corrected?' : 'Which field is wrong?'}</label>
       <input className="w-full rounded border border-slate-500 p-3 text-base" id={`${id}-field`} name="field" required maxLength={100} />
-      <label className="block" htmlFor={`${id}-value`}>Correction and supporting official source</label>
+      <label className="block" htmlFor={`${id}-value`}>{entityType === 'privacy' ? 'Request details and earlier report ID, if available' : 'Correction and supporting official source'}</label>
       <textarea className="w-full rounded border border-slate-500 p-3 text-base" id={`${id}-value`} name="suggestedValue" required minLength={3} maxLength={2000} rows={3} />
       <label className="block" htmlFor={`${id}-contact`}>Email (optional, for follow-up)</label>
       <input className="w-full rounded border border-slate-500 p-3 text-base" id={`${id}-contact`} name="contact" type="email" maxLength={254} />

@@ -91,6 +91,7 @@ export default function SignupPage() {
           <p className="text-sm text-surface-500">Join EduSelect to save & compare colleges</p>
         </div>
 
+        <p className="mb-4 text-sm text-slate-700">Read our <Link href="/privacy" className="underline">privacy notice</Link> before creating an account. You can browse guides without signing up. If under 18, involve a parent or guardian and avoid sharing personal information.</p>
         <form onSubmit={handleSubmit} className="flex flex-col gap-4">
           <Input
             label="Full Name"

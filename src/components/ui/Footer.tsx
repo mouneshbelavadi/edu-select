@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
               </span>
             </Link>
             <p className="text-sm text-[#475569] leading-relaxed">
-              A free career-guidance platform for Indian students. Discover step-by-step roadmaps, entrance exams, and verified colleges.
+              A free career-guidance platform for Indian students. Discover step-by-step roadmaps, entrance exams, and college records with verification status.
             </p>
           </div>
 
@@ -40,14 +40,14 @@ export const Footer: React.FC = () => {
             <Link href="/about-data#sources" className="hover:text-[#1D4ED8] transition-colors">
               Data Sources
             </Link>
-            <Link href="/about-data#contact" className="hover:text-[#1D4ED8] transition-colors">
+            <Link href="/privacy#requests" className="hover:text-[#1D4ED8] transition-colors">
               Contact
             </Link>
-            <Link href="/about-data#privacy" className="hover:text-[#1D4ED8] transition-colors">
+            <Link href="/privacy" className="hover:text-[#1D4ED8] transition-colors">
               Privacy Policy
             </Link>
-            <Link href="/about-data#terms" className="hover:text-[#1D4ED8] transition-colors">
-              Terms of Use
+            <Link href="/disclaimer" className="hover:text-[#1D4ED8] transition-colors">
+              Disclaimer
             </Link>
           </nav>
         </div>
@@ -55,7 +55,7 @@ export const Footer: React.FC = () => {
         {/* Disclaimer & Copyright */}
         <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#64748B]">
           <p className="leading-relaxed">
-            Information is collected from official websites. Always verify on the official site before applying.
+            Predictions are estimates and data may be outdated. Confirm on official portals. EduSelect is not affiliated with any government body or college.
           </p>
           <div className="flex items-center gap-4 shrink-0">
             <span>© {new Date().getFullYear()} EduSelect. All rights reserved.</span>

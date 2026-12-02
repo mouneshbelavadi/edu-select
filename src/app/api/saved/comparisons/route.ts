@@ -21,7 +21,8 @@ const deleteComparisonSchema = z.object({
 export async function GET() {
   try {
     const session = await getSession();
-    const userId = session?.user?.id || 'guest-user-1';
+    if (!session?.user?.id) return NextResponse.json({ error: 'Sign in to access saved items.' }, { status: 401 });
+    const userId = session.user.id;
 
     const comparisons = await getSavedComparisonsForUser(userId);
     return NextResponse.json({ data: comparisons });
@@ -41,7 +42,8 @@ export async function POST(request: NextRequest) {
 
   try {
     const session = await getSession();
-    const userId = session?.user?.id || 'guest-user-1';
+    if (!session?.user?.id) return NextResponse.json({ error: 'Sign in to access saved items.' }, { status: 401 });
+    const userId = session.user.id;
 
     const body = await request.json();
     const validationResult = saveComparisonSchema.safeParse(body);
@@ -74,7 +76,8 @@ export async function DELETE(request: NextRequest) {
   }
   try {
     const session = await getSession();
-    const userId = session?.user?.id || 'guest-user-1';
+    if (!session?.user?.id) return NextResponse.json({ error: 'Sign in to access saved items.' }, { status: 401 });
+    const userId = session.user.id;
 
     const body = await request.json();
     const validationResult = deleteComparisonSchema.safeParse(body);

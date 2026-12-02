@@ -200,3 +200,30 @@ For complete documentation on the 8 underlying datasets, government gazette cita
 ## 📄 License & Attribution
 
 Designed and maintained for Indian students and educators. All college data is sourced from public institutional disclosures, AICTE, KEA, and NIRF 2025.
+
+
+## All-India expansion — current verification status (2 December 2026)
+
+This section supersedes earlier claims that all records, cutoffs or salary bands are verified. Legacy institution/cutoff data remains unverified, and the KCET model is a compatibility estimate, not an officially verified formula.
+
+New routes: `/states/[slug]` (36 guides), `/calendar` and `/calendar/export`, `/documents`, `/cost-calculator`, `/scholarships`, `/predictors`, `/exams/[id]`, `/privacy`, `/disclaimer`, and `/admin/reports`. `/about-data` explains provenance. Navigation supports English, Hindi and Kannada; translations need human review. Production PWA support includes an explicitly saved offline shortlist and Save-Data image reduction.
+
+New data: `src/data/states/`, `src/data/calendar/`, `src/data/scholarships/`. Required fields are source_url, data_year, last_verified_at, confidence and status. Verify against a public official notice; leave unknown facts null/pending. Do not infer facts from another state. `data:sync` validates the new records, retains category/state isolation and generates `docs/DATA_COVERAGE.md` plus `TODO_DATA.md`.
+
+Local commands from the repository:
+
+```sh
+npm install
+npm run data:sync
+npm run dev
+npm run test:500
+npm run test:expansion
+npm run test:ai-eval
+npm run verify:all
+```
+
+For production: `npm run build`, then `npm run start`. Apply reviewed database migrations in the target environment with `npm run db:migrate`; they have not been applied to the live database by this task. Stop local app servers before Prisma generation on Windows if its DLL is locked. Development uses `.next-dev`, production uses `.next`.
+
+Chat uses only verified retrieved facts, with model output restricted to record selection. Paid calls are disabled unless a valid daily cap and conservative provider pricing are configured; see `docs/AI_SAFETY.md`. No API key is needed for mocked evaluations. Existing non-chat AI endpoints are outside that budget.
+
+See `docs/ADD_NEW_EXAM.md`, `docs/TRANSLATION_REVIEW.md`, `docs/SEO_PERFORMANCE.md` and `docs/EXPANSION_REPORT.md` for extension guidance, verification limits and deployment work. Tests do not certify data accuracy or legal compliance.

@@ -174,7 +174,7 @@ function verifyKCETCutoffs() {
 
   const keaCodes = new Set(cutoffs.map((c) => c.collegeCode).filter(Boolean));
   if (keaCodes.size >= 230) {
-    success(`Colleges with verified KEA CET codes (e.g. E001, E005): ${keaCodes.size}`);
+    success(`Colleges with stored KEA CET codes (e.g. E001, E005): ${keaCodes.size}`);
   } else {
     warn(`Only ${keaCodes.size} colleges have KEA codes`);
   }
@@ -365,7 +365,7 @@ function verifyKarnatakaPathways() {
   });
 
   if (missingSalary === 0) {
-    success(`100% of Karnataka pathways have verified fresher/mid/senior salary bands`);
+    success(`100% of Karnataka pathways have stored fresher/mid/senior salary bands (not source verification)`);
   } else {
     fail(`Found ${missingSalary} pathways with incomplete salary bands`);
     suiteFailed = true;
@@ -776,7 +776,7 @@ function main() {
 
   if (failedSuites.length === 0) {
     console.log(`\n${colors.bright}${colors.green}🎉 ALL PRE-DEPLOY CHECKS PASSED SUCCESSFULLY! (0 failures)${colors.reset}`);
-    console.log(`${colors.dim}The project is production-ready for Netlify deployment.${colors.reset}\n`);
+    console.log(`${colors.dim}Local structural checks passed. Deployment, data verification and privacy operations still require review.${colors.reset}\n`);
     process.exit(0);
   } else {
     console.log(`\n${colors.bright}${colors.red}❌ VERIFICATION FAILED: ${failedSuites.length} suite(s) failed.${colors.reset}\n`);

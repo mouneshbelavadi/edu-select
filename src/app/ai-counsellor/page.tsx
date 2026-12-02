@@ -795,6 +795,7 @@ function AiCounsellorChat() {
             ))}
           </div>
 
+          <p className="my-3 text-xs text-slate-700">Do not share personal identifiers or documents. If AI selection is enabled, your question is sent to Google Gemini. Answers use limited verified records; check official notices.</p>
           <form
             onSubmit={(e) => {
               e.preventDefault();
@@ -803,6 +804,8 @@ function AiCounsellorChat() {
             className="flex items-end gap-2 sm:gap-3 bg-slate-50 border border-slate-300 focus-within:border-blue-600 focus-within:ring-2 focus-within:ring-blue-100 rounded-2xl p-2 transition-all"
           >
             <textarea
+              maxLength={2000}
+              aria-label="Education question"
               ref={textareaRef}
               rows={1}
               value={inputText}

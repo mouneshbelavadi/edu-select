@@ -17,7 +17,8 @@ const savedCollegeSchema = z.object({
 export async function GET() {
   try {
     const session = await getSession();
-    const userId = session?.user?.id || 'guest-user-1';
+    if (!session?.user?.id) return NextResponse.json({ error: 'Sign in to access saved items.' }, { status: 401 });
+    const userId = session.user.id;
 
     const colleges = await getSavedCollegesForUser(userId);
     return NextResponse.json({ data: colleges });
@@ -38,7 +39,8 @@ export async function POST(request: NextRequest) {
 
   try {
     const session = await getSession();
-    const userId = session?.user?.id || 'guest-user-1';
+    if (!session?.user?.id) return NextResponse.json({ error: 'Sign in to access saved items.' }, { status: 401 });
+    const userId = session.user.id;
 
     const body = await request.json();
     const validationResult = savedCollegeSchema.safeParse(body);
@@ -72,7 +74,8 @@ export async function DELETE(request: NextRequest) {
   }
   try {
     const session = await getSession();
-    const userId = session?.user?.id || 'guest-user-1';
+    if (!session?.user?.id) return NextResponse.json({ error: 'Sign in to access saved items.' }, { status: 401 });
+    const userId = session.user.id;
 
     const body = await request.json();
     const validationResult = savedCollegeSchema.safeParse(body);
