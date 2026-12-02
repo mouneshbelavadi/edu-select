@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, Suspense } from 'react';
+import React, { useState, useEffect, useMemo, Suspense } from 'react';
 import { useSearchParams, useRouter } from 'next/navigation';
 import useSWR from 'swr';
 import { useCompareStore } from '@/lib/store/useCompareStore';
@@ -77,7 +77,7 @@ function CompareContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
   const { data: session } = useSession();
-  const { selectedColleges, removeCollege, setSelectedColleges, addCollege } = useCompareStore();
+  const { selectedColleges, removeCollege, setSelectedColleges } = useCompareStore();
 
   const [isSaveModalOpen, setIsSaveModalOpen] = useState(false);
   const [comparisonName, setComparisonName] = useState('');
@@ -92,7 +92,11 @@ function CompareContent() {
 
   useEffect(() => {
     if (idsFromUrl) {
-      const idsArray = idsFromUrl.split(',').map((id) => id.trim()).filter(Boolean);
+      const idsArray = idsFromUrl
+        .split(',')
+        .map((id) => id.trim())
+        .filter(Boolean)
+        .slice(0, 4);
       if (idsArray.length > 0) {
         const isDifferent =
           idsArray.length !== selectedColleges.length ||
@@ -110,7 +114,7 @@ function CompareContent() {
       const urlIds = selectedColleges.map((c) => c.id).join(',');
       router.replace(`/compare?ids=${encodeURIComponent(urlIds)}`);
     }
-  }, [idsFromUrl, selectedColleges.length]);
+  }, [idsFromUrl, router, selectedColleges, setSelectedColleges]);
 
   const { data, error, isLoading } = useSWR(apiUrl, fetcher, {
     revalidateOnFocus: false,
@@ -118,7 +122,7 @@ function CompareContent() {
     dedupingInterval: 60000,
   });
 
-  const colleges: CompareCollege[] = data?.data || [];
+  const colleges: CompareCollege[] = useMemo(() => data?.data || [], [data?.data]);
 
   // Update store names once full data is fetched only if placeholder names exist
   useEffect(() => {
@@ -128,10 +132,15 @@ function CompareContent() {
         return match && sc.name === sc.id && match.name !== sc.id;
       });
       if (hasNameless) {
-        setSelectedColleges(colleges.map((c) => ({ id: c.id, name: c.name })));
+        setSelectedColleges(
+          selectedColleges.map((sc) => {
+            const match = colleges.find((c) => c.id === sc.id);
+            return match ? { id: match.id, name: match.name } : sc;
+          })
+        );
       }
     }
-  }, [colleges]);
+  }, [colleges, selectedColleges, setSelectedColleges]);
 
   const handleRemove = (id: string) => {
     removeCollege(id);
@@ -185,7 +194,7 @@ function CompareContent() {
         <div className="flex flex-col gap-2 max-w-lg">
           <h1 className="text-2xl sm:text-3xl font-black text-slate-900">Compare Engineering Colleges</h1>
           <p className="text-sm text-slate-500 leading-relaxed">
-            Select 2 or 3 colleges to compare tuition fees, active branches, ratings, placement policies, and state counseling codes side-by-side.
+            Select 2 to 4 colleges to compare tuition fees, active branches, ratings, placement policies, and state counseling codes side-by-side.
           </p>
         </div>
         <div className="flex items-center gap-3 pt-2">

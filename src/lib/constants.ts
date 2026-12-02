@@ -28,3 +28,32 @@ export const ALL_INDIAN_STATES = [
   'Uttarakhand',
   'West Bengal',
 ];
+
+export const ALL_INDIAN_UNION_TERRITORIES = [
+  'Andaman and Nicobar Islands',
+  'Chandigarh',
+  'Dadra and Nagar Haveli and Daman and Diu',
+  'Delhi',
+  'Jammu and Kashmir',
+  'Ladakh',
+  'Lakshadweep',
+  'Puducherry',
+];
+
+export const ALL_INDIAN_REGIONS = [
+  ...ALL_INDIAN_STATES,
+  ...ALL_INDIAN_UNION_TERRITORIES,
+].sort();
+
+/**
+ * Normalizes an Indian state or union territory name to its canonical URL slug
+ * matching `src/lib/stateProfiles.ts`.
+ */
+export function findStateSlug(stateName: string): string {
+  return (stateName || '')
+    .trim()
+    .toLowerCase()
+    .replace(/&/g, ' and ')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}

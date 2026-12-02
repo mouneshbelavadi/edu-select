@@ -7,6 +7,8 @@ import { GraduationCapIcon } from '@/components/ui/Icons';
 import { T } from '@/components/providers/LanguageProvider';
 
 const FEATURE_LINKS = [
+  { href: '/search', label: 'Search' },
+  { href: '/institutions', label: 'All Institutions' },
   { href: '/colleges', label: 'Colleges' },
   { href: '/states', label: 'State Guides' },
   { href: '/predictors', label: 'Predictors' },
@@ -89,7 +91,7 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-4 shrink-0">
             <span>© {new Date().getFullYear()} EduSelect. <T>{"All rights reserved."}</T></span>
             <a
-              href="https://github.com"
+              href="https://github.com/mouneshbelavadi/edu-select"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#0F172A] transition-colors"

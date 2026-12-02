@@ -14,7 +14,7 @@ export default function StatesPage({ searchParams }: { searchParams: { q?: strin
   const profiles = STATE_PROFILES.filter(p => p.name.toLowerCase().includes(query));
   return <section className="mx-auto max-w-screen-2xl px-4 py-10 sm:px-8">
     <h1 className="text-3xl font-bold"> <T>{"Find your state admissions guide"}</T> </h1>
-    <p className="mt-4 max-w-3xl leading-relaxed text-slate-700">All 28 states and 8 union territories are included. Each guide shows what has been checked against an official source and what still needs verification.</p>
+    <p className="mt-4 max-w-3xl leading-relaxed text-slate-700">All 28 states and 8 union territories are included. Each guide shows what has been checked against an official source and what still needs verification. <Link href="/institutions" className="text-blue-800 underline">Browse all institutions by category</Link>.</p>
     <form className="my-8 flex max-w-xl flex-wrap items-end gap-3">
       <div className="min-w-0 flex-1"><label htmlFor="state-search" className="mb-2 block font-medium"> <T>{"State or union territory"}</T> </label><input id="state-search" name="q" defaultValue={searchParams.q || ''} className="min-h-12 w-full rounded-lg border border-slate-500 px-3 text-base" /></div>
       <button className="min-h-12 rounded-lg bg-blue-700 px-6 text-white"> <T>{"Find state"}</T> </button>

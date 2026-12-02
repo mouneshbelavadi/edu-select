@@ -477,7 +477,7 @@ export default function SavedDashboardPage() {
             <div className="max-w-md">
               <h3 className="font-bold text-base text-slate-900">No saved comparisons</h3>
               <p className="text-xs text-slate-500 mt-1 leading-relaxed">
-                Compare 2–3 colleges side-by-side on KCET cutoffs, annual tuition fees, and campus placement packages.
+                Compare 2–4 colleges side-by-side on KCET cutoffs, annual tuition fees, and campus placement packages.
               </p>
             </div>
             <Link href="/compare">

@@ -18,7 +18,7 @@ export const useCompareStore = create<CompareState>()(
         if (selectedColleges.some((c) => c.id === college.id)) {
           return false; // Already present
         }
-        if (selectedColleges.length >= 3) {
+        if (selectedColleges.length >= 4) {
           return false; // At cap
         }
         set({ selectedColleges: [...selectedColleges, college] });
@@ -30,7 +30,7 @@ export const useCompareStore = create<CompareState>()(
         }));
       },
       clearColleges: () => set({ selectedColleges: [] }),
-      setSelectedColleges: (colleges) => set({ selectedColleges: colleges }),
+      setSelectedColleges: (colleges) => set({ selectedColleges: colleges.slice(0, 4) }),
     }),
     {
       name: 'eduselect_compare_colleges',

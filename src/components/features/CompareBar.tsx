@@ -20,7 +20,7 @@ export const CompareBar: React.FC = () => {
       <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
         <div className="flex items-center gap-2 overflow-x-auto max-w-full pb-1 sm:pb-0">
           <span className="text-xs font-bold uppercase tracking-wider text-surface-400 mr-2 whitespace-nowrap">
-            Compare ({selectedColleges.length}/3):
+            Compare ({selectedColleges.length}/4):
           </span>
           {selectedColleges.map((college) => (
             <div

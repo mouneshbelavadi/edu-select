@@ -750,4 +750,4 @@ Some KEA/KSEAB pages timed out during this session; no facts were taken from uno
 - Mukhyamantri Raitha Vidya Nidhi: verify deadline at https://kodagu.nic.in/en/department-of-agriculture/.
 - Mukhyamantri Raitha Vidya Nidhi: award amount remains null; check https://kodagu.nic.in/en/department-of-agriculture/.
 - Mukhyamantri Raitha Vidya Nidhi: verify categories, genders, courses, income_max, notes at https://kodagu.nic.in/en/department-of-agriculture/.
-- Mukhyamantri Raitha Vidya Nidhi: confirm the listed eligibility source year (unknown) still applies for the intended application year at http://ssp.postmatric.karnataka.gov.in.
+- Mukhyamantri Raitha Vidya Nidhi: confirm the listed eligibility source year (unknown) still applies for the intended application year at https://ssp.postmatric.karnataka.gov.in.

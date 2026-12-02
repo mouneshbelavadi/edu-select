@@ -2,7 +2,7 @@
 
 import { StateListingStatus } from '@/components/features/StateListingStatus';
 
-import React, { useState, useMemo, Suspense, useEffect } from 'react';
+import React, { useState, Suspense, useEffect } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import useSWR from 'swr';
@@ -64,23 +64,30 @@ function PUCDirectoryContent() {
   const [page, setPage] = useState(1);
   const limit = 30;
 
+  const urlStream = searchParams.get('stream');
+  const urlDistrict = searchParams.get('district');
+  const urlSearch = searchParams.get('search');
+
   useEffect(() => {
-    const s = searchParams.get('stream');
-    if (s && s !== selectedStream) {
-      setSelectedStream(s);
+    if (urlStream) {
+      setSelectedStream(urlStream);
       setPage(1);
     }
-    const d = searchParams.get('district');
-    if (d && d !== selectedDistrict) {
-      setSelectedDistrict(d);
+  }, [urlStream]);
+
+  useEffect(() => {
+    if (urlDistrict) {
+      setSelectedDistrict(urlDistrict);
       setPage(1);
     }
-    const q = searchParams.get('search');
-    if (q && q !== search) {
-      setSearch(q);
+  }, [urlDistrict]);
+
+  useEffect(() => {
+    if (urlSearch) {
+      setSearch(urlSearch);
       setPage(1);
     }
-  }, [searchParams]);
+  }, [urlSearch]);
 
   const queryParams = new URLSearchParams({
     page: page.toString(),
@@ -122,7 +129,58 @@ function PUCDirectoryContent() {
     setPage(1);
   };
 
-  if (stateScope !== 'Karnataka') return <StateListingStatus state={stateScope} title="PU / Class 11–12 colleges" loading={isLoading} error={Boolean(error)} colleges={colleges} />;
+  if (stateScope !== 'Karnataka') {
+    const encodedState = encodeURIComponent(stateScope);
+    return (
+      <div className="min-h-screen bg-surface-50 pb-16">
+        <StateListingStatus
+          state={stateScope}
+          title="PU / Class 11–12 colleges"
+          loading={isLoading}
+          error={Boolean(error)}
+          colleges={colleges}
+        />
+        <section className="mx-auto max-w-6xl px-4">
+          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm flex flex-col gap-4">
+            <div>
+              <h2 className="text-lg font-bold text-slate-900">
+                Explore verified resources for {stateScope}
+              </h2>
+              <p className="text-sm text-slate-600 mt-1">
+                The DPUE Pre-University (+2) directory is currently published for Karnataka. For {stateScope}, explore engineering colleges, cross-category state institutions, or the state admissions guide below.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <Link
+                href={`/colleges?state=${encodedState}`}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-blue-600 px-4 py-2.5 text-xs font-bold text-white hover:bg-blue-700 transition-colors"
+              >
+                Explore Engineering Colleges in {stateScope} →
+              </Link>
+              <Link
+                href={`/institutions?state=${encodedState}`}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-xs font-bold text-slate-800 hover:bg-slate-100 transition-colors"
+              >
+                View {stateScope} Institutions Directory →
+              </Link>
+              <Link
+                href="/states"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:bg-slate-50 transition-colors"
+              >
+                All State Admissions Guides
+              </Link>
+              <Link
+                href="/puc-colleges"
+                className="inline-flex items-center gap-1.5 rounded-xl px-3 py-2.5 text-xs font-semibold text-blue-700 hover:underline"
+              >
+                Switch to Karnataka PUC Directory
+              </Link>
+            </div>
+          </div>
+        </section>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-surface-50 py-10 px-4 sm:px-6 lg:px-8">
@@ -139,7 +197,7 @@ function PUCDirectoryContent() {
               Karnataka <span className="text-blue-300">PUC (+2) Colleges Directory</span>
             </h1>
             <p className="text-surface-200 text-sm sm:text-base leading-relaxed">
-              Explore <strong>6,417 Pre-University Colleges</strong> across all 32 educational districts of Karnataka. Discover Government, Private Aided, and Unaided institutions for Science (PCMB/PCMC), Commerce, and Arts after Class 10 SSLC.
+              Explore <strong>{metadata.totalColleges.toLocaleString()} Pre-University Colleges</strong> across all {metadata.districtsCount} educational districts of Karnataka. Discover Government, Private Aided, and Unaided institutions for Science (PCMB/PCMC), Commerce, and Arts after Class 10 SSLC.
             </p>
             <div className="flex flex-wrap gap-4 pt-2 text-xs text-blue-200 font-medium">
               <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">

@@ -16,12 +16,14 @@ import {
   ArrowRightIcon,
 } from '@/components/ui/Icons';
 import toast from 'react-hot-toast';
+import { ALL_INDIAN_REGIONS, findStateSlug } from '@/lib/constants';
 
 interface OnboardingProfile {
   level: string;
   stream: string;
   subjects: string[];
   primaryGoal: string;
+  state?: string;
   completedAt: string;
 }
 
@@ -145,13 +147,14 @@ export default function OnboardingPage() {
   const [stream, setStream] = useState<string>('SCIENCE');
   const [selectedSubjects, setSelectedSubjects] = useState<string[]>([]);
   const [primaryGoal, setPrimaryGoal] = useState<string>('careers');
+  const [state, setState] = useState<string>('');
   const [isSaving, setIsSaving] = useState<boolean>(false);
 
   // Update default stream when level changes
   useEffect(() => {
     const streamOpts = STREAM_OPTIONS_BY_STAGE[level] || [];
     if (streamOpts.length > 0) {
-      setStream(streamOpts[0].id);
+      setStream((prev) => (streamOpts.some((opt) => opt.id === prev) ? prev : streamOpts[0].id));
     }
   }, [level]);
 
@@ -165,6 +168,7 @@ export default function OnboardingPage() {
         if (parsed.stream) setStream(parsed.stream);
         if (Array.isArray(parsed.subjects)) setSelectedSubjects(parsed.subjects);
         if (parsed.primaryGoal) setPrimaryGoal(parsed.primaryGoal);
+        if (typeof parsed.state === 'string') setState(parsed.state);
       }
     } catch {
       // Ignore localStorage read errors
@@ -185,6 +189,7 @@ export default function OnboardingPage() {
         stream,
         subjects: selectedSubjects,
         primaryGoal,
+        state,
         completedAt: new Date().toISOString(),
       };
 
@@ -198,13 +203,14 @@ export default function OnboardingPage() {
         const lvlSlug = level === 'CLASS_10' ? '10th' : level === 'CLASS_12' ? '12th' : level.toLowerCase();
         router.push(`/careers?level=${lvlSlug}`);
       } else if (primaryGoal === 'colleges') {
-        router.push('/colleges');
+        router.push(state ? `/colleges?state=${encodeURIComponent(state)}` : '/colleges');
       } else if (primaryGoal === 'cutoffs') {
         router.push('/kcet-2026-predictor');
       } else if (primaryGoal === 'ai') {
         const params = new URLSearchParams();
         params.set('level', level);
         if (stream) params.set('stream', stream);
+        if (state) params.set('state', state);
         if (selectedSubjects.length) params.set('subjects', selectedSubjects.join(','));
         router.push(`/ai-counsellor?${params.toString()}`);
       } else {
@@ -397,11 +403,60 @@ export default function OnboardingPage() {
             </div>
           </div>
 
-          {/* Section 4: Primary Goal */}
+          {/* Section 4: Home State / Union Territory (Optional) */}
           <div className="flex flex-col gap-3">
             <div className="flex items-center justify-between border-b border-slate-100 pb-2.5">
               <div>
-                <span className="text-xs font-bold text-blue-600 uppercase tracking-wider">4. Immediate Goal</span>
+                <span className="text-xs font-bold text-blue-600 uppercase tracking-wider">4. Location</span>
+                <h2 className="text-base sm:text-lg font-black text-slate-900">
+                  State / Union Territory (Optional)
+                </h2>
+              </div>
+              <span className="text-xs text-slate-400 font-medium">Pre-fills tools &amp; guides</span>
+            </div>
+
+            <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+              <label htmlFor="onboarding-state" className="sr-only">
+                State / Union Territory
+              </label>
+              <select
+                id="onboarding-state"
+                value={state}
+                onChange={(e) => setState(e.target.value)}
+                className="w-full sm:max-w-sm px-3.5 py-2.5 text-sm rounded-xl border border-slate-300 bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-600"
+              >
+                <option value="">Select state or UT (Optional)</option>
+                {ALL_INDIAN_REGIONS.map((region) => (
+                  <option key={region} value={region}>
+                    {region}
+                  </option>
+                ))}
+              </select>
+
+              {state && (
+                <div className="flex flex-wrap items-center gap-3 text-xs font-semibold">
+                  <Link
+                    href={`/states/${findStateSlug(state)}`}
+                    className="text-blue-700 hover:underline"
+                  >
+                    {state} Admissions Guide →
+                  </Link>
+                  <Link
+                    href={`/colleges?state=${encodeURIComponent(state)}`}
+                    className="text-indigo-700 hover:underline"
+                  >
+                    Colleges in {state} →
+                  </Link>
+                </div>
+              )}
+            </div>
+          </div>
+
+          {/* Section 5: Primary Goal */}
+          <div className="flex flex-col gap-3">
+            <div className="flex items-center justify-between border-b border-slate-100 pb-2.5">
+              <div>
+                <span className="text-xs font-bold text-blue-600 uppercase tracking-wider">5. Immediate Goal</span>
                 <h2 className="text-base sm:text-lg font-black text-slate-900">
                   What would you like to explore first?
                 </h2>

@@ -1,5 +1,6 @@
 'use client';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { findStateSlug } from '@/lib/constants';
 import type { Scholarship } from '@/types/scholarship';
 import { matchScholarships } from '@/lib/scholarshipMatcher';
 import { DataTrustBadge } from '@/components/features/DataTrustBadge';
@@ -7,6 +8,29 @@ import { ReportWrongData } from '@/components/features/ReportWrongData';
 
 export default function Matcher({ schemes, states }: { schemes: Scholarship[]; states: { slug: string; name: string }[] }) {
   const [state, setState] = useState(''); const [category, setCategory] = useState(''); const [gender, setGender] = useState(''); const [course, setCourse] = useState(''); const [income, setIncome] = useState('');
+  const didApplyProfileRef = useRef(false);
+
+  useEffect(() => {
+    if (didApplyProfileRef.current) return;
+    didApplyProfileRef.current = true;
+    try {
+      const stored = localStorage.getItem('student_profile');
+      if (!stored) return;
+      const parsed = JSON.parse(stored);
+      const rawState = typeof parsed?.state === 'string' ? parsed.state.trim() : '';
+      if (!rawState) return;
+      const rawLower = rawState.toLowerCase();
+      const rawSlug = findStateSlug(rawState);
+      const matched = states.find(
+        (s) => s.slug.toLowerCase() === rawSlug || s.slug.toLowerCase() === rawLower || s.name.toLowerCase() === rawLower
+      );
+      if (matched) {
+        setState((prev) => (prev === '' ? matched.slug : prev));
+      }
+    } catch {
+      // Ignore malformed localStorage or access errors
+    }
+  }, [states]);
   const results = matchScholarships(schemes, { state, category, gender, course, income: income === '' ? null : Number(income) });
   return <>
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">

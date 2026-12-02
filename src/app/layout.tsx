@@ -1,7 +1,7 @@
 import { LanguageProvider } from '@/components/providers/LanguageProvider';
 import { PwaClient } from '@/components/features/PwaClient';
 import type { Metadata } from 'next';
-import { Inter, Fraunces } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import { Navbar } from '@/components/ui/Navbar';
 import { Footer } from '@/components/ui/Footer';
@@ -10,16 +10,18 @@ import { CompareBar } from '@/components/features/CompareBar';
 import { HomeAiDrawer } from '@/components/home/HomeAiDrawer';
 import { Toaster } from 'react-hot-toast';
 
-const inter = Inter({
-  subsets: ['latin'],
+// Self-hosted variable Latin subsets avoid Google Fonts build-time fetch/parser failures in CI (Next 14).
+const inter = localFont({
+  src: './fonts/inter-latin.woff2',
   variable: '--font-inter',
+  weight: '100 900',
   display: 'swap',
 });
 
-const fraunces = Fraunces({
-  subsets: ['latin'],
+const fraunces = localFont({
+  src: './fonts/fraunces-latin.woff2',
   variable: '--font-fraunces',
-  weight: ['600', '700'],
+  weight: '100 900',
   display: 'swap',
 });
 

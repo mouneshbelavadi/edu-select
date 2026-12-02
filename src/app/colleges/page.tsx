@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useMemo, Suspense } from 'react';
+import React, { useState, useEffect, useMemo, useCallback, useRef, Suspense } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import useSWR from 'swr';
@@ -10,8 +10,7 @@ import { Pagination } from '@/components/ui/Pagination';
 import { Button } from '@/components/ui/Button';
 import { Input } from '@/components/ui/Input';
 import { CompassIcon, SearchIcon } from '@/components/ui/Icons';
-import { useDebounce } from '@/lib/hooks/useDebounce';
-import { ALL_INDIAN_STATES } from '@/lib/constants';
+import { ALL_INDIAN_REGIONS, findStateSlug } from '@/lib/constants';
 import engineeringBranchesData from '@/data/careers/engineeringBranches.json';
 
 const fetcher = (url: string) => fetch(url).then((res) => res.json());
@@ -76,33 +75,69 @@ function CollegeListingContent() {
     );
   }, [paramBranch, paramSearch]);
 
-  // Search input state + debounce
+  // Search input state + timer-based debounce
   const [searchInput, setSearchInput] = useState(paramSearch);
-  const debouncedSearch = useDebounce(searchInput, 400);
+  const searchTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  // Optional saved profile state suggestion
+  const [profileState, setProfileState] = useState('');
+  const [dismissedProfileBanner, setDismissedProfileBanner] = useState(false);
+
+  useEffect(() => {
+    try {
+      const stored = localStorage.getItem('student_profile');
+      if (!stored) return;
+      const parsed = JSON.parse(stored);
+      if (typeof parsed?.state === 'string' && parsed.state.trim()) {
+        setProfileState(parsed.state.trim());
+      }
+    } catch {
+      // Ignore malformed localStorage
+    }
+  }, []);
 
   // Sync external URL parameter changes to input box
   useEffect(() => {
+    if (searchTimerRef.current) {
+      clearTimeout(searchTimerRef.current);
+      searchTimerRef.current = null;
+    }
     setSearchInput(paramSearch);
   }, [paramSearch]);
 
-  // Sync debounced search input to URL
   useEffect(() => {
-    if (debouncedSearch !== paramSearch) {
-      updateUrl({ search: debouncedSearch, page: '1' });
-    }
-  }, [debouncedSearch]);
+    return () => {
+      if (searchTimerRef.current) {
+        clearTimeout(searchTimerRef.current);
+      }
+    };
+  }, []);
 
   // Helper to update URL query string
-  const updateUrl = (updates: Record<string, string | undefined>) => {
-    const params = new URLSearchParams(searchParams.toString());
-    Object.entries(updates).forEach(([key, val]) => {
-      if (val === undefined || val === '') {
-        params.delete(key);
-      } else {
-        params.set(key, val);
-      }
-    });
-    router.push(`/colleges?${params.toString()}`);
+  const updateUrl = useCallback(
+    (updates: Record<string, string | undefined>) => {
+      const params = new URLSearchParams(searchParams.toString());
+      Object.entries(updates).forEach(([key, val]) => {
+        if (val === undefined || val === '') {
+          params.delete(key);
+        } else {
+          params.set(key, val);
+        }
+      });
+      const qs = params.toString();
+      router.push(qs ? `/colleges?${qs}` : '/colleges');
+    },
+    [router, searchParams]
+  );
+
+  const handleSearchChange = (value: string) => {
+    setSearchInput(value);
+    if (searchTimerRef.current) {
+      clearTimeout(searchTimerRef.current);
+    }
+    searchTimerRef.current = setTimeout(() => {
+      updateUrl({ search: value, page: '1' });
+    }, 400);
   };
 
   // Build SWR API request URL
@@ -115,6 +150,10 @@ function CollegeListingContent() {
   const pagination = data?.pagination || { page: 1, limit: 12, total: 0, totalPages: 1 };
 
   const handleClearFilters = () => {
+    if (searchTimerRef.current) {
+      clearTimeout(searchTimerRef.current);
+      searchTimerRef.current = null;
+    }
     setSearchInput('');
     router.push('/colleges');
   };
@@ -136,7 +175,7 @@ function CollegeListingContent() {
           <Input
             placeholder="Search by college, city, branch, exam..."
             value={searchInput}
-            onChange={(e) => setSearchInput(e.target.value)}
+            onChange={(e) => handleSearchChange(e.target.value)}
           />
         </div>
       </div>
@@ -160,15 +199,15 @@ function CollegeListingContent() {
           {/* State Filter */}
           <div className="flex flex-col gap-2">
             <label className="text-xs font-semibold uppercase tracking-wider text-surface-500">
-              State
+              State / Union Territory
             </label>
             <select
               value={paramState}
               onChange={(e) => updateUrl({ state: e.target.value, page: '1' })}
               className="w-full px-3 py-2 text-sm rounded-lg border border-surface-300 bg-white focus:outline-none focus:ring-2 focus:ring-brand-500"
             >
-              <option value="">All States</option>
-              {ALL_INDIAN_STATES.map((s) => (
+              <option value="">All States &amp; UTs</option>
+              {ALL_INDIAN_REGIONS.map((s) => (
                 <option key={s} value={s}>
                   {s}
                 </option>
@@ -304,6 +343,38 @@ function CollegeListingContent() {
 
         {/* College Grid Area */}
         <main className="lg:col-span-3 flex flex-col gap-6">
+          {/* Profile State Personalization Chip */}
+          {profileState && !paramState && !dismissedProfileBanner && (
+            <div className="bg-blue-50/80 border border-blue-200 px-4 py-3 rounded-xl flex flex-wrap items-center justify-between gap-3 text-xs">
+              <div className="flex flex-wrap items-center gap-2 text-slate-700">
+                <span>
+                  Your profile state: <strong className="text-slate-900">{profileState}</strong>
+                </span>
+                <button
+                  type="button"
+                  onClick={() => updateUrl({ state: profileState, page: '1' })}
+                  className="px-3 py-1 rounded-lg bg-brand-600 hover:bg-brand-700 text-white font-semibold transition-colors cursor-pointer"
+                >
+                  Filter colleges in {profileState}
+                </button>
+                <Link
+                  href={`/states/${findStateSlug(profileState)}`}
+                  className="text-brand-700 hover:underline font-medium"
+                >
+                  View {profileState} guide →
+                </Link>
+              </div>
+              <button
+                type="button"
+                onClick={() => setDismissedProfileBanner(true)}
+                aria-label="Dismiss profile state suggestion"
+                className="text-slate-400 hover:text-slate-700 font-bold px-1.5 py-0.5 cursor-pointer"
+              >
+                ✕
+              </button>
+            </div>
+          )}
+
           {/* Matched Branch Career Banner */}
           {matchedBranch && (
             <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 p-4 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs shadow-xs animate-in fade-in duration-150">
@@ -374,9 +445,19 @@ function CollegeListingContent() {
               <p className="text-sm text-surface-500 max-w-md">
                 Try widening your search terms or clearing specific filters to see more results.
               </p>
-              <Button variant="primary" size="md" onClick={handleClearFilters}>
-                Clear All Filters
-              </Button>
+              <div className="flex flex-wrap items-center justify-center gap-3">
+                <Button variant="primary" size="md" onClick={handleClearFilters}>
+                  Clear All Filters
+                </Button>
+                {paramState && (
+                  <Link
+                    href={`/states/${findStateSlug(paramState)}`}
+                    className="px-4 py-2 rounded-lg border border-surface-300 bg-white hover:bg-surface-50 text-sm font-medium text-brand-700 transition-colors"
+                  >
+                    Open {paramState} admissions guide →
+                  </Link>
+                )}
+              </div>
             </div>
           ) : (
             /* Results Grid */

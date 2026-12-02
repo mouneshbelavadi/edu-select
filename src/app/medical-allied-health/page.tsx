@@ -2,7 +2,7 @@
 
 import { StateListingStatus } from '@/components/features/StateListingStatus';
 
-import React, { useState, Suspense, useEffect } from 'react';
+import React, { useState, useMemo, Suspense, useEffect } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import useSWR from 'swr';
@@ -15,40 +15,36 @@ import {
 
 const fetcher = (url: string) => fetch(url).then((res) => res.json());
 
-const DISCIPLINES = [
+const DISCIPLINE_OPTIONS = [
   { id: 'All', label: 'All Disciplines' },
-  { id: 'Medical', label: 'MBBS Medical (70)' },
-  { id: 'Dental', label: 'BDS Dental (39)' },
-  { id: 'Pharmacy', label: 'Pharmacy (274)' },
-  { id: 'Nursing', label: 'B.Sc Nursing (681)' },
-  { id: 'Physiotherapy', label: 'Physiotherapy / BPT (118)' },
-  { id: 'AYUSH', label: 'AYUSH / BAMS (122)' },
-  { id: 'Allied Health', label: 'Allied Health / AHS (231)' },
-  { id: 'Naturopathy & Yoga', label: 'Naturopathy / BNYS (16)' },
-  { id: 'Agriculture', label: 'Agriculture & Food (47)' },
-  { id: 'Veterinary', label: 'Veterinary (6)' },
-  { id: 'Architecture', label: 'Architecture (34)' },
+  { id: 'Medical', label: 'MBBS Medical' },
+  { id: 'Dental', label: 'BDS Dental' },
+  { id: 'Pharmacy', label: 'Pharmacy' },
+  { id: 'Nursing', label: 'B.Sc Nursing' },
+  { id: 'Physiotherapy', label: 'Physiotherapy / BPT' },
+  { id: 'AYUSH', label: 'AYUSH / BAMS' },
+  { id: 'Allied Health', label: 'Allied Health / AHS' },
+  { id: 'Naturopathy & Yoga', label: 'Naturopathy / BNYS' },
+  { id: 'Agriculture', label: 'Agriculture & Food' },
+  { id: 'Veterinary', label: 'Veterinary' },
+  { id: 'Architecture', label: 'Architecture' },
 ];
+
+const HERO_DISCIPLINE_BADGES = [
+  { id: 'Medical', icon: '🩺', label: 'MBBS Colleges' },
+  { id: 'Dental', icon: '🦷', label: 'Dental (BDS)' },
+  { id: 'Pharmacy', icon: '💊', label: 'Pharmacy (B/D/Pharm.D)' },
+  { id: 'Nursing', icon: '💉', label: 'Nursing Colleges' },
+  { id: 'AYUSH', icon: '🌿', label: 'AYUSH (BAMS/BHMS)' },
+  { id: 'Physiotherapy', icon: '🏃', label: 'Physiotherapy (BPT)' },
+  { id: 'Allied Health', icon: '🔬', label: 'Allied Health (AHS)' },
+] as const;
 
 const MANAGEMENT_TYPES = [
   { id: 'All', label: 'All Types' },
   { id: 'Government', label: 'Government' },
   { id: 'Private Unaided', label: 'Private Unaided' },
   { id: 'Deemed', label: 'Deemed / Private Univ' },
-];
-
-const CITIES = [
-  'All',
-  'Bengaluru',
-  'Mysuru',
-  'Mangaluru',
-  'Belagavi',
-  'Hubballi',
-  'Kalaburagi',
-  'Ballari',
-  'Davangere',
-  'Shivamogga',
-  'Tumakuru',
 ];
 
 function MedicalSeatsContent() {
@@ -59,6 +55,7 @@ function MedicalSeatsContent() {
   const [selectedManagement, setSelectedManagement] = useState('All');
   const [selectedCity, setSelectedCity] = useState('All');
   const [page, setPage] = useState(1);
+  const [knownCities, setKnownCities] = useState<string[]>([]);
   const [selectedForCompare, setSelectedForCompare] = useState<any[]>([]);
   const [isCompareModalOpen, setIsCompareModalOpen] = useState(false);
   const limit = 30;
@@ -155,12 +152,49 @@ function MedicalSeatsContent() {
     { keepPreviousData: false }
   );
 
-  const colleges = data?.data || [];
+  const colleges = useMemo(() => data?.data || [], [data?.data]);
   const pagination = data?.pagination || { page: 1, total: 0, totalPages: 1 };
-  const metadata = data?.metadata || {
-    totalInstitutes: 788,
-    disciplineCounts: { Medical: 67, Dental: 28, Pharmacy: 43, Nursing: 650 },
-  };
+  const metadata = data?.metadata as
+    | {
+        totalInstitutes?: number;
+        disciplineCounts?: Record<string, number>;
+        cities?: string[];
+      }
+    | undefined;
+
+  useEffect(() => {
+    setKnownCities([]);
+  }, [stateScope]);
+
+  useEffect(() => {
+    const incoming = Array.isArray(metadata?.cities)
+      ? metadata.cities
+      : colleges
+          .map((c: any) => (typeof c.city === 'string' ? c.city.trim() : ''))
+          .filter((city: string) => Boolean(city) && city.toLowerCase() !== stateScope.toLowerCase());
+
+    if (incoming.length === 0) return;
+
+    setKnownCities((prev) => {
+      const merged = new Set(prev);
+      let changed = false;
+      for (const city of incoming) {
+        if (!merged.has(city)) {
+          merged.add(city);
+          changed = true;
+        }
+      }
+      return changed ? Array.from(merged).sort((a, b) => a.localeCompare(b)) : prev;
+    });
+  }, [colleges, metadata?.cities, stateScope]);
+
+  const cityOptions = useMemo(() => {
+    const citySet = new Set<string>(knownCities);
+    if (selectedCity !== 'All') {
+      citySet.add(selectedCity);
+    }
+    return ['All', ...Array.from(citySet).sort((a, b) => a.localeCompare(b))];
+  }, [knownCities, selectedCity]);
 
   const handleDisciplineChange = (d: string) => {
     setSelectedDiscipline(d);
@@ -182,7 +216,58 @@ function MedicalSeatsContent() {
     setPage(1);
   };
 
-  if (stateScope !== 'Karnataka') return <StateListingStatus state={stateScope} title="Medical and allied health colleges" loading={isLoading} error={Boolean(error)} colleges={colleges} />;
+  if (stateScope !== 'Karnataka') {
+    const encodedState = encodeURIComponent(stateScope);
+    return (
+      <div className="min-h-screen bg-surface-50 pb-16">
+        <StateListingStatus
+          state={stateScope}
+          title="Medical and allied health colleges"
+          loading={isLoading}
+          error={Boolean(error)}
+          colleges={colleges}
+        />
+        <section className="mx-auto max-w-6xl px-4">
+          <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm flex flex-col gap-4">
+            <div>
+              <h2 className="text-lg font-bold text-slate-900">
+                Explore verified resources for {stateScope}
+              </h2>
+              <p className="text-sm text-slate-600 mt-1">
+                Detailed KEA medical &amp; allied health seat matrices are currently published for Karnataka. For {stateScope}, explore engineering listings, cross-category state institutions, or the state admissions guide below.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <Link
+                href={`/colleges?state=${encodedState}`}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-rose-600 px-4 py-2.5 text-xs font-bold text-white hover:bg-rose-700 transition-colors"
+              >
+                Explore Engineering Colleges in {stateScope} →
+              </Link>
+              <Link
+                href={`/institutions?state=${encodedState}`}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-xs font-bold text-slate-800 hover:bg-slate-100 transition-colors"
+              >
+                View {stateScope} Institutions Directory →
+              </Link>
+              <Link
+                href="/states"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:bg-slate-50 transition-colors"
+              >
+                All State Admissions Guides
+              </Link>
+              <Link
+                href="/medical-allied-health"
+                className="inline-flex items-center gap-1.5 rounded-xl px-3 py-2.5 text-xs font-semibold text-rose-700 hover:underline"
+              >
+                Switch to Karnataka Medical Seat Matrix
+              </Link>
+            </div>
+          </div>
+        </section>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-surface-50 py-10 px-4 sm:px-6 lg:px-8">
@@ -199,30 +284,26 @@ function MedicalSeatsContent() {
               Karnataka <span className="text-rose-300">Medical & Allied Health</span> Seats
             </h1>
             <p className="text-surface-200 text-sm sm:text-base leading-relaxed">
-              Explore <strong>1,638 Health Sciences & Professional Colleges</strong> across Karnataka. Check verified KEA seat matrices, Government vs Private quota seats, approved intake, and entrance exam requirements for MBBS, BDS, Pharmacy, B.Sc Nursing, AYUSH, Physiotherapy, Allied Health Sciences, and Architecture.
+              Explore{' '}
+              <strong>
+                {typeof metadata?.totalInstitutes === 'number'
+                  ? metadata.totalInstitutes.toLocaleString()
+                  : 'Verified'}{' '}
+                Health Sciences &amp; Professional Colleges
+              </strong>{' '}
+              across Karnataka. Check verified KEA seat matrices, Government vs Private quota seats, approved intake, and entrance exam requirements for MBBS, BDS, Pharmacy, B.Sc Nursing, AYUSH, Physiotherapy, Allied Health Sciences, and Architecture.
             </p>
             <div className="flex flex-wrap gap-2 pt-2 text-xs text-rose-200 font-medium">
-              <span className="bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                🩺 <strong>{metadata.disciplineCounts?.Medical || 70}</strong> MBBS Colleges
-              </span>
-              <span className="bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                🦷 <strong>{metadata.disciplineCounts?.Dental || 39}</strong> Dental (BDS)
-              </span>
-              <span className="bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                💊 <strong>{metadata.disciplineCounts?.Pharmacy || 274}</strong> Pharmacy (B/D/Pharm.D)
-              </span>
-              <span className="bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                💉 <strong>{metadata.disciplineCounts?.Nursing || 681}</strong> Nursing Colleges
-              </span>
-              <span className="bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                🌿 <strong>{metadata.disciplineCounts?.AYUSH || 122}</strong> AYUSH (BAMS/BHMS)
-              </span>
-              <span className="bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                🏃 <strong>{metadata.disciplineCounts?.Physiotherapy || 118}</strong> Physiotherapy (BPT)
-              </span>
-              <span className="bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                🔬 <strong>{metadata.disciplineCounts?.['Allied Health'] || 231}</strong> Allied Health (AHS)
-              </span>
+              {HERO_DISCIPLINE_BADGES.map((badge) => {
+                const count = metadata?.disciplineCounts?.[badge.id];
+                return (
+                  <span key={badge.id} className="bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
+                    {badge.icon}{' '}
+                    <strong>{typeof count === 'number' ? count.toLocaleString() : '—'}</strong>{' '}
+                    {badge.label}
+                  </span>
+                );
+              })}
             </div>
           </div>
         </div>
@@ -252,19 +333,29 @@ function MedicalSeatsContent() {
 
         {/* Discipline Filter Tabs */}
         <div className="flex flex-wrap gap-2 bg-white p-2 rounded-2xl border border-surface-200 shadow-sm">
-          {DISCIPLINES.map((d) => (
-            <button
-              key={d.id}
-              onClick={() => handleDisciplineChange(d.id)}
-              className={`px-4 py-2 text-xs font-bold rounded-xl transition-all ${
-                selectedDiscipline === d.id
-                  ? 'bg-rose-600 text-white shadow-sm'
-                  : 'text-surface-600 hover:bg-surface-100'
-              }`}
-            >
-              {d.label}
-            </button>
-          ))}
+          {DISCIPLINE_OPTIONS.map((d) => {
+            const count =
+              d.id === 'All'
+                ? metadata?.totalInstitutes
+                : metadata?.disciplineCounts?.[d.id];
+            const label =
+              typeof count === 'number' ? `${d.label} (${count.toLocaleString()})` : d.label;
+
+            return (
+              <button
+                key={d.id}
+                type="button"
+                onClick={() => handleDisciplineChange(d.id)}
+                className={`px-4 py-2 text-xs font-bold rounded-xl transition-all ${
+                  selectedDiscipline === d.id
+                    ? 'bg-rose-600 text-white shadow-sm'
+                    : 'text-surface-600 hover:bg-surface-100'
+                }`}
+              >
+                {label}
+              </button>
+            );
+          })}
         </div>
 
         {/* Filter Bar */}
@@ -309,9 +400,10 @@ function MedicalSeatsContent() {
               <select
                 value={selectedCity}
                 onChange={(e) => handleCityChange(e.target.value)}
+                aria-label="Filter by city"
                 className="px-3 py-2 text-xs font-semibold bg-surface-50 border border-surface-200 rounded-xl text-surface-800 focus:ring-2 focus:ring-rose-500"
               >
-                {CITIES.map((c) => (
+                {cityOptions.map((c) => (
                   <option key={c} value={c}>
                     {c === 'All' ? 'All Cities' : c}
                   </option>

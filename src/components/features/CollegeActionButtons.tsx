@@ -33,7 +33,7 @@ export const CollegeActionButtons: React.FC<CollegeActionButtonsProps> = ({
     if (success) {
       toast.success(`Added ${collegeName} to comparison`);
     } else {
-      toast.error('Maximum 3 colleges allowed for comparison');
+      toast.error('Maximum 4 colleges allowed for comparison');
     }
   };
 

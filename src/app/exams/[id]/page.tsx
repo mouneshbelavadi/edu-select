@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import exams from '@/data/careers/exams.json';
 import { DataTrustBadge } from '@/components/features/DataTrustBadge';
+import { T } from '@/components/providers/LanguageProvider';
 
 export const dynamicParams = false;
 
@@ -55,7 +56,7 @@ export default function ExamPage({ params }: { params: { id: string } }) {
     <article className="mx-auto max-w-4xl px-4 py-10 space-y-6">
       <div>
         <Link href="/exams" className="text-sm font-medium text-blue-800 underline hover:text-blue-950">
-          ← All exams
+          ← <T>{"All exams"}</T>
         </Link>
       </div>
 
@@ -64,12 +65,12 @@ export default function ExamPage({ params }: { params: { id: string } }) {
           <span
             className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold ${typeMeta.className}`}
           >
-            {typeMeta.label}
+            <T>{typeMeta.label}</T>
           </span>
-          <span className="text-xs font-mono text-slate-500">type: {exam.type}</span>
+          <span className="text-xs font-mono text-slate-500"><T>{"type:"}</T> {exam.type}</span>
         </div>
         <h1 className="text-3xl font-bold text-slate-900">{exam.name}</h1>
-        <p className="text-sm text-slate-600">Conducted by {exam.conductingBody}</p>
+        <p className="text-sm text-slate-600"><T>{"Conducted by"}</T> {exam.conductingBody}</p>
       </header>
 
       <DataTrustBadge data={{}} />
@@ -78,10 +79,10 @@ export default function ExamPage({ params }: { params: { id: string } }) {
         aria-label="Legacy verification disclaimer"
         className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950 space-y-1.5"
       >
-        <p className="font-semibold">Legacy curated record — check current official notifications</p>
+        <p className="font-semibold"><T>{"Legacy curated record — check current official notifications"}</T></p>
         <p>
-          This legacy record (compiled {exams.meta.compiledOn}) has not yet been individually verified for the current admissions cycle.
-          Always confirm current eligibility, dates, age limits, fees, and application instructions directly on the official conducting body portal.
+          <T>{"This legacy record has not yet been individually verified for the current admissions cycle. Always confirm current eligibility, dates, age limits, fees, and application instructions directly on the official conducting body portal."}</T>{' '}
+          (<T>{"Compiled:"}</T> {exams.meta.compiledOn})
         </p>
       </aside>
 
@@ -90,40 +91,40 @@ export default function ExamPage({ params }: { params: { id: string } }) {
         className="rounded-xl border border-slate-200 bg-white p-6 shadow-xs space-y-5"
       >
         <h2 className="text-lg font-bold text-slate-900 border-b border-slate-100 pb-3">
-          Stored exam details (reference)
+          <T>{"Stored exam details (reference)"}</T>
         </h2>
 
         <dl className="grid gap-5 sm:grid-cols-2 text-sm">
           <div>
             <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Conducting body
+              <T>{"Conducting body"}</T>
             </dt>
             <dd className="mt-1 font-medium text-slate-900">{exam.conductingBody}</dd>
           </div>
 
           <div>
             <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Exam type
+              <T>{"Exam type"}</T>
             </dt>
             <dd className="mt-1">
               <span
                 className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold ${typeMeta.className}`}
               >
-                {typeMeta.label}
+                <T>{typeMeta.label}</T>
               </span>
             </dd>
           </div>
 
           <div>
             <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Frequency
+              <T>{"Frequency"}</T>
             </dt>
             <dd className="mt-1 font-medium text-slate-900">{exam.frequency}</dd>
           </div>
 
           <div>
             <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Target levels
+              <T>{"Target levels"}</T>
             </dt>
             <dd className="mt-1 flex flex-wrap gap-1.5">
               {exam.forLevels.map((lvl) => (
@@ -131,7 +132,7 @@ export default function ExamPage({ params }: { params: { id: string } }) {
                   key={lvl}
                   className="rounded-md bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-800"
                 >
-                  {LEVEL_LABELS[lvl] || lvl}
+                  <T>{LEVEL_LABELS[lvl] || lvl}</T>
                 </span>
               ))}
             </dd>
@@ -139,14 +140,14 @@ export default function ExamPage({ params }: { params: { id: string } }) {
 
           <div className="sm:col-span-2">
             <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Purpose
+              <T>{"Purpose"}</T>
             </dt>
             <dd className="mt-1 text-slate-800 leading-relaxed">{exam.purpose}</dd>
           </div>
 
           <div className="sm:col-span-2">
             <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Eligibility (curated reference — verify official notice)
+              <T>{"Eligibility (curated reference — verify official notice)"}</T>
             </dt>
             <dd className="mt-1 text-slate-800 leading-relaxed">{exam.eligibility}</dd>
           </div>
@@ -154,7 +155,7 @@ export default function ExamPage({ params }: { params: { id: string } }) {
           {exam.note && (
             <div className="sm:col-span-2 rounded-lg border border-slate-200 bg-slate-50 p-3.5">
               <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-                Additional curated note (unverified reference)
+                <T>{"Additional curated note (unverified reference)"}</T>
               </dt>
               <dd className="mt-1 text-slate-700 leading-relaxed">{exam.note}</dd>
             </div>
@@ -162,7 +163,7 @@ export default function ExamPage({ params }: { params: { id: string } }) {
 
           <div className="sm:col-span-2 pt-2 border-t border-slate-100">
             <dt className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-              Official website
+              <T>{"Official website"}</T>
             </dt>
             <dd className="mt-2 flex flex-wrap items-center gap-3">
               {hasSafeOfficialSite ? (
@@ -173,13 +174,13 @@ export default function ExamPage({ params }: { params: { id: string } }) {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-lg bg-blue-700 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-800 transition-colors"
                   >
-                    <span>Visit Official Portal ↗</span>
+                    <span><T>{"Visit Official Portal"}</T> ↗</span>
                   </a>
                   <span className="text-xs text-slate-500 break-all">{exam.officialSite}</span>
                 </>
               ) : (
                 <span className="text-slate-600">
-                  Not recorded in this legacy entry. Check verified state portals or national testing agency notices.
+                  <T>{"Not recorded in this legacy entry. Check verified state portals or national testing agency notices."}</T>
                 </span>
               )}
             </dd>
@@ -192,25 +193,25 @@ export default function ExamPage({ params }: { params: { id: string } }) {
           href="/exams"
           className="rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-blue-800 underline hover:bg-slate-50"
         >
-          All exams
+          <T>{"All exams"}</T>
         </Link>
         <Link
           href="/calendar"
           className="rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-blue-800 underline hover:bg-slate-50"
         >
-          Check verified calendar entries
+          <T>{"Check verified calendar entries"}</T>
         </Link>
         <Link
           href="/predictors"
           className="rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-blue-800 underline hover:bg-slate-50"
         >
-          Exam predictors
+          <T>{"Exam predictors"}</T>
         </Link>
         <Link
           href="/states"
           className="rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-blue-800 underline hover:bg-slate-50"
         >
-          Find official state portals
+          <T>{"Find official state portals"}</T>
         </Link>
       </nav>
     </article>

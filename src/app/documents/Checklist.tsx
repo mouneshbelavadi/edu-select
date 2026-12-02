@@ -1,7 +1,8 @@
 'use client';
 import { T, useLanguage } from '@/components/providers/LanguageProvider';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { findStateSlug } from '@/lib/constants';
 import type { StateProfile } from '@/types/stateProfile';
 import { matchDocuments } from '@/lib/documentChecklist';
 import { DataTrustBadge } from '@/components/features/DataTrustBadge';
@@ -9,6 +10,29 @@ import { DataTrustBadge } from '@/components/features/DataTrustBadge';
 export default function Checklist({ profiles }: { profiles: StateProfile[] }) {
   const { t } = useLanguage();
   const [state, setState] = useState(''); const [category, setCategory] = useState(''); const [exam, setExam] = useState(''); const [course, setCourse] = useState('');
+  const didApplyProfileRef = useRef(false);
+
+  useEffect(() => {
+    if (didApplyProfileRef.current) return;
+    didApplyProfileRef.current = true;
+    try {
+      const stored = localStorage.getItem('student_profile');
+      if (!stored) return;
+      const parsed = JSON.parse(stored);
+      const rawState = typeof parsed?.state === 'string' ? parsed.state.trim() : '';
+      if (!rawState) return;
+      const rawLower = rawState.toLowerCase();
+      const rawSlug = findStateSlug(rawState);
+      const matched = profiles.find(
+        (p) => p.slug.toLowerCase() === rawSlug || p.slug.toLowerCase() === rawLower || p.name.toLowerCase() === rawLower
+      );
+      if (matched) {
+        setState((prev) => (prev === '' ? matched.slug : prev));
+      }
+    } catch {
+      // Ignore malformed localStorage or access errors
+    }
+  }, [profiles]);
   const profile = profiles.find(p => p.slug === state);
   const ready = Boolean(profile && category && exam.trim() && course);
   const documents = profile && ready ? matchDocuments(profile.documents, { category, exam: exam.trim(), course }) : [];

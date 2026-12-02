@@ -10,6 +10,7 @@ import { GraduationCapIcon, SearchIcon, SparklesIcon, ScaleIcon } from '@/compon
 import { useCompareStore } from '@/lib/store/useCompareStore';
 
 const EXPLORE_ROUTES = [
+  '/institutions',
   '/careers',
   '/pathways',
   '/exams',
@@ -28,9 +29,10 @@ const EXPLORE_SECTIONS = [
   {
     title: 'Directories & Pathways',
     items: [
+      { href: '/institutions', label: 'All Institutions Explorer' },
       { href: '/careers', label: 'Careers' },
       { href: '/pathways', label: 'Pathways' },
-      { href: '/exams', label: 'Entrance Exams (98)' },
+      { href: '/exams', label: 'Entrance Exams' },
       { href: '/states', label: 'State Admissions Guides (36)' },
       { href: '/puc-colleges', label: 'Karnataka PUC Colleges (6,400+)' },
       { href: '/medical-allied-health', label: 'Medical & Allied Health Seats' },
@@ -124,12 +126,14 @@ export const Navbar: React.FC = () => {
   // Complete, fully-featured navigation links
   const mobileNavLinks = [
     { href: '/', label: 'Home' },
+    { href: '/search', label: 'Search' },
+    { href: '/institutions', label: 'All Institutions Explorer' },
     { href: '/colleges', label: 'Colleges' },
     { href: '/puc-colleges', label: 'PUC Colleges (6,400+)', pill: 'PUC' },
     { href: '/medical-allied-health', label: 'Medical & Allied Seats', pill: 'NEET' },
     { href: '/careers', label: 'Careers' },
     { href: '/pathways', label: 'Pathways' },
-    { href: '/exams', label: 'Entrance Exams (98)' },
+    { href: '/exams', label: 'Entrance Exams' },
     { href: '/states', label: 'State admissions guides' },
     { href: '/predictors', label: 'Exam Predictors Hub' },
     { href: '/calendar', label: 'Admissions calendar' },
@@ -146,7 +150,7 @@ export const Navbar: React.FC = () => {
   const handleSearchSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchQuery.trim()) {
-      router.push(`/colleges?search=${encodeURIComponent(searchQuery.trim())}`);
+      router.push(`/search?q=${encodeURIComponent(searchQuery.trim())}`);
       setShowSearchModal(false);
       setSearchQuery('');
     }
@@ -315,7 +319,7 @@ export const Navbar: React.FC = () => {
               type="button"
               onClick={() => setShowSearchModal(true)}
               className="p-1.5 xl:p-2 rounded-[8px] text-[#475569] hover:text-[#0F172A] hover:bg-slate-100 transition-colors focus-visible:outline-2 focus-visible:outline-[#1D4ED8] shrink-0"
-              title="Search Colleges, Courses, Exams"
+              title="Search Colleges, PUC, Medical, Careers & Exams"
               aria-label={t("Search")}
             >
               <SearchIcon className="w-4 h-4 text-[#475569]" />
@@ -466,7 +470,7 @@ export const Navbar: React.FC = () => {
             <form onSubmit={handleSearchSubmit} className="flex gap-2">
               <input
                 type="text"
-                placeholder={t("Search college name, course (e.g. CSE), or city...")}
+                placeholder={t("Search colleges, PUC, medical, careers, exams...")}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 autoFocus
@@ -484,6 +488,8 @@ export const Navbar: React.FC = () => {
               </p>
               <div className="flex flex-wrap gap-2">
                 {[
+                  { href: '/search', label: 'Universal Search' },
+                  { href: '/institutions', label: 'All Institutions' },
                   { href: '/states', label: 'State Guides' },
                   { href: '/exams', label: 'Entrance Exams' },
                   { href: '/puc-colleges', label: 'PUC Colleges' },

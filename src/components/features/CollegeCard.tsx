@@ -53,7 +53,7 @@ export const CollegeCard: React.FC<{ college: CollegeCardData }> = ({ college })
     if (success) {
       toast.success(`Added ${college.name} to comparison`);
     } else {
-      toast.error('Maximum 3 colleges allowed for comparison');
+      toast.error('Maximum 4 colleges allowed for comparison');
     }
   };
 

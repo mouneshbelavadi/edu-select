@@ -1,14 +1,20 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { createHash } from 'node:crypto';
 import { z } from 'zod';
 import { getServerSession } from 'next-auth';
 import { authOptions } from '@/lib/auth';
+import { db } from '@/lib/db';
 import { checkRateLimit } from '@/lib/rateLimit';
+import { reserveChatBudget } from '@/lib/ai/chatBudget';
 import { searchCareers, getPathway } from '@/lib/careers/repository';
 import { generateJson, isGeminiConfigured } from '@/lib/ai/gemini';
 import { Riasec, QualificationLevelId } from '@/types/careerData';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
+
+const RATE_WINDOW_MS = 10 * 60 * 1000;
+const DAY_MS = 24 * 60 * 60 * 1000;
 
 const requestSchema = z.object({
   level: z.string().optional(),
@@ -237,10 +243,13 @@ function buildFallbackResponse(
 
 export async function POST(request: NextRequest) {
   try {
-    // 1. Auth & Rate Limiting
+    // 1. Auth & Rate Limiting (in-memory + DB-backed)
     const session = await getServerSession(authOptions);
-    const ip = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() || 'anonymous';
-    const rateKey = session?.user?.id ? `user:${session.user.id}` : `ip:${ip}`;
+    const trustedIp = process.env.NETLIFY
+      ? request.headers.get('x-nf-client-connection-ip') || 'unknown'
+      : request.ip || 'unknown';
+    const ipHash = createHash('sha256').update(trustedIp).digest('hex');
+    const rateKey = session?.user?.id ? `user:${session.user.id}` : `ip:${ipHash}`;
     const limit = session?.user ? 30 : 10;
 
     const rateResult = checkRateLimit(rateKey, limit);
@@ -250,12 +259,53 @@ export async function POST(request: NextRequest) {
           success: false,
           error: `Rate limit reached. Please wait ${rateResult.resetInSec} seconds before asking again.`,
         },
-        { status: 429 }
+        {
+          status: 429,
+          headers: { 'Retry-After': String(rateResult.resetInSec), 'Cache-Control': 'no-store' },
+        }
+      );
+    }
+
+    const windowStart = new Date(Math.floor(Date.now() / RATE_WINDOW_MS) * RATE_WINDOW_MS);
+    const dbRateKey = `career-ai:${ipHash}:${windowStart.toISOString()}`;
+    try {
+      const bucket = await db.reportRateLimit.upsert({
+        where: { key: dbRateKey },
+        create: { key: dbRateKey, count: 1, windowStart },
+        update: { count: { increment: 1 } },
+      });
+      if (bucket.count > limit) {
+        return NextResponse.json(
+          {
+            success: false,
+            error: 'Rate limit reached. Please try again in ten minutes.',
+          },
+          {
+            status: 429,
+            headers: { 'Retry-After': '600', 'Cache-Control': 'no-store' },
+          }
+        );
+      }
+      await db.reportRateLimit.deleteMany({
+        where: { windowStart: { lt: new Date(Date.now() - DAY_MS) } },
+      });
+    } catch {
+      return NextResponse.json(
+        {
+          success: false,
+          error: 'Career AI is temporarily unavailable. Please try again later.',
+        },
+        { status: 503, headers: { 'Cache-Control': 'no-store' } }
       );
     }
 
     // 2. Parse & Validate Body
-    const body = await request.json();
+    let body: unknown;
+    try {
+      body = await request.json();
+    } catch {
+      return NextResponse.json({ success: false, error: 'Invalid JSON payload' }, { status: 400 });
+    }
     const parsed = requestSchema.safeParse(body);
     if (!parsed.success) {
       return NextResponse.json(
@@ -404,7 +454,7 @@ STUDENT PROFILE:
 - Student Question: "${question || 'What are my best options?'}"
 
 CATALOGUE OF VERIFIED OPTIONS:
-${JSON.stringify(compactCatalogue, null, 2)}
+${JSON.stringify(compactCatalogue)}
 
 Provide recommendations strictly matching the requested JSON format:
 {
@@ -423,6 +473,26 @@ Provide recommendations strictly matching the requested JSON format:
   "questionsToAskCounsellor": ["3 strategic questions for human counsellors or parents"],
   "caution": "Important advice on cutoffs, reservations and dates"
 }`;
+
+    let budgetReserved = false;
+    try {
+      budgetReserved = await reserveChatBudget(Buffer.byteLength(userPrompt, 'utf8'));
+    } catch (budgetErr) {
+      console.warn('Career AI budget check failed, falling back to rule-based engine:', budgetErr);
+      budgetReserved = false;
+    }
+
+    if (!budgetReserved) {
+      return NextResponse.json({
+        success: true,
+        data: {
+          fallback: true,
+          model: 'rule-based',
+          generatedAt: new Date().toISOString(),
+          ...buildFallbackResponse(candidates, effectiveLevel, question),
+        },
+      });
+    }
 
     try {
       const { data: aiOutput } = await generateJson<AiResponsePayload>({

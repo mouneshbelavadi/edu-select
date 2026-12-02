@@ -1,16 +1,23 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { createHash } from 'node:crypto';
 import { z } from 'zod';
+import { db } from '@/lib/db';
+import { reserveChatBudget } from '@/lib/ai/chatBudget';
 import { getCareerDetail } from '@/lib/careers/repository';
 import { generateJson, isGeminiConfigured } from '@/lib/ai/gemini';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
+const RATE_WINDOW_MS = 10 * 60 * 1000;
+const DAY_MS = 24 * 60 * 60 * 1000;
+const ROADMAP_RATE_LIMIT = 20;
+
 const requestSchema = z.object({
-  kind: z.string().optional(),
-  id: z.string().optional(),
-  itemId: z.string().optional(),
-  title: z.string().optional(),
+  kind: z.string().max(40).optional(),
+  id: z.string().max(120).optional(),
+  itemId: z.string().max(120).optional(),
+  title: z.string().max(200).optional(),
 });
 
 interface RoadmapStep {
@@ -139,10 +146,58 @@ function buildFallbackRoadmap(detail: any, titleFallback: string): RoadmapRespon
 }
 
 export async function POST(request: NextRequest) {
+  const trustedIp = process.env.NETLIFY
+    ? request.headers.get('x-nf-client-connection-ip') || 'unknown'
+    : request.ip || 'unknown';
+  const ipHash = createHash('sha256').update(trustedIp).digest('hex');
+  const windowStart = new Date(Math.floor(Date.now() / RATE_WINDOW_MS) * RATE_WINDOW_MS);
+  const dbRateKey = `career-roadmap:${ipHash}:${windowStart.toISOString()}`;
+
   try {
-    const body = await request.json();
-    const parsed = requestSchema.safeParse(body);
-    const data = parsed.success ? parsed.data : body;
+    const bucket = await db.reportRateLimit.upsert({
+      where: { key: dbRateKey },
+      create: { key: dbRateKey, count: 1, windowStart },
+      update: { count: { increment: 1 } },
+    });
+    if (bucket.count > ROADMAP_RATE_LIMIT) {
+      return NextResponse.json(
+        {
+          success: false,
+          error: 'Too many roadmap requests. Please try again in ten minutes.',
+        },
+        {
+          status: 429,
+          headers: { 'Retry-After': '600', 'Cache-Control': 'no-store' },
+        }
+      );
+    }
+    await db.reportRateLimit.deleteMany({
+      where: { windowStart: { lt: new Date(Date.now() - DAY_MS) } },
+    });
+  } catch {
+    return NextResponse.json(
+      {
+        success: false,
+        error: 'Roadmap service is temporarily unavailable. Please try again later.',
+      },
+      { status: 503, headers: { 'Cache-Control': 'no-store' } }
+    );
+  }
+
+  let body: unknown;
+  try {
+    body = await request.json();
+  } catch {
+    return NextResponse.json({ success: false, error: 'Invalid JSON payload' }, { status: 400 });
+  }
+
+  const parsed = requestSchema.safeParse(body);
+  if (!parsed.success) {
+    return NextResponse.json({ success: false, error: 'Invalid input parameters' }, { status: 400 });
+  }
+
+  try {
+    const data = parsed.data;
 
     const rawId = data?.id || data?.itemId || '';
     const rawKind = data?.kind || '';
@@ -194,7 +249,7 @@ export async function POST(request: NextRequest) {
     }
 
     const item = detail?.item as any;
-    const prompt = `
+    const userPrompt = `
 Create a realistic 4-phase year-by-year progression roadmap for an Indian student entering:
 Title: ${careerTitle}
 Kind: ${effectiveKind || 'pathway'}
@@ -216,10 +271,30 @@ Provide JSON:
   "ultimateGoal": "One sentence career culmination"
 }`;
 
+    let budgetReserved = false;
+    try {
+      budgetReserved = await reserveChatBudget(Buffer.byteLength(userPrompt, 'utf8'));
+    } catch (budgetErr) {
+      console.warn('Career roadmap budget check failed, falling back to rule-based engine:', budgetErr);
+      budgetReserved = false;
+    }
+
+    if (!budgetReserved) {
+      return NextResponse.json({
+        success: true,
+        data: {
+          fallback: true,
+          model: 'rule-based',
+          generatedAt: new Date().toISOString(),
+          ...fallbackRoadmap,
+        },
+      });
+    }
+
     try {
       const { data: aiOutput } = await generateJson<RoadmapResponse>({
         systemInstruction: 'You are an educational roadmap planner for Indian students. Create actionable, realistic career roadmaps.',
-        contents: prompt,
+        contents: userPrompt,
         maxOutputTokens: 600,
       });
 

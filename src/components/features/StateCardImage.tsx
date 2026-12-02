@@ -1,6 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
+import Image from 'next/image';
 import { getStateConfig } from '@/lib/stateConfig';
 import { MapPinIcon } from '@/components/ui/Icons';
 
@@ -16,6 +17,10 @@ export const StateCardImage: React.FC<StateCardImageProps> = ({
   const [hasError, setHasError] = useState(false);
   const config = getStateConfig(stateName);
 
+  useEffect(() => {
+    setHasError(false);
+  }, [config.imagePath]);
+
   if (hasError || !config.imagePath) {
     return (
       <div
@@ -30,12 +35,15 @@ export const StateCardImage: React.FC<StateCardImageProps> = ({
   }
 
   return (
-    <div className={`${className} bg-slate-100`}>
-      <img
+    <div className={`relative overflow-hidden ${className} bg-slate-100`}>
+      <Image
         src={config.imagePath}
         alt={config.name}
+        fill
+        unoptimized
+        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
         onError={() => setHasError(true)}
-        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+        className="object-cover group-hover:scale-105 transition-transform duration-300"
       />
     </div>
   );
