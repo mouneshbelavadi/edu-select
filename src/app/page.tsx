@@ -16,6 +16,7 @@ import { CollegeCard, CollegeCardData } from '@/components/features/CollegeCard'
 import { CheckIcon } from '@/components/ui/Icons';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/' },
   title: 'EduSelect — Educational Guidance & Career Roadmaps for Indian Students',
   description:
     'Start from where you are — 10th, 12th/PU, ITI, diploma, engineering or any degree — and see every path, entrance exam and job it leads to. Built on NIRF 2025, JoSAA and official notices.',
@@ -604,7 +605,7 @@ export default function HomePage() {
               className="group relative rounded-[20px] bg-paper border border-[#E2E8F0] hover:border-ink transition-all duration-200 p-6 flex flex-col justify-between overflow-hidden focus-visible:outline-2 focus-visible:outline-ink col-span-1 sm:col-span-2 lg:col-span-2 lg:row-span-1 min-h-[170px]"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-[#B26E00] uppercase tracking-wider bg-marigold/15 px-3 py-1 rounded-full"> <T>{"Comprehensive directory"}</T> </span>
+                <span className="text-xs font-bold text-[#854D0E] uppercase tracking-wider bg-marigold/15 px-3 py-1 rounded-full"> <T>{"Comprehensive directory"}</T> </span>
                 <div className="w-8 h-8 rounded-full bg-ink text-white flex items-center justify-center group-hover:translate-x-1 transition-transform text-sm">
                   →
                 </div>

@@ -3,7 +3,7 @@ import { STATE_PROFILES } from '@/lib/stateProfiles';
 import { filterCalendar } from '@/lib/calendar';
 import { DataTrustBadge } from '@/components/features/DataTrustBadge';
 import { StudentToolsNav } from '@/components/features/StudentToolsNav';
-export const metadata = { title: 'Admissions calendar | EduSelect', description: 'Verified exam dates and transparent schedule gaps, with state and stream filters and calendar export.' };
+export const metadata = { alternates: { canonical: '/calendar' }, title: 'Admissions calendar | EduSelect', description: 'Verified exam dates and transparent schedule gaps, with state and stream filters and calendar export.' };
 export const dynamic = 'force-dynamic';
 export default function CalendarPage({ searchParams }: { searchParams: Record<string, string | string[] | undefined> }) {
   const get = (key: string) => typeof searchParams[key] === 'string' ? searchParams[key] as string : '';

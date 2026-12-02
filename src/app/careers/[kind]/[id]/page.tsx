@@ -74,7 +74,8 @@ export async function generateMetadata({ params }: CareerPageProps): Promise<Met
 
   return {
     title: `${title} | EduSelect Career Explorer`,
-    description: `Complete guide to ${title}. Verified syllabus, eligibility, salary projections, entrance exams, and top institutions.`,
+    alternates: { canonical: `/careers/${params.kind}/${params.id}` },
+    description: `Complete guide to ${title}. Stored pathway information; verify current eligibility, exams and costs with official sources.`,
   };
 }
 
