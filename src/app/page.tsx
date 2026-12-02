@@ -1,3 +1,4 @@
+import { T } from '@/components/providers/LanguageProvider';
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -237,60 +238,51 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             {/* Left Column: Headline, Subtext, Buttons & Real Computed Numbers */}
             <div className="hero-seq-1 lg:col-span-6 flex flex-col items-start">
-              <h1 className="font-fraunces text-[38px] sm:text-[46px] lg:text-[60px] font-bold text-ink-900 tracking-[-0.02em] leading-[1.10]">
-                Find the course, the college and the career that fit you.
-              </h1>
-              <p className="mt-5 text-[17px] leading-[1.6] text-slate max-w-[70ch]">
-                Start from where you are — 10th, 12th/PU, ITI, diploma, engineering or any degree — and see every path,
-                entrance exam and job it leads to.
-              </p>
+              <h1 className="font-fraunces text-[38px] sm:text-[46px] lg:text-[60px] font-bold text-ink-900 tracking-[-0.02em] leading-[1.10]"> <T>{"Find the course, the college and the career that fit you."}</T> </h1>
+              <p className="mt-5 text-[17px] leading-[1.6] text-slate max-w-[70ch]"> <T>{"Start from where you are — 10th, 12th/PU, ITI, diploma, engineering or any degree — and see every path, entrance exam and job it leads to."}</T> </p>
 
               {/* Action Buttons */}
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
                   href="#levels"
                   className="inline-flex items-center justify-center px-6 py-3.5 rounded-[12px] bg-ink hover:bg-ink-900 text-white font-semibold text-sm sm:text-base transition-colors shadow-xs focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
-                >
-                  Choose your level
-                </a>
+                > <T>{"Choose your level"}</T> </a>
 
                 <OpenAiDrawerButton
                   className="inline-flex items-center justify-center px-6 py-3.5 rounded-[12px] border-2 border-ink text-ink hover:bg-blue-50/60 font-semibold text-sm sm:text-base transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink cursor-pointer"
-                >
-                  Ask the AI counsellor
-                </OpenAiDrawerButton>
+                > <T>{"Ask the AI counsellor"}</T> </OpenAiDrawerButton>
               </div>
 
               {/* Direct Quick Access for Karnataka Directories */}
               <div className="mt-6 flex flex-wrap items-center gap-2">
-                <span className="text-xs font-bold text-ink-900 mr-1">Quick Access:</span>
+                <span className="text-xs font-bold text-ink-900 mr-1"> <T>{"Quick Access:"}</T> </span>
                 <Link
                   href="/puc-colleges"
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-bold border border-blue-200 transition-colors shadow-2xs"
                 >
-                  <span>🏛️ Karnataka PUC Colleges (6,400+)</span>
+                  <span><T>Karnataka PUC Colleges (6,400+)</T></span>
                 </Link>
                 <Link
                   href="/kcet-2026-predictor"
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold border border-indigo-200 transition-colors shadow-2xs"
                 >
-                  <span>⚡ KCET 2026 Predictor</span>
+                  <span><T>KCET Predictor</T> 2026</span>
                 </Link>
                 <Link
                   href="/medical-allied-health"
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-bold border border-rose-200 transition-colors shadow-2xs"
                 >
-                  <span>🩺 Medical & Allied Seats (788)</span>
+                  <span><T>Medical & Allied Seats</T> (788)</span>
                 </Link>
               </div>
 
               {/* Real Numbers Computed at Build Time */}
               <p className="mt-6 text-xs sm:text-sm text-[#475569] font-medium flex items-center gap-2 flex-wrap">
-                <span>{totalColleges} engineering colleges</span>
+                <span>{totalColleges} <T>{"engineering colleges"}</T> </span>
                 <span className="text-slate-300" aria-hidden="true">·</span>
-                <span>{totalCareerPaths} career paths</span>
+                <span>{totalCareerPaths} <T>{"career paths"}</T> </span>
                 <span className="text-slate-300" aria-hidden="true">·</span>
-                <span>{govtExamsCount} government exams</span>
+                <span>{govtExamsCount} <T>{"government exams"}</T> </span>
               </p>
             </div>
 
@@ -314,16 +306,14 @@ export default function HomePage() {
                 <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-2.5 mb-3">
                   <div className="flex items-center gap-2">
                     <span className="w-2.5 h-2.5 rounded-full bg-ink" />
-                    <span className="text-xs font-bold text-ink-900 tracking-wide">
-                      Roadmap preview
-                    </span>
+                    <span className="text-xs font-bold text-ink-900 tracking-wide"> <T>{"Roadmap preview"}</T> </span>
                   </div>
-                  <span className="text-xs text-[#475569] font-medium">4-Year progression</span>
+                  <span className="text-xs text-[#475569] font-medium"> <T>{"4-Year progression"}</T> </span>
                 </div>
 
                 <div className="mb-3">
-                  <span className="text-xs font-semibold text-ink">Class 12th PCM pathway</span>
-                  <h2 className="text-sm font-bold text-ink-900">B.Tech in Computer Science</h2>
+                  <span className="text-xs font-semibold text-ink"> <T>{"Class 12th PCM pathway"}</T> </span>
+                  <h2 className="text-sm font-bold text-ink-900"> <T>{"B.Tech in Computer Science"}</T> </h2>
                 </div>
 
                 {/* Steps */}
@@ -333,10 +323,8 @@ export default function HomePage() {
                       1
                     </div>
                     <div className="text-xs">
-                      <span className="font-bold text-ink-900">Year 1 · Foundation & entrance</span>
-                      <p className="text-[#475569] text-[11px] mt-0.5">
-                        Calculus, programming fundamentals, and entrance qualifications (JEE / KCET).
-                      </p>
+                      <span className="font-bold text-ink-900"> <T>{"Year 1 · Foundation & entrance"}</T> </span>
+                      <p className="text-[#475569] text-[11px] mt-0.5"> <T>{"Calculus, programming fundamentals, and entrance qualifications (JEE / KCET)."}</T> </p>
                     </div>
                   </div>
 
@@ -345,10 +333,8 @@ export default function HomePage() {
                       2
                     </div>
                     <div className="text-xs">
-                      <span className="font-bold text-ink-900">Years 2–3 · Core competencies</span>
-                      <p className="text-[#475569] text-[11px] mt-0.5">
-                        Data structures, algorithms, systems, and summer internship.
-                      </p>
+                      <span className="font-bold text-ink-900"> <T>{"Years 2–3 · Core competencies"}</T> </span>
+                      <p className="text-[#475569] text-[11px] mt-0.5"> <T>{"Data structures, algorithms, systems, and summer internship."}</T> </p>
                     </div>
                   </div>
 
@@ -357,10 +343,8 @@ export default function HomePage() {
                       3
                     </div>
                     <div className="text-xs">
-                      <span className="font-bold text-ink-900">Year 4 · Placements & GATE</span>
-                      <p className="text-[#475569] text-[11px] mt-0.5">
-                        Campus recruitment drives, PSU tests, or postgraduate applications.
-                      </p>
+                      <span className="font-bold text-ink-900"> <T>{"Year 4 · Placements & GATE"}</T> </span>
+                      <p className="text-[#475569] text-[11px] mt-0.5"> <T>{"Campus recruitment drives, PSU tests, or postgraduate applications."}</T> </p>
                     </div>
                   </div>
 
@@ -369,19 +353,15 @@ export default function HomePage() {
                       <CheckIcon className="w-3 h-3 text-white" />
                     </div>
                     <div className="text-xs">
-                      <span className="font-bold text-ink-900">Career outcome</span>
-                      <p className="text-[#475569] text-[11px] mt-0.5">
-                        Software development engineer or PSU technical officer.
-                      </p>
+                      <span className="font-bold text-ink-900"> <T>{"Career outcome"}</T> </span>
+                      <p className="text-[#475569] text-[11px] mt-0.5"> <T>{"Software development engineer or PSU technical officer."}</T> </p>
                     </div>
                   </div>
                 </div>
 
                 {/* Card Footer */}
                 <div className="mt-3 pt-2.5 border-t border-[#E2E8F0] text-center">
-                  <span className="text-[11px] text-[#475569]">
-                    Built from NIRF 2025, JoSAA and official exam notices
-                  </span>
+                  <span className="text-[11px] text-[#475569]"> <T>{"Built from NIRF 2025, JoSAA and official exam notices"}</T> </span>
                 </div>
               </div>
             </div>
@@ -393,13 +373,8 @@ export default function HomePage() {
       <section id="levels" className="bg-paper py-16 sm:py-24 scroll-mt-16 border-b border-[#E2E8F0]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]">
-              Where are you right now?
-            </h2>
-            <p className="mt-3 text-[17px] leading-[1.6] text-slate">
-              Select your current education level to view practical roadmaps, degrees, entrance tests, and career
-              outcomes.
-            </p>
+            <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"Where are you right now?"}</T> </h2>
+            <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"Select your current education level to view practical roadmaps, degrees, entrance tests, and career outcomes."}</T> </p>
           </div>
 
           {/* 8 Level Cards in 4x2 Grid (2 columns on mobile) */}
@@ -423,18 +398,14 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div className="max-w-2xl">
-              <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]">
-                Explore by career
-              </h2>
-              <p className="mt-3 text-[17px] leading-[1.6] text-slate">
-                Discover distinct professional industries and learn what qualifications and exams lead to each field.
-              </p>
+              <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"Explore by career"}</T> </h2>
+              <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"Discover distinct professional industries and learn what qualifications and exams lead to each field."}</T> </p>
             </div>
             <Link
               href="/careers"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-ink-900 transition-colors shrink-0"
             >
-              <span>View all career areas</span>
+              <span> <T>{"View all career areas"}</T> </span>
               <span aria-hidden="true">→</span>
             </Link>
           </div>
@@ -457,14 +428,13 @@ export default function HomePage() {
               <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6 flex flex-col justify-end text-white z-10">
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-white">
-                    {clusterCards[0].count} options
-                  </span>
+                    {clusterCards[0].count} <T>{"options"}</T> </span>
                   <span className="text-white/80 group-hover:translate-x-1 transition-transform text-sm" aria-hidden="true">
                     →
                   </span>
                 </div>
                 <h3 className="font-fraunces font-bold text-xl sm:text-2xl text-white mt-2 leading-tight">
-                  {clusterCards[0].name}
+                  <T>{clusterCards[0].name}</T>
                 </h3>
               </div>
             </Link>
@@ -484,10 +454,9 @@ export default function HomePage() {
               <div className="absolute inset-0 bg-gradient-to-t from-ink-900/95 via-ink-900/40 to-transparent pointer-events-none" />
               <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 flex flex-col justify-end text-white z-10">
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-white w-fit">
-                  {clusterCards[2].count} options
-                </span>
+                  {clusterCards[2].count} <T>{"options"}</T> </span>
                 <h3 className="font-fraunces font-bold text-base sm:text-lg text-white mt-1.5 leading-snug">
-                  {clusterCards[2].name}
+                  <T>{clusterCards[2].name}</T>
                 </h3>
               </div>
             </Link>
@@ -507,10 +476,9 @@ export default function HomePage() {
               <div className="absolute inset-0 bg-gradient-to-t from-ink-900/95 via-ink-900/40 to-transparent pointer-events-none" />
               <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 flex flex-col justify-end text-white z-10">
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-white w-fit">
-                  {clusterCards[3].count} options
-                </span>
+                  {clusterCards[3].count} <T>{"options"}</T> </span>
                 <h3 className="font-fraunces font-bold text-base sm:text-lg text-white mt-1.5 leading-snug">
-                  {clusterCards[3].name}
+                  <T>{clusterCards[3].name}</T>
                 </h3>
               </div>
             </Link>
@@ -530,10 +498,9 @@ export default function HomePage() {
               <div className="absolute inset-0 bg-gradient-to-t from-ink-900/95 via-ink-900/40 to-transparent pointer-events-none" />
               <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 flex flex-col justify-end text-white z-10">
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-white w-fit">
-                  {clusterCards[4].count} options
-                </span>
+                  {clusterCards[4].count} <T>{"options"}</T> </span>
                 <h3 className="font-fraunces font-bold text-base sm:text-lg text-white mt-1.5 leading-snug">
-                  {clusterCards[4].name}
+                  <T>{clusterCards[4].name}</T>
                 </h3>
               </div>
             </Link>
@@ -553,10 +520,9 @@ export default function HomePage() {
               <div className="absolute inset-0 bg-gradient-to-t from-ink-900/95 via-ink-900/40 to-transparent pointer-events-none" />
               <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 flex flex-col justify-end text-white z-10">
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-white w-fit">
-                  {clusterCards[5].count} options
-                </span>
+                  {clusterCards[5].count} <T>{"options"}</T> </span>
                 <h3 className="font-fraunces font-bold text-base sm:text-lg text-white mt-1.5 leading-snug">
-                  {clusterCards[5].name}
+                  <T>{clusterCards[5].name}</T>
                 </h3>
               </div>
             </Link>
@@ -576,10 +542,9 @@ export default function HomePage() {
               <div className="absolute inset-0 bg-gradient-to-t from-ink-900/95 via-ink-900/40 to-transparent pointer-events-none" />
               <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 flex flex-col justify-end text-white z-10">
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-white w-fit">
-                  {clusterCards[6].count} options
-                </span>
+                  {clusterCards[6].count} <T>{"options"}</T> </span>
                 <h3 className="font-fraunces font-bold text-base sm:text-lg text-white mt-1.5 leading-snug">
-                  {clusterCards[6].name}
+                  <T>{clusterCards[6].name}</T>
                 </h3>
               </div>
             </Link>
@@ -599,10 +564,9 @@ export default function HomePage() {
               <div className="absolute inset-0 bg-gradient-to-t from-ink-900/95 via-ink-900/40 to-transparent pointer-events-none" />
               <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5 flex flex-col justify-end text-white z-10">
                 <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-white w-fit">
-                  {clusterCards[7].count} options
-                </span>
+                  {clusterCards[7].count} <T>{"options"}</T> </span>
                 <h3 className="font-fraunces font-bold text-base sm:text-lg text-white mt-1.5 leading-snug">
-                  {clusterCards[7].name}
+                  <T>{clusterCards[7].name}</T>
                 </h3>
               </div>
             </Link>
@@ -623,14 +587,13 @@ export default function HomePage() {
               <div className="absolute inset-x-0 bottom-0 p-5 sm:p-6 flex flex-col justify-end text-white z-10">
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-white/20 backdrop-blur-xs text-white">
-                    {clusterCards[1].count} options
-                  </span>
+                    {clusterCards[1].count} <T>{"options"}</T> </span>
                   <span className="text-white/80 group-hover:translate-x-1 transition-transform text-sm" aria-hidden="true">
                     →
                   </span>
                 </div>
                 <h3 className="font-fraunces font-bold text-xl sm:text-2xl text-white mt-2 leading-tight">
-                  {clusterCards[1].name}
+                  <T>{clusterCards[1].name}</T>
                 </h3>
               </div>
             </Link>
@@ -641,20 +604,14 @@ export default function HomePage() {
               className="group relative rounded-[20px] bg-paper border border-[#E2E8F0] hover:border-ink transition-all duration-200 p-6 flex flex-col justify-between overflow-hidden focus-visible:outline-2 focus-visible:outline-ink col-span-1 sm:col-span-2 lg:col-span-2 lg:row-span-1 min-h-[170px]"
             >
               <div className="flex items-center justify-between">
-                <span className="text-xs font-bold text-[#B26E00] uppercase tracking-wider bg-marigold/15 px-3 py-1 rounded-full">
-                  Comprehensive directory
-                </span>
+                <span className="text-xs font-bold text-[#B26E00] uppercase tracking-wider bg-marigold/15 px-3 py-1 rounded-full"> <T>{"Comprehensive directory"}</T> </span>
                 <div className="w-8 h-8 rounded-full bg-ink text-white flex items-center justify-center group-hover:translate-x-1 transition-transform text-sm">
                   →
                 </div>
               </div>
               <div className="mt-3">
-                <h3 className="font-fraunces text-xl font-bold text-ink-900 group-hover:text-ink transition-colors">
-                  All 19 career areas
-                </h3>
-                <p className="text-xs sm:text-sm text-slate mt-1 line-clamp-2">
-                  Browse engineering, sciences, commerce, creative arts, and public sector disciplines.
-                </p>
+                <h3 className="font-fraunces text-xl font-bold text-ink-900 group-hover:text-ink transition-colors"> <T>{"All 19 career areas"}</T> </h3>
+                <p className="text-xs sm:text-sm text-slate mt-1 line-clamp-2"> <T>{"Browse engineering, sciences, commerce, creative arts, and public sector disciplines."}</T> </p>
               </div>
             </Link>
           </div>
@@ -665,12 +622,8 @@ export default function HomePage() {
       <section className="bg-paper py-16 sm:py-24 border-b border-[#E2E8F0]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]">
-              How EduSelect works
-            </h2>
-            <p className="mt-3 text-[17px] leading-[1.6] text-slate">
-              A straightforward sequence to help students and parents make informed educational decisions.
-            </p>
+            <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"How EduSelect works"}</T> </h2>
+            <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"A straightforward sequence to help students and parents make informed educational decisions."}</T> </p>
           </div>
 
           {/* Horizontal timeline on desktop / Vertical on mobile */}
@@ -697,10 +650,10 @@ export default function HomePage() {
 
                   <div>
                     <h3 className="font-fraunces text-lg sm:text-xl font-bold text-ink-900">
-                      {item.title}
+                      <T>{item.title}</T>
                     </h3>
                     <p className="mt-2 text-xs sm:text-sm text-slate leading-relaxed">
-                      {item.description}
+                      <T>{item.description}</T>
                     </p>
                   </div>
                 </div>
@@ -715,19 +668,14 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div className="max-w-2xl">
-              <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]">
-                Top colleges by NIRF 2025
-              </h2>
-              <p className="mt-3 text-[17px] leading-[1.6] text-slate">
-                Explore premier institutions ranked by the Ministry of Education's National Institutional Ranking
-                Framework.
-              </p>
+              <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"Top colleges by NIRF 2025"}</T> </h2>
+              <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"Explore premier institutions ranked by the Ministry of Education's National Institutional Ranking Framework."}</T> </p>
             </div>
             <Link
               href="/colleges?sortBy=nirf"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-ink-900 transition-colors shrink-0"
             >
-              <span>See all colleges</span>
+              <span> <T>{"See all colleges"}</T> </span>
               <span aria-hidden="true">→</span>
             </Link>
           </div>
@@ -760,13 +708,8 @@ export default function HomePage() {
 
             {/* Right Column: AI Guidance Content & Pre-filled Chips */}
             <div className="lg:col-span-7 flex flex-col items-start">
-              <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-white tracking-[-0.02em] leading-tight">
-                Not sure yet? Ask the AI counsellor.
-              </h2>
-              <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed max-w-[65ch]">
-                Receive instant suggestions based on your academic stream, scores, target entrance exams, and career
-                goals.
-              </p>
+              <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-white tracking-[-0.02em] leading-tight"> <T>{"Not sure yet? Ask the AI counsellor."}</T> </h2>
+              <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed max-w-[65ch]"> <T>{"Receive instant suggestions based on your academic stream, scores, target entrance exams, and career goals."}</T> </p>
 
               {/* 3 Pre-filled Question Chips */}
               <div className="mt-6 flex flex-col gap-3 w-full max-w-xl">
@@ -780,18 +723,14 @@ export default function HomePage() {
                     question={chip}
                     className="w-full text-left p-3.5 sm:p-4 rounded-[12px] bg-white/10 hover:bg-white/15 border border-white/15 hover:border-white/30 text-white text-xs sm:text-sm font-medium transition-colors flex items-center justify-between group cursor-pointer focus-visible:outline-2 focus-visible:outline-white"
                   >
-                    <span>{chip}</span>
-                    <span className="text-white/60 group-hover:text-white group-hover:translate-x-1 transition-all text-sm shrink-0 ml-2" aria-hidden="true">
-                      Ask →
-                    </span>
+                    <span><T>{chip}</T></span>
+                    <span className="text-white/60 group-hover:text-white group-hover:translate-x-1 transition-all text-sm shrink-0 ml-2" aria-hidden="true"> <T>{"Ask →"}</T> </span>
                   </OpenAiDrawerButton>
                 ))}
               </div>
 
               {/* Trust Disclaimer */}
-              <p className="mt-5 text-xs text-slate-400">
-                Answers come from EduSelect's curated data — always confirm with the official notification.
-              </p>
+              <p className="mt-5 text-xs text-slate-400"> <T>{"Answers come from EduSelect's curated data — always confirm with the official notification."}</T> </p>
             </div>
           </div>
         </div>
@@ -800,13 +739,12 @@ export default function HomePage() {
       {/* ━━ SECTION G: DATA TRUST STRIP ━━ */}
       <section className="bg-paper py-8 sm:py-10 border-t border-[#E2E8F0]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-sm sm:text-base text-slate">
-            Built on NIRF 2025, JoSAA, NTA, UPSC and SSC information.{' '}
+          <p className="text-sm sm:text-base text-slate"> <T>{"Built on NIRF 2025, JoSAA, NTA, UPSC and SSC information."}</T> {' '}
             <Link
               href="/about-data"
               className="text-ink font-semibold hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-ink rounded-xs inline-flex items-center gap-1"
             >
-              <span>Learn about our data sources</span>
+              <span> <T>{"Learn about our data sources"}</T> </span>
               <span aria-hidden="true">→</span>
             </Link>
           </p>

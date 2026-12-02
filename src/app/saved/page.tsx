@@ -1,5 +1,6 @@
 'use client';
 
+import { OfflineShortlist } from '@/components/features/OfflineShortlist';
 import React, { useState, useEffect } from 'react';
 import useSWR from 'swr';
 import Link from 'next/link';
@@ -157,6 +158,7 @@ export default function SavedDashboardPage() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col gap-10">
+      <OfflineShortlist colleges={savedColleges} ready={Boolean(session?.user && Array.isArray(collegesData?.data) && !loadingColleges)} />
       
       {/* 1. TOP HEADER & GREETING */}
       <div className="border-b border-slate-200 pb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">

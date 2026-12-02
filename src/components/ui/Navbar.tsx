@@ -1,4 +1,6 @@
 'use client';
+import { T, LanguageSwitcher, useLanguage } from '@/components/providers/LanguageProvider';
+
 
 import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
@@ -9,6 +11,7 @@ import { useCompareStore } from '@/lib/store/useCompareStore';
 
 export const Navbar: React.FC = () => {
   const pathname = usePathname();
+  const { t } = useLanguage();
   const router = useRouter();
   const { data: session, status } = useSession();
   const { selectedColleges } = useCompareStore();
@@ -119,7 +122,7 @@ export const Navbar: React.FC = () => {
           </Link>
 
           {/* Center: Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Main Navigation">
+          <nav className="hidden 2xl:flex items-center gap-1 xl:gap-2" aria-label="Main Navigation">
             <Link
               href="/"
               className={`px-3 py-1.5 rounded-[8px] text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-ink ${
@@ -127,9 +130,7 @@ export const Navbar: React.FC = () => {
                   ? 'text-ink font-bold bg-blue-50/60'
                   : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
               }`}
-            >
-              Home
-            </Link>
+            > <T>{"Home"}</T> </Link>
 
             <Link
               href="/colleges"
@@ -138,9 +139,7 @@ export const Navbar: React.FC = () => {
                   ? 'text-ink font-bold bg-blue-50/60'
                   : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
               }`}
-            >
-              Colleges
-            </Link>
+            > <T>{"Colleges"}</T> </Link>
 
             {/* Explore Grouped Dropdown */}
             <div
@@ -160,7 +159,7 @@ export const Navbar: React.FC = () => {
                     : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
                 }`}
               >
-                <span>Explore</span>
+                <span> <T>{"Explore"}</T> </span>
                 <svg
                   className={`w-3.5 h-3.5 transition-transform duration-200 ${isExploreOpen ? 'rotate-180 text-ink' : 'text-slate-400'}`}
                   fill="none"
@@ -182,9 +181,7 @@ export const Navbar: React.FC = () => {
                           ? 'text-ink font-bold bg-blue-50/60'
                           : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
                       }`}
-                    >
-                      Careers
-                    </Link>
+                    > <T>{"Careers"}</T> </Link>
                     <Link
                       href="/pathways"
                       onClick={() => setIsExploreOpen(false)}
@@ -193,9 +190,7 @@ export const Navbar: React.FC = () => {
                           ? 'text-ink font-bold bg-blue-50/60'
                           : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
                       }`}
-                    >
-                      Pathways
-                    </Link>
+                    > <T>{"Pathways"}</T> </Link>
                     <Link
                       href="/states"
                       onClick={() => setIsExploreOpen(false)}
@@ -204,10 +199,8 @@ export const Navbar: React.FC = () => {
                           ? 'text-ink font-bold bg-blue-50/60'
                           : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
                       }`}
-                    >
-                      State admissions guides
-                    </Link>
-                    {[["Admissions calendar", "/calendar"], ["Document checklist", "/documents"], ["Cost calculator", "/cost-calculator"], ["Scholarships", "/scholarships"]].map(([label, href]) => <Link key={href} href={href} onClick={() => setIsExploreOpen(false)} className="block px-4 py-3 text-sm text-slate-700 hover:bg-slate-50">{label}</Link>)}
+                    > <T>{"State admissions guides"}</T> </Link>
+                    {[["Admissions calendar", "/calendar"], ["Document checklist", "/documents"], ["Cost calculator", "/cost-calculator"], ["Scholarships", "/scholarships"]].map(([label, href]) => <Link key={href} href={href} onClick={() => setIsExploreOpen(false)} className="block px-4 py-3 text-sm text-slate-700 hover:bg-slate-50"><T>{label}</T></Link>)}
                     <Link
                       href="/puc-colleges"
                       onClick={() => setIsExploreOpen(false)}
@@ -216,9 +209,7 @@ export const Navbar: React.FC = () => {
                           ? 'text-ink font-bold bg-blue-50/60'
                           : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
                       }`}
-                    >
-                      Karnataka PUC Colleges (6,400+)
-                    </Link>
+                    > <T>{"Karnataka PUC Colleges (6,400+)"}</T> </Link>
                     <Link
                       href="/medical-allied-health"
                       onClick={() => setIsExploreOpen(false)}
@@ -227,9 +218,7 @@ export const Navbar: React.FC = () => {
                           ? 'text-ink font-bold bg-blue-50/60'
                           : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
                       }`}
-                    >
-                      Medical & Allied Health Seats
-                    </Link>
+                    > <T>{"Medical & Allied Health Seats"}</T> </Link>
                   </div>
                 </div>
               )}
@@ -243,7 +232,7 @@ export const Navbar: React.FC = () => {
                   : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
               }`}
             >
-              <span>Compare</span>
+              <span> <T>{"Compare"}</T> </span>
               {selectedColleges.length > 0 && (
                 <span className="px-1.5 py-0.2 rounded-full text-[10px] font-bold bg-ink text-white leading-none">
                   {selectedColleges.length}
@@ -259,7 +248,7 @@ export const Navbar: React.FC = () => {
                   : 'bg-blue-50 text-ink border-blue-200 hover:bg-blue-100 hover:border-blue-300'
               }`}
             >
-              <span>KCET Predictor</span>
+              <span> <T>{"KCET Predictor"}</T> </span>
             </Link>
 
             <Link
@@ -270,7 +259,7 @@ export const Navbar: React.FC = () => {
                   : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
               }`}
             >
-              <span>AI Counsellor</span>
+              <span> <T>{"AI Counsellor"}</T> </span>
               <span className="px-1.5 py-0.2 rounded text-[10px] font-bold bg-marigold/20 text-[#B26E00] leading-none">
                 AI
               </span>
@@ -296,13 +285,14 @@ export const Navbar: React.FC = () => {
 
           {/* Right: Search, Auth & Mobile Menu */}
           <div className="flex items-center gap-2 shrink-0">
+            <LanguageSwitcher />
             {/* Quick Search Button */}
             <button
               type="button"
               onClick={() => setShowSearchModal(true)}
               className="p-2 rounded-[8px] text-[#475569] hover:text-[#0F172A] hover:bg-slate-100 transition-colors focus-visible:outline-2 focus-visible:outline-[#1D4ED8]"
               title="Search Colleges, Courses, Exams"
-              aria-label="Search"
+              aria-label={t("Search")}
             >
               <SearchIcon className="w-4 h-4 text-[#475569]" />
             </button>
@@ -329,26 +319,20 @@ export const Navbar: React.FC = () => {
 
                   <button
                     type="button"
-                    onClick={() => signOut({ callbackUrl: '/' })}
+                    onClick={() => { try { localStorage.removeItem('eduselect-offline-shortlist'); } catch {} void signOut({ callbackUrl: '/' }); }}
                     className="px-2.5 py-1.5 rounded-[8px] border border-[#E2E8F0] text-xs font-semibold text-[#475569] hover:text-rose-600 hover:bg-rose-50 transition-colors"
-                  >
-                    Logout
-                  </button>
+                  > <T>{"Logout"}</T> </button>
                 </div>
               ) : (
                 <div className="flex items-center gap-2">
                   <Link
                     href="/login"
                     className="px-3 py-1.5 text-xs font-semibold text-[#0F172A] hover:text-[#1D4ED8] rounded-[8px] transition-colors"
-                  >
-                    Log In
-                  </Link>
+                  > <T>{"Log In"}</T> </Link>
                   <Link
                     href="/signup"
                     className="px-3.5 py-1.5 text-xs font-semibold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] rounded-[8px] transition-colors shadow-xs"
-                  >
-                    Sign Up
-                  </Link>
+                  > <T>{"Sign Up"}</T> </Link>
                 </div>
               )}
             </div>
@@ -357,8 +341,8 @@ export const Navbar: React.FC = () => {
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="p-2 rounded-[8px] text-[#475569] hover:text-[#0F172A] hover:bg-slate-100 lg:hidden focus-visible:outline-2 focus-visible:outline-[#1D4ED8]"
-              aria-label="Toggle navigation menu"
+              className="p-2 rounded-[8px] text-[#475569] hover:text-[#0F172A] hover:bg-slate-100 2xl:hidden focus-visible:outline-2 focus-visible:outline-[#1D4ED8]"
+              aria-label={t("Toggle navigation menu")}
               aria-expanded={isMobileMenuOpen}
             >
               {isMobileMenuOpen ? (
@@ -376,7 +360,7 @@ export const Navbar: React.FC = () => {
 
         {/* Mobile Navigation Drawer */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden bg-white border-b border-[#E2E8F0] px-4 pt-2 pb-6 flex flex-col gap-2">
+          <div className="2xl:hidden bg-white border-b border-[#E2E8F0] px-4 pt-2 pb-6 flex flex-col gap-2">
             <nav className="flex flex-col gap-1" aria-label="Mobile Navigation">
               {mobileNavLinks.map((link) => {
                 const isActive = link.href === '/' ? pathname === '/' : pathname.startsWith(link.href);
@@ -388,7 +372,7 @@ export const Navbar: React.FC = () => {
                       isActive ? 'text-[#1D4ED8] bg-blue-50/60 font-bold' : 'text-[#475569] hover:bg-slate-50'
                     }`}
                   >
-                    <span>{link.label}</span>
+                    <span><T>{link.label}</T></span>
                     {typeof link.count === 'number' && link.count > 0 && (
                       <span className="px-2 py-0.5 rounded-full text-xs font-bold bg-[#1D4ED8] text-white">
                         {link.count}
@@ -411,30 +395,24 @@ export const Navbar: React.FC = () => {
                     href="/saved"
                     className="px-3 py-2 text-sm font-semibold text-[#0F172A] hover:bg-slate-50 rounded-[8px] flex items-center justify-between"
                   >
-                    <span>My Dashboard & Saved Colleges</span>
+                    <span> <T>{"My Dashboard & Saved Colleges"}</T> </span>
                   </Link>
                   <button
                     type="button"
-                    onClick={() => signOut({ callbackUrl: '/' })}
+                    onClick={() => { try { localStorage.removeItem('eduselect-offline-shortlist'); } catch {} void signOut({ callbackUrl: '/' }); }}
                     className="w-full text-left px-3 py-2 text-sm font-semibold text-rose-600 hover:bg-rose-50 rounded-[8px]"
-                  >
-                    Sign Out
-                  </button>
+                  > <T>{"Sign Out"}</T> </button>
                 </div>
               ) : (
                 <div className="grid grid-cols-2 gap-2">
                   <Link
                     href="/login"
                     className="py-2.5 text-center text-sm font-semibold text-[#0F172A] border border-[#E2E8F0] rounded-[8px] hover:bg-slate-50"
-                  >
-                    Log In
-                  </Link>
+                  > <T>{"Log In"}</T> </Link>
                   <Link
                     href="/signup"
                     className="py-2.5 text-center text-sm font-semibold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] rounded-[8px]"
-                  >
-                    Sign Up
-                  </Link>
+                  > <T>{"Sign Up"}</T> </Link>
                 </div>
               )}
             </div>
@@ -449,13 +427,13 @@ export const Navbar: React.FC = () => {
             <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-3">
               <h3 className="font-bold text-[#0F172A] text-base flex items-center gap-2">
                 <SearchIcon className="w-5 h-5 text-[#1D4ED8]" />
-                <span>Search EduSelect Database</span>
+                <span> <T>{"Search EduSelect Database"}</T> </span>
               </h3>
               <button
                 type="button"
                 onClick={() => setShowSearchModal(false)}
                 className="text-[#64748B] hover:text-[#0F172A] text-lg font-bold p-1"
-                aria-label="Close search"
+                aria-label={t("Close search")}
               >
                 ✕
               </button>
@@ -473,9 +451,7 @@ export const Navbar: React.FC = () => {
               <button
                 type="submit"
                 className="px-5 py-2.5 bg-[#1D4ED8] hover:bg-[#1E40AF] text-white font-semibold text-sm rounded-[8px] transition-colors"
-              >
-                Search
-              </button>
+              > <T>{"Search"}</T> </button>
             </form>
           </div>
         </div>

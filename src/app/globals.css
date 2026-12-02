@@ -105,3 +105,9 @@ body {
   }
 }
 
+
+/* Device reach: stable layouts and no decorative motion in reduced-data mode. */
+html[data-low-data="true"] *, html[data-low-data="true"] *::before, html[data-low-data="true"] *::after { animation: none !important; transition: none !important; }
+html[data-low-data="true"] .hero-seq-2, html[data-low-data="true"] .hero-seq-3 { opacity: 1 !important; }
+html[lang="hi"] .font-fraunces, html[lang="kn"] .font-fraunces { font-family: system-ui, sans-serif; line-height: 1.45; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

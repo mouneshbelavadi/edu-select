@@ -1,3 +1,4 @@
+import { T } from '@/components/providers/LanguageProvider';
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -33,13 +34,13 @@ export const HomeLevelCard: React.FC<HomeLevelCardProps> = ({
       </div>
       <div className="p-4 sm:p-5 flex flex-col flex-1">
         <h3 className="font-fraunces text-base sm:text-lg font-bold text-ink-900 group-hover:text-ink transition-colors leading-snug">
-          {title}
+          <T>{title}</T>
         </h3>
-        <p className="mt-1.5 text-xs sm:text-sm text-slate leading-relaxed line-clamp-2">
-          {description}
+        <p className="mt-1.5 text-xs sm:text-sm text-slate leading-relaxed ">
+          <T>{description}</T>
         </p>
         <div className="mt-auto pt-3 sm:pt-4 flex items-center gap-1 text-xs sm:text-sm font-semibold text-ink group-hover:gap-1.5 transition-all">
-          <span>See options</span>
+          <span> <T>{"See options"}</T> </span>
           <span aria-hidden="true">→</span>
         </div>
       </div>

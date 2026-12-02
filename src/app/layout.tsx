@@ -1,3 +1,5 @@
+import { LanguageProvider } from '@/components/providers/LanguageProvider';
+import { PwaClient } from '@/components/features/PwaClient';
 import type { Metadata } from 'next';
 import { Inter, Fraunces } from 'next/font/google';
 import './globals.css';
@@ -35,14 +37,14 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${fraunces.variable}`}>
       <body className="font-sans antialiased min-h-screen flex flex-col bg-white text-[#0F172A]">
-        <NextAuthProvider>
+        <NextAuthProvider><LanguageProvider><PwaClient />
           <Toaster position="top-right" toastOptions={{ duration: 3000 }} />
           <Navbar />
           <main className="flex-1 w-full">{children}</main>
           <CompareBar />
           <HomeAiDrawer />
           <Footer />
-        </NextAuthProvider>
+        </LanguageProvider></NextAuthProvider>
       </body>
     </html>
   );
