@@ -28,7 +28,11 @@ export async function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
 
   // Let /admin and /admin/login load directly so http://localhost:3000/admin is always accessible
-  if (pathname.startsWith('/admin/users') || pathname.startsWith('/admin/settings')) {
+  const protectedAdminPrefixes = ['/admin/users', '/admin/settings', '/admin/reports', '/admin/states'];
+  const isProtectedAdminRoute = protectedAdminPrefixes.some(
+    (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`)
+  );
+  if (isProtectedAdminRoute) {
     if (!token || token.role !== 'ADMIN') {
       const adminLoginUrl = new URL('/admin', req.url);
       return NextResponse.redirect(adminLoginUrl);
@@ -39,5 +43,16 @@ export async function middleware(req: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/admin/users/:path*', '/admin/settings/:path*', '/images/:path*', '/_next/image', '/', '/states/:path*', '/cost-calculator', '/documents'],
+  matcher: [
+    '/admin/users/:path*',
+    '/admin/settings/:path*',
+    '/admin/reports/:path*',
+    '/admin/states/:path*',
+    '/images/:path*',
+    '/_next/image',
+    '/',
+    '/states/:path*',
+    '/cost-calculator',
+    '/documents',
+  ],
 };

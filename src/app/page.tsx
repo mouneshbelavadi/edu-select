@@ -116,6 +116,12 @@ export default function HomePage() {
   // Compute real data numbers dynamically at build time
   const collegesData = getInstitutionsByScope('engineering');
   const totalColleges = collegesData.length;
+  const totalPucColleges = getInstitutionsByScope('puc').length;
+  const totalMedicalAllied = getInstitutionsByScope([
+    'medical',
+    'architecture',
+    'agriculture-veterinary',
+  ]).length;
   const totalCareerPaths = pathwaysData.items.length + branchesData.items.length + graduateCareersData.items.length;
   const govtExamsCount = examsData.items.filter(
     (e) => e.type === 'government-recruitment'
@@ -254,27 +260,44 @@ export default function HomePage() {
                 > <T>{"Ask the AI counsellor"}</T> </OpenAiDrawerButton>
               </div>
 
-              {/* Direct Quick Access for Karnataka Directories */}
+              {/* Direct Quick Access for Directories, Guides & Tools */}
               <div className="mt-6 flex flex-wrap items-center gap-2">
                 <span className="text-xs font-bold text-ink-900 mr-1"> <T>{"Quick Access:"}</T> </span>
                 <Link
                   href="/puc-colleges"
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-blue-50 hover:bg-blue-100 text-blue-700 text-xs font-bold border border-blue-200 transition-colors shadow-2xs"
                 >
-                  <span><T>Karnataka PUC Colleges (6,400+)</T></span>
+                  <span><T>{"Karnataka PUC Colleges"}</T> ({totalPucColleges.toLocaleString('en-IN')})</span>
                 </Link>
                 <Link
                   href="/kcet-2026-predictor"
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold border border-indigo-200 transition-colors shadow-2xs"
                 >
-                  <span><T>KCET Predictor</T> 2026</span>
+                  <span><T>{"KCET Predictor"}</T> 2026</span>
                 </Link>
                 <Link
                   href="/medical-allied-health"
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-bold border border-rose-200 transition-colors shadow-2xs"
                 >
-                  <span><T>Medical & Allied Seats</T> (788)</span>
+                  <span><T>{"Medical & Allied Seats"}</T> ({totalMedicalAllied.toLocaleString('en-IN')})</span>
                 </Link>
+                {[
+                  { href: '/states', label: '36 State & UT Guides' },
+                  { href: '/predictors', label: 'Exam Predictors' },
+                  { href: '/exams', label: 'Entrance Exams (98)' },
+                  { href: '/calendar', label: 'Admissions Calendar' },
+                  { href: '/documents', label: 'Document Checklist' },
+                  { href: '/cost-calculator', label: 'Cost Calculator' },
+                  { href: '/scholarships', label: 'Scholarships' },
+                ].map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-50 hover:bg-slate-100 text-slate-700 hover:text-ink text-xs font-semibold border border-[#E2E8F0] transition-colors shadow-2xs"
+                  >
+                    <span><T>{item.label}</T></span>
+                  </Link>
+                ))}
               </div>
 
               {/* Real Numbers Computed at Build Time */}
@@ -740,7 +763,10 @@ export default function HomePage() {
       {/* ━━ SECTION G: DATA TRUST STRIP ━━ */}
       <section className="bg-paper py-8 sm:py-10 border-t border-[#E2E8F0]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-sm sm:text-base text-slate"> <T>{"Built on NIRF 2025, JoSAA, NTA, UPSC and SSC information."}</T> {' '}
+          <p className="text-sm sm:text-base text-slate">
+            <T>{"Built on NIRF 2025, JoSAA, NTA, UPSC and SSC information."}</T>
+          </p>
+          <div className="mt-2.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-sm">
             <Link
               href="/about-data"
               className="text-ink font-semibold hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-ink rounded-xs inline-flex items-center gap-1"
@@ -748,7 +774,21 @@ export default function HomePage() {
               <span> <T>{"Learn about our data sources"}</T> </span>
               <span aria-hidden="true">→</span>
             </Link>
-          </p>
+            <span className="text-slate-300" aria-hidden="true">·</span>
+            <Link
+              href="/privacy"
+              className="text-ink font-semibold hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-ink rounded-xs"
+            >
+              <T>{"Privacy Policy"}</T>
+            </Link>
+            <span className="text-slate-300" aria-hidden="true">·</span>
+            <Link
+              href="/disclaimer"
+              className="text-ink font-semibold hover:underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-ink rounded-xs"
+            >
+              <T>{"Disclaimer"}</T>
+            </Link>
+          </div>
         </div>
       </section>
     </div>

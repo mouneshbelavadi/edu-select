@@ -9,6 +9,51 @@ import { useSession, signOut } from 'next-auth/react';
 import { GraduationCapIcon, SearchIcon, SparklesIcon, ScaleIcon } from '@/components/ui/Icons';
 import { useCompareStore } from '@/lib/store/useCompareStore';
 
+const EXPLORE_ROUTES = [
+  '/careers',
+  '/pathways',
+  '/exams',
+  '/predictors',
+  '/states',
+  '/calendar',
+  '/documents',
+  '/cost-calculator',
+  '/scholarships',
+  '/puc-colleges',
+  '/medical-allied-health',
+  '/about-data',
+];
+
+const EXPLORE_SECTIONS = [
+  {
+    title: 'Directories & Pathways',
+    items: [
+      { href: '/careers', label: 'Careers' },
+      { href: '/pathways', label: 'Pathways' },
+      { href: '/exams', label: 'Entrance Exams (98)' },
+      { href: '/states', label: 'State Admissions Guides (36)' },
+      { href: '/puc-colleges', label: 'Karnataka PUC Colleges (6,400+)' },
+      { href: '/medical-allied-health', label: 'Medical & Allied Health Seats' },
+    ],
+  },
+  {
+    title: 'Tools & Predictors',
+    items: [
+      { href: '/predictors', label: 'Exam Predictors Hub' },
+      { href: '/calendar', label: 'Admissions Calendar' },
+      { href: '/documents', label: 'Document Checklist' },
+      { href: '/cost-calculator', label: 'Cost calculator' },
+      { href: '/scholarships', label: 'Scholarships' },
+    ],
+  },
+  {
+    title: 'Trust & Verification',
+    items: [
+      { href: '/about-data', label: 'Data Sources & Trust' },
+    ],
+  },
+];
+
 export const Navbar: React.FC = () => {
   const pathname = usePathname();
   const { t } = useLanguage();
@@ -40,6 +85,7 @@ export const Navbar: React.FC = () => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setIsExploreOpen(false);
+        setShowSearchModal(false);
       }
     };
     document.addEventListener('mousedown', handleClickOutside);
@@ -73,7 +119,7 @@ export const Navbar: React.FC = () => {
     return null;
   }
 
-  const isExploreActive = pathname.startsWith('/careers') || pathname.startsWith('/pathways') || pathname.startsWith('/states');
+  const isExploreActive = EXPLORE_ROUTES.some((route) => pathname.startsWith(route));
 
   // Complete, fully-featured navigation links
   const mobileNavLinks = [
@@ -83,11 +129,14 @@ export const Navbar: React.FC = () => {
     { href: '/medical-allied-health', label: 'Medical & Allied Seats', pill: 'NEET' },
     { href: '/careers', label: 'Careers' },
     { href: '/pathways', label: 'Pathways' },
+    { href: '/exams', label: 'Entrance Exams (98)' },
     { href: '/states', label: 'State admissions guides' },
+    { href: '/predictors', label: 'Exam Predictors Hub' },
     { href: '/calendar', label: 'Admissions calendar' },
     { href: '/documents', label: 'Document checklist' },
     { href: '/cost-calculator', label: 'Cost calculator' },
     { href: '/scholarships', label: 'Scholarships' },
+    { href: '/about-data', label: 'Data Sources & Trust' },
     { href: '/compare', label: 'Compare', count: selectedColleges.length },
     { href: '/kcet-2026-predictor', label: 'KCET Predictor', highlight: true },
     { href: '/ai-counsellor', label: 'AI Counsellor', pill: 'AI' },
@@ -106,26 +155,26 @@ export const Navbar: React.FC = () => {
   return (
     <>
       <header className="sticky top-0 z-40 w-full bg-white border-b border-[#E2E8F0]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-16 py-2 flex flex-wrap items-center justify-between gap-2">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-4 xl:px-8 min-h-16 py-2 flex flex-wrap lg:flex-nowrap items-center justify-between gap-2">
           {/* Left: Brand Logo */}
           <Link
             href="/"
-            className="flex items-center gap-2.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E2A78] rounded-md shrink-0 mr-2"
+            className="flex items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E2A78] rounded-md shrink-0 mr-1 xl:mr-2"
             aria-label="EduSelect Home"
           >
-            <div className="w-8 h-8 min-w-[32px] min-h-[32px] rounded-[8px] bg-ink text-white flex items-center justify-center shadow-xs">
-              <GraduationCapIcon className="w-5 h-5 text-white" size={20} />
+            <div className="w-7 h-7 xl:w-8 xl:h-8 min-w-[28px] xl:min-w-[32px] min-h-[28px] xl:min-h-[32px] rounded-[8px] bg-ink text-white flex items-center justify-center shadow-xs">
+              <GraduationCapIcon className="w-4 h-4 xl:w-5 xl:h-5 text-white" size={20} />
             </div>
-            <span className="font-bold text-xl tracking-tight text-[#0F172A]">
+            <span className="font-bold text-base xl:text-xl tracking-tight text-[#0F172A] whitespace-nowrap">
               Edu<span className="text-ink">Select</span>
             </span>
           </Link>
 
           {/* Center: Desktop Navigation Links */}
-          <nav className="hidden 2xl:flex items-center gap-1 xl:gap-2" aria-label="Main Navigation">
+          <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1 shrink-0" aria-label="Main Navigation">
             <Link
               href="/"
-              className={`px-3 py-1.5 rounded-[8px] text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-ink ${
+              className={`px-2 xl:px-2.5 py-1.5 rounded-[8px] text-[11px] xl:text-xs font-semibold whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-ink ${
                 pathname === '/'
                   ? 'text-ink font-bold bg-blue-50/60'
                   : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
@@ -134,7 +183,7 @@ export const Navbar: React.FC = () => {
 
             <Link
               href="/colleges"
-              className={`px-3 py-1.5 rounded-[8px] text-xs font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-ink ${
+              className={`px-2 xl:px-2.5 py-1.5 rounded-[8px] text-[11px] xl:text-xs font-semibold whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-ink ${
                 pathname.startsWith('/colleges')
                   ? 'text-ink font-bold bg-blue-50/60'
                   : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
@@ -144,7 +193,7 @@ export const Navbar: React.FC = () => {
             {/* Explore Grouped Dropdown */}
             <div
               ref={exploreRef}
-              className="relative"
+              className="relative shrink-0"
               onMouseEnter={handleExploreMouseEnter}
               onMouseLeave={handleExploreMouseLeave}
             >
@@ -153,7 +202,7 @@ export const Navbar: React.FC = () => {
                 onClick={handleExploreToggle}
                 aria-expanded={isExploreOpen}
                 aria-haspopup="true"
-                className={`px-3 py-1.5 rounded-[8px] text-xs font-semibold transition-colors flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-ink cursor-pointer ${
+                className={`px-2 xl:px-2.5 py-1.5 rounded-[8px] text-[11px] xl:text-xs font-semibold whitespace-nowrap shrink-0 transition-colors flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-ink cursor-pointer ${
                   isExploreActive || isExploreOpen
                     ? 'text-ink font-bold bg-blue-50/60'
                     : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
@@ -161,7 +210,7 @@ export const Navbar: React.FC = () => {
               >
                 <span> <T>{"Explore"}</T> </span>
                 <svg
-                  className={`w-3.5 h-3.5 transition-transform duration-200 ${isExploreOpen ? 'rotate-180 text-ink' : 'text-slate-400'}`}
+                  className={`w-3.5 h-3.5 shrink-0 transition-transform duration-200 ${isExploreOpen ? 'rotate-180 text-ink' : 'text-slate-400'}`}
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -171,54 +220,32 @@ export const Navbar: React.FC = () => {
               </button>
 
               {isExploreOpen && (
-                <div className="absolute top-full left-0 pt-1.5 w-56 z-50 animate-in fade-in slide-in-from-top-1 duration-150">
-                  <div className="bg-white border border-[#E2E8F0] rounded-[12px] shadow-lg shadow-blue-950/10 py-1.5 overflow-hidden">
-                    <Link
-                      href="/careers"
-                      onClick={() => setIsExploreOpen(false)}
-                      className={`block px-3.5 py-2 text-xs font-medium transition-colors ${
-                        pathname.startsWith('/careers')
-                          ? 'text-ink font-bold bg-blue-50/60'
-                          : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
-                      }`}
-                    > <T>{"Careers"}</T> </Link>
-                    <Link
-                      href="/pathways"
-                      onClick={() => setIsExploreOpen(false)}
-                      className={`block px-3.5 py-2 text-xs font-medium transition-colors ${
-                        pathname.startsWith('/pathways')
-                          ? 'text-ink font-bold bg-blue-50/60'
-                          : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
-                      }`}
-                    > <T>{"Pathways"}</T> </Link>
-                    <Link
-                      href="/states"
-                      onClick={() => setIsExploreOpen(false)}
-                      className={`block px-3.5 py-2 text-xs font-medium transition-colors ${
-                        pathname.startsWith('/states')
-                          ? 'text-ink font-bold bg-blue-50/60'
-                          : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
-                      }`}
-                    > <T>{"State admissions guides"}</T> </Link>
-                    {[["Admissions calendar", "/calendar"], ["Document checklist", "/documents"], ["Cost calculator", "/cost-calculator"], ["Scholarships", "/scholarships"]].map(([label, href]) => <Link key={href} href={href} onClick={() => setIsExploreOpen(false)} className="block px-4 py-3 text-sm text-slate-700 hover:bg-slate-50"><T>{label}</T></Link>)}
-                    <Link
-                      href="/puc-colleges"
-                      onClick={() => setIsExploreOpen(false)}
-                      className={`block px-3.5 py-2 text-xs font-medium transition-colors ${
-                        pathname.startsWith('/puc-colleges')
-                          ? 'text-ink font-bold bg-blue-50/60'
-                          : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
-                      }`}
-                    > <T>{"Karnataka PUC Colleges (6,400+)"}</T> </Link>
-                    <Link
-                      href="/medical-allied-health"
-                      onClick={() => setIsExploreOpen(false)}
-                      className={`block px-3.5 py-2 text-xs font-medium transition-colors ${
-                        pathname.startsWith('/medical-allied-health')
-                          ? 'text-ink font-bold bg-blue-50/60'
-                          : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
-                      }`}
-                    > <T>{"Medical & Allied Health Seats"}</T> </Link>
+                <div className="absolute top-full left-0 pt-1.5 w-64 z-50 animate-in fade-in slide-in-from-top-1 duration-150">
+                  <div className="bg-white border border-[#E2E8F0] rounded-[12px] shadow-lg shadow-blue-950/10 py-1.5 max-h-[calc(100vh-5rem)] overflow-y-auto">
+                    {EXPLORE_SECTIONS.map((section, idx) => (
+                      <div
+                        key={section.title}
+                        className={idx > 0 ? 'mt-1 pt-1 border-t border-[#E2E8F0]' : ''}
+                      >
+                        <div className="px-3.5 pt-1.5 pb-1 text-[10px] font-bold uppercase tracking-wider text-[#64748B]">
+                          <T>{section.title}</T>
+                        </div>
+                        {section.items.map((item) => (
+                          <Link
+                            key={item.href}
+                            href={item.href}
+                            onClick={() => setIsExploreOpen(false)}
+                            className={`block px-3.5 py-2 text-xs font-medium transition-colors ${
+                              pathname.startsWith(item.href)
+                                ? 'text-ink font-bold bg-blue-50/60'
+                                : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
+                            }`}
+                          >
+                            <T>{item.label}</T>
+                          </Link>
+                        ))}
+                      </div>
+                    ))}
                   </div>
                 </div>
               )}
@@ -226,7 +253,7 @@ export const Navbar: React.FC = () => {
 
             <Link
               href="/compare"
-              className={`px-3 py-1.5 rounded-[8px] text-xs font-semibold transition-colors flex items-center gap-1.5 focus-visible:outline-2 focus-visible:outline-ink ${
+              className={`px-2 xl:px-2.5 py-1.5 rounded-[8px] text-[11px] xl:text-xs font-semibold whitespace-nowrap shrink-0 transition-colors flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-ink ${
                 pathname.startsWith('/compare')
                   ? 'text-ink font-bold bg-blue-50/60'
                   : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
@@ -234,7 +261,7 @@ export const Navbar: React.FC = () => {
             >
               <span> <T>{"Compare"}</T> </span>
               {selectedColleges.length > 0 && (
-                <span className="px-1.5 py-0.2 rounded-full text-[10px] font-bold bg-ink text-white leading-none">
+                <span className="px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-ink text-white leading-none">
                   {selectedColleges.length}
                 </span>
               )}
@@ -242,7 +269,7 @@ export const Navbar: React.FC = () => {
 
             <Link
               href="/kcet-2026-predictor"
-              className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all flex items-center gap-1 border ${
+              className={`px-2 xl:px-2.5 py-1.5 rounded-full text-[11px] xl:text-xs font-bold whitespace-nowrap shrink-0 transition-all flex items-center gap-1 border ${
                 pathname === '/kcet-2026-predictor'
                   ? 'bg-ink text-white border-ink'
                   : 'bg-blue-50 text-ink border-blue-200 hover:bg-blue-100 hover:border-blue-300'
@@ -253,44 +280,41 @@ export const Navbar: React.FC = () => {
 
             <Link
               href="/ai-counsellor"
-              className={`px-3 py-1.5 rounded-[8px] text-xs font-semibold transition-colors flex items-center gap-1.5 focus-visible:outline-2 focus-visible:outline-ink ${
+              className={`px-2 xl:px-2.5 py-1.5 rounded-[8px] text-[11px] xl:text-xs font-semibold whitespace-nowrap shrink-0 transition-colors flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-ink ${
                 pathname.startsWith('/ai-counsellor')
                   ? 'text-ink font-bold bg-blue-50/60'
                   : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
               }`}
             >
               <span> <T>{"AI Counsellor"}</T> </span>
-              <span className="px-1.5 py-0.2 rounded text-[10px] font-bold bg-marigold/20 text-[#B26E00] leading-none">
+              <span className="px-1 xl:px-1.5 py-0.5 rounded text-[9px] xl:text-[10px] font-bold bg-marigold/20 text-[#B26E00] leading-none shrink-0">
                 AI
               </span>
             </Link>
 
             <Link
               href="/telegram"
-              className={`px-3 py-1.5 rounded-[8px] text-xs font-semibold transition-colors flex items-center gap-1.5 focus-visible:outline-2 focus-visible:outline-ink ${
+              className={`px-2 xl:px-2.5 py-1.5 rounded-[8px] text-[11px] xl:text-xs font-semibold whitespace-nowrap shrink-0 transition-colors flex items-center gap-1 focus-visible:outline-2 focus-visible:outline-ink ${
                 pathname.startsWith('/telegram')
                   ? 'text-ink font-bold bg-blue-50/60'
                   : 'text-[#475569] hover:text-[#0F172A] hover:bg-slate-50'
               }`}
             >
-              <svg className="w-3.5 h-3.5 text-[#24A1DE]" viewBox="0 0 24 24" fill="currentColor">
+              <svg className="w-3.5 h-3.5 text-[#24A1DE] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.446 1.394c-.14.18-.357.295-.6.295-.002 0-.003 0-.005 0l.213-3.054 5.56-5.022c.24-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.458c.538-.196 1.006.128.832.943z" />
               </svg>
-              <span>Telegram</span>
-              <span className="px-1.5 py-0.2 rounded text-[10px] font-bold bg-[#24A1DE]/15 text-[#0088cc] leading-none">
-                Bot
-              </span>
+              <span><T>{"Telegram Bot"}</T></span>
             </Link>
           </nav>
 
           {/* Right: Search, Auth & Mobile Menu */}
-          <div className="flex items-center gap-2 shrink-0">
+          <div className="flex items-center gap-1.5 xl:gap-2 shrink-0">
             <LanguageSwitcher />
             {/* Quick Search Button */}
             <button
               type="button"
               onClick={() => setShowSearchModal(true)}
-              className="p-2 rounded-[8px] text-[#475569] hover:text-[#0F172A] hover:bg-slate-100 transition-colors focus-visible:outline-2 focus-visible:outline-[#1D4ED8]"
+              className="p-1.5 xl:p-2 rounded-[8px] text-[#475569] hover:text-[#0F172A] hover:bg-slate-100 transition-colors focus-visible:outline-2 focus-visible:outline-[#1D4ED8] shrink-0"
               title="Search Colleges, Courses, Exams"
               aria-label={t("Search")}
             >
@@ -298,40 +322,40 @@ export const Navbar: React.FC = () => {
             </button>
 
             {/* Desktop Auth */}
-            <div className="hidden sm:flex items-center gap-2">
+            <div className="hidden sm:flex items-center gap-1.5 xl:gap-2 shrink-0">
               {status === 'loading' ? (
                 <div className="w-16 h-8 bg-slate-100 rounded-[8px] animate-pulse" />
               ) : session?.user ? (
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-1.5 xl:gap-2 shrink-0">
                   <Link
                     href="/saved"
-                    className={`flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1.5 rounded-[8px] border transition-colors ${
+                    className={`flex items-center gap-1.5 text-[11px] xl:text-xs font-semibold px-2 xl:px-2.5 py-1.5 rounded-[8px] border whitespace-nowrap shrink-0 transition-colors ${
                       pathname === '/saved'
                         ? 'border-[#1D4ED8] text-[#1D4ED8] bg-blue-50/50'
                         : 'border-[#E2E8F0] text-[#0F172A] hover:border-slate-300'
                     }`}
                   >
-                    <div className="w-5 h-5 rounded-full bg-[#1D4ED8] text-white font-bold text-[10px] flex items-center justify-center">
+                    <div className="w-5 h-5 rounded-full bg-[#1D4ED8] text-white font-bold text-[10px] flex items-center justify-center shrink-0">
                       {session.user.name?.[0]?.toUpperCase() || 'U'}
                     </div>
-                    <span className="max-w-[80px] truncate">{session.user.name?.split(' ')[0]}</span>
+                    <span className="max-w-[64px] xl:max-w-[80px] truncate">{session.user.name?.split(' ')[0]}</span>
                   </Link>
 
                   <button
                     type="button"
                     onClick={() => { try { localStorage.removeItem('eduselect-offline-shortlist'); } catch {} void signOut({ callbackUrl: '/' }); }}
-                    className="px-2.5 py-1.5 rounded-[8px] border border-[#E2E8F0] text-xs font-semibold text-[#475569] hover:text-rose-600 hover:bg-rose-50 transition-colors"
+                    className="px-2 xl:px-2.5 py-1.5 rounded-[8px] border border-[#E2E8F0] text-[11px] xl:text-xs font-semibold whitespace-nowrap shrink-0 text-[#475569] hover:text-rose-600 hover:bg-rose-50 transition-colors"
                   > <T>{"Logout"}</T> </button>
                 </div>
               ) : (
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-1.5 xl:gap-2 shrink-0">
                   <Link
                     href="/login"
-                    className="px-3 py-1.5 text-xs font-semibold text-[#0F172A] hover:text-[#1D4ED8] rounded-[8px] transition-colors"
+                    className="px-2 xl:px-3 py-1.5 text-[11px] xl:text-xs font-semibold whitespace-nowrap shrink-0 text-[#0F172A] hover:text-[#1D4ED8] rounded-[8px] transition-colors"
                   > <T>{"Log In"}</T> </Link>
                   <Link
                     href="/signup"
-                    className="px-3.5 py-1.5 text-xs font-semibold text-white bg-[#1D4ED8] hover:bg-[#1E40AF] rounded-[8px] transition-colors shadow-xs"
+                    className="px-2.5 xl:px-3.5 py-1.5 text-[11px] xl:text-xs font-semibold whitespace-nowrap shrink-0 text-white bg-[#1D4ED8] hover:bg-[#1E40AF] rounded-[8px] transition-colors shadow-xs"
                   > <T>{"Sign Up"}</T> </Link>
                 </div>
               )}
@@ -341,7 +365,7 @@ export const Navbar: React.FC = () => {
             <button
               type="button"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="p-2 rounded-[8px] text-[#475569] hover:text-[#0F172A] hover:bg-slate-100 2xl:hidden focus-visible:outline-2 focus-visible:outline-[#1D4ED8]"
+              className="p-2 rounded-[8px] text-[#475569] hover:text-[#0F172A] hover:bg-slate-100 lg:hidden focus-visible:outline-2 focus-visible:outline-[#1D4ED8] shrink-0"
               aria-label={t("Toggle navigation menu")}
               aria-expanded={isMobileMenuOpen}
             >
@@ -360,7 +384,7 @@ export const Navbar: React.FC = () => {
 
         {/* Mobile Navigation Drawer */}
         {isMobileMenuOpen && (
-          <div className="2xl:hidden bg-white border-b border-[#E2E8F0] px-4 pt-2 pb-6 flex flex-col gap-2">
+          <div className="lg:hidden bg-white border-b border-[#E2E8F0] px-4 pt-2 pb-6 flex flex-col gap-2 max-h-[calc(100vh-4rem)] overflow-y-auto">
             <nav className="flex flex-col gap-1" aria-label="Mobile Navigation">
               {mobileNavLinks.map((link) => {
                 const isActive = link.href === '/' ? pathname === '/' : pathname.startsWith(link.href);
@@ -442,7 +466,7 @@ export const Navbar: React.FC = () => {
             <form onSubmit={handleSearchSubmit} className="flex gap-2">
               <input
                 type="text"
-                placeholder="Search college name, course (e.g. CSE), or city..."
+                placeholder={t("Search college name, course (e.g. CSE), or city...")}
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 autoFocus
@@ -453,6 +477,29 @@ export const Navbar: React.FC = () => {
                 className="px-5 py-2.5 bg-[#1D4ED8] hover:bg-[#1E40AF] text-white font-semibold text-sm rounded-[8px] transition-colors"
               > <T>{"Search"}</T> </button>
             </form>
+
+            <div className="pt-2 border-t border-[#E2E8F0]">
+              <p className="text-xs font-semibold text-[#64748B] mb-2">
+                <T>{"Or explore directly:"}</T>
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  { href: '/states', label: 'State Guides' },
+                  { href: '/exams', label: 'Entrance Exams' },
+                  { href: '/puc-colleges', label: 'PUC Colleges' },
+                  { href: '/medical-allied-health', label: 'Medical & Allied' },
+                ].map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setShowSearchModal(false)}
+                    className="px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-100 hover:bg-blue-50 text-[#475569] hover:text-[#1D4ED8] border border-[#E2E8F0] hover:border-blue-200 transition-colors"
+                  >
+                    <T>{item.label}</T>
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       )}

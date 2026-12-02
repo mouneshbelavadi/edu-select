@@ -113,7 +113,14 @@ export default function KCET2026PredictorPage() {
           <p>{ESTIMATE_NOTICE}</p>
           <p>Safe means below the model’s cutoff threshold; Target means near it; Reach means above it. These bands are not measured probabilities.</p>
           <DataTrustBadge data={KCET_CONFIG} />
-          <Link href="/predictors" className="font-semibold underline">Other state exams: data coming</Link>
+          <div className="pt-1">
+            <Link
+              href="/predictors"
+              className="inline-flex items-center gap-1.5 rounded-lg border border-amber-400 bg-white px-3.5 py-2 text-xs font-bold text-amber-950 shadow-xs hover:bg-amber-100 transition-colors"
+            >
+              <span>Other state exams: check predictor status →</span>
+            </Link>
+          </div>
         </section>
         {/* Post-Engineering Careers Banner */}
         <div className="bg-gradient-to-r from-emerald-900/90 via-teal-900/80 to-slate-900 text-white rounded-2xl p-5 border border-emerald-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
@@ -488,7 +495,9 @@ export default function KCET2026PredictorPage() {
                   </div>
                 ) : (
                   <>
-                    {filteredRecommendations.slice(0, visibleCount).map((item, index) => (
+                    {filteredRecommendations.slice(0, visibleCount).map((item, index) => {
+                      const collegeSearchHref = `/colleges?search=${encodeURIComponent(item.college.collegeName)}`;
+                      return (
                       <div
                         key={`${item.college.collegeSlug}-${item.college.branchCode}-${index}`}
                         className="p-5 rounded-xl border border-surface-200 hover:border-brand-300 transition-all bg-white hover:shadow-md flex flex-col gap-3"
@@ -497,7 +506,7 @@ export default function KCET2026PredictorPage() {
                           <div>
                             <div className="flex flex-wrap items-center gap-2">
                               <h3 className="font-bold text-base text-surface-900 hover:text-brand-600 transition-colors">
-                                <Link href={`/colleges`}>
+                                <Link href={collegeSearchHref}>
                                   {item.college.collegeName}
                                 </Link>
                               </h3>
@@ -579,7 +588,7 @@ export default function KCET2026PredictorPage() {
                         {/* Action Links */}
                         <div className="flex items-center justify-between pt-1 border-t border-surface-100">
                           <Link
-                            href={`/colleges`}
+                            href={collegeSearchHref}
                             className="text-xs font-bold text-brand-600 hover:text-brand-700"
                           >
                             View Full College Profile →
@@ -593,7 +602,8 @@ export default function KCET2026PredictorPage() {
                           </Link>
                         </div>
                       </div>
-                    ))}
+                      );
+                    })}
 
                     {/* Pagination Load More Button */}
                     {filteredRecommendations.length > visibleCount && (

@@ -36,203 +36,125 @@ interface QuickTopic {
 }
 
 const CAREER_TOPIC_CATEGORIES = [
-  { id: 'all', label: '🌟 All Questions' },
-  { id: '10th', label: '🧭 After 10th' },
-  { id: '12th_science', label: '🔬 12th Science & Tech' },
-  { id: 'medical', label: '🩺 Medical & NEET' },
-  { id: 'btech', label: '💻 Engineering Branches' },
-  { id: 'colleges', label: '🏛️ Top Colleges & Cutoffs' },
-  { id: 'commerce', label: '📊 Commerce & CA' },
-  { id: 'arts', label: '🎨 Arts & Law' },
-  { id: 'diploma', label: '⚡ Polytechnic & ITI' },
-  { id: 'govt', label: '📜 Govt Jobs & Exams' },
+  { id: 'all', label: 'All Verified Topics' },
+  { id: 'exams', label: 'Exams & Dates' },
+  { id: 'karnataka', label: 'Karnataka Guides' },
+  { id: 'scholarships', label: 'Scholarships' },
+  { id: 'states', label: 'State PSCs' },
 ];
 
 const PRE_FILLED_QUESTIONS: QuickTopic[] = [
-  // After 10th
   {
-    id: 'c10-1',
-    category: '10th',
+    id: 'kcet-kea',
+    category: 'exams',
     icon: '🧭',
-    title: 'Top pathways after Class 10',
-    prompt: 'What are all my educational options after 10th standard (PUC Science, Commerce, Arts, Polytechnic, ITI)?',
-    badge: 'After 10th',
+    title: 'KCET & Karnataka Authority (KEA)',
+    prompt: 'What is the Karnataka Common Entrance Test (KCET) and KEA?',
+    badge: 'Karnataka / KCET',
   },
   {
-    id: 'c10-2',
-    category: '10th',
-    icon: '⚡',
-    title: 'Polytechnic Diploma vs 11th Science',
-    prompt: 'Should I choose a 3-year Polytechnic Diploma or 11th/12th Science if my goal is Engineering?',
-    badge: 'Diploma',
+    id: 'jee-2027-dates',
+    category: 'exams',
+    icon: '📅',
+    title: 'JEE Main 2027 Session 1 Dates',
+    prompt: 'When are JEE Main 2027 Session 1 exam dates?',
+    badge: 'National Exam',
   },
   {
-    id: 'c10-3',
-    category: '10th',
-    icon: '🔧',
-    title: 'ITI Trades & Public Sector Careers',
-    prompt: 'What are the top ITI trades (Electrician, Fitter, COPA) and what jobs can I get in Indian Railways or PSUs?',
-    badge: 'ITI Trades',
-  },
-
-  // 12th Science & Tech
-  {
-    id: 'sci-1',
-    category: '12th_science',
-    icon: '🔬',
-    title: 'Best Careers with Science PCM',
-    prompt: 'What are the best degree options after 12th PCM besides mainstream engineering?',
-    badge: '12th PCM',
+    id: 'jee-2027-admit',
+    category: 'exams',
+    icon: '🪪',
+    title: 'JEE Main 2027 Admit Card Release',
+    prompt: 'When is the JEE Main 2027 admit card release?',
+    badge: 'Calendar',
   },
   {
-    id: 'sci-2',
-    category: '12th_science',
-    icon: '⚓',
-    title: 'Merchant Navy & Marine Careers',
-    prompt: 'How can I join the Merchant Navy after 12th PCM? What are the salaries and eligibility for B.Sc Nautical Science?',
-    badge: 'Merchant Navy',
+    id: 'aicte-pragati',
+    category: 'scholarships',
+    icon: '🎓',
+    title: 'AICTE Pragati Scholarship & Deadline',
+    prompt: 'Tell me about AICTE Pragati Scholarship for Girl Students and its deadline',
+    badge: 'NSP / Central',
   },
   {
-    id: 'sci-3',
-    category: '12th_science',
-    icon: '🔭',
-    title: 'Pure Science & Research at IISc / IISER',
-    prompt: 'How can I get into IISc Bangalore or IISERs for scientific research after 12th?',
-    badge: 'Research',
-  },
-
-  // Medical & NEET
-  {
-    id: 'med-1',
-    category: 'medical',
-    icon: '🩺',
-    title: 'Can I do MBBS with PCM without Biology?',
-    prompt: 'Can I become a doctor if I take PCM in 11th and 12th? What are the NMC regulations for NEET-UG?',
-    badge: 'NMC / NEET',
+    id: 'top-class-sc',
+    category: 'scholarships',
+    icon: '📘',
+    title: 'Top Class Scholarship (SC) & Deadline',
+    prompt: 'Tell me about Top Class Scholarship for SC Students and its deadline',
+    badge: 'NSP / Central',
   },
   {
-    id: 'med-2',
-    category: 'medical',
-    icon: '🏥',
-    title: 'Medical Rural Bonds & USMLE Mobility',
-    prompt: 'What are the rural service bond requirements in government medical colleges, and can Indian MBBS doctors practice abroad (USMLE / WFME)?',
-    badge: 'MBBS Bonds',
-  },
-  {
-    id: 'med-3',
-    category: 'medical',
-    icon: '💊',
-    title: 'High-Demand Allied Health & Nursing',
-    prompt: 'What are the top medical options without NEET (B.Sc Nursing, BPT Physiotherapy, B.Pharm, Radiology)?',
-    badge: 'Allied Health',
-  },
-
-  // Engineering Branches
-  {
-    id: 'eng-1',
-    category: 'btech',
-    icon: '💻',
-    title: 'CSE vs ECE vs AI/DS Comparison',
-    prompt: 'Which engineering branch offers the best placements and long-term versatility: CSE, ECE, or AI & Data Science?',
-    badge: 'Branch Comparison',
-  },
-  {
-    id: 'eng-2',
-    category: 'btech',
-    icon: '⚙️',
-    title: 'Mechanical & Civil Engineering Scope',
-    prompt: 'What are the career prospects, PSU jobs via GATE, and salary trends for Mechanical and Civil Engineering?',
-    badge: 'Core Engg',
-  },
-  {
-    id: 'eng-3',
-    category: 'btech',
-    icon: '🌐',
-    title: 'Washington Accord & Tier-1 NBA Value',
-    prompt: 'What is the Washington Accord and how does Tier-1 NBA accreditation help Indian engineering graduates work abroad?',
-    badge: 'Global Licensure',
-  },
-
-  // Colleges & Cutoffs
-  {
-    id: 'col-1',
-    category: 'colleges',
+    id: 'ka-ssp',
+    category: 'scholarships',
     icon: '🏛️',
-    title: 'Compare Top Bangalore Engineering Colleges',
-    prompt: 'Compare RVCE, BMSCE, MSRIT, PES University, and UVCE in terms of KCET cutoffs, median placements, and fees.',
-    badge: 'KCET Cutoffs',
+    title: 'Karnataka State Scholarship Portal (SSP)',
+    prompt: 'What is the Karnataka State Scholarship Portal (SSP)?',
+    badge: 'Karnataka SSP',
   },
   {
-    id: 'col-2',
-    category: 'colleges',
-    icon: '💰',
-    title: 'Low-Fee Government Engineering Colleges',
-    prompt: 'Which are the top government engineering colleges in Karnataka with low fees and good placements like UVCE or NITK?',
-    badge: 'Govt Colleges',
-  },
-
-  // Commerce & CA
-  {
-    id: 'com-1',
-    category: 'commerce',
-    icon: '📊',
-    title: 'Chartered Accountancy (ICAI New 2-Year Scheme)',
-    prompt: 'Explain the ICAI new scheme for CA: Foundation, Inter, 2-year articleship stipend, and career salary progression.',
-    badge: 'CA / Finance',
+    id: 'ka-kseab',
+    category: 'karnataka',
+    icon: '📝',
+    title: 'Karnataka SSLC & II PUC Board (KSEAB)',
+    prompt: 'Which board conducts Karnataka SSLC and II PUC examination results (KSEAB)?',
+    badge: 'Board Results',
   },
   {
-    id: 'com-2',
-    category: 'commerce',
-    icon: '📈',
-    title: 'B.Com vs BBA vs Corporate Finance',
-    prompt: 'Which degree has better scope for corporate careers: B.Com (with ACCA/CMA) or BBA (leading to MBA)?',
-    badge: 'B.Com / BBA',
-  },
-
-  // Arts & Law
-  {
-    id: 'art-1',
-    category: 'arts',
+    id: 'mh-psc',
+    category: 'states',
     icon: '⚖️',
-    title: '5-Year Integrated Law via CLAT (NLUs)',
-    prompt: 'How do I prepare for CLAT to get into top NLUs like NLSIU Bangalore for 5-year BA LLB / BBA LLB?',
-    badge: 'Law / CLAT',
+    title: 'Maharashtra PSC Authority (MPSC)',
+    prompt: 'What is the Maharashtra Public Service Commission authority?',
+    badge: 'Maharashtra',
   },
   {
-    id: 'art-2',
-    category: 'arts',
-    icon: '🏛️',
-    title: 'Humanities & UPSC Civil Services',
-    prompt: 'Which subjects in Arts / Humanities provide the strongest foundation for the UPSC Civil Services (IAS/IPS)?',
-    badge: 'UPSC / Civils',
-  },
-
-  // Polytechnic & Lateral Entry
-  {
-    id: 'dip-1',
-    category: 'diploma',
-    icon: '⚡',
-    title: 'Polytechnic Lateral Entry (DCET to 2nd Year B.Tech)',
-    prompt: 'How does lateral entry work for diploma students writing Karnataka DCET to join 2nd year B.Tech directly?',
-    badge: 'DCET Lateral',
-  },
-
-  // Govt Jobs
-  {
-    id: 'gov-1',
-    category: 'govt',
-    icon: '📜',
-    title: 'Central Government Jobs After 12th Pass',
-    prompt: 'Which central government jobs can I apply for directly after 12th (SSC CHSL, NDA Defence, Railway RRB)?',
-    badge: 'Govt Jobs 12th',
+    id: 'jee-2027-city',
+    category: 'exams',
+    icon: '📍',
+    title: 'JEE Main 2027 City Intimation Date',
+    prompt: 'When is the JEE Main 2027 city intimation announcement?',
+    badge: 'Calendar',
   },
   {
-    id: 'gov-2',
-    category: 'govt',
-    icon: '🎖️',
-    title: 'Armed Forces Officer Entry (NDA & Agniveer)',
-    prompt: 'What are the eligibility criteria, physical requirements, and exam pattern for NDA and Indian Army/Navy Agniveer?',
-    badge: 'Defence Entry',
+    id: 'ka-vtu',
+    category: 'karnataka',
+    icon: '🏫',
+    title: 'VTU Belagavi UGC Directory Status',
+    prompt: 'What is Visvesvaraya Technological University (VTU) in Karnataka?',
+    badge: 'Universities',
+  },
+  {
+    id: 'ka-raitha',
+    category: 'scholarships',
+    icon: '🌾',
+    title: 'Mukhyamantri Raitha Vidya Nidhi',
+    prompt: 'Tell me about Mukhyamantri Raitha Vidya Nidhi scholarship',
+    badge: 'Karnataka',
+  },
+  {
+    id: 'tn-psc',
+    category: 'states',
+    icon: '🗺️',
+    title: 'Tamil Nadu PSC Authority',
+    prompt: 'What is the Tamil Nadu Public Service Commission authority?',
+    badge: 'Tamil Nadu',
+  },
+  {
+    id: 'up-psc',
+    category: 'states',
+    icon: '🗺️',
+    title: 'Uttar Pradesh PSC Authority',
+    prompt: 'What is the Uttar Pradesh Public Service Commission authority?',
+    badge: 'Uttar Pradesh',
+  },
+  {
+    id: 'kl-psc',
+    category: 'states',
+    icon: '🗺️',
+    title: 'Kerala PSC Authority',
+    prompt: 'What is the Kerala Public Service Commission authority?',
+    badge: 'Kerala',
   },
 ];
 
@@ -553,11 +475,11 @@ function AiCounsellorChat() {
                 </h1>
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                  Live Career Guide
+                  Verified Records Guide
                 </span>
               </div>
               <p className="text-xs text-slate-500 hidden sm:block">
-                Mapped to 455 Colleges, 100+ Pathways, 31 Engineering Branches & Official Entrance Exams
+                Answers strictly from verified EduSelect state guides, exam calendar dates, and scholarship records
               </p>
             </div>
           </div>
@@ -594,11 +516,23 @@ function AiCounsellorChat() {
                 <SparklesIcon className="w-8 h-8 text-blue-600" />
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                Ask EduSelect Anything
+                Ask About Verified Official Records
               </h2>
-              <p className="mt-2 text-sm text-slate-600 max-w-lg leading-relaxed">
-                Your dedicated AI career counsellor. Select any pre-filled topic below or type your own question to receive verified advice mapped to our database.
+              <p className="mt-2 text-sm text-slate-600 max-w-xl leading-relaxed">
+                Select a verified prompt below or ask about official state authorities, exam calendar dates, and scholarship portals.
+                Questions about fees, cutoffs, salaries, seats, or personal eligibility are refused by design so no figures are guessed.
               </p>
+              <div className="mt-3 max-w-xl rounded-xl border border-blue-200 bg-blue-50/70 px-4 py-2.5 text-xs text-slate-700 leading-relaxed">
+                Need rank &amp; cutoff estimates? Try the{' '}
+                <Link href="/kcet-2026-predictor" className="font-semibold text-blue-700 underline hover:text-blue-900">
+                  KCET 2026 Predictor
+                </Link>
+                . Need tuition, living budget, or loan EMI calculations? Use the{' '}
+                <Link href="/cost-calculator" className="font-semibold text-blue-700 underline hover:text-blue-900">
+                  Cost &amp; EMI Calculator
+                </Link>
+                .
+              </div>
 
               {/* CATEGORY SELECTOR PILLS */}
               <div className="mt-6 w-full max-w-3xl">
@@ -687,26 +621,46 @@ function AiCounsellorChat() {
                       {message.sources && message.sources.length > 0 && (
                         <div className="mt-4 pt-3 border-t border-slate-100">
                           <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block mb-2">
-                            Verified EduSelect Database Sources & Directories:
+                            Verified Official Sources &amp; References:
                           </span>
                           <div className="flex flex-wrap gap-1.5">
-                            {message.sources.map((src, sIdx) => (
-                              <Link
-                                key={sIdx}
-                                href={src.url}
-                                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[11px] font-semibold bg-slate-50 hover:bg-blue-50 text-slate-700 hover:text-blue-700 border border-slate-200 hover:border-blue-200 transition-colors"
-                              >
-                                {src.type === 'College' || src.type === 'Colleges' ? (
-                                  <BuildingLibraryIcon className="w-3 h-3 text-slate-400" />
-                                ) : src.type === 'Branch' ? (
-                                  <GraduationCapIcon className="w-3 h-3 text-slate-400" />
-                                ) : (
-                                  <CompassIcon className="w-3 h-3 text-slate-400" />
-                                )}
-                                <span>{src.title}</span>
-                                <ArrowRightIcon className="w-2.5 h-2.5 opacity-60" />
-                              </Link>
-                            ))}
+                            {message.sources.map((src, sIdx) => {
+                              const chipClass =
+                                'inline-flex items-center gap-1 px-2.5 py-1 rounded-md text-[11px] font-semibold bg-slate-50 hover:bg-blue-50 text-slate-700 hover:text-blue-700 border border-slate-200 hover:border-blue-200 transition-colors';
+                              const chipContent = (
+                                <>
+                                  {src.type === 'College' || src.type === 'Colleges' ? (
+                                    <BuildingLibraryIcon className="w-3 h-3 text-slate-400" />
+                                  ) : src.type === 'Branch' ? (
+                                    <GraduationCapIcon className="w-3 h-3 text-slate-400" />
+                                  ) : (
+                                    <CompassIcon className="w-3 h-3 text-slate-400" />
+                                  )}
+                                  <span>{src.title}</span>
+                                  <ArrowRightIcon className="w-2.5 h-2.5 opacity-60" />
+                                </>
+                              );
+
+                              if (src.url.startsWith('http')) {
+                                return (
+                                  <a
+                                    key={sIdx}
+                                    href={src.url}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className={chipClass}
+                                  >
+                                    {chipContent}
+                                  </a>
+                                );
+                              }
+
+                              return (
+                                <Link key={sIdx} href={src.url} className={chipClass}>
+                                  {chipContent}
+                                </Link>
+                              );
+                            })}
                           </div>
                         </div>
                       )}
@@ -795,7 +749,17 @@ function AiCounsellorChat() {
             ))}
           </div>
 
-          <p className="my-3 text-xs text-slate-700">Do not share personal identifiers or documents. If AI selection is enabled, your question is sent to Google Gemini. Answers use limited verified records; check official notices.</p>
+          <p className="my-2.5 text-xs text-slate-700 leading-relaxed">
+            Do not share personal identifiers or documents. If AI selection is enabled, your question is sent to Google Gemini. Answers use limited verified records; check official notices. For cutoff predictions visit{' '}
+            <Link href="/kcet-2026-predictor" className="font-semibold text-blue-700 underline hover:text-blue-900">
+              KCET 2026 Predictor
+            </Link>
+            , and for fee or EMI calculations visit{' '}
+            <Link href="/cost-calculator" className="font-semibold text-blue-700 underline hover:text-blue-900">
+              Cost Calculator
+            </Link>
+            .
+          </p>
           <form
             onSubmit={(e) => {
               e.preventDefault();
@@ -811,7 +775,7 @@ function AiCounsellorChat() {
               value={inputText}
               onChange={(e) => setInputText(e.target.value)}
               onKeyDown={handleKeyDown}
-              placeholder="Ask anything about careers, courses, colleges, cutoffs, or select a pre-filled topic above..."
+              placeholder="Ask about verified state portals, exam dates, or scholarships (use Predictor or Cost Calculator for cutoffs & fees)..."
               className="flex-1 bg-transparent border-0 resize-none px-2 py-1.5 text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:ring-0 max-h-40 leading-relaxed"
               disabled={isLoading}
             />
@@ -831,7 +795,7 @@ function AiCounsellorChat() {
               Press <kbd className="font-mono bg-slate-100 px-1 py-0.5 rounded text-[10px]">Enter</kbd> to send,{' '}
               <kbd className="font-mono bg-slate-100 px-1 py-0.5 rounded text-[10px]">Shift + Enter</kbd> for newline
             </span>
-            <span className="hidden sm:inline">Strictly Educational & Career Guidance • Grounded in NIRF 2025 & KEA KCET Data</span>
+            <span className="hidden sm:inline">Grounded only in verified state, calendar &amp; scholarship records • Always verify official notices</span>
           </div>
         </div>
       </footer>
