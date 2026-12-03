@@ -31,20 +31,18 @@ export default function DocumentsPage() {
           <p className="mt-2 max-w-3xl text-sm text-slate-600 leading-relaxed">
             <T>
               {
-                "Requirements vary by exam, category and eligibility clause. Keep your documents with you; this tool does not collect uploads or identity details."
                 "Requirements vary by exam, category and eligibility clause. Keep your documents with you; this tool stays in your browser and never collects uploads or identity details."
               }
-            </T>
-            </T>{' '}
-            <Link href="/privacy" className="font-semibold text-blue-700 underline hover:text-blue-900">
-              Privacy &amp; device controls
-            </Link>
-            .
-          </p>
-        </header>
+          </T>{' '}
+          <Link href="/privacy" className="font-semibold text-blue-700 underline hover:text-blue-900">
+            Privacy &amp; device controls
+          </Link>
+          .
+        </p>
+      </header>
 
-        <Checklist profiles={stateProfiles} />
-      </section>
-    </div>
+      <Checklist profiles={stateProfiles} />
+    </section>
+    </div >
   );
 }

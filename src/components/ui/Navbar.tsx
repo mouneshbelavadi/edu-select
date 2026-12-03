@@ -541,23 +541,3 @@ export const Navbar: React.FC = () => {
     </>
   );
 };
-                  </Link >
-                ))}
-              </div >
-            </div >
-          </div >
-        </div >
-      )}
-    </>
-  );
-};
-                  </Link >
-                ))}
-              </div >
-            </div >
-          </div >
-        </div >
-      )}
-    </>
-  );
-};

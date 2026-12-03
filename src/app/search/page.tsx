@@ -240,11 +240,11 @@ function SearchPageContent() {
   const trimmedQuery = paramQuery.trim();
   const apiUrl = trimmedQuery
     ? `/api/search?${new URLSearchParams({
-        q: trimmedQuery,
-        domain: activeDomain,
-        page: String(activePage),
-        limit: '20',
-      }).toString()}`
+      q: trimmedQuery,
+      domain: activeDomain,
+      page: String(activePage),
+      limit: '20',
+    }).toString()}`
     : null;
 
   const { data, error, isLoading } = useSWR<SearchApiPayload>(apiUrl, fetcher, {
@@ -349,17 +349,15 @@ function SearchPageContent() {
             <span className="text-xs font-semibold text-slate-500">
               <T>{"Popular:"}</T>
             </span>
-            {POPULAR_SEARCHES.map((term) => (
             {dynamicSuggestions.map((term) => (
               <button
                 key={term}
                 type="button"
                 onClick={() => handleSuggestionClick(term)}
-                className={`px-3 py-1 rounded-full text-xs font-semibold border transition-colors cursor-pointer ${
-                  trimmedQuery.toLowerCase() === term.toLowerCase()
-                    ? 'bg-ink text-white border-ink'
-                    : 'bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-ink border-slate-200 hover:border-blue-200'
-                }`}
+                className={`px-3 py-1 rounded-full text-xs font-semibold border transition-colors cursor-pointer ${trimmedQuery.toLowerCase() === term.toLowerCase()
+                  ? 'bg-ink text-white border-ink'
+                  : 'bg-slate-100 hover:bg-blue-50 text-slate-700 hover:text-ink border-slate-200 hover:border-blue-200'
+                  }`}
               >
                 {term}
               </button>
@@ -379,8 +377,8 @@ function SearchPageContent() {
               typeof facets?.[tab.id] === 'number'
                 ? facets[tab.id]
                 : isActive && trimmedQuery && data
-                ? totalMatches
-                : undefined;
+                  ? totalMatches
+                  : undefined;
 
             return (
               <button
@@ -389,18 +387,16 @@ function SearchPageContent() {
                 type="button"
                 aria-selected={isActive}
                 onClick={() => navigateWithParams({ domain: tab.id, page: 1 })}
-                className={`px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap border transition-colors flex items-center gap-2 cursor-pointer ${
-                  isActive
-                    ? 'bg-ink text-white border-ink shadow-xs'
-                    : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100 hover:text-slate-900'
-                }`}
+                className={`px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap border transition-colors flex items-center gap-2 cursor-pointer ${isActive
+                  ? 'bg-ink text-white border-ink shadow-xs'
+                  : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-100 hover:text-slate-900'
+                  }`}
               >
                 <span><T>{tab.label}</T></span>
                 {typeof facetCount === 'number' && trimmedQuery && (
                   <span
-                    className={`px-1.5 py-0.5 rounded-full text-[11px] font-bold leading-none ${
-                      isActive ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
-                    }`}
+                    className={`px-1.5 py-0.5 rounded-full text-[11px] font-bold leading-none ${isActive ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
+                      }`}
                   >
                     {facetCount.toLocaleString('en-IN')}
                   </span>
@@ -423,7 +419,6 @@ function SearchPageContent() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {POPULAR_SEARCHES.map((term) => (
               {dynamicSuggestions.map((term) => (
                 <button
                   key={term}

@@ -78,14 +78,11 @@ export default function StatePage({ params }: { params: { slug: string } }) {
             <T>{"Plan your next step in"}</T> {profile.name}
           </h1>
           <p className="mt-2 max-w-3xl text-sm text-blue-100 leading-relaxed">
-            Read the official source and verification year before acting; missing information is shown
-            explicitly.
-            Read the official source and check date before acting. Topics still being checked are clearly marked so you always know what needs confirmation on the official portal.
+            Read the official source and check date before acting. Topics still being verified are clearly marked so you always know what needs confirmation on the official portal.
           </p>
 
           <nav
             aria-label="State college listings"
-            className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5"
             className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4"
           >
             {quickActions.map((action) => (
@@ -122,11 +119,10 @@ export default function StatePage({ params }: { params: { slug: string } }) {
                       <T>{SECTION_TITLES[key]}</T>
                     </h2>
                     <span
-                      className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold shrink-0 ${
-                        isVerified
-                          ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
-                          : 'border-slate-200 bg-slate-100 text-slate-600'
-                      }`}
+                      className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold shrink-0 ${isVerified
+                        ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
+                        : 'border-slate-200 bg-slate-100 text-slate-600'
+                        }`}
                     >
                       {isVerified ? 'Verified' : 'Pending Verification'}
                     </span>
