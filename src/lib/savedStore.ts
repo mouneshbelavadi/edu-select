@@ -33,14 +33,8 @@ export async function getSavedCollegesForUser(userId: string): Promise<CollegeDe
         orderBy: { createdAt: 'desc' },
       });
 
-      const colleges: CollegeDetail[] = [];
-      for (const item of saved) {
-        const college = await getCollegeByIdOrSlug(item.collegeId);
-        if (college) {
-          colleges.push(college);
-        }
-      }
-      return colleges;
+      const resolved = await Promise.all(saved.map((item) => getCollegeByIdOrSlug(item.collegeId)));
+      return resolved.filter((college): college is CollegeDetail => Boolean(college));
     } catch (err) {
       console.warn('Database query failed in getSavedCollegesForUser:', err);
     }
@@ -49,14 +43,8 @@ export async function getSavedCollegesForUser(userId: string): Promise<CollegeDe
   // Development in-memory fallback
   if (process.env.NODE_ENV !== 'production') {
     const userSaved = devSavedStore.colleges.filter((c) => c.userId === userId);
-    const colleges: CollegeDetail[] = [];
-    for (const item of userSaved) {
-      const college = await getCollegeByIdOrSlug(item.collegeId);
-      if (college) {
-        colleges.push(college);
-      }
-    }
-    return colleges;
+    const resolved = await Promise.all(userSaved.map((item) => getCollegeByIdOrSlug(item.collegeId)));
+    return resolved.filter((college): college is CollegeDetail => Boolean(college));
   }
 
   return [];
@@ -154,7 +142,7 @@ export async function getSavedComparisonsForUser(userId: string) {
         where: { userId },
         orderBy: { createdAt: 'desc' },
       });
-      if (saved && saved.length > 0) {
+      if (saved) {
         return saved.map((s) => ({
           id: s.id,
           name: s.name,

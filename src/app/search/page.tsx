@@ -20,6 +20,13 @@ import {
   TrophyIcon,
 } from '@/components/ui/Icons';
 import type { SearchDomain, SearchItem, SearchMatch, SearchResponse } from '@/lib/search/types';
+import {
+  useStudentProfile,
+  STAGE_LABELS,
+  STREAM_LABELS,
+  getPredictorUrlForState,
+  getStateGuideUrl,
+} from '@/lib/store/useStudentProfile';
 
 type SearchApiPayload = SearchResponse & {
   facets?: Partial<Record<SearchDomain, number>> & {
@@ -138,6 +145,22 @@ function formatAnnualFee(fee?: number): string | null {
 function SearchPageContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
+  const { profile, onboardingProfile, hasSavedProfile } = useStudentProfile();
+
+  const savedState = hasSavedProfile ? (onboardingProfile?.state || profile.state || '').trim() : '';
+  const savedStream = hasSavedProfile ? (onboardingProfile?.stream || profile.stream || '').trim() : '';
+  const savedStage = hasSavedProfile ? (onboardingProfile?.level || profile.level) : '';
+
+  const dynamicSuggestions = React.useMemo(() => {
+    const base = [...POPULAR_SEARCHES];
+    if (savedState && !base.some((b) => b.toLowerCase() === savedState.toLowerCase())) {
+      base.unshift(savedState);
+    }
+    if (savedStream === 'PCB' && !base.includes('NEET')) base.splice(1, 0, 'NEET');
+    if (savedStream.startsWith('COMMERCE') && !base.includes('B.Com')) base.splice(1, 0, 'B.Com');
+    if (profile.level === '10th' && !base.includes('Diploma')) base.splice(1, 0, 'Diploma');
+    return base.slice(0, 7);
+  }, [savedState, savedStream, profile.level]);
 
   const paramQuery = searchParams.get('q') || '';
   const rawDomain = searchParams.get('domain');
@@ -272,12 +295,62 @@ function SearchPageContent() {
             </button>
           </form>
 
+          {/* Personalized Profile Shortcuts */}
+          {hasSavedProfile && (
+            <div className="mt-4 rounded-xl border border-blue-200 bg-blue-50/70 px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div className="flex flex-wrap items-center gap-2 text-slate-700">
+                <span className="font-bold text-blue-900">Your profile:</span>
+                <span className="px-2 py-0.5 rounded-full bg-white border border-blue-200 font-semibold text-slate-800">
+                  {STAGE_LABELS[savedStage] || savedStage}
+                </span>
+                {savedStream && (
+                  <span className="px-2 py-0.5 rounded-full bg-white border border-blue-200 font-semibold text-slate-800">
+                    {STREAM_LABELS[savedStream] || savedStream}
+                  </span>
+                )}
+                {savedState && (
+                  <span className="px-2 py-0.5 rounded-full bg-white border border-blue-200 font-semibold text-slate-800">
+                    {savedState}
+                  </span>
+                )}
+              </div>
+              <div className="flex flex-wrap items-center gap-3 font-semibold">
+                {savedState && (
+                  <>
+                    <Link
+                      href={`/colleges?state=${encodeURIComponent(savedState)}`}
+                      className="text-blue-700 hover:underline"
+                    >
+                      Colleges in {savedState}
+                    </Link>
+                    <Link
+                      href={getStateGuideUrl(savedState)}
+                      className="text-blue-700 hover:underline"
+                    >
+                      {savedState} Guide
+                    </Link>
+                    <Link
+                      href={getPredictorUrlForState(savedState)}
+                      className="text-blue-700 hover:underline"
+                    >
+                      Predictors
+                    </Link>
+                  </>
+                )}
+                <Link href="/onboarding" className="text-slate-700 hover:underline">
+                  Edit profile
+                </Link>
+              </div>
+            </div>
+          )}
+
           {/* Popular Suggestions */}
           <div className="mt-4 flex flex-wrap items-center gap-2">
             <span className="text-xs font-semibold text-slate-500">
               <T>{"Popular:"}</T>
             </span>
             {POPULAR_SEARCHES.map((term) => (
+            {dynamicSuggestions.map((term) => (
               <button
                 key={term}
                 type="button"
@@ -351,6 +424,7 @@ function SearchPageContent() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {POPULAR_SEARCHES.map((term) => (
+              {dynamicSuggestions.map((term) => (
                 <button
                   key={term}
                   type="button"

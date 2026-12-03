@@ -18,8 +18,15 @@ export const metadata: Metadata = {
 };
 
 export default function StatesPage({ searchParams }: { searchParams: { q?: string } }) {
+export default function StatesPage({ searchParams }: { searchParams: { q?: string; state?: string } }) {
   const query = (searchParams.q || '').trim().toLowerCase();
+  const preferredState = (searchParams.state || '').trim().toLowerCase();
   const stateProfiles = STATE_PROFILES.filter((p) => p.kind === 'state');
+  const highlightedProfile = preferredState
+    ? stateProfiles.find(
+        (p) => p.name.toLowerCase() === preferredState || p.slug.toLowerCase() === preferredState
+      )
+    : undefined;
   const profiles = stateProfiles.filter((p) => p.name.toLowerCase().includes(query));
 
   return (
@@ -56,6 +63,14 @@ export default function StatesPage({ searchParams }: { searchParams: { q?: strin
               </div>
 
               <Link
+                href="/onboarding"
+                className="px-4 py-3 rounded-xl border border-blue-200 bg-blue-50 hover:bg-blue-100 text-[#1D4ED8] text-xs sm:text-sm font-semibold transition-colors inline-flex items-center gap-2 shadow-xs"
+              >
+                <MapPinIcon className="w-4 h-4" />
+                <span>Set Home State</span>
+              </Link>
+
+              <Link
                 href="/institutions"
                 className="px-4 py-3 rounded-xl border border-slate-200 bg-white hover:border-blue-300 hover:bg-blue-50 text-[#1E2A78] text-xs sm:text-sm font-semibold transition-colors inline-flex items-center gap-2 shadow-xs"
               >
@@ -66,6 +81,44 @@ export default function StatesPage({ searchParams }: { searchParams: { q?: strin
               </Link>
             </div>
           </div>
+
+          {/* Plain-language explainer */}
+          <p className="mt-4 text-xs text-slate-600">
+            Each guide covers 18 admissions topics (boards, entrance exams, counselling rounds, domicile rules, fee rules, and scholarships) linked directly to official state portals.
+          </p>
+
+          {highlightedProfile && (
+            <div className="mt-4 rounded-xl border border-blue-200 bg-blue-50/70 p-4 flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <div className="text-[11px] font-bold uppercase tracking-wider text-blue-800">
+                  Your Home State Guide
+                </div>
+                <div className="text-base font-extrabold text-slate-900">
+                  {highlightedProfile.name}
+                </div>
+              </div>
+              <div className="flex flex-wrap items-center gap-2">
+                <Link
+                  href={`/states/${highlightedProfile.slug}`}
+                  className="rounded-xl bg-[#1D4ED8] hover:bg-[#1E40AF] px-4 py-2 text-xs font-semibold text-white transition-colors"
+                >
+                  Open {highlightedProfile.name} Guide →
+                </Link>
+                <Link
+                  href={`/calendar?state=${highlightedProfile.slug}`}
+                  className="rounded-xl border border-blue-200 bg-white px-3 py-2 text-xs font-semibold text-blue-700 hover:bg-blue-50"
+                >
+                  Dates
+                </Link>
+                <Link
+                  href={`/documents?state=${highlightedProfile.slug}`}
+                  className="rounded-xl border border-blue-200 bg-white px-3 py-2 text-xs font-semibold text-blue-700 hover:bg-blue-50"
+                >
+                  Checklist
+                </Link>
+              </div>
+            </div>
+          )}
 
           {/* Search Form */}
           <form className="mt-6 pt-6 border-t border-slate-100 flex flex-col sm:flex-row sm:items-end gap-3">

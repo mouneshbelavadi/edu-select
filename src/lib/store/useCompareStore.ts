@@ -1,12 +1,20 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
+export interface CompareCollegeItem {
+  id: string;
+  name: string;
+  slug?: string;
+  city?: string;
+  state?: string;
+}
+
 export interface CompareState {
-  selectedColleges: { id: string; name: string }[];
-  addCollege: (college: { id: string; name: string }) => boolean;
+  selectedColleges: CompareCollegeItem[];
+  addCollege: (college: CompareCollegeItem) => boolean;
   removeCollege: (id: string) => void;
   clearColleges: () => void;
-  setSelectedColleges: (colleges: { id: string; name: string }[]) => void;
+  setSelectedColleges: (colleges: CompareCollegeItem[]) => void;
 }
 
 export const useCompareStore = create<CompareState>()(
@@ -37,4 +45,3 @@ export const useCompareStore = create<CompareState>()(
     }
   )
 );
-

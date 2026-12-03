@@ -42,6 +42,9 @@ export default function StatePage({ params }: { params: { slug: string } }) {
     { label: 'Medical & Allied', href: `/medical-allied-health?state=${encodedState}` },
     { label: 'PU / +2 Colleges', href: `/puc-colleges?state=${encodedState}` },
     { label: 'State Exam Predictor', href: `/predictors?state=${encodedState}` },
+    { label: 'Exam Predictor', href: `/predictors?state=${encodedState}` },
+    { label: 'Admissions Calendar', href: `/calendar?state=${profile.slug}` },
+    { label: 'Document Checklist', href: `/documents?state=${profile.slug}` },
   ];
 
   return (
@@ -77,11 +80,13 @@ export default function StatePage({ params }: { params: { slug: string } }) {
           <p className="mt-2 max-w-3xl text-sm text-blue-100 leading-relaxed">
             Read the official source and verification year before acting; missing information is shown
             explicitly.
+            Read the official source and check date before acting. Topics still being checked are clearly marked so you always know what needs confirmation on the official portal.
           </p>
 
           <nav
             aria-label="State college listings"
             className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5"
+            className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4"
           >
             {quickActions.map((action) => (
               <Link

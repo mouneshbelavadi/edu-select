@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { T } from '@/components/providers/LanguageProvider';
 import { STATE_PROFILES } from '@/lib/stateProfiles';
 import { StudentToolsNav } from '@/components/features/StudentToolsNav';
@@ -31,8 +32,14 @@ export default function DocumentsPage() {
             <T>
               {
                 "Requirements vary by exam, category and eligibility clause. Keep your documents with you; this tool does not collect uploads or identity details."
+                "Requirements vary by exam, category and eligibility clause. Keep your documents with you; this tool stays in your browser and never collects uploads or identity details."
               }
             </T>
+            </T>{' '}
+            <Link href="/privacy" className="font-semibold text-blue-700 underline hover:text-blue-900">
+              Privacy &amp; device controls
+            </Link>
+            .
           </p>
         </header>
 
