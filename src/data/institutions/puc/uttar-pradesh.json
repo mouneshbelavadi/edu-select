@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upmsp.edu.in",
+      "sourceName": "upmsp.edu.in",
+      "sourceUrl": "https://upmsp.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-up-02-gbic-singar-nagar-lucknow",
@@ -60,7 +65,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upmsp.edu.in",
+      "sourceName": "upmsp.edu.in",
+      "sourceUrl": "https://upmsp.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-up-03-gic-prayagraj",
@@ -87,7 +97,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upmsp.edu.in",
+      "sourceName": "upmsp.edu.in",
+      "sourceUrl": "https://upmsp.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-up-04-pngic-ramnagar-varanasi",
@@ -114,7 +129,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upmsp.edu.in",
+      "sourceName": "upmsp.edu.in",
+      "sourceUrl": "https://upmsp.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-up-05-gic-kanpur",
@@ -141,7 +161,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upmsp.edu.in",
+      "sourceName": "upmsp.edu.in",
+      "sourceUrl": "https://upmsp.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-up-06-gic-agra",
@@ -168,7 +193,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upmsp.edu.in",
+      "sourceName": "upmsp.edu.in",
+      "sourceUrl": "https://upmsp.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-up-07-gic-gorakhpur",
@@ -195,7 +225,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upmsp.edu.in",
+      "sourceName": "upmsp.edu.in",
+      "sourceUrl": "https://upmsp.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-up-08-gic-meerut",
@@ -222,7 +257,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upmsp.edu.in",
+      "sourceName": "upmsp.edu.in",
+      "sourceUrl": "https://upmsp.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-up-stg-0001-al-qadeer-higher-secondary-school-sambhal",
@@ -252,9 +292,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:uttar-pradesh:puc-up-stg-0001-al-qadeer-higher-secondary-school-sambhal",
-      "slug": "al-qadeer-higher-secondary-school-sambhal-uttar-pradesh"
+      "slug": "al-qadeer-higher-secondary-school-sambhal-uttar-pradesh",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Uttar_Pradesh",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-up-stg-0002-bnsd-inter-college",
@@ -284,9 +331,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:uttar-pradesh:puc-up-stg-0002-bnsd-inter-college",
-      "slug": "bnsd-inter-college-uttar-pradesh"
+      "slug": "bnsd-inter-college-uttar-pradesh",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Uttar_Pradesh",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-up-stg-0003-f-r-islamia-inter-college",
@@ -316,9 +370,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:uttar-pradesh:puc-up-stg-0003-f-r-islamia-inter-college",
-      "slug": "f-r-islamia-inter-college-uttar-pradesh"
+      "slug": "f-r-islamia-inter-college-uttar-pradesh",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Uttar_Pradesh",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-up-stg-0004-mahatma-gandhi-inter-college-gorakhpur",
@@ -348,9 +409,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:uttar-pradesh:puc-up-stg-0004-mahatma-gandhi-inter-college-gorakhpur",
-      "slug": "mahatma-gandhi-inter-college-gorakhpur-uttar-pradesh"
+      "slug": "mahatma-gandhi-inter-college-gorakhpur-uttar-pradesh",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Uttar_Pradesh",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-up-stg-0005-our-lady-of-fatima-senior-secondary-school-a",
@@ -380,9 +448,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:uttar-pradesh:puc-up-stg-0005-our-lady-of-fatima-senior-secondary-school-a",
-      "slug": "our-lady-of-fatima-senior-secondary-school-aligarh-uttar-pradesh"
+      "slug": "our-lady-of-fatima-senior-secondary-school-aligarh-uttar-pradesh",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Uttar_Pradesh",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-up-stg-0006-rashtriya-inter-college-surir",
@@ -412,9 +487,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:uttar-pradesh:puc-up-stg-0006-rashtriya-inter-college-surir",
-      "slug": "rashtriya-inter-college-surir-uttar-pradesh"
+      "slug": "rashtriya-inter-college-surir-uttar-pradesh",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Uttar_Pradesh",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

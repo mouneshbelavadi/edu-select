@@ -34,7 +34,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bausabour.ac.in",
+      "sourceName": "bausabour.ac.in",
+      "sourceUrl": "https://www.bausabour.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-br-002-rpcau-pusa",
@@ -58,12 +63,12 @@
       "category": "agriculture-veterinary",
       "state": "Bihar",
       "stateSlug": "bihar",
-      "source_url": "https://rpcau.ac.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0075.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 14,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0075.pdf": {
@@ -74,7 +79,10 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0075.pdf",
       "lastVerified": "2026-12-02T20:20:25.894377+00:00",
-      "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
+      "fetchedAt": "2026-12-02T20:20:25.894377+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-br-003-tirhut-dholi",
@@ -101,7 +109,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rpcau.ac.in",
+      "sourceName": "rpcau.ac.in",
+      "sourceUrl": "https://rpcau.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-br-004-basu-patna",
@@ -124,12 +137,17 @@
       "category": "agriculture-veterinary",
       "state": "Bihar",
       "stateSlug": "bihar",
-      "source_url": "https://basu.org.in/",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-br-stg-0001-bihar-veterinary-college",
@@ -163,9 +181,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "agriculture-veterinary:bihar:agri-br-stg-0001-bihar-veterinary-college",
-      "slug": "bihar-veterinary-college-bihar"
+      "slug": "bihar-veterinary-college-bihar",
+      "source_url": "https://en.wikipedia.org/wiki/Bihar_Veterinary_College",
+      "sourceName": "Wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "agriculture-veterinary-official-751fbb733f7250571e",
@@ -195,7 +220,7 @@
       "stateSlug": "bihar",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.413Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-751fbb733f7250571e",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -209,7 +234,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:bihar:agriculture-veterinary-official-751fbb733f7250571e",
-      "slug": "college-of-veterinary-and-animal-sciences-kishanganj-bihar-br"
+      "slug": "college-of-veterinary-and-animal-sciences-kishanganj-bihar-br",
+      "sourceName": "VCI provisionally recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

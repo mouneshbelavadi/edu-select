@@ -29,16 +29,16 @@
       "category": "mba",
       "state": "Uttarakhand",
       "stateSlug": "uttarakhand",
-      "source_url": "https://www.iimkashipur.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8967.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "http://www.iimkashipur.ac.in/",
       "lat": 29.184675216674805,
       "lng": 79.00003051757812,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I2799289540",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8967.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 23,
       "fieldSources": {
@@ -46,7 +46,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-uk-02-doms-iitr",
@@ -73,7 +77,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iitr.ac.in",
+      "sourceName": "iitr.ac.in",
+      "sourceUrl": "https://www.iitr.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-uk-03-upes-dehradun",
@@ -102,7 +111,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upes.ac.in",
+      "sourceName": "upes.ac.in",
+      "sourceUrl": "https://www.upes.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-uk-04-dbs-dehradun",
@@ -127,9 +141,11 @@
       "source_url": "https://doonbusinessschool.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "doonbusinessschool.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "mba-uk-05-geu-dehradun",
@@ -155,7 +171,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "geu.ac.in",
+      "sourceName": "geu.ac.in",
+      "sourceUrl": "https://geu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-uk-06-ims-unison-ddn",
@@ -184,9 +205,13 @@
       "website": "https://www.iuu.ac",
       "lat": 30.32443,
       "lng": 78.03392,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I2800301432",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "source": "iuu.ac.in",
+      "sourceUrl": "https://www.iuu.ac.in",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "sourceName": "iuu.ac.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-uk-stg-0002-institute-of-technology-management",
@@ -208,8 +233,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210145362",
+      "source": "drdo.gov.in",
+      "sourceUrl": "https://www.drdo.gov.in/labs-and-establishments/institute-technology-management-itm",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-uk-stg-0002-institute-of-technology-management",
@@ -217,9 +242,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttarakhand:mba-uk-stg-0002-institute-of-technology-management",
-      "slug": "institute-of-technology-management-mussoorie"
+      "slug": "institute-of-technology-management-mussoorie",
+      "sourceName": "drdo.gov.in",
+      "source_url": "https://www.drdo.gov.in/labs-and-establishments/institute-technology-management-itm",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

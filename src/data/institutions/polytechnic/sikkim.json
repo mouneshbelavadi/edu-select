@@ -37,7 +37,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sikkim.gov.in",
+      "sourceName": "sikkim.gov.in",
+      "sourceUrl": "https://sikkim.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-sk-2-attc-bardang",
@@ -68,7 +73,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "skmpoly.edu.in",
+      "sourceName": "skmpoly.edu.in",
+      "sourceUrl": "https://skmpoly.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

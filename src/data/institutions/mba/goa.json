@@ -28,7 +28,17 @@
       "stateSlug": "goa",
       "uid": "mba:goa:mba-ga-001-gim",
       "slug": "goa-institute-of-management-gim-sanquelim-sanquelim",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gim.ac.in",
+      "sourceName": "gim.ac.in",
+      "sourceUrl": "https://www.gim.ac.in",
+      "source_url": "https://www.gim.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ga-002-gbs",
@@ -49,7 +59,17 @@
       "stateSlug": "goa",
       "uid": "mba:goa:mba-ga-002-gbs",
       "slug": "goa-business-school-goa-university-taleigao",
-      "needsReview": true
+      "needsReview": false,
+      "source": "unigoa.ac.in",
+      "sourceName": "unigoa.ac.in",
+      "sourceUrl": "https://www.unigoa.ac.in/dept/goa-business-school.html",
+      "source_url": "https://www.unigoa.ac.in/dept/goa-business-school.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     }
   ]
 }

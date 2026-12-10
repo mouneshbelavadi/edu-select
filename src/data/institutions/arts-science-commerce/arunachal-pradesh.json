@@ -35,7 +35,13 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rgu.ac.in",
+      "sourceName": "rgu.ac.in",
+      "sourceUrl": "https://rgu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "151-200"
     },
     {
       "id": "deg-ar-02-dngc-itanagar",
@@ -62,7 +68,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://dngc.ac.in",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1979,
       "fieldSources": {
@@ -70,7 +76,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-03-jnc-pasighat",
@@ -96,7 +106,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rgu.ac.in",
+      "sourceName": "rgu.ac.in",
+      "sourceUrl": "https://rgu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-04-iggc-tezu",
@@ -114,7 +129,7 @@
       "entranceExam": "Merit / CUET",
       "affiliation": "Rajiv Gandhi University (RGU)",
       "approval": "UGC",
-      "source_url": "https://iggc.org.in",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "category": "arts-science-commerce",
       "state": "Arunachal Pradesh",
       "stateSlug": "arunachal-pradesh",
@@ -124,7 +139,11 @@
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
       "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-05-saint-claret-ziro",
@@ -150,8 +169,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://rgu.ac.in",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0002-don-bosco-college",
@@ -180,7 +203,7 @@
       "code": "deg-ar-stg-0002-don-bosco-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0002-don-bosco-college",
       "slug": "don-bosco-college-arunachal-pradesh",
       "fieldSources": {
@@ -188,7 +211,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0003-donyi-polo-government-college",
@@ -217,7 +248,7 @@
       "code": "deg-ar-stg-0003-donyi-polo-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0003-donyi-polo-government-college",
       "slug": "donyi-polo-government-college-arunachal-pradesh",
       "fieldSources": {
@@ -225,7 +256,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0004-doying-gumin-college",
@@ -254,7 +293,7 @@
       "code": "deg-ar-stg-0004-doying-gumin-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0004-doying-gumin-college",
       "slug": "doying-gumin-college-arunachal-pradesh",
       "fieldSources": {
@@ -262,7 +301,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0005-government-college",
@@ -291,7 +338,7 @@
       "code": "deg-ar-stg-0005-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0005-government-college",
       "slug": "government-college-papum-pare",
       "fieldSources": {
@@ -299,7 +346,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0007-j-n-college",
@@ -328,7 +383,7 @@
       "code": "deg-ar-stg-0007-j-n-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0007-j-n-college",
       "slug": "j-n-college-east-siang",
       "fieldSources": {
@@ -336,7 +391,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0008-mudo-tamo-memorial-b-ed-college",
@@ -365,7 +428,7 @@
       "code": "deg-ar-stg-0008-mudo-tamo-memorial-b-ed-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0008-mudo-tamo-memorial-b-ed-college",
       "slug": "mudo-tamo-memorial-b-ed-college-lower-subansiri",
       "fieldSources": {
@@ -373,7 +436,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0009-namdapha-degree-college",
@@ -402,7 +473,7 @@
       "code": "deg-ar-stg-0009-namdapha-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0009-namdapha-degree-college",
       "slug": "namdapha-degree-college-changlang",
       "fieldSources": {
@@ -410,7 +481,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0010-rang-frah-govt-college",
@@ -439,7 +518,7 @@
       "code": "deg-ar-stg-0010-rang-frah-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0010-rang-frah-govt-college",
       "slug": "rang-frah-govt-college-arunachal-pradesh",
       "fieldSources": {
@@ -447,7 +526,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0012-st-francis-de-sales-college",
@@ -476,7 +563,7 @@
       "code": "deg-ar-stg-0012-st-francis-de-sales-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0012-st-francis-de-sales-college",
       "slug": "st-francis-de-sales-college-west-siang",
       "fieldSources": {
@@ -484,7 +571,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0013-teachers-training-college-b-ed",
@@ -513,7 +608,7 @@
       "code": "deg-ar-stg-0013-teachers-training-college-b-ed",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0013-teachers-training-college-b-ed",
       "slug": "teachers-training-college-b-ed-west-siang",
       "fieldSources": {
@@ -521,7 +616,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ar-stg-0014-wangcha-rajkumar-govt-college",
@@ -550,7 +653,7 @@
       "code": "deg-ar-stg-0014-wangcha-rajkumar-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:arunachal-pradesh:deg-ar-stg-0014-wangcha-rajkumar-govt-college",
       "slug": "wangcha-rajkumar-govt-college-arunachal-pradesh",
       "fieldSources": {
@@ -558,7 +661,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

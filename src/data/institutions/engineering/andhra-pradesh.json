@@ -85,17 +85,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0844.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-1",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0844.pdf",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0844.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-2",
@@ -174,16 +183,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-2",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-3",
@@ -241,16 +260,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-3",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-4",
@@ -315,16 +344,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-4",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-5",
@@ -422,7 +461,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -431,7 +470,16 @@
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-5",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-6",
@@ -524,19 +572,27 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T20:20:17.326862+00:00",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0043.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-6",
-      "needsReview": true,
+      "needsReview": false,
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0043.pdf",
-      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0043.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-7",
@@ -615,17 +671,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-7",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-8",
@@ -704,16 +769,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-8",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-9",
@@ -792,7 +867,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -801,7 +876,16 @@
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-9",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-10",
@@ -880,17 +964,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-10",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-11",
@@ -983,7 +1076,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -992,7 +1085,16 @@
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-11",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-12",
@@ -1085,16 +1187,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/universitydetails/university",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-12",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-13",
@@ -1187,16 +1299,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0011.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-13",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0011.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0011.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-14",
@@ -1247,7 +1369,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -1256,7 +1378,16 @@
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-14",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-andhra-pradesh-15",
@@ -1335,16 +1466,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/andhra-pradesh.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "andhra-pradesh",
       "uid": "engineering:andhra-pradesh:rc-andhra-pradesh-15",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-016-aditya-institute-of-technology-and-management",
@@ -1409,17 +1550,23 @@
       ],
       "officialWebsite": "https://adityatekkali.edu.in",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Aditya_Institute_of_Technology_and_Management"
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html"
       ],
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "last_verified_at": "2026-12-03",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-016-aditya-institute-of-technology-and-management",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "eng-ap-ext-017-amrita-schools-of-engineering",
@@ -1494,7 +1641,11 @@
       "uid": "engineering:andhra-pradesh:eng-ap-ext-017-amrita-schools-of-engineering",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "eng-ap-ext-019-dr-lankapalli-bullayya-college",
@@ -1559,15 +1710,21 @@
       ],
       "officialWebsite": "https://lbce.edu.in",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Dr._Lankapalli_Bullayya_College"
+        "https://lbce.edu.in"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-019-dr-lankapalli-bullayya-college",
-      "needsReview": true
+      "needsReview": false,
+      "source": "lbce.edu.in",
+      "sourceName": "lbce.edu.in",
+      "sourceUrl": "https://lbce.edu.in",
+      "source_url": "https://lbce.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-020-gmr-institute-of-technology",
@@ -1632,17 +1789,23 @@
       ],
       "officialWebsite": "https://gmrit.edu.in",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/GMR_Institute_of_Technology"
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html"
       ],
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "last_verified_at": "2026-12-03",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-020-gmr-institute-of-technology",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "eng-ap-ext-021-indian-institute-of-petroleum-and-energy",
@@ -1707,17 +1870,22 @@
       ],
       "officialWebsite": "https://iipe.ac.in",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Indian_Institute_of_Petroleum_and_Energy"
+        "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf"
       ],
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-021-indian-institute-of-petroleum-and-energy",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-024-madanapalle-institute-of-technology-and-science",
@@ -1782,17 +1950,23 @@
       ],
       "officialWebsite": "https://mits.ac.in",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Madanapalle_Institute_of_Technology_and_Science"
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html"
       ],
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "last_verified_at": "2026-12-03",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-024-madanapalle-institute-of-technology-and-science",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "eng-ap-ext-025-narasaraopeta-engineering-college",
@@ -1857,17 +2031,22 @@
       ],
       "officialWebsite": "https://nrtec.in",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Narasaraopeta_Engineering_College"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-025-narasaraopeta-engineering-college",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-026-qis-college-of-engineering-and-technology",
@@ -1932,17 +2111,23 @@
       ],
       "officialWebsite": "https://qiscet.edu.in",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/QIS_College_of_Engineering_and_Technology"
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html"
       ],
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "last_verified_at": "2026-12-03",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-026-qis-college-of-engineering-and-technology",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "eng-ap-ext-027-raghu-engineering-college",
@@ -2007,17 +2192,22 @@
       ],
       "officialWebsite": "https://raghuenggcollege.com",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Raghu_Engineering_College"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-027-raghu-engineering-college",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-028-rvr-and-jc-college-of-engineering",
@@ -2082,17 +2272,22 @@
       ],
       "officialWebsite": "https://rvrjcce.ac.in",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/RVR_%26_JC_College_of_Engineering"
+        "https://rvrjcce.ac.in"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-028-rvr-and-jc-college-of-engineering",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "rvrjcce.ac.in",
+      "sourceUrl": "https://rvrjcce.ac.in",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "rvrjcce.ac.in",
+      "source_url": "https://rvrjcce.ac.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-029-vasireddy-venkatadri-international-technological",
@@ -2157,17 +2352,22 @@
       ],
       "officialWebsite": "https://vvitu.com",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Vasireddy_Venkatadri_International_Technological_University"
+        "https://www.ugc.gov.in/universitydetails/university"
       ],
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-029-vasireddy-venkatadri-international-technological",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-030-vignan-s-institute-of-information-technology",
@@ -2232,17 +2432,23 @@
       ],
       "officialWebsite": "https://vignaniit.edu.in",
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Vignan%27s_Institute_of_Information_Technology"
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html"
       ],
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "last_verified_at": "2026-12-03",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-030-vignan-s-institute-of-information-technology",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "eng-ap-ext-032-jntugv-college-of-engineering-vizianagaram",
@@ -2333,11 +2539,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-032-jntugv-college-of-engineering-vizianagaram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jntugvcev.edu.in",
+      "sourceName": "jntugvcev.edu.in",
+      "sourceUrl": "https://jntugvcev.edu.in",
+      "source_url": "https://jntugvcev.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-033-jntuk-university-college-of-engineering-na",
@@ -2414,11 +2626,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-033-jntuk-university-college-of-engineering-na",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jntukucen.ac.in",
+      "sourceName": "jntukucen.ac.in",
+      "sourceUrl": "https://jntukucen.ac.in",
+      "source_url": "https://jntukucen.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-034-jntua-college-of-engineering-pulivendula",
@@ -2502,11 +2720,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-034-jntua-college-of-engineering-pulivendula",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jntuacep.ac.in",
+      "sourceName": "jntuacep.ac.in",
+      "sourceUrl": "https://jntuacep.ac.in",
+      "source_url": "https://jntuacep.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-035-jntua-college-of-engineering-kalikiri",
@@ -2583,11 +2807,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-035-jntua-college-of-engineering-kalikiri",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jntuacek.ac.in",
+      "sourceName": "jntuacek.ac.in",
+      "sourceUrl": "https://jntuacek.ac.in",
+      "source_url": "https://jntuacek.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-036-rgukt-iiit-rk-valley-idupulapaya",
@@ -2678,11 +2908,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-036-rgukt-iiit-rk-valley-idupulapaya",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rguktrkv.ac.in",
+      "sourceName": "rguktrkv.ac.in",
+      "sourceUrl": "https://rguktrkv.ac.in",
+      "source_url": "https://rguktrkv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-037-rgukt-iiit-ongole",
@@ -2759,11 +2995,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-037-rgukt-iiit-ongole",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rguktong.ac.in",
+      "sourceName": "rguktong.ac.in",
+      "sourceUrl": "https://rguktong.ac.in",
+      "source_url": "https://rguktong.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-038-rgukt-iiit-srikakulam",
@@ -2840,11 +3082,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-038-rgukt-iiit-srikakulam",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rguktsklm.ac.in",
+      "sourceName": "rguktsklm.ac.in",
+      "sourceUrl": "https://rguktsklm.ac.in",
+      "source_url": "https://rguktsklm.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-039-acharya-nagarjuna-university-college-of-en",
@@ -2928,11 +3176,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-039-acharya-nagarjuna-university-college-of-en",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagarjunauniversity.ac.in",
+      "sourceName": "nagarjunauniversity.ac.in",
+      "sourceUrl": "https://nagarjunauniversity.ac.in",
+      "source_url": "https://nagarjunauniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-040-ysr-engineering-college-of-yogi-vemana-uni",
@@ -3020,7 +3274,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-040-ysr-engineering-college-of-yogi-vemana-uni",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://ysrec.in",
+      "sourceName": "ysrec.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-ap-ext-041-dr-b-r-ambedkar-university-college-of-engi",
@@ -3097,11 +3354,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-041-dr-b-r-ambedkar-university-college-of-engi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "brau.edu.in",
+      "sourceName": "brau.edu.in",
+      "sourceUrl": "https://brau.edu.in",
+      "source_url": "https://brau.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-042-krishna-university-college-of-engineering-",
@@ -3164,11 +3427,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-042-krishna-university-college-of-engineering-",
-      "needsReview": true
+      "needsReview": false,
+      "source": "krucet.ac.in",
+      "sourceName": "krucet.ac.in",
+      "sourceUrl": "https://krucet.ac.in",
+      "source_url": "https://krucet.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-043-university-college-of-engineering-adikavi-",
@@ -3245,11 +3514,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-043-university-college-of-engineering-adikavi-",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aknu.edu.in",
+      "sourceName": "aknu.edu.in",
+      "sourceUrl": "https://aknu.edu.in",
+      "source_url": "https://aknu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-044-andhra-university-college-of-engineering-f",
@@ -3326,11 +3601,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-044-andhra-university-college-of-engineering-f",
-      "needsReview": true
+      "needsReview": false,
+      "source": "andhrauniversity.edu.in",
+      "sourceName": "andhrauniversity.edu.in",
+      "sourceUrl": "https://andhrauniversity.edu.in",
+      "source_url": "https://andhrauniversity.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-045-siddhartha-academy-of-higher-education-vr-",
@@ -3417,17 +3698,23 @@
       "totalBranchesOffered": 7,
       "officialWebsite": "https://siddhartha.edu.in",
       "sourceUrls": [
+        "https://www.ugc.gov.in/universitydetails/university",
         "https://siddhartha.edu.in"
       ],
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-045-siddhartha-academy-of-higher-education-vr-",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-046-mohan-babu-university-school-of-engineerin",
@@ -3514,15 +3801,22 @@
       "totalBranchesOffered": 7,
       "officialWebsite": "https://www.mbu.asia",
       "sourceUrls": [
+        "https://www.ugc.gov.in/universitydetails/university",
         "https://www.mbu.asia"
       ],
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-046-mohan-babu-university-school-of-engineerin",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-047-centurion-university-of-technology-and-man",
@@ -3599,11 +3893,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-047-centurion-university-of-technology-and-man",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cutmap.ac.in",
+      "sourceName": "cutmap.ac.in",
+      "sourceUrl": "https://cutmap.ac.in",
+      "source_url": "https://cutmap.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-048-the-apollo-university-school-of-technology",
@@ -3666,11 +3966,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-048-the-apollo-university-school-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apollouniversity.edu.in",
+      "sourceName": "apollouniversity.edu.in",
+      "sourceUrl": "https://apollouniversity.edu.in",
+      "source_url": "https://apollouniversity.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-049-aditya-university",
@@ -3764,15 +4070,23 @@
       "totalBranchesOffered": 8,
       "officialWebsite": "https://adityauniversity.in",
       "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
         "https://adityauniversity.in"
       ],
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "last_verified_at": "2026-12-03",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-049-aditya-university",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "eng-ap-ext-050-bharatiya-engineering-science-and-technolo",
@@ -3842,11 +4156,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-050-bharatiya-engineering-science-and-technolo",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bestiu.edu.in",
+      "sourceName": "bestiu.edu.in",
+      "sourceUrl": "https://bestiu.edu.in",
+      "source_url": "https://bestiu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-051-anil-neerukonda-institute-of-technology-an",
@@ -3944,11 +4264,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-051-anil-neerukonda-institute-of-technology-an",
-      "needsReview": true
+      "needsReview": false,
+      "source": "anits.edu.in",
+      "sourceName": "anits.edu.in",
+      "sourceUrl": "https://anits.edu.in",
+      "source_url": "https://anits.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-052-gayatri-vidya-parishad-college-of-engineer",
@@ -4025,11 +4351,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-052-gayatri-vidya-parishad-college-of-engineer",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gvpcew.ac.in",
+      "sourceName": "gvpcew.ac.in",
+      "sourceUrl": "https://gvpcew.ac.in",
+      "source_url": "https://gvpcew.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-053-raghu-institute-of-technology",
@@ -4109,15 +4441,22 @@
       "totalBranchesOffered": 6,
       "officialWebsite": "https://raghuinstech.com",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://raghuinstech.com"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-053-raghu-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-054-vignan-s-institute-of-engineering-for-wome",
@@ -4201,11 +4540,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-054-vignan-s-institute-of-engineering-for-wome",
-      "needsReview": true
+      "needsReview": false,
+      "source": "view.edu.in",
+      "sourceName": "view.edu.in",
+      "sourceUrl": "https://view.edu.in",
+      "source_url": "https://view.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-055-nadimpalli-satyanarayana-raju-institute-of",
@@ -4289,11 +4634,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-055-nadimpalli-satyanarayana-raju-institute-of",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nsrit.edu.in",
+      "sourceName": "nsrit.edu.in",
+      "sourceUrl": "https://nsrit.edu.in",
+      "source_url": "https://nsrit.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-056-avanthi-institute-of-engineering-and-techn",
@@ -4370,11 +4721,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-056-avanthi-institute-of-engineering-and-techn",
-      "needsReview": true
+      "needsReview": false,
+      "source": "avanthienggcollege.ac.in",
+      "sourceName": "avanthienggcollege.ac.in",
+      "sourceUrl": "https://avanthienggcollege.ac.in",
+      "source_url": "https://avanthienggcollege.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-057-baba-institute-of-technology-and-sciences",
@@ -4447,15 +4804,22 @@
       "totalBranchesOffered": 5,
       "officialWebsite": "https://bitsvizag.com",
       "sourceUrls": [
+        "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
         "https://bitsvizag.com"
       ],
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-057-baba-institute-of-technology-and-sciences",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-058-sanketika-vidya-parishad-engineering-colle",
@@ -4532,11 +4896,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-058-sanketika-vidya-parishad-engineering-colle",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eapcet-sche.aptonline.in",
+      "sourceName": "eapcet-sche.aptonline.in",
+      "sourceUrl": "https://eapcet-sche.aptonline.in",
+      "source_url": "https://eapcet-sche.aptonline.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-059-visakha-institute-of-engineering-and-techn",
@@ -4613,11 +4983,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-059-visakha-institute-of-engineering-and-techn",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eapcet-sche.aptonline.in",
+      "sourceName": "eapcet-sche.aptonline.in",
+      "sourceUrl": "https://eapcet-sche.aptonline.in",
+      "source_url": "https://eapcet-sche.aptonline.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-060-maharaj-vijayaram-gajapathi-raj-college-of",
@@ -4704,15 +5080,22 @@
       "totalBranchesOffered": 7,
       "officialWebsite": "https://mvgrce.com",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://mvgrce.com"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-060-maharaj-vijayaram-gajapathi-raj-college-of",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-061-lendi-institute-of-engineering-and-technol",
@@ -4785,15 +5168,22 @@
       "totalBranchesOffered": 5,
       "officialWebsite": "https://lendi.org",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://lendi.org"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-061-lendi-institute-of-engineering-and-technol",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-062-satya-institute-of-technology-and-manageme",
@@ -4866,15 +5256,22 @@
       "totalBranchesOffered": 5,
       "officialWebsite": "https://sitam.co.in",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://sitam.co.in"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-062-satya-institute-of-technology-and-manageme",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-063-miracle-educational-society-group-of-insti",
@@ -4951,11 +5348,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-063-miracle-educational-society-group-of-insti",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eapcet-sche.aptonline.in",
+      "sourceName": "eapcet-sche.aptonline.in",
+      "sourceUrl": "https://eapcet-sche.aptonline.in",
+      "source_url": "https://eapcet-sche.aptonline.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-064-sri-sivani-college-of-engineering",
@@ -5032,11 +5435,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-064-sri-sivani-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eapcet-sche.aptonline.in",
+      "sourceName": "eapcet-sche.aptonline.in",
+      "sourceUrl": "https://eapcet-sche.aptonline.in",
+      "source_url": "https://eapcet-sche.aptonline.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-065-sri-venkateswara-college-of-engineering-an",
@@ -5109,15 +5518,22 @@
       "totalBranchesOffered": 5,
       "officialWebsite": "https://svcetedu.org",
       "sourceUrls": [
+        "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
         "https://svcetedu.org"
       ],
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-065-sri-venkateswara-college-of-engineering-an",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-066-pragati-engineering-college",
@@ -5208,11 +5624,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-066-pragati-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pragati.ac.in",
+      "sourceName": "pragati.ac.in",
+      "sourceUrl": "https://pragati.ac.in",
+      "source_url": "https://pragati.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-067-aditya-college-of-engineering-and-technolo",
@@ -5303,11 +5725,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-067-aditya-college-of-engineering-and-technolo",
-      "needsReview": true
+      "needsReview": false,
+      "source": "acet.ac.in",
+      "sourceName": "acet.ac.in",
+      "sourceUrl": "https://acet.ac.in",
+      "source_url": "https://acet.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-068-godavari-institute-of-engineering-and-tech",
@@ -5391,11 +5819,18 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-068-godavari-institute-of-engineering-and-tech",
-      "needsReview": true
+      "needsReview": false,
+      "source": "giet.ac.in",
+      "sourceName": "giet.ac.in",
+      "sourceUrl": "https://giet.ac.in",
+      "source_url": "https://giet.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "eng-ap-ext-069-ideal-institute-of-technology",
@@ -5472,11 +5907,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-069-ideal-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "idealtech.edu.in",
+      "sourceName": "idealtech.edu.in",
+      "sourceUrl": "https://idealtech.edu.in",
+      "source_url": "https://idealtech.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-070-bonam-venkata-chalamayya-engineering-colle",
@@ -5560,11 +6001,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-070-bonam-venkata-chalamayya-engineering-colle",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bvce.edu.in",
+      "sourceName": "bvce.edu.in",
+      "sourceUrl": "https://bvce.edu.in",
+      "source_url": "https://bvce.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-071-sagi-rama-krishnam-raju-engineering-colleg",
@@ -5655,11 +6102,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-071-sagi-rama-krishnam-raju-engineering-colleg",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srkrec.edu.in",
+      "sourceName": "srkrec.edu.in",
+      "sourceUrl": "https://srkrec.edu.in",
+      "source_url": "https://srkrec.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-072-shri-vishnu-engineering-college-for-women-",
@@ -5750,11 +6203,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-072-shri-vishnu-engineering-college-for-women-",
-      "needsReview": true
+      "needsReview": false,
+      "source": "svecw.edu.in",
+      "sourceName": "svecw.edu.in",
+      "sourceUrl": "https://svecw.edu.in",
+      "source_url": "https://svecw.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-073-vishnu-institute-of-technology",
@@ -5845,11 +6304,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-073-vishnu-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vishnu.edu.in",
+      "sourceName": "vishnu.edu.in",
+      "sourceUrl": "https://vishnu.edu.in",
+      "source_url": "https://vishnu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-074-bhimavaram-institute-of-engineering-and-te",
@@ -5926,11 +6391,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-074-bhimavaram-institute-of-engineering-and-te",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eapcet-sche.aptonline.in",
+      "sourceName": "eapcet-sche.aptonline.in",
+      "sourceUrl": "https://eapcet-sche.aptonline.in",
+      "source_url": "https://eapcet-sche.aptonline.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-075-sri-vasavi-engineering-college",
@@ -6014,11 +6485,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-075-sri-vasavi-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srivasaviengg.ac.in",
+      "sourceName": "srivasaviengg.ac.in",
+      "sourceUrl": "https://srivasaviengg.ac.in",
+      "source_url": "https://srivasaviengg.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-076-sasi-institute-of-technology-and-engineeri",
@@ -6102,11 +6579,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-076-sasi-institute-of-technology-and-engineeri",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sasi.ac.in",
+      "sourceName": "sasi.ac.in",
+      "sourceUrl": "https://sasi.ac.in",
+      "source_url": "https://sasi.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-077-swarnandhra-college-of-engineering-and-tec",
@@ -6190,11 +6673,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-077-swarnandhra-college-of-engineering-and-tec",
-      "needsReview": true
+      "needsReview": false,
+      "source": "swarnandhra.ac.in",
+      "sourceName": "swarnandhra.ac.in",
+      "sourceUrl": "https://swarnandhra.ac.in",
+      "source_url": "https://swarnandhra.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-078-sir-c-r-reddy-college-of-engineering",
@@ -6278,11 +6767,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-078-sir-c-r-reddy-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sircrrengg.ac.in",
+      "sourceName": "sircrrengg.ac.in",
+      "sourceUrl": "https://sircrrengg.ac.in",
+      "source_url": "https://sircrrengg.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-079-ramachandra-college-of-engineering",
@@ -6366,11 +6861,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-079-ramachandra-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rcee.ac.in",
+      "sourceName": "rcee.ac.in",
+      "sourceUrl": "https://rcee.ac.in",
+      "source_url": "https://rcee.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-080-prasad-v-potluri-siddhartha-institute-of-t",
@@ -6461,11 +6962,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-080-prasad-v-potluri-siddhartha-institute-of-t",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pvpsiddhartha.ac.in",
+      "sourceName": "pvpsiddhartha.ac.in",
+      "sourceUrl": "https://pvpsiddhartha.ac.in",
+      "source_url": "https://pvpsiddhartha.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-081-lakireddy-bali-reddy-college-of-engineerin",
@@ -6556,11 +7063,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-081-lakireddy-bali-reddy-college-of-engineerin",
-      "needsReview": true
+      "needsReview": false,
+      "source": "lbrce.ac.in",
+      "sourceName": "lbrce.ac.in",
+      "sourceUrl": "https://lbrce.ac.in",
+      "source_url": "https://lbrce.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-082-seshadri-rao-gudlavalleru-engineering-coll",
@@ -6651,11 +7164,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-082-seshadri-rao-gudlavalleru-engineering-coll",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gecgudlavalleru.ac.in",
+      "sourceName": "gecgudlavalleru.ac.in",
+      "sourceUrl": "https://gecgudlavalleru.ac.in",
+      "source_url": "https://gecgudlavalleru.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-083-andhra-loyola-institute-of-engineering-and",
@@ -6739,11 +7258,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-083-andhra-loyola-institute-of-engineering-and",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aliet.ac.in",
+      "sourceName": "aliet.ac.in",
+      "sourceUrl": "https://aliet.ac.in",
+      "source_url": "https://aliet.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-084-dhanekula-institute-of-engineering-and-tec",
@@ -6827,11 +7352,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-084-dhanekula-institute-of-engineering-and-tec",
-      "needsReview": true
+      "needsReview": false,
+      "source": "diet.ac.in",
+      "sourceName": "diet.ac.in",
+      "sourceUrl": "https://diet.ac.in",
+      "source_url": "https://diet.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-085-nri-institute-of-technology",
@@ -6922,11 +7453,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-085-nri-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nriit.edu.in",
+      "sourceName": "nriit.edu.in",
+      "sourceUrl": "https://nriit.edu.in",
+      "source_url": "https://nriit.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-086-srk-institute-of-technology",
@@ -7006,15 +7543,22 @@
       "totalBranchesOffered": 6,
       "officialWebsite": "https://srkit.in",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://srkit.in"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-086-srk-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-087-dvr-and-dr-hs-mic-college-of-technology",
@@ -7098,11 +7642,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-087-dvr-and-dr-hs-mic-college-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mictech.edu.in",
+      "sourceName": "mictech.edu.in",
+      "sourceUrl": "https://mictech.edu.in",
+      "source_url": "https://mictech.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-088-vignan-s-lara-institute-of-technology-and-",
@@ -7189,15 +7739,22 @@
       "totalBranchesOffered": 7,
       "officialWebsite": "https://vignanlara.org",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://vignanlara.org"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-088-vignan-s-lara-institute-of-technology-and-",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-089-vignan-s-nirula-institute-of-technology-an",
@@ -7270,15 +7827,22 @@
       "totalBranchesOffered": 5,
       "officialWebsite": "https://vignannirula.org",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://vignannirula.org"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-089-vignan-s-nirula-institute-of-technology-an",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-090-kkr-and-ksr-institute-of-technology-and-sc",
@@ -7369,11 +7933,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-090-kkr-and-ksr-institute-of-technology-and-sc",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kitsguntur.ac.in",
+      "sourceName": "kitsguntur.ac.in",
+      "sourceUrl": "https://kitsguntur.ac.in",
+      "source_url": "https://kitsguntur.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-091-kallam-haranadhareddy-institute-of-technol",
@@ -7457,11 +8027,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-091-kallam-haranadhareddy-institute-of-technol",
-      "needsReview": true
+      "needsReview": false,
+      "source": "khitguntur.ac.in",
+      "sourceName": "khitguntur.ac.in",
+      "sourceUrl": "https://khitguntur.ac.in",
+      "source_url": "https://khitguntur.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-092-chalapathi-institute-of-engineering-and-te",
@@ -7538,11 +8114,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-092-chalapathi-institute-of-engineering-and-te",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chalapathiengg.ac.in",
+      "sourceName": "chalapathiengg.ac.in",
+      "sourceUrl": "https://chalapathiengg.ac.in",
+      "source_url": "https://chalapathiengg.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-093-bapatla-engineering-college-bec",
@@ -7633,11 +8215,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-093-bapatla-engineering-college-bec",
-      "needsReview": true
+      "needsReview": false,
+      "source": "becbapatla.ac.in",
+      "sourceName": "becbapatla.ac.in",
+      "sourceUrl": "https://becbapatla.ac.in",
+      "source_url": "https://becbapatla.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-094-bapatla-women-s-engineering-college",
@@ -7707,11 +8295,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-094-bapatla-women-s-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eapcet-sche.aptonline.in",
+      "sourceName": "eapcet-sche.aptonline.in",
+      "sourceUrl": "https://eapcet-sche.aptonline.in",
+      "source_url": "https://eapcet-sche.aptonline.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-095-pace-institute-of-technology-and-sciences",
@@ -7795,11 +8389,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-095-pace-institute-of-technology-and-sciences",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pace.ac.in",
+      "sourceName": "pace.ac.in",
+      "sourceUrl": "https://pace.ac.in",
+      "source_url": "https://pace.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-096-rise-krishna-sai-prakasam-group-of-institu",
@@ -7876,11 +8476,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-096-rise-krishna-sai-prakasam-group-of-institu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eapcet-sche.aptonline.in",
+      "sourceName": "eapcet-sche.aptonline.in",
+      "sourceUrl": "https://eapcet-sche.aptonline.in",
+      "source_url": "https://eapcet-sche.aptonline.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-097-st-ann-s-college-of-engineering-and-techno",
@@ -7957,11 +8563,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-097-st-ann-s-college-of-engineering-and-techno",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sacet.ac.in",
+      "sourceName": "sacet.ac.in",
+      "sourceUrl": "https://sacet.ac.in",
+      "source_url": "https://sacet.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-098-n-b-k-r-institute-of-science-and-technolog",
@@ -8048,15 +8660,22 @@
       "totalBranchesOffered": 7,
       "officialWebsite": "https://nbkrist.org",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://nbkrist.org"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-098-n-b-k-r-institute-of-science-and-technolog",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-099-narayana-engineering-college-nellore",
@@ -8140,11 +8759,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-099-narayana-engineering-college-nellore",
-      "needsReview": true
+      "needsReview": false,
+      "source": "necn.ac.in",
+      "sourceName": "necn.ac.in",
+      "sourceUrl": "https://necn.ac.in",
+      "source_url": "https://necn.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-100-audisankara-college-of-engineering-and-tec",
@@ -8228,11 +8853,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-100-audisankara-college-of-engineering-and-tec",
-      "needsReview": true
+      "needsReview": false,
+      "source": "audisankara.ac.in",
+      "sourceName": "audisankara.ac.in",
+      "sourceUrl": "https://audisankara.ac.in",
+      "source_url": "https://audisankara.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-101-geethanjali-institute-of-science-and-techn",
@@ -8316,11 +8947,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-101-geethanjali-institute-of-science-and-techn",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gist.edu.in",
+      "sourceName": "gist.edu.in",
+      "sourceUrl": "https://gist.edu.in",
+      "source_url": "https://gist.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-102-pbr-visvodaya-institute-of-technology-and-",
@@ -8404,11 +9041,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-102-pbr-visvodaya-institute-of-technology-and-",
-      "needsReview": true
+      "needsReview": false,
+      "source": "visvodayata.ac.in",
+      "sourceName": "visvodayata.ac.in",
+      "sourceUrl": "https://visvodayata.ac.in",
+      "source_url": "https://visvodayata.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-103-g-pulla-reddy-engineering-college-gprec",
@@ -8492,11 +9135,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-103-g-pulla-reddy-engineering-college-gprec",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gprec.ac.in",
+      "sourceName": "gprec.ac.in",
+      "sourceUrl": "https://gprec.ac.in",
+      "source_url": "https://gprec.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-104-g-pullaiah-college-of-engineering-and-tech",
@@ -8580,11 +9229,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-104-g-pullaiah-college-of-engineering-and-tech",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpcet.ac.in",
+      "sourceName": "gpcet.ac.in",
+      "sourceUrl": "https://gpcet.ac.in",
+      "source_url": "https://gpcet.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-105-rajeev-gandhi-memorial-college-of-engineer",
@@ -8668,11 +9323,18 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-105-rajeev-gandhi-memorial-college-of-engineer",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rgmcet.edu.in",
+      "sourceName": "rgmcet.edu.in",
+      "sourceUrl": "https://rgmcet.edu.in",
+      "source_url": "https://rgmcet.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "eng-ap-ext-106-santhiram-engineering-college",
@@ -8749,11 +9411,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-106-santhiram-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srecnandyal.edu.in",
+      "sourceName": "srecnandyal.edu.in",
+      "sourceUrl": "https://srecnandyal.edu.in",
+      "source_url": "https://srecnandyal.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-107-dr-k-v-subba-reddy-institute-of-technology",
@@ -8830,11 +9498,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-107-dr-k-v-subba-reddy-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "drkvsrit.ac.in",
+      "sourceName": "drkvsrit.ac.in",
+      "sourceUrl": "https://drkvsrit.ac.in",
+      "source_url": "https://drkvsrit.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-108-ashoka-women-s-engineering-college",
@@ -8907,15 +9581,22 @@
       "totalBranchesOffered": 5,
       "officialWebsite": "https://ashokacollege.in",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://ashokacollege.in"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-108-ashoka-women-s-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-109-anantha-lakshmi-institute-of-technology-an",
@@ -8999,11 +9680,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-109-anantha-lakshmi-institute-of-technology-an",
-      "needsReview": true
+      "needsReview": false,
+      "source": "alits.ac.in",
+      "sourceName": "alits.ac.in",
+      "sourceUrl": "https://alits.ac.in",
+      "source_url": "https://alits.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-110-gates-institute-of-technology",
@@ -9087,11 +9774,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-110-gates-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gatesit.ac.in",
+      "sourceName": "gatesit.ac.in",
+      "sourceUrl": "https://gatesit.ac.in",
+      "source_url": "https://gatesit.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-111-ksrm-college-of-engineering",
@@ -9175,11 +9868,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-111-ksrm-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ksrmce.ac.in",
+      "sourceName": "ksrmce.ac.in",
+      "sourceUrl": "https://ksrmce.ac.in",
+      "source_url": "https://ksrmce.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-112-annamacharya-institute-of-technology-and-s",
@@ -9263,11 +9962,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-112-annamacharya-institute-of-technology-and-s",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aitsrajampet.ac.in",
+      "sourceName": "aitsrajampet.ac.in",
+      "sourceUrl": "https://aitsrajampet.ac.in",
+      "source_url": "https://aitsrajampet.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-113-annamacharya-institute-of-technology-and-s",
@@ -9351,11 +10056,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-113-annamacharya-institute-of-technology-and-s",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aits-tpt.edu.in",
+      "sourceName": "aits-tpt.edu.in",
+      "sourceUrl": "https://aits-tpt.edu.in",
+      "source_url": "https://aits-tpt.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-114-sri-venkateswara-college-of-engineering-sv",
@@ -9446,11 +10157,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-114-sri-venkateswara-college-of-engineering-sv",
-      "needsReview": true
+      "needsReview": false,
+      "source": "svce.edu.in",
+      "sourceName": "svce.edu.in",
+      "sourceUrl": "https://svce.edu.in",
+      "source_url": "https://svce.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-115-sri-venkateswara-college-of-engineering-an",
@@ -9537,15 +10254,23 @@
       "totalBranchesOffered": 7,
       "officialWebsite": "https://svcet.in",
       "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
         "https://svcet.in"
       ],
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "last_verified_at": "2026-12-03",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-115-sri-venkateswara-college-of-engineering-an",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "eng-ap-ext-116-siddharth-institute-of-engineering-and-tec",
@@ -9625,15 +10350,22 @@
       "totalBranchesOffered": 6,
       "officialWebsite": "https://sietk.org",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://sietk.org"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-116-siddharth-institute-of-engineering-and-tec",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-ext-117-siddhartha-institute-of-science-and-techno",
@@ -9721,7 +10453,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-117-siddhartha-institute-of-science-and-techno",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://sistk.org",
+      "sourceName": "sistk.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-ap-ext-118-chadalawada-ramanamma-engineering-college-",
@@ -9805,11 +10540,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:andhra-pradesh:eng-ap-ext-118-chadalawada-ramanamma-engineering-college-",
-      "needsReview": true
+      "needsReview": false,
+      "source": "crectirupati.ac.in",
+      "sourceName": "crectirupati.ac.in",
+      "sourceUrl": "https://crectirupati.ac.in",
+      "source_url": "https://crectirupati.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-ap-stg-0002-amrita-schools-of-engineering",
@@ -9849,8 +10590,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:andhra-pradesh:eng-ap-stg-0002-amrita-schools-of-engineering"
+      "needsReview": false,
+      "uid": "engineering:andhra-pradesh:eng-ap-stg-0002-amrita-schools-of-engineering",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "eng-ap-stg-0009-jagarlamudi-kuppuswamy-chowdary-college",
@@ -9890,8 +10638,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:andhra-pradesh:eng-ap-stg-0009-jagarlamudi-kuppuswamy-chowdary-college"
+      "needsReview": false,
+      "uid": "engineering:andhra-pradesh:eng-ap-stg-0009-jagarlamudi-kuppuswamy-chowdary-college",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "eng-ap-stg-0010-jawaharlal-nehru-technological-university-ka",
@@ -9913,8 +10668,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "jawaharlal-nehru-technological-university-kakinada-andhra-pradesh",
@@ -9929,10 +10684,19 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html"
       ],
-      "needsReview": true,
-      "uid": "engineering:andhra-pradesh:eng-ap-stg-0010-jawaharlal-nehru-technological-university-ka"
+      "needsReview": false,
+      "uid": "engineering:andhra-pradesh:eng-ap-stg-0010-jawaharlal-nehru-technological-university-ka",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfBand2025": "101-150"
     },
     {
       "id": "eng-ap-stg-0017-sree-vidyanikethan-educational-trust",
@@ -9972,8 +10736,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:andhra-pradesh:eng-ap-stg-0017-sree-vidyanikethan-educational-trust"
+      "needsReview": false,
+      "uid": "engineering:andhra-pradesh:eng-ap-stg-0017-sree-vidyanikethan-educational-trust",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

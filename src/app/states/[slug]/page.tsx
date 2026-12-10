@@ -38,13 +38,12 @@ export default function StatePage({ params }: { params: { slug: string } }) {
 
   const quickActions = [
     { label: 'View All Institutions', href: `/institutions?state=${encodedState}` },
-    { label: 'Engineering', href: `/colleges?state=${encodedState}` },
+    { label: 'Engineering', href: `/institutions?category=engineering&state=${encodedState}` },
     { label: 'Medical & Allied', href: `/medical-allied-health?state=${encodedState}` },
     { label: 'PU / +2 Colleges', href: `/puc-colleges?state=${encodedState}` },
     { label: 'State Exam Predictor', href: `/predictors?state=${encodedState}` },
     { label: 'Exam Predictor', href: `/predictors?state=${encodedState}` },
     { label: 'Admissions Calendar', href: `/calendar?state=${profile.slug}` },
-    { label: 'Document Checklist', href: `/documents?state=${profile.slug}` },
   ];
 
   return (

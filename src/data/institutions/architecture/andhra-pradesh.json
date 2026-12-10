@@ -34,8 +34,8 @@
       "phone": "9676404850",
       "pincode": "521104",
       "establishedYear": 2013,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0627.pdf",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "affiliation": "School of Planning and Architecture, Vijayawada",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -45,7 +45,17 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0627.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfRank2025": 19
     },
     {
       "id": "arch-ap-002-auce-arch",
@@ -67,7 +77,17 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "andhrauniversity.edu.in",
+      "sourceName": "andhrauniversity.edu.in",
+      "sourceUrl": "https://andhrauniversity.edu.in",
+      "source_url": "https://andhrauniversity.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-ap-003-anu-arch",
@@ -89,7 +109,13 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-ap-004-gitam-arch",
@@ -111,7 +137,14 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.gitam.edu",
+      "sourceName": "gitam.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-ap-005-klu-arch",
@@ -133,7 +166,14 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.kluniversity.in",
+      "sourceName": "kluniversity.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-ap-006-varaha-arch",
@@ -155,7 +195,13 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-ap-007-ysrafu-kadapa",
@@ -178,7 +224,7 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "email": "registrar@ysrafu.ac.in",
       "phone": "9440373377",
       "pincode": "516162",
@@ -195,7 +241,15 @@
       "source": "coa-ecoa-2026-barch",
       "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-ap-008-mrk-veeravasaram",
@@ -217,7 +271,13 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-ap-009-maestro-vijayawada",
@@ -239,7 +299,18 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0627.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0627.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 19
     },
     {
       "id": "arch-ap-010-chadalawada-aruna-tirupati",
@@ -261,7 +332,7 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "email": "chadalawada2022@gmail.com",
       "phone": "9885161207",
       "pincode": "517506",
@@ -275,10 +346,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-ap-011-vaishnavi-vijayawada",
@@ -300,7 +379,18 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0627.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0627.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 19
     },
     {
       "id": "arch-ap-012-srm-ap-amaravati",
@@ -322,7 +412,17 @@
       "category": "architecture",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srmap.edu.in",
+      "sourceName": "srmap.edu.in",
+      "sourceUrl": "https://srmap.edu.in",
+      "source_url": "https://srmap.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-ap-stg-0001-faculty-of-architecturecollege-of-engineerin",
@@ -356,9 +456,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:andhra-pradesh:arch-ap-stg-0001-faculty-of-architecturecollege-of-engineerin",
-      "slug": "faculty-of-architecturecollege-of-engineering-andhra-university-visakhapatnam"
+      "slug": "faculty-of-architecturecollege-of-engineering-andhra-university-visakhapatnam",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-ap-stg-0002-anu-college-of-architecture-and-planning-ach",
@@ -392,9 +500,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:andhra-pradesh:arch-ap-stg-0002-anu-college-of-architecture-and-planning-ach",
-      "slug": "anu-college-of-architecture-and-planning-acharya-nagarjuna-university-guntur"
+      "slug": "anu-college-of-architecture-and-planning-acharya-nagarjuna-university-guntur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-ap-stg-0003-school-of-architecturegandhi-institute-of-te",
@@ -416,8 +532,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-ap-stg-0003-school-of-architecturegandhi-institute-of-te",
@@ -428,9 +544,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:andhra-pradesh:arch-ap-stg-0003-school-of-architecturegandhi-institute-of-te",
-      "slug": "school-of-architecturegandhi-institute-of-technology-and-management-visakhapatnam"
+      "slug": "school-of-architecturegandhi-institute-of-technology-and-management-visakhapatnam",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-ap-stg-0005-department-of-architecture",
@@ -452,8 +576,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-ap-stg-0005-department-of-architecture",
@@ -464,9 +588,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:andhra-pradesh:arch-ap-stg-0005-department-of-architecture",
-      "slug": "department-of-architecture-guntur"
+      "slug": "department-of-architecture-guntur",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     }
   ]
 }

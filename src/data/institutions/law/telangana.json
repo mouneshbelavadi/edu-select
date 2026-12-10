@@ -29,9 +29,18 @@
       "website": "https://www.nalsar.ac.in/",
       "lat": 17.60444450378418,
       "lng": 78.54694366455078,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I2802231754",
-      "lastVerified": "2026-12-02T15:48:44.936312+00:00"
+      "source": "nalsar.ac.in",
+      "sourceUrl": "https://www.nalsar.ac.in",
+      "lastVerified": "2026-12-02T15:48:44.936312+00:00",
+      "sourceName": "nalsar.ac.in",
+      "source_url": "https://www.nalsar.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "law-ts-002-ou-college-of-law",
@@ -52,7 +61,17 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "osmania.ac.in",
+      "sourceName": "osmania.ac.in",
+      "sourceUrl": "https://osmania.ac.in",
+      "source_url": "https://osmania.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ts-003-ku-college-of-law",
@@ -73,7 +92,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-004-pendekanti-law",
@@ -95,7 +120,17 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "plchyd.ac.in",
+      "sourceName": "plchyd.ac.in",
+      "sourceUrl": "https://plchyd.ac.in",
+      "source_url": "https://plchyd.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ts-005-symbiosis-law-hyd",
@@ -116,7 +151,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-006-icfai-law-hyd",
@@ -137,7 +178,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-007-pg-law-basheerbagh",
@@ -157,7 +204,17 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "osmania.ac.in",
+      "sourceName": "osmania.ac.in",
+      "sourceUrl": "https://osmania.ac.in",
+      "source_url": "https://osmania.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ts-008-mgu-law-nalgonda",
@@ -176,7 +233,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-009-tu-law-nizamabad",
@@ -195,7 +258,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-010-su-law-karimnagar",
@@ -214,7 +283,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-011-pu-law-mahabubnagar",
@@ -233,7 +308,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-012-mahindra-law-hyd",
@@ -253,7 +334,17 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mahindrauniversity.edu.in",
+      "sourceName": "mahindrauniversity.edu.in",
+      "sourceUrl": "https://www.mahindrauniversity.edu.in",
+      "source_url": "https://www.mahindrauniversity.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ts-013-woxsen-law-sadashivpet",
@@ -273,7 +364,17 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "woxsen.edu.in",
+      "sourceName": "woxsen.edu.in",
+      "sourceUrl": "https://www.woxsen.edu.in",
+      "source_url": "https://www.woxsen.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ts-014-sultan-ul-uloom-law",
@@ -293,7 +394,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-015-prr-law-ameerpet",
@@ -313,7 +420,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-016-anantha-law-kukatpally",
@@ -333,7 +446,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-017-kvrr-law-hyderabad",
@@ -353,7 +472,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-018-mahatma-gandhi-law-hyderabad",
@@ -375,7 +500,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-019-adarsha-law-warangal",
@@ -395,7 +526,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-020-justice-kumarayya-karimnagar",
@@ -415,7 +552,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-021-bhaskar-law-moinabad",
@@ -435,7 +578,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-022-kims-law-karimnagar",
@@ -454,7 +603,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-023-ambedkar-law-baghlingampally",
@@ -475,7 +630,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-024-keshav-memorial-law",
@@ -494,7 +655,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-025-auroras-legal-sciences",
@@ -514,7 +681,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ts-026-pmr-law-lb-nagar",
@@ -534,7 +707,14 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://pmrlawcollege.in",
+      "sourceName": "pmrlawcollege.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-ts-027-mss-law-barkatpura",
@@ -553,7 +733,13 @@
       "category": "law",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     }
   ]
 }

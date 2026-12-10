@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "smu.edu.in",
+      "sourceName": "smu.edu.in",
+      "sourceUrl": "https://smu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-sk-2-srm-sikkim-mba",
@@ -60,7 +65,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srmus.ac.in",
+      "sourceName": "srmus.ac.in",
+      "sourceUrl": "https://srmus.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-sk-3-icfai-sikkim-mba",
@@ -88,7 +98,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iusikkim.edu.in",
+      "sourceName": "iusikkim.edu.in",
+      "sourceUrl": "https://iusikkim.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-sk-4-su-mba",
@@ -115,7 +130,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cus.ac.in",
+      "sourceName": "cus.ac.in",
+      "sourceUrl": "https://cus.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-sk-stg-0001-eiilm-university",
@@ -146,9 +166,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:sikkim:mba-sk-stg-0001-eiilm-university",
-      "slug": "eiilm-university-jorethang"
+      "slug": "eiilm-university-jorethang",
+      "source_url": "https://openalex.org/I4210090269",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

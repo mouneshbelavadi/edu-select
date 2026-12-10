@@ -31,7 +31,15 @@
       "lng": 78.34072875976562,
       "source": "openalex",
       "sourceUrl": "https://openalex.org/I122328836",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "source_url": "https://openalex.org/I122328836",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false
     },
     {
       "id": "mba-ts-002-uoh-sms",
@@ -51,7 +59,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-003-osmania-dbm",
@@ -71,7 +85,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "osmania.ac.in",
+      "sourceName": "osmania.ac.in",
+      "sourceUrl": "https://osmania.ac.in",
+      "source_url": "https://osmania.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-004-jntuh-sms",
@@ -90,7 +114,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-005-iit-hyderabad-em",
@@ -109,7 +139,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-006-ibs-hyderabad",
@@ -133,7 +169,15 @@
       "lng": 78.45478820800781,
       "source": "openalex",
       "sourceUrl": "https://openalex.org/I4210102611",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "source_url": "https://openalex.org/I4210102611",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false
     },
     {
       "id": "mba-ts-007-nit-warangal-som",
@@ -152,7 +196,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-008-kakatiya-univ-dbm",
@@ -171,7 +221,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-009-palamuru-univ-mba",
@@ -190,7 +246,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-010-mahatma-gandhi-univ-mba",
@@ -209,7 +271,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-011-telangana-univ-mba",
@@ -228,7 +296,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-012-satavahana-univ-mba",
@@ -247,7 +321,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-013-ipe-hyderabad",
@@ -268,7 +348,14 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.ipeindia.org",
+      "sourceName": "ipeindia.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-ts-014-imt-hyderabad",
@@ -289,7 +376,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "imthyderabad.edu.in",
+      "sourceName": "imthyderabad.edu.in",
+      "sourceUrl": "https://www.imthyderabad.edu.in",
+      "source_url": "https://www.imthyderabad.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-015-nmims-hyderabad",
@@ -308,7 +405,14 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://hyderabad.nmims.edu",
+      "sourceName": "hyderabad.nmims.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-ts-016-sibm-hyderabad",
@@ -327,7 +431,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-017-woxsen-sob",
@@ -348,7 +458,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "woxsen.edu.in",
+      "sourceName": "woxsen.edu.in",
+      "sourceUrl": "https://www.woxsen.edu.in",
+      "source_url": "https://www.woxsen.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-018-mahindra-univ-som",
@@ -367,7 +487,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mahindrauniversity.edu.in",
+      "sourceName": "mahindrauniversity.edu.in",
+      "sourceUrl": "https://www.mahindrauniversity.edu.in",
+      "source_url": "https://www.mahindrauniversity.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-019-cbit-hyderabad",
@@ -386,7 +516,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-020-vasavi-hyderabad",
@@ -405,7 +541,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-021-vnr-vjiet-hyderabad",
@@ -424,7 +566,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-022-vjim-hyderabad",
@@ -446,9 +594,18 @@
       "website": "https://vjim.edu.in",
       "lat": 17.38405,
       "lng": 78.45636,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I2801452159",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "source": "vjim.edu.in",
+      "sourceUrl": "https://vjim.edu.in",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "sourceName": "vjim.edu.in",
+      "source_url": "https://vjim.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-023-vvism-hyderabad",
@@ -468,7 +625,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-024-ssim-secunderabad",
@@ -488,7 +655,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-025-pendekanti-pim",
@@ -507,7 +680,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pimhyd.ac.in",
+      "sourceName": "pimhyd.ac.in",
+      "sourceUrl": "https://pimhyd.ac.in",
+      "source_url": "https://pimhyd.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-026-badruka-pg-centre",
@@ -526,7 +709,14 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://badruka.com",
+      "sourceName": "badruka.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-ts-027-loyola-academy-mba",
@@ -545,7 +735,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-028-auroras-pg-ramanthapur",
@@ -564,7 +760,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-029-anwarul-uloom-cbm",
@@ -583,7 +785,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-030-st-josephs-king-koti-mba",
@@ -602,7 +810,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "josephscollege.ac.in",
+      "sourceName": "josephscollege.ac.in",
+      "sourceUrl": "https://josephscollege.ac.in",
+      "source_url": "https://josephscollege.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-031-mvsr-nadergul",
@@ -621,7 +839,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-032-griet-bachupally",
@@ -640,7 +864,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-033-cvr-ibrahimpatnam",
@@ -659,7 +893,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cvr.ac.in",
+      "sourceName": "cvr.ac.in",
+      "sourceUrl": "https://cvr.ac.in",
+      "source_url": "https://cvr.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-034-anurag-univ-mba",
@@ -678,7 +922,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "anurag.edu.in",
+      "sourceName": "anurag.edu.in",
+      "sourceUrl": "https://anurag.edu.in",
+      "source_url": "https://anurag.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-035-vardhaman-shamshabad",
@@ -697,7 +951,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-036-matrusri-saidabad",
@@ -716,7 +976,13 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "mba-ts-037-kits-warangal-mba",
@@ -735,7 +1001,18 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "mba-ts-038-bvrit-narsapur-mba",
@@ -754,7 +1031,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-039-malla-reddy-univ-mba",
@@ -773,7 +1060,17 @@
       "category": "mba",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mallareddyuniversity.ac.in",
+      "sourceName": "mallareddyuniversity.ac.in",
+      "sourceUrl": "https://mallareddyuniversity.ac.in",
+      "source_url": "https://mallareddyuniversity.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-stg-0001-national-academy-of-agricultural-research-ma",
@@ -795,8 +1092,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I174979866",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/ManagementRanking150.html",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-ts-stg-0001-national-academy-of-agricultural-research-ma",
@@ -804,9 +1101,18 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:telangana:mba-ts-stg-0001-national-academy-of-agricultural-research-ma",
-      "slug": "national-academy-of-agricultural-research-management-hyderabad"
+      "slug": "national-academy-of-agricultural-research-management-hyderabad",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking150.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfBand2025": "101-125"
     },
     {
       "id": "mba-ts-stg-0002-national-institute-of-plant-health-managemen",
@@ -837,9 +1143,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:telangana:mba-ts-stg-0002-national-institute-of-plant-health-managemen",
-      "slug": "national-institute-of-plant-health-management-hyderabad"
+      "slug": "national-institute-of-plant-health-management-hyderabad",
+      "source_url": "https://openalex.org/I4210086241",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-ts-stg-0004-vignan-s-institute-of-management-and-technol",
@@ -861,8 +1174,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405283258",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-ts-stg-0004-vignan-s-institute-of-management-and-technol",
@@ -870,9 +1183,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:telangana:mba-ts-stg-0004-vignan-s-institute-of-management-and-technol",
-      "slug": "vignan-s-institute-of-management-and-technology-for-women-kondapuram"
+      "slug": "vignan-s-institute-of-management-and-technology-for-women-kondapuram",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-ts-stg-0005-university-college-of-commerce-and-business-",
@@ -903,9 +1224,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:telangana:mba-ts-stg-0005-university-college-of-commerce-and-business-",
-      "slug": "university-college-of-commerce-and-business-management-hyderabad"
+      "slug": "university-college-of-commerce-and-business-management-hyderabad",
+      "source_url": "https://openalex.org/I4210164005",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-ts-stg-0006-deccan-school-of-hospital-management",
@@ -936,9 +1264,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:telangana:mba-ts-stg-0006-deccan-school-of-hospital-management",
-      "slug": "deccan-school-of-hospital-management-hyderabad"
+      "slug": "deccan-school-of-hospital-management-hyderabad",
+      "source_url": "https://openalex.org/I4210157863",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-ts-stg-0007-association-of-management-development-instit",
@@ -969,9 +1304,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:telangana:mba-ts-stg-0007-association-of-management-development-instit",
-      "slug": "association-of-management-development-institutions-in-south-asia-hyderabad"
+      "slug": "association-of-management-development-institutions-in-south-asia-hyderabad",
+      "source_url": "https://openalex.org/I4210107197",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-ts-stg-0010-woxsen-school-of-business",
@@ -993,8 +1335,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I3131870445",
+      "source": "woxsen.edu.in",
+      "sourceUrl": "https://woxsen.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-ts-stg-0010-woxsen-school-of-business",
@@ -1002,9 +1344,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:telangana:mba-ts-stg-0010-woxsen-school-of-business",
-      "slug": "woxsen-school-of-business-hyderabad"
+      "slug": "woxsen-school-of-business-hyderabad",
+      "sourceName": "woxsen.edu.in",
+      "source_url": "https://woxsen.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

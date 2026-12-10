@@ -26,7 +26,17 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-001-nuals",
       "slug": "the-national-university-of-advanced-legal-studies-nuals-kochi-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nuals.ac.in",
+      "sourceName": "nuals.ac.in",
+      "sourceUrl": "https://www.nuals.ac.in",
+      "source_url": "https://www.nuals.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-002-glcekm",
@@ -47,7 +57,17 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-002-glcekm",
       "slug": "government-law-college-ernakulam-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "glcekm.ac.in",
+      "sourceName": "glcekm.ac.in",
+      "sourceUrl": "https://glcekm.ac.in",
+      "source_url": "https://glcekm.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-003-glctvm",
@@ -68,7 +88,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-003-glctvm",
       "slug": "government-law-college-thiruvananthapuram-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "http://www.glctvm.ac.in",
+      "sourceName": "glctvm.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-kl-004-glctcr",
@@ -89,7 +116,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-004-glctcr",
       "slug": "government-law-college-thrissur-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://glcthrissur.com",
+      "sourceName": "glcthrissur.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-kl-005-glckkd",
@@ -109,7 +143,17 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-005-glckkd",
       "slug": "government-law-college-kozhikode-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source": "glckozhikode.ac.in",
+      "sourceName": "glckozhikode.ac.in",
+      "sourceUrl": "https://glckozhikode.ac.in",
+      "source_url": "https://glckozhikode.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-ext-006-kerala-law-academy",
@@ -134,7 +178,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-ext-006-kerala-law-academy",
       "slug": "kerala-law-academy-law-college-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-ext-007-markaz-law-college",
@@ -158,7 +209,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-ext-007-markaz-law-college",
       "slug": "markaz-law-college-karanthur-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://markazlawcollege.com",
+      "sourceName": "markazlawcollege.com",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-ext-008-nss-law-college",
@@ -175,13 +230,16 @@
       "officialWebsite": null,
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "status": "verified",
+      "status": "pending_verification",
       "category": "law",
       "state": "Kerala",
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-ext-008-nss-law-college",
       "slug": "nss-law-college-kottiyam-kollam",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified"
     },
     {
       "id": "law-kl-009-cusat-sls",
@@ -206,7 +264,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-009-cusat-sls",
       "slug": "school-of-legal-studies-sls-cusat-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sls.cusat.ac.in",
+      "sourceName": "sls.cusat.ac.in",
+      "sourceUrl": "https://sls.cusat.ac.in",
+      "source_url": "https://sls.cusat.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-010-silt-mgu",
@@ -230,7 +295,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-010-silt-mgu",
       "slug": "school-of-indian-legal-thought-silt-mahatma-gandhi-university-kottayam",
-      "needsReview": true
+      "needsReview": false,
+      "source": "silt.mgu.ac.in",
+      "sourceName": "silt.mgu.ac.in",
+      "sourceUrl": "https://silt.mgu.ac.in",
+      "source_url": "https://silt.mgu.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-011-kannur-sls",
@@ -253,7 +325,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-011-kannur-sls",
       "slug": "school-of-legal-studies-kannur-university-palayad-thalassery",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kannuruniversity.ac.in",
+      "sourceName": "kannuruniversity.ac.in",
+      "sourceUrl": "https://www.kannuruniversity.ac.in",
+      "source_url": "https://www.kannuruniversity.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-012-mgcl",
@@ -278,7 +357,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-012-mgcl",
       "slug": "mar-gregorios-college-of-law-nalanchira-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mgcl.ac.in",
+      "sourceName": "mgcl.ac.in",
+      "sourceUrl": "https://mgcl.ac.in",
+      "source_url": "https://mgcl.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-013-csicls",
@@ -301,7 +387,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-013-csicls",
       "slug": "csi-college-for-legal-studies-kanakkary-ettumanoor",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "http://csicls.org",
+      "sourceName": "csicls.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-014-mgcsiils",
@@ -327,7 +417,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-014-mgcsiils",
       "slug": "csi-institute-of-legal-studies-parassala-parassala",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.mgcsiils.com",
+      "sourceName": "mgcsiils.com",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-015-bsols",
@@ -352,7 +446,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-015-bsols",
       "slug": "bharata-mata-school-of-legal-studies-bsols-aluva-aluva",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bsols.edu.in",
+      "sourceName": "bsols.edu.in",
+      "sourceUrl": "https://bsols.edu.in",
+      "source_url": "https://bsols.edu.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-016-alameen",
@@ -375,7 +476,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-016-alameen",
       "slug": "al-ameen-law-college-shoranur-shoranur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "alameenlaw.edu.in",
+      "sourceName": "alameenlaw.edu.in",
+      "sourceUrl": "https://alameenlaw.edu.in",
+      "source_url": "https://alameenlaw.edu.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-017-nehru",
@@ -399,7 +507,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-017-nehru",
       "slug": "nehru-academy-of-law-lakkidi-palakkad",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://nal.net.in",
+      "sourceName": "nal.net.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-018-kmctlaw",
@@ -423,7 +535,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-018-kmctlaw",
       "slug": "kmct-law-college-kuttippuram-kuttippuram",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.kmctlawcollege.org",
+      "sourceName": "kmctlawcollege.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-019-mctlaw",
@@ -446,7 +562,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-019-mctlaw",
       "slug": "mct-college-of-legal-studies-melmuri-malappuram",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://mctlawcollege.org",
+      "sourceName": "mctlawcollege.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-020-sngcls",
@@ -471,7 +591,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-020-sngcls",
       "slug": "sree-narayana-guru-college-of-legal-studies-kollam-kollam",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://sngcls.in",
+      "sourceName": "sngcls.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-021-snlc-poothotta",
@@ -495,7 +619,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-021-snlc-poothotta",
       "slug": "sree-narayana-law-college-poothotta-poothotta",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://snlcpoothotta.org",
+      "sourceName": "snlcpoothotta.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-022-alazhar",
@@ -519,7 +647,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-022-alazhar",
       "slug": "al-azhar-law-college-thodupuzha-thodupuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aalc.ac.in",
+      "sourceName": "aalc.ac.in",
+      "sourceUrl": "https://aalc.ac.in",
+      "source_url": "https://aalc.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-023-csl-vengalloor",
@@ -543,7 +678,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-023-csl-vengalloor",
       "slug": "co-operative-school-of-law-vengalloor-thodupuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source": "csl.ac.in",
+      "sourceName": "csl.ac.in",
+      "sourceUrl": "https://www.csl.ac.in",
+      "source_url": "https://www.csl.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-024-bhavans-palsar",
@@ -565,7 +707,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-024-bhavans-palsar",
       "slug": "bhavan-s-n-a-palkhivala-academy-for-advanced-legal-studies-and-research-ramanattukara-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://bhavans-palsar.in",
+      "sourceName": "bhavans-palsar.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-025-ilahia",
@@ -588,7 +734,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-025-ilahia",
       "slug": "ilahia-law-college-muvattupuzha-muvattupuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.ilahialawcollege.com",
+      "sourceName": "ilahialawcollege.com",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-026-iglc",
@@ -611,7 +761,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-026-iglc",
       "slug": "indira-gandhi-law-college-kothamangalam-kothamangalam",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://iglc.in",
+      "sourceName": "iglc.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-027-kmmlaw",
@@ -634,7 +788,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-027-kmmlaw",
       "slug": "kmm-law-college-thrikkakara-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kmmlawcollege.edu.in",
+      "sourceName": "kmmlawcollege.edu.in",
+      "sourceUrl": "https://kmmlawcollege.edu.in",
+      "source_url": "https://kmmlawcollege.edu.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "law-kl-028-vrkelaw",
@@ -657,7 +818,11 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-028-vrkelaw",
       "slug": "v-r-krishnan-ezhuthachan-law-college-palakkad-palakkad",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://vrkrishnanezhuthachanlawcollege.com",
+      "sourceName": "vrkrishnanezhuthachanlawcollege.com",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "law-kl-029-imtlaw",
@@ -680,7 +845,14 @@
       "stateSlug": "kerala",
       "uid": "law:kerala:law-kl-029-imtlaw",
       "slug": "imt-law-college-perinthalmanna-perinthalmanna",
-      "needsReview": true
+      "needsReview": false,
+      "source": "imtlawcollege.ac.in",
+      "sourceName": "imtlawcollege.ac.in",
+      "sourceUrl": "https://imtlawcollege.ac.in",
+      "source_url": "https://imtlawcollege.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     }
   ]
 }

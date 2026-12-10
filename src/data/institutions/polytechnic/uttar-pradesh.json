@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "urise.up.gov.in",
+      "sourceName": "urise.up.gov.in",
+      "sourceUrl": "https://urise.up.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-up-02-gp-kanpur",
@@ -58,9 +63,11 @@
       "source_url": "https://gpkanpur.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gpkanpur.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-up-03-gp-gorakhpur",
@@ -87,7 +94,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpgorakhpur.ac.in",
+      "sourceName": "gpgorakhpur.ac.in",
+      "sourceUrl": "https://gpgorakhpur.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-up-04-gp-prayagraj",
@@ -111,9 +123,11 @@
       "source_url": "https://gpprayagraj.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gpprayagraj.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-up-05-ggp-varanasi",
@@ -139,7 +153,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ggpvaranasi.ac.in",
+      "sourceName": "ggpvaranasi.ac.in",
+      "sourceUrl": "https://ggpvaranasi.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-up-06-gp-ghaziabad",
@@ -166,7 +185,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpghaziabad.ac.in",
+      "sourceName": "gpghaziabad.ac.in",
+      "sourceUrl": "https://gpghaziabad.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-up-07-gp-agra",
@@ -192,7 +216,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpagra.ac.in",
+      "sourceName": "gpagra.ac.in",
+      "sourceUrl": "https://gpagra.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-up-stg-0001-indian-institute-of-technology-kanpur",
@@ -215,15 +244,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q782682",
+      "sourceUrl": "https://www.wikidata.org/entity/Q782682",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-up-stg-0001-indian-institute-of-technology-kanpur",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:uttar-pradesh:poly-up-stg-0001-indian-institute-of-technology-kanpur",
-      "slug": "indian-institute-of-technology-kanpur-uttar-pradesh"
+      "slug": "indian-institute-of-technology-kanpur-uttar-pradesh",
+      "source_url": "https://www.wikidata.org/entity/Q782682",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-up-stg-0002-indian-institute-of-technology-bhu-varanasi",
@@ -246,15 +282,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q3701750",
+      "sourceUrl": "https://www.wikidata.org/entity/Q3701750",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-up-stg-0002-indian-institute-of-technology-bhu-varanasi",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:uttar-pradesh:poly-up-stg-0002-indian-institute-of-technology-bhu-varanasi",
-      "slug": "indian-institute-of-technology-bhu-varanasi-uttar-pradesh"
+      "slug": "indian-institute-of-technology-bhu-varanasi-uttar-pradesh",
+      "source_url": "https://www.wikidata.org/entity/Q3701750",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-up-stg-0003-motilal-nehru-national-institute-of-technolo",
@@ -277,15 +320,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q2988778",
+      "sourceUrl": "https://www.wikidata.org/entity/Q2988778",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-up-stg-0003-motilal-nehru-national-institute-of-technolo",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:uttar-pradesh:poly-up-stg-0003-motilal-nehru-national-institute-of-technolo",
-      "slug": "motilal-nehru-national-institute-of-technology-allahabad-prayagraj-district"
+      "slug": "motilal-nehru-national-institute-of-technology-allahabad-prayagraj-district",
+      "source_url": "https://www.wikidata.org/entity/Q2988778",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-up-stg-0004-maharana-pratap-polytechnic-gorakhpur",
@@ -307,16 +357,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405253918",
+      "source": "mppolytechnic.ac.in",
+      "sourceUrl": "https://mppolytechnic.ac.in",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-up-stg-0004-maharana-pratap-polytechnic-gorakhpur",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:uttar-pradesh:poly-up-stg-0004-maharana-pratap-polytechnic-gorakhpur",
-      "slug": "maharana-pratap-polytechnic-gorakhpur-gorakhpur"
+      "slug": "maharana-pratap-polytechnic-gorakhpur-gorakhpur",
+      "sourceName": "mppolytechnic.ac.in",
+      "source_url": "https://mppolytechnic.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

@@ -109,12 +109,6 @@ export const metadata: Metadata = {
                   >
                     Dates
                   </Link>
-                  <Link
-                    href={`/documents?state=${highlightedProfile.slug}`}
-                    className="rounded-xl border border-blue-200 bg-white px-3 py-2 text-xs font-semibold text-blue-700 hover:bg-blue-50"
-                  >
-                    Checklist
-                  </Link>
                 </div>
               </div>
             )}

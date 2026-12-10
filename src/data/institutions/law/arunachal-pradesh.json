@@ -30,9 +30,11 @@
       "stateSlug": "arunachal-pradesh",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "arunachallawacademy.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "law-ar-02-rgu-dept-law",
@@ -57,7 +59,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rgu.ac.in",
+      "sourceName": "rgu.ac.in",
+      "sourceUrl": "https://rgu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

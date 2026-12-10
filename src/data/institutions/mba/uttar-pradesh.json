@@ -27,16 +27,16 @@
       "category": "mba",
       "state": "Uttar Pradesh",
       "stateSlug": "uttar-pradesh",
-      "source_url": "https://www.iiml.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8959.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "https://www.iiml.ac.in",
       "lat": 26.839279174804688,
       "lng": 80.92312622070312,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I91699865",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8959.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 5,
       "fieldSources": {
@@ -44,7 +44,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-up-02-iit-kanpur-doms",
@@ -68,7 +72,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iitk.ac.in",
+      "sourceName": "iitk.ac.in",
+      "sourceUrl": "https://iitk.ac.in/doms",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-03-ims-bhu-varanasi",
@@ -93,7 +102,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bhu.ac.in",
+      "sourceName": "bhu.ac.in",
+      "sourceUrl": "https://www.bhu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-04-imt-ghaziabad",
@@ -117,14 +131,17 @@
       "source_url": "https://www.imt.edu",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
       "website": "https://www.imt.edu/",
       "lat": 28.66535,
       "lng": 77.43915,
       "source": "openalex",
       "sourceUrl": "https://openalex.org/I166533956",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "sourceName": "openalex",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "mba-up-05-bimtech-greater-noida",
@@ -150,7 +167,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bimtech.ac.in",
+      "sourceName": "bimtech.ac.in",
+      "sourceUrl": "https://www.bimtech.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-06-jaipuria-lucknow",
@@ -171,16 +193,16 @@
       "category": "mba",
       "state": "Uttar Pradesh",
       "stateSlug": "uttar-pradesh",
-      "source_url": "https://www.jaipuria.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-419.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "https://www.jaipuria.ac.in/",
       "lat": 28.579999923706055,
       "lng": 77.33000183105469,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I26771391",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-419.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 67,
       "fieldSources": {
@@ -188,7 +210,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-up-07-sharda-greater-noida",
@@ -212,7 +238,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sharda.ac.in",
+      "sourceName": "sharda.ac.in",
+      "sourceUrl": "https://www.sharda.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-stg-0004-g-l-bajaj-institute-of-technology-and-manage",
@@ -243,9 +274,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0004-g-l-bajaj-institute-of-technology-and-manage",
-      "slug": "g-l-bajaj-institute-of-technology-and-management-greater-noida-greater-noida"
+      "slug": "g-l-bajaj-institute-of-technology-and-management-greater-noida-greater-noida",
+      "source_url": "https://openalex.org/I4405263758",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-up-stg-0005-school-of-management-sciences-varanasi",
@@ -276,9 +314,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0005-school-of-management-sciences-varanasi",
-      "slug": "school-of-management-sciences-varanasi-varanasi"
+      "slug": "school-of-management-sciences-varanasi-varanasi",
+      "source_url": "https://openalex.org/I4405257256",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-up-stg-0006-shri-ramswaroop-memorial-college-of-engineer",
@@ -300,8 +345,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4387153023",
+      "source": "srmcem.ac.in",
+      "sourceUrl": "https://srmcem.ac.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-up-stg-0006-shri-ramswaroop-memorial-college-of-engineer",
@@ -309,9 +354,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0006-shri-ramswaroop-memorial-college-of-engineer",
-      "slug": "shri-ramswaroop-memorial-college-of-engineering-and-management-lucknow"
+      "slug": "shri-ramswaroop-memorial-college-of-engineering-and-management-lucknow",
+      "sourceName": "srmcem.ac.in",
+      "source_url": "https://srmcem.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-stg-0009-iftm-university",
@@ -333,8 +386,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I2801192375",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-up-stg-0009-iftm-university",
@@ -342,9 +395,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0009-iftm-university",
-      "slug": "iftm-university-mor-d-b-d"
+      "slug": "iftm-university-mor-d-b-d",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-stg-0010-ajay-kumar-garg-institute-of-management",
@@ -366,8 +427,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405253234",
+      "source": "akgim.edu.in",
+      "sourceUrl": "https://www.akgim.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-up-stg-0010-ajay-kumar-garg-institute-of-management",
@@ -375,9 +436,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0010-ajay-kumar-garg-institute-of-management",
-      "slug": "ajay-kumar-garg-institute-of-management-ghaziabad"
+      "slug": "ajay-kumar-garg-institute-of-management-ghaziabad",
+      "sourceName": "akgim.edu.in",
+      "source_url": "https://www.akgim.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-stg-0011-ims-ghaziabad",
@@ -399,8 +468,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405274630",
+      "source": "ims-ghaziabad.ac.in",
+      "sourceUrl": "https://www.ims-ghaziabad.ac.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-up-stg-0011-ims-ghaziabad",
@@ -408,9 +477,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0011-ims-ghaziabad",
-      "slug": "ims-ghaziabad-ghaziabad"
+      "slug": "ims-ghaziabad-ghaziabad",
+      "sourceName": "ims-ghaziabad.ac.in",
+      "source_url": "https://www.ims-ghaziabad.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-stg-0012-institute-of-professional-excellence-and-man",
@@ -432,8 +509,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405272474",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-up-stg-0012-institute-of-professional-excellence-and-man",
@@ -441,9 +518,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0012-institute-of-professional-excellence-and-man",
-      "slug": "institute-of-professional-excellence-and-management-ghaziabad-ghaziabad"
+      "slug": "institute-of-professional-excellence-and-management-ghaziabad-ghaziabad",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-stg-0014-range-management-society-of-india",
@@ -474,9 +559,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0014-range-management-society-of-india",
-      "slug": "range-management-society-of-india-jh-nsi"
+      "slug": "range-management-society-of-india-jh-nsi",
+      "source_url": "https://openalex.org/I4405266282",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-up-stg-0015-centre-for-science-development-and-media-stu",
@@ -507,9 +599,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0015-centre-for-science-development-and-media-stu",
-      "slug": "centre-for-science-development-and-media-studies-noida"
+      "slug": "centre-for-science-development-and-media-studies-noida",
+      "source_url": "https://openalex.org/I4210086520",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-up-stg-0016-fhrai-institute-of-hospitality-management",
@@ -540,9 +639,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0016-fhrai-institute-of-hospitality-management",
-      "slug": "fhrai-institute-of-hospitality-management-greater-noida"
+      "slug": "fhrai-institute-of-hospitality-management-greater-noida",
+      "source_url": "https://openalex.org/I4210089176",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-up-stg-0017-asian-business-school",
@@ -564,8 +670,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405270899",
+      "source": "abs.edu.in",
+      "sourceUrl": "https://abs.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-up-stg-0017-asian-business-school",
@@ -573,9 +679,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0017-asian-business-school",
-      "slug": "asian-business-school-noida"
+      "slug": "asian-business-school-noida",
+      "sourceName": "abs.edu.in",
+      "source_url": "https://abs.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-stg-0018-jaipuria-school-of-business-ghaziabad",
@@ -597,8 +711,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4401200381",
+      "source": "jsb.jaipuria.edu.in",
+      "sourceUrl": "https://jsb.jaipuria.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-up-stg-0018-jaipuria-school-of-business-ghaziabad",
@@ -606,9 +720,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0018-jaipuria-school-of-business-ghaziabad",
-      "slug": "jaipuria-school-of-business-ghaziabad-ghaziabad"
+      "slug": "jaipuria-school-of-business-ghaziabad-ghaziabad",
+      "sourceName": "jsb.jaipuria.edu.in",
+      "source_url": "https://jsb.jaipuria.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-up-stg-0019-asian-school-of-business",
@@ -630,8 +752,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405275363",
+      "source": "asb.edu.in",
+      "sourceUrl": "https://www.asb.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-up-stg-0019-asian-school-of-business",
@@ -639,9 +761,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:uttar-pradesh:mba-up-stg-0019-asian-school-of-business",
-      "slug": "asian-school-of-business-noida"
+      "slug": "asian-school-of-business-noida",
+      "sourceName": "asb.edu.in",
+      "source_url": "https://www.asb.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

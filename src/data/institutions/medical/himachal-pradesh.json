@@ -36,9 +36,13 @@
       "status": "verified",
       "establishedYear": 2020,
       "affiliation": "Autonomous",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "mcc.nic.in",
+      "sourceUrl": "https://mcc.nic.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "mcc.nic.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hp-02-igmc-shimla",
@@ -58,18 +62,18 @@
         "B.Sc. Nursing"
       ],
       "officialWebsite": "https://amruhp.ac.in",
-      "source_url": "https://www.nmc.org.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "category": "medical",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 1966,
       "affiliation": "Atal Medical and Research University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "HP/004/G/1",
       "fieldSources": {
@@ -77,7 +81,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:40.261167+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hp-03-drpgmc-tanda",
@@ -106,9 +114,13 @@
       "status": "verified",
       "establishedYear": 1996,
       "affiliation": "Atal Medical and Research University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "nmc.org.in",
+      "sourceUrl": "https://www.nmc.org.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "nmc.org.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hp-04-slbsgmc-nerchowk",
@@ -137,9 +149,13 @@
       "status": "verified",
       "establishedYear": 2009,
       "affiliation": "Atal Medical and Research University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "nmc.org.in",
+      "sourceUrl": "https://www.nmc.org.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "nmc.org.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hp-05-rkgmc-hamirpur",
@@ -167,9 +183,13 @@
       "status": "verified",
       "establishedYear": 2018,
       "affiliation": "Atal Medical and Research University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "nmc.org.in",
+      "sourceUrl": "https://www.nmc.org.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "nmc.org.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hp-06-yspgmc-nahan",
@@ -197,9 +217,13 @@
       "status": "verified",
       "establishedYear": 2016,
       "affiliation": "Atal Medical and Research University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "nmc.org.in",
+      "sourceUrl": "https://www.nmc.org.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "nmc.org.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hp-07-jlngmc-chamba",
@@ -225,7 +249,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nmc.org.in",
+      "sourceName": "nmc.org.in",
+      "sourceUrl": "https://www.nmc.org.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hp-08-mmmch-solan",
@@ -248,16 +277,20 @@
       "category": "medical",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "source_url": "https://www.mmusolan.org",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2013,
       "affiliation": "Maharishi Markandeshwar University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hp-09-hpgdc-shimla",
@@ -279,12 +312,17 @@
       "category": "medical",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "source_url": "https://www.hpgdcshimla.org",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hp-10-hids-paonta",
@@ -306,12 +344,17 @@
       "category": "medical",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "source_url": "https://amruhp.ac.in",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hp-11-bhojia-dental-baddi",
@@ -333,12 +376,17 @@
       "category": "medical",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "source_url": "https://dental.bhojiamededu.com",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hp-12-gcp-rohru",
@@ -364,7 +412,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcprohru.ac.in",
+      "sourceName": "gcprohru.ac.in",
+      "sourceUrl": "https://gcprohru.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hp-13-shoolini-pharm",
@@ -390,9 +443,11 @@
       "source_url": "https://shooliniuniversity.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "shooliniuniversity.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "med-hp-14-coaps-jogindernagar",
@@ -416,9 +471,11 @@
       "source_url": "https://coapsjogindernagar.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "coapsjogindernagar.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "medical-official-3494155119da40bc3a",
@@ -448,7 +505,7 @@
       "stateSlug": "himachal-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "HP/003/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -462,7 +519,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:himachal-pradesh:medical-official-3494155119da40bc3a",
-      "slug": "government-medical-college-nahan-sirmour-h-p-hp"
+      "slug": "government-medical-college-nahan-sirmour-h-p-hp",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-4186e654b6d6b4699e",
@@ -492,7 +557,7 @@
       "stateSlug": "himachal-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-4186e654b6d6b4699e",
       "managementType": "Private",
       "course": "BHMS",
@@ -506,7 +571,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:himachal-pradesh:medical-official-4186e654b6d6b4699e",
-      "slug": "solan-homoeopathic-medical-college-and-hospital-barog-bye-pass-near-shoolini-filling-station-kumarahatti-173229-distt-solan-hp"
+      "slug": "solan-homoeopathic-medical-college-and-hospital-barog-bye-pass-near-shoolini-filling-station-kumarahatti-173229-distt-solan-hp",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-25db2b0d8fd2b60a65",
@@ -536,7 +609,7 @@
       "stateSlug": "himachal-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-25db2b0d8fd2b60a65",
       "managementType": "Private",
       "course": "BDS",
@@ -551,7 +624,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:himachal-pradesh:medical-official-25db2b0d8fd2b60a65",
-      "slug": "himachal-dental-college-sunder-nagar-hp"
+      "slug": "himachal-dental-college-sunder-nagar-hp",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-c369aef01534f94ec8",
@@ -581,7 +662,7 @@
       "stateSlug": "himachal-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-c369aef01534f94ec8",
       "managementType": "Government",
       "course": "BAMS",
@@ -595,7 +676,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:himachal-pradesh:medical-official-c369aef01534f94ec8",
-      "slug": "rajiv-gandhi-govt-post-graduate-ayurvedic-college-paprola-tehsil-baijnath-distt-kangra-176115-himachal-pradesh-kangra"
+      "slug": "rajiv-gandhi-govt-post-graduate-ayurvedic-college-paprola-tehsil-baijnath-distt-kangra-176115-himachal-pradesh-kangra",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-cac31a8c089f61737c",
@@ -625,7 +714,7 @@
       "stateSlug": "himachal-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-cac31a8c089f61737c",
       "managementType": "Private",
       "course": "BAMS",
@@ -639,7 +728,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:himachal-pradesh:medical-official-cac31a8c089f61737c",
-      "slug": "abhilashi-ayurvedic-college-and-research-institute-chail-chowk-teh-chachiot-mandi-175008-himachal-pradesh-mandi"
+      "slug": "abhilashi-ayurvedic-college-and-research-institute-chail-chowk-teh-chachiot-mandi-175008-himachal-pradesh-mandi",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-dc00240056b46846b3",
@@ -669,7 +766,7 @@
       "stateSlug": "himachal-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-dc00240056b46846b3",
       "managementType": "Private",
       "course": "BAMS",
@@ -683,7 +780,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:himachal-pradesh:medical-official-dc00240056b46846b3",
-      "slug": "shiva-ayurvedic-medical-college-and-hospital-village-luhanu-kanetain-p-o-chandpur-tehsil-sadar-distt-bilaspur-174004-himachal-pradesh-bilaspur"
+      "slug": "shiva-ayurvedic-medical-college-and-hospital-village-luhanu-kanetain-p-o-chandpur-tehsil-sadar-distt-bilaspur-174004-himachal-pradesh-bilaspur",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-40e0472a1fab4d5b14",
@@ -713,7 +818,7 @@
       "stateSlug": "himachal-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-40e0472a1fab4d5b14",
       "managementType": "Private",
       "course": "BAMS",
@@ -727,7 +832,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:himachal-pradesh:medical-official-40e0472a1fab4d5b14",
-      "slug": "awasthi-ayurvedic-medical-college-and-hospital-ward-no-09-nalagarh-distt-solan-himanchal-pradesh-nalagarh"
+      "slug": "awasthi-ayurvedic-medical-college-and-hospital-ward-no-09-nalagarh-distt-solan-himanchal-pradesh-nalagarh",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

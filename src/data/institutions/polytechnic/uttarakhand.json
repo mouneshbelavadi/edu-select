@@ -37,7 +37,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ubter.in",
+      "sourceName": "ubter.in",
+      "sourceUrl": "https://www.ubter.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-uk-02-ggp-dehradun",
@@ -66,7 +71,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ggpdehradun.ac.in",
+      "sourceName": "ggpdehradun.ac.in",
+      "sourceUrl": "https://ggpdehradun.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-uk-03-gp-kashipur",
@@ -95,9 +105,11 @@
       "source_url": "https://gpkashipur.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gpkashipur.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-uk-04-gp-nainital",
@@ -127,7 +139,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ubter.in",
+      "sourceName": "ubter.in",
+      "sourceUrl": "https://www.ubter.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-uk-05-gp-almora",
@@ -156,7 +173,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ubter.in",
+      "sourceName": "ubter.in",
+      "sourceUrl": "https://www.ubter.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-uk-06-gp-srinagar",
@@ -185,7 +207,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ubter.in",
+      "sourceName": "ubter.in",
+      "sourceUrl": "https://www.ubter.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-uk-07-gp-dwarahat",
@@ -214,7 +241,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ubter.in",
+      "sourceName": "ubter.in",
+      "sourceUrl": "https://www.ubter.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-uk-stg-0001-indian-institute-of-technology-roorkee",
@@ -236,16 +268,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q3366382",
+      "source": "iitr.ac.in",
+      "sourceUrl": "https://www.iitr.ac.in",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-uk-stg-0001-indian-institute-of-technology-roorkee",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:uttarakhand:poly-uk-stg-0001-indian-institute-of-technology-roorkee",
-      "slug": "indian-institute-of-technology-roorkee-uttarakhand"
+      "slug": "indian-institute-of-technology-roorkee-uttarakhand",
+      "sourceName": "iitr.ac.in",
+      "source_url": "https://www.iitr.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "poly-uk-stg-0002-national-institute-of-technology-uttarakhand",
@@ -268,15 +308,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q17078114",
+      "sourceUrl": "https://www.wikidata.org/entity/Q17078114",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-uk-stg-0002-national-institute-of-technology-uttarakhand",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:uttarakhand:poly-uk-stg-0002-national-institute-of-technology-uttarakhand",
-      "slug": "national-institute-of-technology-uttarakhand-pauri-garhwal-district"
+      "slug": "national-institute-of-technology-uttarakhand-pauri-garhwal-district",
+      "source_url": "https://www.wikidata.org/entity/Q17078114",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

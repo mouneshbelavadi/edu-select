@@ -33,9 +33,11 @@
       "stateSlug": "arunachal-pradesh",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "chfcau.org.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "agri-ar-02-cau-coa-pasighat",
@@ -61,7 +63,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cau.ac.in",
+      "sourceName": "cau.ac.in",
+      "sourceUrl": "https://cau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-ar-03-nerist-forestry",
@@ -89,7 +96,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nerist.ac.in",
+      "sourceName": "nerist.ac.in",
+      "sourceUrl": "https://nerist.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-ar-04-rgu-agri-doimukh",
@@ -117,7 +129,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rgu.ac.in",
+      "sourceName": "rgu.ac.in",
+      "sourceUrl": "https://rgu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

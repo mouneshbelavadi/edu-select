@@ -32,7 +32,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "csvtu.ac.in",
+      "sourceName": "csvtu.ac.in",
+      "sourceUrl": "https://csvtu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-cg-02-upu-gp-durg",
@@ -59,7 +64,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "csvtu.ac.in",
+      "sourceName": "csvtu.ac.in",
+      "sourceUrl": "https://csvtu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-cg-03-gp-bilaspur",
@@ -85,7 +95,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolybsp.ac.in",
+      "sourceName": "govtpolybsp.ac.in",
+      "sourceUrl": "https://www.govtpolybsp.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-cg-04-ggp-bilaspur",
@@ -110,7 +125,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ggpbilaspur.ac.in",
+      "sourceName": "ggpbilaspur.ac.in",
+      "sourceUrl": "https://www.ggpbilaspur.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-cg-05-gp-jagdalpur",
@@ -136,7 +156,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcpjdp.ac.in",
+      "sourceName": "gcpjdp.ac.in",
+      "sourceUrl": "https://www.gcpjdp.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-cg-06-kgp-raigarh",
@@ -162,7 +187,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kgpraigarh.ac.in",
+      "sourceName": "kgpraigarh.ac.in",
+      "sourceUrl": "https://www.kgpraigarh.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-cg-stg-0001-national-institute-of-technology-raipur",
@@ -185,15 +215,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q12449999",
+      "sourceUrl": "https://www.wikidata.org/entity/Q12449999",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-cg-stg-0001-national-institute-of-technology-raipur",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:chhattisgarh:poly-cg-stg-0001-national-institute-of-technology-raipur",
-      "slug": "polytechnic-cg-national-institute-of-technology-raipur-raipur"
+      "slug": "polytechnic-cg-national-institute-of-technology-raipur-raipur",
+      "source_url": "https://www.wikidata.org/entity/Q12449999",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-cg-stg-0002-indian-institute-of-technology-bhilai",
@@ -216,15 +253,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q24884635",
+      "sourceUrl": "https://www.wikidata.org/entity/Q24884635",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-cg-stg-0002-indian-institute-of-technology-bhilai",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:chhattisgarh:poly-cg-stg-0002-indian-institute-of-technology-bhilai",
-      "slug": "indian-institute-of-technology-bhilai-durg-district"
+      "slug": "indian-institute-of-technology-bhilai-durg-district",
+      "source_url": "https://www.wikidata.org/entity/Q24884635",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

@@ -315,12 +315,6 @@ import { T } from '@/components/providers/LanguageProvider';
                 >
                   {activeStateName ? `${activeStateName} Admissions Guide` : 'Browse State Guides'}
                 </Link>
-                <Link
-                  href="/documents"
-                  className="px-4 py-2 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 text-xs font-semibold"
-                >
-                  Prepare Document Checklist
-                </Link>
               </div>
             </div>
           ) : (
@@ -398,10 +392,10 @@ import { T } from '@/components/providers/LanguageProvider';
               </div>
               <div className="flex flex-wrap items-center gap-2">
                 <Link
-                  href="/documents"
+                  href="/scholarships"
                   className="px-3.5 py-2 rounded-xl bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold hover:bg-blue-100"
                 >
-                  Document Checklist →
+                  Scholarships →
                 </Link>
                 <Link
                   href={stateFilter ? `/states/${stateFilter}` : '/states'}

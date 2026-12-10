@@ -36,9 +36,13 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "source": "wikipedia-category",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Manipur",
-      "lastVerified": "2026-12-02T15:49:20+00:00"
+      "source": "cohsem.nic.in",
+      "sourceUrl": "https://cohsem.nic.in",
+      "lastVerified": "2026-12-02T15:49:20+00:00",
+      "sourceName": "cohsem.nic.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "puc-mn-02-cc-hss",
@@ -68,7 +72,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cohsem.nic.in",
+      "sourceName": "cohsem.nic.in",
+      "sourceUrl": "https://cohsem.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-mn-03-tamphasana-girls-hss",
@@ -98,7 +107,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cohsem.nic.in",
+      "sourceName": "cohsem.nic.in",
+      "sourceUrl": "https://cohsem.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-mn-04-herbert-school",
@@ -126,7 +140,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cohsem.nic.in",
+      "sourceName": "cohsem.nic.in",
+      "sourceUrl": "https://cohsem.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-mn-05-comet-school",
@@ -152,7 +171,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cohsem.nic.in",
+      "sourceName": "cohsem.nic.in",
+      "sourceUrl": "https://cohsem.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

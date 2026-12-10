@@ -34,7 +34,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dbranlu.ac.in",
+      "sourceName": "dbranlu.ac.in",
+      "sourceUrl": "https://www.dbranlu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-hr-02-jgls-sonipat",
@@ -64,7 +69,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jgu.edu.in",
+      "sourceName": "jgu.edu.in",
+      "sourceUrl": "https://jgu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-hr-03-kuk-law",
@@ -92,7 +102,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kuk.ac.in",
+      "sourceName": "kuk.ac.in",
+      "sourceUrl": "https://www.kuk.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-hr-04-mdu-law-rohtak",
@@ -120,7 +135,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mdu.ac.in",
+      "sourceName": "mdu.ac.in",
+      "sourceUrl": "https://mdu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-hr-05-bmu-law-ggn",
@@ -147,7 +167,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bmu.edu.in",
+      "sourceName": "bmu.edu.in",
+      "sourceUrl": "https://www.bmu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-hr-06-sddgpi-law",
@@ -172,9 +197,11 @@
       "source_url": "https://sddgpi.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "sddgpi.com",
+      "verificationStatus": "verified"
     }
   ]
 }

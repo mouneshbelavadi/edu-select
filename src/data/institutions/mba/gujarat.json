@@ -31,8 +31,8 @@
       "website": "https://www.iima.ac.in",
       "lat": 23.025789260864258,
       "lng": 72.58727264404297,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I150870154",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8890.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 1,
       "fieldSources": {
@@ -40,7 +40,16 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8890.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-gj-002-mica",
@@ -60,7 +69,17 @@
       "stateSlug": "gujarat",
       "uid": "mba:gujarat:mba-gj-002-mica",
       "slug": "mica-ahmedabad-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mica.ac.in",
+      "sourceName": "mica.ac.in",
+      "sourceUrl": "https://www.mica.ac.in",
+      "source_url": "https://www.mica.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-gj-003-irma",
@@ -82,8 +101,8 @@
       "website": "https://www.irma.ac.in/",
       "lat": 22.55251,
       "lng": 72.9552,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I180801515",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-92.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 54,
       "fieldSources": {
@@ -91,7 +110,16 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-92.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-gj-004-nirma",
@@ -112,7 +140,17 @@
       "stateSlug": "gujarat",
       "uid": "mba:gujarat:mba-gj-004-nirma",
       "slug": "institute-of-management-nirma-university-imnu-ahmedabad-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "imnu.ac.in",
+      "sourceName": "imnu.ac.in",
+      "sourceUrl": "https://imnu.ac.in",
+      "source_url": "https://imnu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-gj-005-pdeu",
@@ -132,7 +170,17 @@
       "stateSlug": "gujarat",
       "uid": "mba:gujarat:mba-gj-005-pdeu",
       "slug": "school-of-management-formerly-spm-pandit-deendayal-energy-university-pdeu-gandhinagar",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pdeu.ac.in",
+      "sourceName": "pdeu.ac.in",
+      "sourceUrl": "https://www.pdeu.ac.in",
+      "source_url": "https://www.pdeu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-gj-006-bkschool",
@@ -151,7 +199,14 @@
       "stateSlug": "gujarat",
       "uid": "mba:gujarat:mba-gj-006-bkschool",
       "slug": "b-k-school-of-professional-and-management-studies-gujarat-university-ahmedabad-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.bkschool.org.in",
+      "sourceName": "bkschool.org.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-gj-007-msubaroda",
@@ -170,7 +225,17 @@
       "stateSlug": "gujarat",
       "uid": "mba:gujarat:mba-gj-007-msubaroda",
       "slug": "faculty-of-management-studies-the-maharaja-sayajirao-university-of-baroda-vadodara",
-      "needsReview": true
+      "needsReview": false,
+      "source": "msubaroda.ac.in",
+      "sourceName": "msubaroda.ac.in",
+      "sourceUrl": "https://www.msubaroda.ac.in",
+      "source_url": "https://www.msubaroda.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-gj-008-slims",
@@ -189,7 +254,14 @@
       "stateSlug": "gujarat",
       "uid": "mba:gujarat:mba-gj-008-slims",
       "slug": "som-lalit-institute-of-management-studies-slims-ahmedabad-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://mba.somlalit.org",
+      "sourceName": "mba.somlalit.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-gj-stg-0002-institute-of-infrastructure-technology-resea",
@@ -211,8 +283,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I3130511786",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-gj-stg-0002-institute-of-infrastructure-technology-resea",
@@ -220,9 +292,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:gujarat:mba-gj-stg-0002-institute-of-infrastructure-technology-resea",
-      "slug": "institute-of-infrastructure-technology-research-and-management-ahmedabad"
+      "slug": "institute-of-infrastructure-technology-research-and-management-ahmedabad",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-gj-stg-0004-international-institute-of-health-management",
@@ -244,8 +324,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4401200239",
+      "source": "iihmrdelhi.edu.in",
+      "sourceUrl": "https://www.iihmrdelhi.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-gj-stg-0004-international-institute-of-health-management",
@@ -253,9 +333,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:gujarat:mba-gj-stg-0004-international-institute-of-health-management",
-      "slug": "international-institute-of-health-management-research-delhi-dw-rka"
+      "slug": "international-institute-of-health-management-research-delhi-dw-rka",
+      "sourceName": "iihmrdelhi.edu.in",
+      "source_url": "https://www.iihmrdelhi.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-gj-stg-0005-urban-management-centre",
@@ -286,9 +374,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:gujarat:mba-gj-stg-0005-urban-management-centre",
-      "slug": "urban-management-centre-ahmedabad"
+      "slug": "urban-management-centre-ahmedabad",
+      "source_url": "https://openalex.org/I4210156757",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-gj-stg-0006-auro-university",
@@ -310,8 +405,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I3131412830",
+      "source": "aurouniversity.edu.in",
+      "sourceUrl": "https://aurouniversity.edu.in/",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-gj-stg-0006-auro-university",
@@ -319,9 +414,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:gujarat:mba-gj-stg-0006-auro-university",
-      "slug": "auro-university-surat"
+      "slug": "auro-university-surat",
+      "sourceName": "aurouniversity.edu.in",
+      "source_url": "https://aurouniversity.edu.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-gj-stg-0007-shanti-business-school",
@@ -352,9 +455,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:gujarat:mba-gj-stg-0007-shanti-business-school",
-      "slug": "shanti-business-school-ahmedabad"
+      "slug": "shanti-business-school-ahmedabad",
+      "source_url": "https://openalex.org/I4210089240",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-gj-stg-0008-xcellon-school-of-business",
@@ -385,9 +495,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:gujarat:mba-gj-stg-0008-xcellon-school-of-business",
-      "slug": "xcellon-school-of-business-ahmedabad"
+      "slug": "xcellon-school-of-business-ahmedabad",
+      "source_url": "https://openalex.org/I4210124164",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

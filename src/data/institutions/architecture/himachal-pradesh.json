@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nith.ac.in",
+      "sourceName": "nith.ac.in",
+      "sourceUrl": "https://nith.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-hp-02-apg-shimla",
@@ -59,7 +64,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "agu.edu.in",
+      "sourceName": "agu.edu.in",
+      "sourceUrl": "https://agu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-hp-03-chitkara-hp",
@@ -85,7 +95,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chitkarauniversity.edu.in",
+      "sourceName": "chitkarauniversity.edu.in",
+      "sourceUrl": "https://www.chitkarauniversity.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-hp-stg-0043-faculty-of-architecturenational-institute-of",
@@ -119,9 +134,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:himachal-pradesh:arch-hp-stg-0043-faculty-of-architecturenational-institute-of",
-      "slug": "faculty-of-architecturenational-institute-of-technology-deemed-university-hamirpur"
+      "slug": "faculty-of-architecturenational-institute-of-technology-deemed-university-hamirpur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-hp-stg-0044-rajiv-gandhi-government-engineering-college-",
@@ -157,7 +180,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:himachal-pradesh:arch-hp-stg-0044-rajiv-gandhi-government-engineering-college-",
       "slug": "rajiv-gandhi-government-engineering-college-kangra-at-nagrota-bagwan-kangra",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -167,7 +190,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

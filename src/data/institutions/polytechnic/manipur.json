@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mtu.ac.in",
+      "sourceName": "mtu.ac.in",
+      "sourceUrl": "https://mtu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-mn-02-cipet-csts-imphal",
@@ -58,7 +63,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cipet.gov.in",
+      "sourceName": "cipet.gov.in",
+      "sourceUrl": "https://cipet.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-mn-03-nielit-imphal",
@@ -83,7 +93,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nielit.gov.in",
+      "sourceName": "nielit.gov.in",
+      "sourceUrl": "https://nielit.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-mn-stg-0001-indian-institute-of-information-technology-m",
@@ -106,15 +121,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q24590289",
+      "sourceUrl": "https://www.wikidata.org/entity/Q24590289",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-mn-stg-0001-indian-institute-of-information-technology-m",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:manipur:poly-mn-stg-0001-indian-institute-of-information-technology-m",
-      "slug": "polytechnic-mn-indian-institute-of-information-technology-manipur-manipur"
+      "slug": "polytechnic-mn-indian-institute-of-information-technology-manipur-manipur",
+      "source_url": "https://www.wikidata.org/entity/Q24590289",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-mn-stg-0002-national-institute-of-technology-manipur",
@@ -137,15 +159,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q17078135",
+      "sourceUrl": "https://www.wikidata.org/entity/Q17078135",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-mn-stg-0002-national-institute-of-technology-manipur",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:manipur:poly-mn-stg-0002-national-institute-of-technology-manipur",
-      "slug": "national-institute-of-technology-manipur-imphal-west-district"
+      "slug": "national-institute-of-technology-manipur-imphal-west-district",
+      "source_url": "https://www.wikidata.org/entity/Q17078135",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

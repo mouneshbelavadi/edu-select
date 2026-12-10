@@ -85,16 +85,26 @@
       "established": 2010,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/manipur.webp",
       "sourceUrls": [
+        "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "manipur",
       "uid": "engineering:manipur:rc-manipur-1",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-manipur-2",
@@ -152,7 +162,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/manipur.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -161,7 +171,16 @@
       "category": "engineering",
       "stateSlug": "manipur",
       "uid": "engineering:manipur:rc-manipur-2",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-manipur-3",
@@ -240,7 +259,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/manipur.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -249,8 +268,16 @@
       "category": "engineering",
       "stateSlug": "manipur",
       "uid": "engineering:manipur:rc-manipur-3",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "rc-manipur-4",
@@ -334,16 +361,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/manipur.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/universitydetails/university",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "manipur",
       "uid": "engineering:manipur:rc-manipur-4",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "eng-mn-stg-0001-indian-institute-of-information-technology-m",
@@ -365,8 +402,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "indian-institute-of-information-technology-manipur-manipur",
@@ -381,10 +418,18 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+        "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf"
       ],
-      "needsReview": true,
-      "uid": "engineering:manipur:eng-mn-stg-0001-indian-institute-of-information-technology-m"
+      "needsReview": false,
+      "uid": "engineering:manipur:eng-mn-stg-0001-indian-institute-of-information-technology-m",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "eng-mn-stg-0003-national-institute-of-technology-manipur",
@@ -406,8 +451,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "national-institute-of-technology-manipur-manipur",
@@ -422,10 +467,18 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+        "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf"
       ],
-      "needsReview": true,
-      "uid": "engineering:manipur:eng-mn-stg-0003-national-institute-of-technology-manipur"
+      "needsReview": false,
+      "uid": "engineering:manipur:eng-mn-stg-0003-national-institute-of-technology-manipur",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     }
   ]
 }

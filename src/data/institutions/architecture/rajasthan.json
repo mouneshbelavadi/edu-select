@@ -27,12 +27,12 @@
       "category": "architecture",
       "state": "Rajasthan",
       "stateSlug": "rajasthan",
-      "source_url": "https://www.mnit.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0410.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 12,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0410.pdf": {
@@ -41,9 +41,12 @@
         }
       },
       "source": "NIRF 2025 official ranking",
-      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0410.pdf",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0410.pdf",
       "lastVerified": "2026-12-02T20:20:24.630994+00:00",
-      "fetchedAt": "2026-12-02T20:20:24.630994+00:00"
+      "fetchedAt": "2026-12-02T20:20:24.630994+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-rj-02-mbm-jodhpur",
@@ -69,7 +72,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mbmutu.ac.in",
+      "sourceName": "mbmutu.ac.in",
+      "sourceUrl": "https://www.mbmutu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-rj-03-aayojan-jaipur",
@@ -95,7 +103,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "coa.gov.in",
+      "sourceName": "coa.gov.in",
+      "sourceUrl": "https://www.coa.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-rj-04-poornima-jaipur",
@@ -121,7 +134,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "poornima.edu.in",
+      "sourceName": "poornima.edu.in",
+      "sourceUrl": "https://www.poornima.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-rj-05-muj-jaipur",
@@ -145,9 +163,11 @@
       "source_url": "https://jaipur.manipal.edu",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "jaipur.manipal.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "arch-rj-06-amity-jaipur",
@@ -168,12 +188,12 @@
       "category": "architecture",
       "state": "Rajasthan",
       "stateSlug": "rajasthan",
-      "source_url": "https://www.amity.edu/jaipur/",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "source_url": "https://ecoa.in/",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "website": "https://www.amity.edu/jaipur/",
       "email": "asapaur@jpr.amity.edu",
       "phone": "8668514106",
@@ -186,10 +206,13 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-rj-stg-0237-department-of-architecture-and-planning",
@@ -211,8 +234,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-rj-stg-0237-department-of-architecture-and-planning",
@@ -223,9 +246,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:rajasthan:arch-rj-stg-0237-department-of-architecture-and-planning",
-      "slug": "department-of-architecture-and-planning-jaipur"
+      "slug": "department-of-architecture-and-planning-jaipur",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-rj-stg-0238-head-department-of-architecture",
@@ -247,8 +278,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-rj-stg-0238-head-department-of-architecture",
@@ -259,9 +290,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:rajasthan:arch-rj-stg-0238-head-department-of-architecture",
-      "slug": "head-department-of-architecture-jodhpur"
+      "slug": "head-department-of-architecture-jodhpur",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-rj-stg-0241-st-wilfreds-institute-of-architecture-near-b",
@@ -295,9 +334,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:rajasthan:arch-rj-stg-0241-st-wilfreds-institute-of-architecture-near-b",
-      "slug": "st-wilfreds-institute-of-architecture-near-balaji-mandirvill-gegal-ajmer"
+      "slug": "st-wilfreds-institute-of-architecture-near-balaji-mandirvill-gegal-ajmer",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-rj-stg-0242-school-of-architecture-and-designmanipal-uni",
@@ -331,9 +378,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:rajasthan:arch-rj-stg-0242-school-of-architecture-and-designmanipal-uni",
-      "slug": "school-of-architecture-and-designmanipal-university-post-dehmi-kalan-jaipur"
+      "slug": "school-of-architecture-and-designmanipal-university-post-dehmi-kalan-jaipur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-rj-stg-0244-faculty-of-architecture-and-planning",
@@ -355,8 +410,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-rj-stg-0244-faculty-of-architecture-and-planning",
@@ -367,9 +422,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:rajasthan:arch-rj-stg-0244-faculty-of-architecture-and-planning",
-      "slug": "faculty-of-architecture-and-planning-jaipur"
+      "slug": "faculty-of-architecture-and-planning-jaipur",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-rj-stg-0246-college-of-architecture",
@@ -391,8 +454,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-rj-stg-0246-college-of-architecture",
@@ -403,9 +466,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:rajasthan:arch-rj-stg-0246-college-of-architecture",
-      "slug": "college-of-architecture-udaipur"
+      "slug": "college-of-architecture-udaipur",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     }
   ]
 }

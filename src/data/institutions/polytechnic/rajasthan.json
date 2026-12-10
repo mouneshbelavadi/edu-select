@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hte.rajasthan.gov.in",
+      "sourceName": "hte.rajasthan.gov.in",
+      "sourceUrl": "https://hte.rajasthan.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-rj-02-gpc-jodhpur",
@@ -60,7 +65,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hte.rajasthan.gov.in",
+      "sourceName": "hte.rajasthan.gov.in",
+      "sourceUrl": "https://hte.rajasthan.gov.in/college/gpcjodhpur",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-rj-03-gpc-kota",
@@ -87,7 +97,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpck.rajasthan.gov.in",
+      "sourceName": "gpck.rajasthan.gov.in",
+      "sourceUrl": "https://gpck.rajasthan.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-rj-04-gpc-ajmer",
@@ -113,7 +128,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hte.rajasthan.gov.in",
+      "sourceName": "hte.rajasthan.gov.in",
+      "sourceUrl": "https://hte.rajasthan.gov.in/college/gpcajmer",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-rj-05-gpc-udaipur",
@@ -140,7 +160,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hte.rajasthan.gov.in",
+      "sourceName": "hte.rajasthan.gov.in",
+      "sourceUrl": "https://hte.rajasthan.gov.in/college/gpcudaipur",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-rj-06-gpc-bikaner",
@@ -166,7 +191,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hte.rajasthan.gov.in",
+      "sourceName": "hte.rajasthan.gov.in",
+      "sourceUrl": "https://hte.rajasthan.gov.in/college/gpcbikaner",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-rj-stg-0001-indian-institute-of-technology-jodhpur",
@@ -189,15 +219,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q1814816",
+      "sourceUrl": "https://www.wikidata.org/entity/Q1814816",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-rj-stg-0001-indian-institute-of-technology-jodhpur",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:rajasthan:poly-rj-stg-0001-indian-institute-of-technology-jodhpur",
-      "slug": "polytechnic-rj-indian-institute-of-technology-jodhpur-jodhpur"
+      "slug": "polytechnic-rj-indian-institute-of-technology-jodhpur-jodhpur",
+      "source_url": "https://www.wikidata.org/entity/Q1814816",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

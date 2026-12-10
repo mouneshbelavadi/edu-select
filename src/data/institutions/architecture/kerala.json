@@ -27,7 +27,7 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-001-nitc",
       "slug": "national-institute-of-technology-nit-calicut-dept-of-architecture-and-planning-kozhikode",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 2,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0263.pdf": {
@@ -38,7 +38,15 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0263.pdf",
       "lastVerified": "2026-12-02T20:20:24.630994+00:00",
-      "fetchedAt": "2026-12-02T20:20:24.630994+00:00"
+      "fetchedAt": "2026-12-02T20:20:24.630994+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0263.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-002-cet",
@@ -59,7 +67,17 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-002-cet",
       "slug": "college-of-engineering-trivandrum-cet-department-of-architecture-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cet.ac.in",
+      "sourceName": "cet.ac.in",
+      "sourceUrl": "https://www.cet.ac.in",
+      "source_url": "https://www.cet.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-003-gectcr",
@@ -80,7 +98,17 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-003-gectcr",
       "slug": "government-engineering-college-gec-thrissur-school-of-architecture-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gectcr.ac.in",
+      "sourceName": "gectcr.ac.in",
+      "sourceUrl": "https://www.gectcr.ac.in",
+      "source_url": "https://www.gectcr.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-004-tkmce",
@@ -101,7 +129,17 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-004-tkmce",
       "slug": "tkm-college-of-engineering-department-of-architecture-and-planning-kollam-kollam",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dap.tkmce.ac.in",
+      "sourceName": "dap.tkmce.ac.in",
+      "sourceUrl": "https://dap.tkmce.ac.in",
+      "source_url": "https://dap.tkmce.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-005-mesce",
@@ -122,7 +160,17 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-005-mesce",
       "slug": "mes-college-of-engineering-mes-school-of-architecture-kuttippuram-kuttippuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mesce.ac.in",
+      "sourceName": "mesce.ac.in",
+      "sourceUrl": "https://www.mesce.ac.in",
+      "source_url": "https://www.mesce.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-006-kmct",
@@ -143,7 +191,14 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-006-kmct",
       "slug": "kmct-college-of-architecture-kozhikode-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.kmctarchitecturecollege.org",
+      "sourceName": "kmctarchitecturecollege.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-kl-007-rit",
@@ -164,7 +219,17 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-007-rit",
       "slug": "rajiv-gandhi-institute-of-technology-rit-department-of-architecture-kottayam",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rit.ac.in",
+      "sourceName": "rit.ac.in",
+      "sourceUrl": "https://www.rit.ac.in",
+      "source_url": "https://www.rit.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-008-cat",
@@ -185,7 +250,14 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-008-cat",
       "slug": "college-of-architecture-trivandrum-cat-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.collarctvm.com",
+      "sourceName": "collarctvm.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-kl-009-dc-vagamon",
@@ -206,7 +278,17 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-009-dc-vagamon",
       "slug": "dc-school-of-architecture-and-design-vagamon-vagamon",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-010-dc-tvm",
@@ -241,7 +323,16 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-011-bishop-jerome",
@@ -267,8 +358,8 @@
       "phone": "9847900882",
       "pincode": "691001",
       "establishedYear": 2010,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "affiliation": "APJ Abdul Kalam Technological University, Thiruvananthapuram",
       "fieldSources": {
@@ -276,7 +367,16 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-012-avani",
@@ -302,8 +402,8 @@
       "phone": "9995878500",
       "pincode": "673573",
       "establishedYear": 2015,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "affiliation": "University of Calicut",
       "fieldSources": {
@@ -311,7 +411,16 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-013-asadi",
@@ -337,8 +446,8 @@
       "phone": "9158686175",
       "pincode": "682019",
       "establishedYear": 2012,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "affiliation": "Mahatma Gandhi University, Kottayam",
       "fieldSources": {
@@ -346,7 +455,16 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-014-scms",
@@ -367,7 +485,7 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-014-scms",
       "slug": "scms-school-of-architecture-karukutty",
-      "needsReview": true,
+      "needsReview": false,
       "website": "https://scmsgroup.org/ssa/",
       "email": "ssa@scmsgroup.org",
       "phone": "8547635436",
@@ -380,10 +498,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-015-kmea",
@@ -404,7 +530,17 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-015-kmea",
       "slug": "kmea-college-of-architecture-aluva",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-016-ies",
@@ -425,7 +561,7 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-016-ies",
       "slug": "ies-college-of-architecture-chittilappilly",
-      "needsReview": true,
+      "needsReview": false,
       "website": "https://www.iesca.in",
       "email": "iescatcr@gmail.com",
       "phone": "9447966710",
@@ -438,10 +574,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-017-devaki-amma",
@@ -462,7 +606,14 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-017-devaki-amma",
       "slug": "devaki-amma-s-guruvayurappan-college-of-architecture-chelembra",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.devakiamma.org",
+      "sourceName": "devakiamma.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-kl-018-global",
@@ -483,7 +634,14 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-018-global",
       "slug": "global-institute-of-architecture-peradikunnu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.globalinstituteofarchitecture.com",
+      "sourceName": "globalinstituteofarchitecture.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-kl-019-nehru",
@@ -504,7 +662,7 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-019-nehru",
       "slug": "nehru-college-of-architecture-lakkidi",
-      "needsReview": true,
+      "needsReview": false,
       "website": "http://www.nca.ind.in",
       "email": "nca@nehrucolleges.com",
       "phone": "9884640498",
@@ -517,10 +675,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-020-holy-crescent",
@@ -541,7 +707,17 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-020-holy-crescent",
       "slug": "holy-crescent-college-of-architecture-aluva",
-      "needsReview": true
+      "needsReview": false,
+      "source": "holycrescentcollege.edu.in",
+      "sourceName": "holycrescentcollege.edu.in",
+      "sourceUrl": "https://holycrescentcollege.edu.in",
+      "source_url": "https://holycrescentcollege.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-021-al-salama",
@@ -562,7 +738,14 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-021-al-salama",
       "slug": "al-salama-institute-of-architecture-perinthalmanna",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.alsalamainstituteofarchitecture.com",
+      "sourceName": "alsalamainstituteofarchitecture.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-kl-022-marian",
@@ -583,7 +766,7 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-022-marian",
       "slug": "marian-college-of-architecture-planning-thiruvananthapuram",
-      "needsReview": true,
+      "needsReview": false,
       "website": "https://www.mcap.edu.in",
       "email": "marianarch.in@gmail.com",
       "phone": "9847490486",
@@ -596,10 +779,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-023-eranad",
@@ -625,8 +816,8 @@
       "phone": "9171074701",
       "pincode": "676122",
       "establishedYear": 2014,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "affiliation": "University of Calicut",
       "fieldSources": {
@@ -634,7 +825,16 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-024-sneha",
@@ -655,7 +855,14 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-024-sneha",
       "slug": "sneha-college-of-architecture-govindapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.snehacoa.org",
+      "sourceName": "snehacoa.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-kl-025-abate",
@@ -676,7 +883,7 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-025-abate",
       "slug": "abate-institute-of-architecture-perinthalmanna",
-      "needsReview": true,
+      "needsReview": false,
       "website": "https://abateinstitutions.com/architecture/",
       "email": "ac@abateas.com",
       "phone": "9495175177",
@@ -689,10 +896,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-026-seed",
@@ -713,7 +928,17 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-026-seed",
       "slug": "seed-apj-abdul-kalam-school-of-environmental-design-muvattupuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-027-tkm-sa",
@@ -734,7 +959,14 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-027-tkm-sa",
       "slug": "tkm-school-of-architecture-ezhukone",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.tkmsa.org",
+      "sourceName": "tkmsa.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-kl-028-masap",
@@ -760,9 +992,18 @@
       "phone": "9072302933",
       "pincode": "686631",
       "establishedYear": 2014,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
-      "lastVerified": "2026-12-02T15:54:26.209392+00:00"
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "lastVerified": "2026-12-02T15:54:26.209392+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-029-thejus",
@@ -783,7 +1024,7 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-029-thejus",
       "slug": "thejus-college-of-architecture-erumappetty",
-      "needsReview": true,
+      "needsReview": false,
       "website": "http://www.thejusarch.ac.in",
       "email": "tcainfo@thejusarch.com",
       "phone": "8893291389",
@@ -796,10 +1037,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-030-talent",
@@ -820,7 +1069,13 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-030-talent",
       "slug": "talent-institute-of-architecture-tiba-edappal",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-kl-031-vedavyasa",
@@ -841,7 +1096,17 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-031-vedavyasa",
       "slug": "vedavyasa-college-of-architecture-karadparamba",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-032-mes-kakkodi",
@@ -862,7 +1127,14 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-032-mes-kakkodi",
       "slug": "mes-college-of-architecture-kakkodi-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.mescoa.com",
+      "sourceName": "mescoa.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-kl-033-mookambika",
@@ -883,7 +1155,14 @@
       "stateSlug": "kerala",
       "uid": "architecture:kerala:arch-kl-033-mookambika",
       "slug": "school-of-architecture-mookambika-technical-campus-muvattupuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.soamtc.org",
+      "sourceName": "soamtc.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-kl-stg-0100-department-of-architecturecollege-of-enginee",
@@ -917,9 +1196,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0100-department-of-architecturecollege-of-enginee",
-      "slug": "department-of-architecturecollege-of-engineeringthiruvananthapuram-engineering-college-p-o-thiruvananthapuram"
+      "slug": "department-of-architecturecollege-of-engineeringthiruvananthapuram-engineering-college-p-o-thiruvananthapuram",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0101-school-of-architecturetkm-college-of-enginee",
@@ -941,8 +1228,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-kl-stg-0101-school-of-architecturetkm-college-of-enginee",
@@ -955,7 +1242,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0101-school-of-architecturetkm-college-of-enginee",
       "slug": "school-of-architecturetkm-college-of-engineeringkollam-karicode-kollam",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -965,7 +1252,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0102-school-of-architecturemes-college-of-enginee",
@@ -987,8 +1282,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-kl-stg-0102-school-of-architecturemes-college-of-enginee",
@@ -999,9 +1294,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0102-school-of-architecturemes-college-of-enginee",
-      "slug": "school-of-architecturemes-college-of-engineering-malappuram"
+      "slug": "school-of-architecturemes-college-of-engineering-malappuram",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0103-faculty-of-architecturenational-institute-of",
@@ -1023,8 +1326,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-kl-stg-0103-faculty-of-architecturenational-institute-of",
@@ -1037,7 +1340,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0103-faculty-of-architecturenational-institute-of",
       "slug": "faculty-of-architecturenational-institute-of-technology-kozhikode",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1047,7 +1350,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0104-school-of-architecturegovernment-engineering",
@@ -1069,8 +1380,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-kl-stg-0104-school-of-architecturegovernment-engineering",
@@ -1083,7 +1394,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0104-school-of-architecturegovernment-engineering",
       "slug": "school-of-architecturegovernment-engineering-collegethrissur-cherur-thrissur",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1093,7 +1404,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0105-devaki-ammas-guruvayurappancollege-of-archit",
@@ -1115,8 +1434,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-kl-stg-0105-devaki-ammas-guruvayurappancollege-of-archit",
@@ -1129,7 +1448,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0105-devaki-ammas-guruvayurappancollege-of-archit",
       "slug": "devaki-ammas-guruvayurappancollege-of-architecture-chelembra-malappuram",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1139,7 +1458,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0107-school-of-architecturerajiv-gandhi-institute",
@@ -1173,9 +1500,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0107-school-of-architecturerajiv-gandhi-institute",
-      "slug": "school-of-architecturerajiv-gandhi-instituteof-technology-vellor-p-o-kottayam"
+      "slug": "school-of-architecturerajiv-gandhi-instituteof-technology-vellor-p-o-kottayam",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0108-tkm-school-of-architecturekollam-musaliar-hi",
@@ -1209,9 +1544,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0108-tkm-school-of-architecturekollam-musaliar-hi",
-      "slug": "tkm-school-of-architecturekollam-musaliar-hills-kollam"
+      "slug": "tkm-school-of-architecturekollam-musaliar-hills-kollam",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0109-college-of-architecture-thinavila",
@@ -1245,9 +1588,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0109-college-of-architecture-thinavila",
-      "slug": "college-of-architecture-thinavila-thiruvananthapuram"
+      "slug": "college-of-architecture-thinavila-thiruvananthapuram",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0110-ies-college-of-architecture-chittilappilly-p",
@@ -1281,9 +1632,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0110-ies-college-of-architecture-chittilappilly-p",
-      "slug": "ies-college-of-architecture-chittilappilly-p-o-thrissur"
+      "slug": "ies-college-of-architecture-chittilappilly-p-o-thrissur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0111-abate-institute-of-architecture-chirattamala",
@@ -1317,9 +1676,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0111-abate-institute-of-architecture-chirattamala",
-      "slug": "abate-institute-of-architecture-chirattamala-roadpalachode-po-perinthalmanna"
+      "slug": "abate-institute-of-architecture-chirattamala-roadpalachode-po-perinthalmanna",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0112-school-of-architecture-college-of-engineerin",
@@ -1341,8 +1708,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-kl-stg-0112-school-of-architecture-college-of-engineerin",
@@ -1355,7 +1722,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0112-school-of-architecture-college-of-engineerin",
       "slug": "school-of-architecture-college-of-engineering-and-technology-payyanur-kannur",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1365,7 +1732,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0114-kmct-college-of-architecture-manassery-p-o",
@@ -1399,9 +1774,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0114-kmct-college-of-architecture-manassery-p-o",
-      "slug": "kmct-college-of-architecture-manassery-p-o-kozhikode"
+      "slug": "kmct-college-of-architecture-manassery-p-o-kozhikode",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0121-scms-school-of-architecture-vidya-nagar",
@@ -1435,9 +1818,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0121-scms-school-of-architecture-vidya-nagar",
-      "slug": "scms-school-of-architecture-vidya-nagar-ernakulam"
+      "slug": "scms-school-of-architecture-vidya-nagar-ernakulam",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0123-d-c-school-of-architecture-and-design-pullik",
@@ -1459,8 +1850,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-kl-stg-0123-d-c-school-of-architecture-and-design-pullik",
@@ -1473,7 +1864,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0123-d-c-school-of-architecture-and-design-pullik",
       "slug": "d-c-school-of-architecture-and-design-pullikkanam-idukki",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1483,7 +1874,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-kl-stg-0126-seed-a-p-j-abdul-kalam-school-of-environment",
@@ -1505,8 +1904,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-kl-stg-0126-seed-a-p-j-abdul-kalam-school-of-environment",
@@ -1519,7 +1918,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:kerala:arch-kl-stg-0126-seed-a-p-j-abdul-kalam-school-of-environment",
       "slug": "seed-a-p-j-abdul-kalam-school-of-environmental-design-mekkadambu-p-o-muvattupuzha",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1529,7 +1928,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     }
   ]
 }

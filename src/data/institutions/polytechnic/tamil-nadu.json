@@ -28,7 +28,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-002-gptc-coimbatore",
@@ -51,7 +57,14 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://gptccbe.co.in",
+      "sourceName": "gptccbe.co.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "poly-tn-003-gptc-madurai",
@@ -73,7 +86,14 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://tngptcmadurai.com",
+      "sourceName": "tngptcmadurai.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "poly-tn-004-gptc-trichy",
@@ -95,7 +115,14 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://gptctrichy.com",
+      "sourceName": "gptctrichy.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "poly-tn-005-tpevr-gptc-vellore",
@@ -117,7 +144,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-006-gptc-tirunelveli",
@@ -139,7 +172,14 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://gptctvl.org",
+      "sourceName": "gptctvl.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "poly-tn-007-gptc-thoothukudi",
@@ -161,7 +201,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-008-thiagarajar-poly-salem",
@@ -184,7 +230,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-009-wpt-chennai",
@@ -207,7 +259,14 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://wptchennai.com",
+      "sourceName": "wptchennai.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "poly-tn-010-gptc-women-cbe",
@@ -230,7 +289,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-011-gptc-women-madurai",
@@ -253,7 +318,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-012-bcm-gptc-women-ettayapuram",
@@ -276,7 +347,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-013-gptc-purasawalkam",
@@ -299,7 +376,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-014-gptc-rk-nagar",
@@ -322,7 +405,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-015-ipt-chennai",
@@ -341,7 +430,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-016-ict-chennai",
@@ -361,7 +456,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-017-ilt-chennai",
@@ -381,7 +482,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-018-itt-chennai",
@@ -400,7 +507,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-019-gptc-nagercoil",
@@ -423,7 +536,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-020-gptc-krishnagiri",
@@ -446,7 +565,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-021-gptc-dharmapuri",
@@ -469,7 +594,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-022-gptc-karur",
@@ -492,7 +623,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-023-gptc-perambalur",
@@ -515,7 +652,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-024-gptc-ariyalur",
@@ -538,7 +681,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-025-gptc-aranthangi",
@@ -561,7 +710,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-026-gptc-cheyyar",
@@ -584,7 +739,14 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://gptcheyyar.in",
+      "sourceName": "gptcheyyar.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "poly-tn-027-gptc-uthangarai",
@@ -607,7 +769,14 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://gptuthangarai.in",
+      "sourceName": "gptuthangarai.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "poly-tn-028-gptc-srirangam",
@@ -630,7 +799,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-029-gptc-melur",
@@ -653,7 +828,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-030-gptc-ooty",
@@ -676,7 +857,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-031-alagappa-poly-karaikudi",
@@ -699,7 +886,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-032-gptc-perundurai",
@@ -722,7 +915,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-033-gptc-tiruvarur",
@@ -745,7 +944,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-034-gptc-jolarpettai",
@@ -768,7 +973,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-035-gptc-arakandanallur",
@@ -791,7 +1002,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-036-gptc-sankarapuram",
@@ -814,7 +1031,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-037-murugappa-poly-chennai",
@@ -837,7 +1060,17 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "murugappapoly.ac.in",
+      "sourceName": "murugappapoly.ac.in",
+      "sourceUrl": "https://murugappapoly.ac.in",
+      "source_url": "https://murugappapoly.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-tn-038-psg-poly-coimbatore",
@@ -860,7 +1093,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-039-seshasayee-poly-trichy",
@@ -883,7 +1122,14 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://sittrichy.in",
+      "sourceName": "sittrichy.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "poly-tn-040-nachimuthu-poly-pollachi",
@@ -906,7 +1152,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-041-valivalam-desikar-poly",
@@ -929,7 +1181,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-042-cit-sandwich-poly-cbe",
@@ -952,7 +1210,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-043-srk-vidyalaya-poly-cbe",
@@ -975,7 +1239,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-044-pt-lee-poly-chennai",
@@ -998,7 +1268,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-045-rkm-poly-chennai",
@@ -1021,7 +1297,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-046-sakthi-poly-erode",
@@ -1044,7 +1326,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-047-pacr-poly-rajapalayam",
@@ -1067,7 +1355,13 @@
       "category": "polytechnic",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-tn-stg-0001-indian-institute-of-technology-madras",
@@ -1090,15 +1384,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q858662",
+      "sourceUrl": "https://www.wikidata.org/entity/Q858662",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-tn-stg-0001-indian-institute-of-technology-madras",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:tamil-nadu:poly-tn-stg-0001-indian-institute-of-technology-madras",
-      "slug": "indian-institute-of-technology-madras-chennai"
+      "slug": "indian-institute-of-technology-madras-chennai",
+      "source_url": "https://www.wikidata.org/entity/Q858662",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-tn-stg-0002-national-institute-of-technology-tiruchirapp",
@@ -1121,15 +1422,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q3521821",
+      "sourceUrl": "https://www.nitt.edu",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-tn-stg-0002-national-institute-of-technology-tiruchirapp",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:tamil-nadu:poly-tn-stg-0002-national-institute-of-technology-tiruchirapp",
-      "slug": "national-institute-of-technology-tiruchirappalli-tiruchirappalli-district"
+      "slug": "national-institute-of-technology-tiruchirappalli-tiruchirappalli-district",
+      "source_url": "https://www.nitt.edu",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-tn-stg-0003-central-polytechnic-chennai",
@@ -1151,16 +1459,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q5061688",
+      "source": "cptchennai.ac.in",
+      "sourceUrl": "https://cptchennai.ac.in/",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-tn-stg-0003-central-polytechnic-chennai",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:tamil-nadu:poly-tn-stg-0003-central-polytechnic-chennai",
-      "slug": "central-polytechnic-chennai-tharamani"
+      "slug": "central-polytechnic-chennai-tharamani",
+      "sourceName": "cptchennai.ac.in",
+      "source_url": "https://cptchennai.ac.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "poly-tn-stg-0004-hindusthan-institute-of-technology",
@@ -1182,16 +1498,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q28172780",
+      "source": "hit.edu.in",
+      "sourceUrl": "https://hit.edu.in/",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-tn-stg-0004-hindusthan-institute-of-technology",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:tamil-nadu:poly-tn-stg-0004-hindusthan-institute-of-technology",
-      "slug": "hindusthan-institute-of-technology-othakalmandapam"
+      "slug": "hindusthan-institute-of-technology-othakalmandapam",
+      "sourceName": "hit.edu.in",
+      "source_url": "https://hit.edu.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

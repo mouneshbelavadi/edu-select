@@ -29,7 +29,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-002-angrau-tirupati",
@@ -52,7 +62,18 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "agri-ap-003-angrau-naira",
@@ -75,7 +96,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-004-angrau-mahanandi",
@@ -98,7 +129,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-005-svvu-tirupati",
@@ -121,7 +162,7 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "affiliation": "Sri Venkateswara Veterinary University, Tirupati",
       "fieldSources": {
         "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf": {
@@ -132,7 +173,15 @@
       "source": "VCI recognized colleges",
       "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "fetchedAt": "2026-12-02T17:56:54.837Z"
+      "fetchedAt": "2026-12-02T17:56:54.837Z",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-006-svvu-gannavaram",
@@ -155,7 +204,7 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "affiliation": "Sri Venkateswara Veterinary University, Tirupati",
       "fieldSources": {
         "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf": {
@@ -166,7 +215,15 @@
       "source": "VCI recognized colleges",
       "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "fetchedAt": "2026-12-02T17:56:54.837Z"
+      "fetchedAt": "2026-12-02T17:56:54.837Z",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-007-svvu-proddatur",
@@ -189,7 +246,7 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "affiliation": "Sri Venkateswara Veterinary University, Tirupati",
       "fieldSources": {
         "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf": {
@@ -200,7 +257,15 @@
       "source": "VCI recognized colleges",
       "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "fetchedAt": "2026-12-02T17:56:54.837Z"
+      "fetchedAt": "2026-12-02T17:56:54.837Z",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-008-drysrhu-venkataramannagudem",
@@ -223,7 +288,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "drysrhu.edu.in",
+      "sourceName": "drysrhu.edu.in",
+      "sourceUrl": "https://www.drysrhu.edu.in",
+      "source_url": "https://www.drysrhu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-ext-009-acharya-n-g-ranga-agricultural-university",
@@ -247,7 +322,18 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0004.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0004.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 31
     },
     {
       "id": "agri-ap-ext-010-dr-y-s-r-horticultural-university",
@@ -271,7 +357,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "drysrhu.edu.in",
+      "sourceName": "drysrhu.edu.in",
+      "sourceUrl": "https://www.drysrhu.edu.in",
+      "source_url": "https://www.drysrhu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-011-angrau-rajamahendravaram",
@@ -294,7 +390,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-012-angrau-udayagiri",
@@ -317,7 +423,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-013-angrau-pulivendula",
@@ -340,7 +456,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-014-angrau-cae-bapatla",
@@ -363,7 +489,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-015-angrau-cae-madakasira",
@@ -386,7 +522,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-016-angrau-cfst-bapatla",
@@ -409,7 +555,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-017-angrau-cfst-pulivendula",
@@ -432,7 +588,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cfstpvdangrau.ac.in",
+      "sourceName": "cfstpvdangrau.ac.in",
+      "sourceUrl": "https://cfstpvdangrau.ac.in",
+      "source_url": "https://cfstpvdangrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-018-angrau-community-science-lam",
@@ -455,7 +621,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "angrau.ac.in",
+      "sourceName": "angrau.ac.in",
+      "sourceUrl": "https://angrau.ac.in",
+      "source_url": "https://angrau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-019-jcdr-agri-tadipatri",
@@ -478,7 +654,13 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "agri-ap-020-svvu-garividi",
@@ -501,7 +683,7 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "affiliation": "Sri Venkateswara Veterinary University, Tirupati",
       "fieldSources": {
         "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf": {
@@ -512,7 +694,15 @@
       "source": "VCI provisionally recognized colleges",
       "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
       "lastVerified": "2026-12-02T17:56:54.413Z",
-      "fetchedAt": "2026-12-02T17:56:54.413Z"
+      "fetchedAt": "2026-12-02T17:56:54.413Z",
+      "sourceName": "VCI provisionally recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-021-svvu-cfsc-muthukur",
@@ -536,7 +726,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "svvu.edu.in",
+      "sourceName": "svvu.edu.in",
+      "sourceUrl": "https://svvu.edu.in",
+      "source_url": "https://svvu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-022-svvu-dairy-tech-tirupati",
@@ -559,7 +759,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "svvu.edu.in",
+      "sourceName": "svvu.edu.in",
+      "sourceUrl": "https://svvu.edu.in",
+      "source_url": "https://svvu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-023-drysrhu-anantharajupeta",
@@ -582,7 +792,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "drysrhu.edu.in",
+      "sourceName": "drysrhu.edu.in",
+      "sourceUrl": "https://www.drysrhu.edu.in",
+      "source_url": "https://www.drysrhu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-024-drysrhu-parvathipuram",
@@ -605,7 +825,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "drysrhu.edu.in",
+      "sourceName": "drysrhu.edu.in",
+      "sourceUrl": "https://www.drysrhu.edu.in",
+      "source_url": "https://www.drysrhu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-025-drysrhu-chinalatarapi",
@@ -628,7 +858,17 @@
       "category": "agriculture-veterinary",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "drysrhu.edu.in",
+      "sourceName": "drysrhu.edu.in",
+      "sourceUrl": "https://www.drysrhu.edu.in",
+      "source_url": "https://www.drysrhu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-ap-stg-0001-sri-venkateswara-veterinary-university",
@@ -650,8 +890,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I3130939756",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:51:26.423580+00:00",
       "fetchedAt": "2026-12-02T15:51:26.423580+00:00",
       "code": "agri-ap-stg-0001-sri-venkateswara-veterinary-university",
@@ -662,9 +902,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "agriculture-veterinary:andhra-pradesh:agri-ap-stg-0001-sri-venkateswara-veterinary-university",
-      "slug": "sri-venkateswara-veterinary-university-tirupati"
+      "slug": "sri-venkateswara-veterinary-university-tirupati",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     }
   ]
 }

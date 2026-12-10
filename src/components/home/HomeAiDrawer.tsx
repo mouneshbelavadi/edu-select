@@ -3,6 +3,7 @@
 import React from 'react';
 import { usePathname } from 'next/navigation';
 import { SparklesIcon } from '@/components/ui/Icons';
+import { useCompareStore } from '@/lib/store/useCompareStore';
 
 import Link from 'next/link';
 
@@ -14,16 +15,26 @@ export function openHomeAiDrawer(question = '') {
 
 export const HomeAiDrawer: React.FC = () => {
   const pathname = usePathname();
+  const { selectedColleges } = useCompareStore();
 
   // Do not show the floating agent on admin portal or when already on AI counsellor page
   if (pathname && (pathname.startsWith('/admin') || pathname === '/ai-counsellor')) {
     return null;
   }
 
+  const compareBarVisible =
+    selectedColleges.length > 0 &&
+    !pathname?.startsWith('/admin') &&
+    !pathname?.startsWith('/medical-allied-health');
+
   return (
     <>
       {/* Floating Agent Button at Bottom-Right - Direct Link to AI Counsellor Page */}
-      <div className="fixed bottom-6 right-6 z-50 flex items-center group">
+      <div
+        className={`fixed right-6 z-50 flex items-center group transition-[bottom] duration-200 ${
+          compareBarVisible ? 'bottom-24 sm:bottom-20' : 'bottom-6'
+        }`}
+      >
         <Link
           href="/ai-counsellor"
           aria-label="Open AI Career Counsellor"

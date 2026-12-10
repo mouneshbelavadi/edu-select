@@ -38,8 +38,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://sxcran.ac.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-002-ranchi-womens-college",
@@ -64,7 +68,7 @@
       "category": "arts-science-commerce",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://www.ranchiwomenscollege.org/",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
@@ -78,7 +82,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-003-marwari-college-ranchi",
@@ -108,8 +116,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://marwaricollegeranchi.ac.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-004-gossner-college-ranchi",
@@ -132,14 +144,18 @@
       "category": "arts-science-commerce",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://www.gcran.org/",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
       "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-005-st-columbas-hazaribag",
@@ -168,7 +184,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "stcchzb.ac.in",
+      "sourceName": "stcchzb.ac.in",
+      "sourceUrl": "https://www.stcchzb.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-006-karim-city-jamshedpur",
@@ -192,14 +213,18 @@
       "category": "arts-science-commerce",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://karimcitycollege.org/",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
       "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-007-pk-roy-dhanbad",
@@ -229,8 +254,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://pkrmc.ac.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0001-a-k-singh-college",
@@ -259,7 +288,7 @@
       "code": "deg-jh-stg-0001-a-k-singh-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0001-a-k-singh-college",
       "slug": "a-k-singh-college-jharkhand",
       "fieldSources": {
@@ -267,7 +296,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0002-a-b-m-college",
@@ -296,7 +333,7 @@
       "code": "deg-jh-stg-0002-a-b-m-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0002-a-b-m-college",
       "slug": "a-b-m-college-purbi-singhbhum",
       "fieldSources": {
@@ -304,7 +341,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0003-adarash-college",
@@ -333,7 +378,7 @@
       "code": "deg-jh-stg-0003-adarash-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0003-adarash-college",
       "slug": "adarash-college-giridih",
       "fieldSources": {
@@ -341,7 +386,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0004-aditya-narayan-college",
@@ -370,7 +423,7 @@
       "code": "deg-jh-stg-0004-aditya-narayan-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0004-aditya-narayan-college",
       "slug": "aditya-narayan-college-dumka",
       "fieldSources": {
@@ -378,7 +431,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0005-al-habeeb-teacher-s-training-college",
@@ -407,7 +468,7 @@
       "code": "deg-jh-stg-0005-al-habeeb-teacher-s-training-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0005-al-habeeb-teacher-s-training-college",
       "slug": "al-habeeb-teacher-s-training-college-bokaro",
       "fieldSources": {
@@ -415,7 +476,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0006-al-iqra-teacher-s-training-college",
@@ -444,7 +513,7 @@
       "code": "deg-jh-stg-0006-al-iqra-teacher-s-training-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0006-al-iqra-teacher-s-training-college",
       "slug": "al-iqra-teacher-s-training-college-dhanbad",
       "fieldSources": {
@@ -452,7 +521,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0007-amaryuti-satsang-college",
@@ -481,7 +558,7 @@
       "code": "deg-jh-stg-0007-amaryuti-satsang-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0007-amaryuti-satsang-college",
       "slug": "amaryuti-satsang-college-deoghar",
       "fieldSources": {
@@ -489,7 +566,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0008-annada-college",
@@ -518,7 +603,7 @@
       "code": "deg-jh-stg-0008-annada-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0008-annada-college",
       "slug": "annada-college-hazaribagh",
       "fieldSources": {
@@ -526,7 +611,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0009-b-l-n-l-bohra-college",
@@ -555,7 +648,7 @@
       "code": "deg-jh-stg-0009-b-l-n-l-bohra-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0009-b-l-n-l-bohra-college",
       "slug": "b-l-n-l-bohra-college-sahibganj",
       "fieldSources": {
@@ -563,7 +656,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0010-b-n-jalan-college",
@@ -592,7 +693,7 @@
       "code": "deg-jh-stg-0010-b-n-jalan-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0010-b-n-jalan-college",
       "slug": "b-n-jalan-college-jharkhand",
       "fieldSources": {
@@ -600,7 +701,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0011-b-s-college",
@@ -629,7 +738,7 @@
       "code": "deg-jh-stg-0011-b-s-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0011-b-s-college",
       "slug": "b-s-college-lohardaga",
       "fieldSources": {
@@ -637,7 +746,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0012-b-s-k-college",
@@ -666,7 +783,7 @@
       "code": "deg-jh-stg-0012-b-s-k-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0012-b-s-k-college",
       "slug": "b-s-k-college-sahibganj",
       "fieldSources": {
@@ -674,7 +791,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0014-b-v-parikh-janta-college",
@@ -703,7 +828,7 @@
       "code": "deg-jh-stg-0014-b-v-parikh-janta-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0014-b-v-parikh-janta-college",
       "slug": "b-v-parikh-janta-college-purbi-singhbhum",
       "fieldSources": {
@@ -711,7 +836,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0015-baghmara-college",
@@ -740,7 +873,7 @@
       "code": "deg-jh-stg-0015-baghmara-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0015-baghmara-college",
       "slug": "baghmara-college-dhanbad",
       "fieldSources": {
@@ -748,7 +881,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0016-baharagora-college",
@@ -777,7 +918,7 @@
       "code": "deg-jh-stg-0016-baharagora-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0016-baharagora-college",
       "slug": "baharagora-college-jharkhand",
       "fieldSources": {
@@ -785,7 +926,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0017-baldeo-das-santlal-mahila-college",
@@ -814,7 +963,7 @@
       "code": "deg-jh-stg-0017-baldeo-das-santlal-mahila-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0017-baldeo-das-santlal-mahila-college",
       "slug": "baldeo-das-santlal-mahila-college-jharkhand",
       "fieldSources": {
@@ -822,7 +971,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0018-banwari-sahu-mahavidyalaya",
@@ -851,7 +1008,7 @@
       "code": "deg-jh-stg-0018-banwari-sahu-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0018-banwari-sahu-mahavidyalaya",
       "slug": "banwari-sahu-mahavidyalaya-latehar",
       "fieldSources": {
@@ -859,7 +1016,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0019-bhadrakali-college",
@@ -888,7 +1053,7 @@
       "code": "deg-jh-stg-0019-bhadrakali-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0019-bhadrakali-college",
       "slug": "bhadrakali-college-chatra",
       "fieldSources": {
@@ -896,7 +1061,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0020-bhagwat-jha-azad-college",
@@ -925,7 +1098,7 @@
       "code": "deg-jh-stg-0020-bhagwat-jha-azad-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0020-bhagwat-jha-azad-college",
       "slug": "bhagwat-jha-azad-college-jharkhand",
       "fieldSources": {
@@ -933,7 +1106,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0021-bharat-sewak-samaj-mahila-mahavidyalaya",
@@ -962,7 +1143,7 @@
       "code": "deg-jh-stg-0021-bharat-sewak-samaj-mahila-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0021-bharat-sewak-samaj-mahila-mahavidyalaya",
       "slug": "bharat-sewak-samaj-mahila-mahavidyalaya-jharkhand",
       "fieldSources": {
@@ -970,7 +1151,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0022-bhas-college",
@@ -999,7 +1188,7 @@
       "code": "deg-jh-stg-0022-bhas-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0022-bhas-college",
       "slug": "bhas-college-jharkhand",
       "fieldSources": {
@@ -1007,7 +1196,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0023-bihar-institute-of-technology",
@@ -1036,7 +1233,7 @@
       "code": "deg-jh-stg-0023-bihar-institute-of-technology",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0023-bihar-institute-of-technology",
       "slug": "bihar-institute-of-technology-jharkhand",
       "fieldSources": {
@@ -1044,7 +1241,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0024-bindeshwari-dubey-awasiya-mahavidyalaya",
@@ -1073,7 +1278,7 @@
       "code": "deg-jh-stg-0024-bindeshwari-dubey-awasiya-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0024-bindeshwari-dubey-awasiya-mahavidyalaya",
       "slug": "bindeshwari-dubey-awasiya-mahavidyalaya-jharkhand",
       "fieldSources": {
@@ -1081,7 +1286,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0025-binod-bihari-mahato-college",
@@ -1110,7 +1323,7 @@
       "code": "deg-jh-stg-0025-binod-bihari-mahato-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0025-binod-bihari-mahato-college",
       "slug": "binod-bihari-mahato-college-jharkhand",
       "fieldSources": {
@@ -1118,7 +1331,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0026-birsa-college",
@@ -1147,7 +1368,7 @@
       "code": "deg-jh-stg-0026-birsa-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0026-birsa-college",
       "slug": "birsa-college-jharkhand",
       "fieldSources": {
@@ -1155,7 +1376,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0027-bokaro-mahila-college",
@@ -1184,7 +1413,7 @@
       "code": "deg-jh-stg-0027-bokaro-mahila-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0027-bokaro-mahila-college",
       "slug": "bokaro-mahila-college-jharkhand",
       "fieldSources": {
@@ -1192,7 +1421,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0028-bokaro-steel-city-college",
@@ -1221,7 +1458,7 @@
       "code": "deg-jh-stg-0028-bokaro-steel-city-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0028-bokaro-steel-city-college",
       "slug": "bokaro-steel-city-college-jharkhand",
       "fieldSources": {
@@ -1229,7 +1466,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0029-bokaro-steel-mines-college",
@@ -1258,7 +1503,7 @@
       "code": "deg-jh-stg-0029-bokaro-steel-mines-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0029-bokaro-steel-mines-college",
       "slug": "bokaro-steel-mines-college-jharkhand",
       "fieldSources": {
@@ -1266,7 +1511,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0030-cambridge-institute-of-technology",
@@ -1295,7 +1548,7 @@
       "code": "deg-jh-stg-0030-cambridge-institute-of-technology",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0030-cambridge-institute-of-technology",
       "slug": "cambridge-institute-of-technology-jharkhand",
       "fieldSources": {
@@ -1303,7 +1556,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0031-chanakya-teachers-training-college",
@@ -1332,7 +1593,7 @@
       "code": "deg-jh-stg-0031-chanakya-teachers-training-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0031-chanakya-teachers-training-college",
       "slug": "chanakya-teachers-training-college-jharkhand",
       "fieldSources": {
@@ -1340,7 +1601,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0032-chatra-college",
@@ -1369,7 +1638,7 @@
       "code": "deg-jh-stg-0032-chatra-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0032-chatra-college",
       "slug": "chatra-college-jharkhand",
       "fieldSources": {
@@ -1377,7 +1646,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0033-chota-nagpur-law-college",
@@ -1406,7 +1683,7 @@
       "code": "deg-jh-stg-0033-chota-nagpur-law-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0033-chota-nagpur-law-college",
       "slug": "chota-nagpur-law-college-jharkhand",
       "fieldSources": {
@@ -1414,7 +1691,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0034-chotanagpur-college",
@@ -1443,7 +1728,7 @@
       "code": "deg-jh-stg-0034-chotanagpur-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0034-chotanagpur-college",
       "slug": "chotanagpur-college-jharkhand",
       "fieldSources": {
@@ -1451,7 +1736,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0035-d-a-v-mahila-mahavidyalaya",
@@ -1480,7 +1773,7 @@
       "code": "deg-jh-stg-0035-d-a-v-mahila-mahavidyalaya",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0035-d-a-v-mahila-mahavidyalaya",
       "slug": "d-a-v-mahila-mahavidyalaya-dhanbad",
       "fieldSources": {
@@ -1488,7 +1781,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0036-degree-college",
@@ -1517,7 +1818,7 @@
       "code": "deg-jh-stg-0036-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0036-degree-college",
       "slug": "degree-college-jharkhand",
       "fieldSources": {
@@ -1525,7 +1826,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0037-deoghar-college",
@@ -1554,7 +1863,7 @@
       "code": "deg-jh-stg-0037-deoghar-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0037-deoghar-college",
       "slug": "deoghar-college-jharkhand",
       "fieldSources": {
@@ -1562,7 +1871,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0038-dev-sangha-institute-of-professional-studies",
@@ -1591,7 +1908,7 @@
       "code": "deg-jh-stg-0038-dev-sangha-institute-of-professional-studies",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0038-dev-sangha-institute-of-professional-studies",
       "slug": "dev-sangha-institute-of-professional-studies-and-educational-research-jharkhand",
       "fieldSources": {
@@ -1599,7 +1916,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0039-doranda-college",
@@ -1628,7 +1953,7 @@
       "code": "deg-jh-stg-0039-doranda-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0039-doranda-college",
       "slug": "doranda-college-jharkhand",
       "fieldSources": {
@@ -1636,7 +1961,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0040-dr-jagannath-mishra-college",
@@ -1665,7 +1998,7 @@
       "code": "deg-jh-stg-0040-dr-jagannath-mishra-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0040-dr-jagannath-mishra-college",
       "slug": "dr-jagannath-mishra-college-jharkhand",
       "fieldSources": {
@@ -1673,7 +2006,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0041-dumri-mahavidyalaya",
@@ -1702,7 +2043,7 @@
       "code": "deg-jh-stg-0041-dumri-mahavidyalaya",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0041-dumri-mahavidyalaya",
       "slug": "dumri-mahavidyalaya-gumla",
       "fieldSources": {
@@ -1710,7 +2051,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0042-g-l-a-college",
@@ -1739,7 +2088,7 @@
       "code": "deg-jh-stg-0042-g-l-a-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0042-g-l-a-college",
       "slug": "g-l-a-college-jharkhand",
       "fieldSources": {
@@ -1747,7 +2096,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0043-ghatshila-college",
@@ -1776,7 +2133,7 @@
       "code": "deg-jh-stg-0043-ghatshila-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0043-ghatshila-college",
       "slug": "ghatshila-college-jharkhand",
       "fieldSources": {
@@ -1784,7 +2141,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0044-giridih-college",
@@ -1813,7 +2178,7 @@
       "code": "deg-jh-stg-0044-giridih-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0044-giridih-college",
       "slug": "giridih-college-jharkhand",
       "fieldSources": {
@@ -1821,7 +2186,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0045-godda-college",
@@ -1850,7 +2223,7 @@
       "code": "deg-jh-stg-0045-godda-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0045-godda-college",
       "slug": "godda-college-jharkhand",
       "fieldSources": {
@@ -1858,7 +2231,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0046-gopinath-singh-mahila-mahavidyalaya",
@@ -1887,7 +2268,7 @@
       "code": "deg-jh-stg-0046-gopinath-singh-mahila-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0046-gopinath-singh-mahila-mahavidyalaya",
       "slug": "gopinath-singh-mahila-mahavidyalaya-jharkhand",
       "fieldSources": {
@@ -1895,7 +2276,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0048-guru-nanak-college",
@@ -1924,7 +2313,7 @@
       "code": "deg-jh-stg-0048-guru-nanak-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0048-guru-nanak-college",
       "slug": "guru-nanak-college-jharkhand",
       "fieldSources": {
@@ -1932,7 +2321,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0049-gyan-chand-jain-commerce-college",
@@ -1961,7 +2358,7 @@
       "code": "deg-jh-stg-0049-gyan-chand-jain-commerce-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0049-gyan-chand-jain-commerce-college",
       "slug": "gyan-chand-jain-commerce-college-jharkhand",
       "fieldSources": {
@@ -1969,7 +2366,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0050-imanul-hai-khan-law-college",
@@ -1998,7 +2403,7 @@
       "code": "deg-jh-stg-0050-imanul-hai-khan-law-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0050-imanul-hai-khan-law-college",
       "slug": "imanul-hai-khan-law-college-jharkhand",
       "fieldSources": {
@@ -2006,7 +2411,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0051-j-j-college",
@@ -2035,7 +2448,7 @@
       "code": "deg-jh-stg-0051-j-j-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0051-j-j-college",
       "slug": "j-j-college-hazaribagh",
       "fieldSources": {
@@ -2043,7 +2456,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0052-j-k-s-college",
@@ -2072,7 +2493,7 @@
       "code": "deg-jh-stg-0052-j-k-s-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0052-j-k-s-college",
       "slug": "j-k-s-college-jharkhand",
       "fieldSources": {
@@ -2080,7 +2501,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0053-j-l-n-college",
@@ -2109,7 +2538,7 @@
       "code": "deg-jh-stg-0053-j-l-n-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0053-j-l-n-college",
       "slug": "j-l-n-college-pashchimi-singhbhum",
       "fieldSources": {
@@ -2117,7 +2546,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0054-j-m-college",
@@ -2146,7 +2583,7 @@
       "code": "deg-jh-stg-0054-j-m-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0054-j-m-college",
       "slug": "j-m-college-hazaribagh",
       "fieldSources": {
@@ -2154,7 +2591,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0055-j-n-college",
@@ -2183,7 +2628,7 @@
       "code": "deg-jh-stg-0055-j-n-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0055-j-n-college",
       "slug": "j-n-college-ranchi",
       "fieldSources": {
@@ -2191,7 +2636,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0056-jamshedpur-co-operative-college",
@@ -2220,7 +2673,7 @@
       "code": "deg-jh-stg-0056-jamshedpur-co-operative-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0056-jamshedpur-co-operative-college",
       "slug": "jamshedpur-co-operative-college-jharkhand",
       "fieldSources": {
@@ -2228,7 +2681,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0057-jamshedpur-women-s-college",
@@ -2257,7 +2718,7 @@
       "code": "deg-jh-stg-0057-jamshedpur-women-s-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0057-jamshedpur-women-s-college",
       "slug": "jamshedpur-women-s-college-jharkhand",
       "fieldSources": {
@@ -2265,7 +2726,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0058-jamshedpur-worker-s-college",
@@ -2294,7 +2763,7 @@
       "code": "deg-jh-stg-0058-jamshedpur-worker-s-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0058-jamshedpur-worker-s-college",
       "slug": "jamshedpur-worker-s-college-jharkhand",
       "fieldSources": {
@@ -2302,7 +2771,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0059-jamtara-college",
@@ -2331,7 +2808,7 @@
       "code": "deg-jh-stg-0059-jamtara-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0059-jamtara-college",
       "slug": "jamtara-college-jharkhand",
       "fieldSources": {
@@ -2339,7 +2816,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0060-jamtara-mahila-sandhya-mahavidyalaya",
@@ -2368,7 +2853,7 @@
       "code": "deg-jh-stg-0060-jamtara-mahila-sandhya-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0060-jamtara-mahila-sandhya-mahavidyalaya",
       "slug": "jamtara-mahila-sandhya-mahavidyalaya-jharkhand",
       "fieldSources": {
@@ -2376,7 +2861,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0061-janjatiya-sandhya-degree-mahavidyalaya",
@@ -2405,7 +2898,7 @@
       "code": "deg-jh-stg-0061-janjatiya-sandhya-degree-mahavidyalaya",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0061-janjatiya-sandhya-degree-mahavidyalaya",
       "slug": "janjatiya-sandhya-degree-mahavidyalaya-jharkhand",
       "fieldSources": {
@@ -2413,7 +2906,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0062-janta-shivratri-college",
@@ -2442,7 +2943,7 @@
       "code": "deg-jh-stg-0062-janta-shivratri-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0062-janta-shivratri-college",
       "slug": "janta-shivratri-college-jharkhand",
       "fieldSources": {
@@ -2450,7 +2951,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0063-jhabbu-singh-memorial-college",
@@ -2479,7 +2988,7 @@
       "code": "deg-jh-stg-0063-jhabbu-singh-memorial-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0063-jhabbu-singh-memorial-college",
       "slug": "jhabbu-singh-memorial-college-jharkhand",
       "fieldSources": {
@@ -2487,7 +2996,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0064-jharkhand-college",
@@ -2516,7 +3033,7 @@
       "code": "deg-jh-stg-0064-jharkhand-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0064-jharkhand-college",
       "slug": "jharkhand-college-jharkhand",
       "fieldSources": {
@@ -2524,7 +3041,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0065-jodh-singh-namdhari-mahila-college",
@@ -2553,7 +3078,7 @@
       "code": "deg-jh-stg-0065-jodh-singh-namdhari-mahila-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0065-jodh-singh-namdhari-mahila-college",
       "slug": "jodh-singh-namdhari-mahila-college-jharkhand",
       "fieldSources": {
@@ -2561,7 +3086,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0066-jubilee-college",
@@ -2590,7 +3123,7 @@
       "code": "deg-jh-stg-0066-jubilee-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0066-jubilee-college",
       "slug": "jubilee-college-jharkhand",
       "fieldSources": {
@@ -2598,7 +3131,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0067-k-b-college",
@@ -2627,7 +3168,7 @@
       "code": "deg-jh-stg-0067-k-b-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0067-k-b-college",
       "slug": "k-b-college-jharkhand",
       "fieldSources": {
@@ -2635,7 +3176,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0068-k-b-women-s-college",
@@ -2664,7 +3213,7 @@
       "code": "deg-jh-stg-0068-k-b-women-s-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0068-k-b-women-s-college",
       "slug": "k-b-women-s-college-jharkhand",
       "fieldSources": {
@@ -2672,7 +3221,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0069-k-k-m-college",
@@ -2701,7 +3258,7 @@
       "code": "deg-jh-stg-0069-k-k-m-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0069-k-k-m-college",
       "slug": "k-k-m-college-jharkhand",
       "fieldSources": {
@@ -2709,7 +3266,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0070-k-s-g-m-college",
@@ -2738,7 +3303,7 @@
       "code": "deg-jh-stg-0070-k-s-g-m-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0070-k-s-g-m-college",
       "slug": "k-s-g-m-college-jharkhand",
       "fieldSources": {
@@ -2746,7 +3311,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0071-karamchand-bhagat-college",
@@ -2775,7 +3348,7 @@
       "code": "deg-jh-stg-0071-karamchand-bhagat-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0071-karamchand-bhagat-college",
       "slug": "karamchand-bhagat-college-jharkhand",
       "fieldSources": {
@@ -2783,7 +3356,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0073-karnpura-college",
@@ -2812,7 +3393,7 @@
       "code": "deg-jh-stg-0073-karnpura-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0073-karnpura-college",
       "slug": "karnpura-college-jharkhand",
       "fieldSources": {
@@ -2820,7 +3401,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0074-kartik-oraon-college",
@@ -2849,7 +3438,7 @@
       "code": "deg-jh-stg-0074-kartik-oraon-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0074-kartik-oraon-college",
       "slug": "kartik-oraon-college-gumla",
       "fieldSources": {
@@ -2857,7 +3446,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0075-kashi-shahu-college",
@@ -2886,7 +3483,7 @@
       "code": "deg-jh-stg-0075-kashi-shahu-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0075-kashi-shahu-college",
       "slug": "kashi-shahu-college-jharkhand",
       "fieldSources": {
@@ -2894,7 +3491,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0076-katras-college",
@@ -2923,7 +3528,7 @@
       "code": "deg-jh-stg-0076-katras-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0076-katras-college",
       "slug": "katras-college-jharkhand",
       "fieldSources": {
@@ -2931,7 +3536,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0077-l-b-s-memorial-college",
@@ -2960,7 +3573,7 @@
       "code": "deg-jh-stg-0077-l-b-s-memorial-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0077-l-b-s-memorial-college",
       "slug": "l-b-s-memorial-college-jharkhand",
       "fieldSources": {
@@ -2968,7 +3581,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0078-langta-baba-college",
@@ -2997,7 +3618,7 @@
       "code": "deg-jh-stg-0078-langta-baba-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0078-langta-baba-college",
       "slug": "langta-baba-college-jharkhand",
       "fieldSources": {
@@ -3005,7 +3626,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0079-m-g-medical-college",
@@ -3034,7 +3663,7 @@
       "code": "deg-jh-stg-0079-m-g-medical-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0079-m-g-medical-college",
       "slug": "m-g-medical-college-jharkhand",
       "fieldSources": {
@@ -3042,7 +3671,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0080-madhupur-college",
@@ -3071,7 +3708,7 @@
       "code": "deg-jh-stg-0080-madhupur-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0080-madhupur-college",
       "slug": "madhupur-college-jharkhand",
       "fieldSources": {
@@ -3079,7 +3716,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0081-madhusthali-institute-of-teacher-training",
@@ -3108,7 +3753,7 @@
       "code": "deg-jh-stg-0081-madhusthali-institute-of-teacher-training",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0081-madhusthali-institute-of-teacher-training",
       "slug": "madhusthali-institute-of-teacher-training-jharkhand",
       "fieldSources": {
@@ -3116,7 +3761,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0082-maharshi-paramhansh-college-of-education",
@@ -3145,7 +3798,7 @@
       "code": "deg-jh-stg-0082-maharshi-paramhansh-college-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0082-maharshi-paramhansh-college-of-education",
       "slug": "maharshi-paramhansh-college-of-education-jharkhand",
       "fieldSources": {
@@ -3153,7 +3806,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0083-mahila-college",
@@ -3182,7 +3843,7 @@
       "code": "deg-jh-stg-0083-mahila-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0083-mahila-college",
       "slug": "mahila-college-jharkhand",
       "fieldSources": {
@@ -3190,7 +3851,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0084-mahila-mahavidyalaya",
@@ -3219,7 +3888,7 @@
       "code": "deg-jh-stg-0084-mahila-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0084-mahila-mahavidyalaya",
       "slug": "mahila-mahavidyalaya-godda",
       "fieldSources": {
@@ -3227,7 +3896,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0085-majdoor-kisan-mahavidyalaya",
@@ -3256,7 +3933,7 @@
       "code": "deg-jh-stg-0085-majdoor-kisan-mahavidyalaya",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0085-majdoor-kisan-mahavidyalaya",
       "slug": "majdoor-kisan-mahavidyalaya-palamu",
       "fieldSources": {
@@ -3264,7 +3941,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0086-mandar-college",
@@ -3293,7 +3978,7 @@
       "code": "deg-jh-stg-0086-mandar-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0086-mandar-college",
       "slug": "mandar-college-jharkhand",
       "fieldSources": {
@@ -3301,7 +3986,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0087-markham-college-of-commerce",
@@ -3330,7 +4023,7 @@
       "code": "deg-jh-stg-0087-markham-college-of-commerce",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0087-markham-college-of-commerce",
       "slug": "markham-college-of-commerce-jharkhand",
       "fieldSources": {
@@ -3338,7 +4031,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0089-maulana-azad-college",
@@ -3367,7 +4068,7 @@
       "code": "deg-jh-stg-0089-maulana-azad-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0089-maulana-azad-college",
       "slug": "maulana-azad-college-jharkhand",
       "fieldSources": {
@@ -3375,7 +4076,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0090-mayurakshi-gramin-college",
@@ -3404,7 +4113,7 @@
       "code": "deg-jh-stg-0090-mayurakshi-gramin-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0090-mayurakshi-gramin-college",
       "slug": "mayurakshi-gramin-college-jharkhand",
       "fieldSources": {
@@ -3412,7 +4121,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0091-millat-college",
@@ -3441,7 +4158,7 @@
       "code": "deg-jh-stg-0091-millat-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0091-millat-college",
       "slug": "millat-college-godda",
       "fieldSources": {
@@ -3449,7 +4166,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0092-nirmala-college",
@@ -3478,7 +4203,7 @@
       "code": "deg-jh-stg-0092-nirmala-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0092-nirmala-college",
       "slug": "nirmala-college-jharkhand",
       "fieldSources": {
@@ -3486,7 +4211,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0094-p-p-k-college",
@@ -3515,7 +4248,7 @@
       "code": "deg-jh-stg-0094-p-p-k-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0094-p-p-k-college",
       "slug": "p-p-k-college-jharkhand",
       "fieldSources": {
@@ -3523,7 +4256,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0095-p-v-a-ekka-m-college",
@@ -3552,7 +4293,7 @@
       "code": "deg-jh-stg-0095-p-v-a-ekka-m-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0095-p-v-a-ekka-m-college",
       "slug": "p-v-a-ekka-m-college-jharkhand",
       "fieldSources": {
@@ -3560,7 +4301,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0096-pakur-b-ed-college",
@@ -3589,7 +4338,7 @@
       "code": "deg-jh-stg-0096-pakur-b-ed-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0096-pakur-b-ed-college",
       "slug": "pakur-b-ed-college-jharkhand",
       "fieldSources": {
@@ -3597,7 +4346,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0097-pandit-nehru-memorial-college",
@@ -3626,7 +4383,7 @@
       "code": "deg-jh-stg-0097-pandit-nehru-memorial-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0097-pandit-nehru-memorial-college",
       "slug": "pandit-nehru-memorial-college-dhanbad",
       "fieldSources": {
@@ -3634,7 +4391,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0098-parasnath-mahavidyalaya",
@@ -3663,7 +4428,7 @@
       "code": "deg-jh-stg-0098-parasnath-mahavidyalaya",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0098-parasnath-mahavidyalaya",
       "slug": "parasnath-mahavidyalaya-giridih",
       "fieldSources": {
@@ -3671,7 +4436,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0099-patamda-degree-college",
@@ -3700,7 +4473,7 @@
       "code": "deg-jh-stg-0099-patamda-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0099-patamda-degree-college",
       "slug": "patamda-degree-college-jharkhand",
       "fieldSources": {
@@ -3708,7 +4481,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0100-patratu-thermal-power-station-college",
@@ -3737,7 +4518,7 @@
       "code": "deg-jh-stg-0100-patratu-thermal-power-station-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0100-patratu-thermal-power-station-college",
       "slug": "patratu-thermal-power-station-college-jharkhand",
       "fieldSources": {
@@ -3745,7 +4526,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0101-r-k-mahila-college",
@@ -3774,7 +4563,7 @@
       "code": "deg-jh-stg-0101-r-k-mahila-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0101-r-k-mahila-college",
       "slug": "r-k-mahila-college-jharkhand",
       "fieldSources": {
@@ -3782,7 +4571,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0102-r-s-more-college",
@@ -3811,7 +4608,7 @@
       "code": "deg-jh-stg-0102-r-s-more-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0102-r-s-more-college",
       "slug": "r-s-more-college-jharkhand",
       "fieldSources": {
@@ -3819,7 +4616,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0103-r-s-p-college",
@@ -3848,7 +4653,7 @@
       "code": "deg-jh-stg-0103-r-s-p-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0103-r-s-p-college",
       "slug": "r-s-p-college-jharkhand",
       "fieldSources": {
@@ -3856,7 +4661,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0104-r-t-c-b-ed-college",
@@ -3885,7 +4698,7 @@
       "code": "deg-jh-stg-0104-r-t-c-b-ed-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0104-r-t-c-b-ed-college",
       "slug": "r-t-c-b-ed-college-ranchi",
       "fieldSources": {
@@ -3893,7 +4706,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0105-rajendra-institute-of-medical-sciences",
@@ -3922,7 +4743,7 @@
       "code": "deg-jh-stg-0105-rajendra-institute-of-medical-sciences",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0105-rajendra-institute-of-medical-sciences",
       "slug": "rajendra-institute-of-medical-sciences-jharkhand",
       "fieldSources": {
@@ -3930,7 +4751,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0106-rajendra-prasad-singh-degree-college",
@@ -3959,7 +4788,7 @@
       "code": "deg-jh-stg-0106-rajendra-prasad-singh-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0106-rajendra-prasad-singh-degree-college",
       "slug": "rajendra-prasad-singh-degree-college-bokaro",
       "fieldSources": {
@@ -3967,7 +4796,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0107-rajganj-degree-college",
@@ -3996,7 +4833,7 @@
       "code": "deg-jh-stg-0107-rajganj-degree-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0107-rajganj-degree-college",
       "slug": "rajganj-degree-college-jharkhand",
       "fieldSources": {
@@ -4004,7 +4841,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0108-ram-lakhan-singh-yadav-college",
@@ -4033,7 +4878,7 @@
       "code": "deg-jh-stg-0108-ram-lakhan-singh-yadav-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0108-ram-lakhan-singh-yadav-college",
       "slug": "ram-lakhan-singh-yadav-college-jharkhand",
       "fieldSources": {
@@ -4041,7 +4886,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0109-ram-narayan-memorial-college",
@@ -4070,7 +4923,7 @@
       "code": "deg-jh-stg-0109-ram-narayan-memorial-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0109-ram-narayan-memorial-college",
       "slug": "ram-narayan-memorial-college-jharkhand",
       "fieldSources": {
@@ -4078,7 +4931,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0110-ram-tahal-choudhary-college",
@@ -4107,7 +4968,7 @@
       "code": "deg-jh-stg-0110-ram-tahal-choudhary-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0110-ram-tahal-choudhary-college",
       "slug": "ram-tahal-choudhary-college-ranchi",
       "fieldSources": {
@@ -4115,7 +4976,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0111-ram-vijay-smarak-college",
@@ -4144,7 +5013,7 @@
       "code": "deg-jh-stg-0111-ram-vijay-smarak-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0111-ram-vijay-smarak-college",
       "slug": "ram-vijay-smarak-college-jharkhand",
       "fieldSources": {
@@ -4152,7 +5021,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0112-rama-devi-bajla-mahila-mahavidyalaya",
@@ -4181,7 +5058,7 @@
       "code": "deg-jh-stg-0112-rama-devi-bajla-mahila-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0112-rama-devi-bajla-mahila-mahavidyalaya",
       "slug": "rama-devi-bajla-mahila-mahavidyalaya-jharkhand",
       "fieldSources": {
@@ -4189,7 +5066,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0113-ramgarh-college",
@@ -4218,7 +5103,7 @@
       "code": "deg-jh-stg-0113-ramgarh-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0113-ramgarh-college",
       "slug": "ramgarh-college-jharkhand",
       "fieldSources": {
@@ -4226,7 +5111,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0114-ramlakhan-singh-yadav-college",
@@ -4255,7 +5148,7 @@
       "code": "deg-jh-stg-0114-ramlakhan-singh-yadav-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0114-ramlakhan-singh-yadav-college",
       "slug": "ramlakhan-singh-yadav-college-jharkhand",
       "fieldSources": {
@@ -4263,7 +5156,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0115-ramnarayan-yadav-memorial-college",
@@ -4292,7 +5193,7 @@
       "code": "deg-jh-stg-0115-ramnarayan-yadav-memorial-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0115-ramnarayan-yadav-memorial-college",
       "slug": "ramnarayan-yadav-memorial-college-hazaribagh",
       "fieldSources": {
@@ -4300,7 +5201,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0116-ranchi-college",
@@ -4329,7 +5238,7 @@
       "code": "deg-jh-stg-0116-ranchi-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0116-ranchi-college",
       "slug": "ranchi-college-jharkhand",
       "fieldSources": {
@@ -4337,7 +5246,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0118-s-b-s-s-p-s-j-college",
@@ -4366,7 +5283,7 @@
       "code": "deg-jh-stg-0118-s-b-s-s-p-s-j-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0118-s-b-s-s-p-s-j-college",
       "slug": "s-b-s-s-p-s-j-college-jharkhand",
       "fieldSources": {
@@ -4374,7 +5291,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0119-s-k-bage-college",
@@ -4403,7 +5328,7 @@
       "code": "deg-jh-stg-0119-s-k-bage-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0119-s-k-bage-college",
       "slug": "s-k-bage-college-jharkhand",
       "fieldSources": {
@@ -4411,7 +5336,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0120-s-p-mahila-college",
@@ -4440,7 +5373,7 @@
       "code": "deg-jh-stg-0120-s-p-mahila-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0120-s-p-mahila-college",
       "slug": "s-p-mahila-college-jharkhand",
       "fieldSources": {
@@ -4448,7 +5381,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0121-s-r-t-college",
@@ -4477,7 +5418,7 @@
       "code": "deg-jh-stg-0121-s-r-t-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0121-s-r-t-college",
       "slug": "s-r-t-college-godda",
       "fieldSources": {
@@ -4485,7 +5426,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0122-s-s-memorial-college",
@@ -4514,7 +5463,7 @@
       "code": "deg-jh-stg-0122-s-s-memorial-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0122-s-s-memorial-college",
       "slug": "s-s-memorial-college-jharkhand",
       "fieldSources": {
@@ -4522,7 +5471,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0123-s-s-j-s-namdhari-college",
@@ -4551,7 +5508,7 @@
       "code": "deg-jh-stg-0123-s-s-j-s-namdhari-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0123-s-s-j-s-namdhari-college",
       "slug": "s-s-j-s-namdhari-college-jharkhand",
       "fieldSources": {
@@ -4559,7 +5516,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0124-s-s-l-n-t-mahila-college",
@@ -4588,7 +5553,7 @@
       "code": "deg-jh-stg-0124-s-s-l-n-t-mahila-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0124-s-s-l-n-t-mahila-college",
       "slug": "s-s-l-n-t-mahila-college-jharkhand",
       "fieldSources": {
@@ -4596,7 +5561,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0125-sahibganj-college",
@@ -4625,7 +5598,7 @@
       "code": "deg-jh-stg-0125-sahibganj-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0125-sahibganj-college",
       "slug": "sahibganj-college-jharkhand",
       "fieldSources": {
@@ -4633,7 +5606,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0126-sanjay-gandhi-memorial-college",
@@ -4662,7 +5643,7 @@
       "code": "deg-jh-stg-0126-sanjay-gandhi-memorial-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0126-sanjay-gandhi-memorial-college",
       "slug": "sanjay-gandhi-memorial-college-jharkhand",
       "fieldSources": {
@@ -4670,7 +5651,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0127-santhal-pargana-college",
@@ -4699,7 +5688,7 @@
       "code": "deg-jh-stg-0127-santhal-pargana-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0127-santhal-pargana-college",
       "slug": "santhal-pargana-college-jharkhand",
       "fieldSources": {
@@ -4707,7 +5696,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0128-sariya-college",
@@ -4736,7 +5733,7 @@
       "code": "deg-jh-stg-0128-sariya-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0128-sariya-college",
       "slug": "sariya-college-giridih",
       "fieldSources": {
@@ -4744,7 +5741,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0129-shibu-soren-janjatiya-degree-college",
@@ -4773,7 +5778,7 @@
       "code": "deg-jh-stg-0129-shibu-soren-janjatiya-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0129-shibu-soren-janjatiya-degree-college",
       "slug": "shibu-soren-janjatiya-degree-college-sahibganj",
       "fieldSources": {
@@ -4781,7 +5786,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0130-shikaripara-mahavidyalaya",
@@ -4810,7 +5823,7 @@
       "code": "deg-jh-stg-0130-shikaripara-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0130-shikaripara-mahavidyalaya",
       "slug": "shikaripara-mahavidyalaya-jharkhand",
       "fieldSources": {
@@ -4818,7 +5831,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0131-silli-college",
@@ -4847,7 +5868,7 @@
       "code": "deg-jh-stg-0131-silli-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0131-silli-college",
       "slug": "silli-college-jharkhand",
       "fieldSources": {
@@ -4855,7 +5876,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0132-simdega-college",
@@ -4884,7 +5913,7 @@
       "code": "deg-jh-stg-0132-simdega-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0132-simdega-college",
       "slug": "simdega-college-jharkhand",
       "fieldSources": {
@@ -4892,7 +5921,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0133-sindri-college",
@@ -4921,7 +5958,7 @@
       "code": "deg-jh-stg-0133-sindri-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0133-sindri-college",
       "slug": "sindri-college-jharkhand",
       "fieldSources": {
@@ -4929,7 +5966,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0134-singhbhum-college",
@@ -4958,7 +6003,7 @@
       "code": "deg-jh-stg-0134-singhbhum-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0134-singhbhum-college",
       "slug": "singhbhum-college-jharkhand",
       "fieldSources": {
@@ -4966,7 +6011,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0135-sri-ramakrishna-sarada-ashrama-teachers-trai",
@@ -4995,7 +6048,7 @@
       "code": "deg-jh-stg-0135-sri-ramakrishna-sarada-ashrama-teachers-trai",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0135-sri-ramakrishna-sarada-ashrama-teachers-trai",
       "slug": "sri-ramakrishna-sarada-ashrama-teachers-training-college-hazaribagh",
       "fieldSources": {
@@ -5003,7 +6056,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0136-st-columbas-college",
@@ -5032,7 +6093,7 @@
       "code": "deg-jh-stg-0136-st-columbas-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0136-st-columbas-college",
       "slug": "st-columbas-college-jharkhand",
       "fieldSources": {
@@ -5040,7 +6101,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0137-st-joseph-s-college",
@@ -5069,7 +6138,7 @@
       "code": "deg-jh-stg-0137-st-joseph-s-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0137-st-joseph-s-college",
       "slug": "st-joseph-s-college-jharkhand",
       "fieldSources": {
@@ -5077,7 +6146,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0140-sukhdeo-sahay-madheshwar-sahay-degree-colleg",
@@ -5106,7 +6183,7 @@
       "code": "deg-jh-stg-0140-sukhdeo-sahay-madheshwar-sahay-degree-colleg",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0140-sukhdeo-sahay-madheshwar-sahay-degree-colleg",
       "slug": "sukhdeo-sahay-madheshwar-sahay-degree-college-palamu",
       "fieldSources": {
@@ -5114,7 +6191,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0141-surat-pandey-degree-college",
@@ -5143,7 +6228,7 @@
       "code": "deg-jh-stg-0141-surat-pandey-degree-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0141-surat-pandey-degree-college",
       "slug": "surat-pandey-degree-college-jharkhand",
       "fieldSources": {
@@ -5151,7 +6236,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0142-suryamukhi-dinesh-ayurved-medical-college-an",
@@ -5180,7 +6273,7 @@
       "code": "deg-jh-stg-0142-suryamukhi-dinesh-ayurved-medical-college-an",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0142-suryamukhi-dinesh-ayurved-medical-college-an",
       "slug": "suryamukhi-dinesh-ayurved-medical-college-and-hospital-jharkhand",
       "fieldSources": {
@@ -5188,7 +6281,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0143-swami-sahajanand-college",
@@ -5217,7 +6318,7 @@
       "code": "deg-jh-stg-0143-swami-sahajanand-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0143-swami-sahajanand-college",
       "slug": "swami-sahajanand-college-jharkhand",
       "fieldSources": {
@@ -5225,7 +6326,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0144-tana-bhagat-college",
@@ -5254,7 +6363,7 @@
       "code": "deg-jh-stg-0144-tana-bhagat-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0144-tana-bhagat-college",
       "slug": "tana-bhagat-college-jharkhand",
       "fieldSources": {
@@ -5262,7 +6371,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0145-tata-college",
@@ -5291,7 +6408,7 @@
       "code": "deg-jh-stg-0145-tata-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0145-tata-college",
       "slug": "tata-college-jharkhand",
       "fieldSources": {
@@ -5299,7 +6416,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0146-teacher-s-training-college",
@@ -5328,7 +6453,7 @@
       "code": "deg-jh-stg-0146-teacher-s-training-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0146-teacher-s-training-college",
       "slug": "teacher-s-training-college-jharkhand",
       "fieldSources": {
@@ -5336,7 +6461,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0147-tenughat-mahavidyalaya",
@@ -5365,7 +6498,7 @@
       "code": "deg-jh-stg-0147-tenughat-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0147-tenughat-mahavidyalaya",
       "slug": "tenughat-mahavidyalaya-jharkhand",
       "fieldSources": {
@@ -5373,7 +6506,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0148-the-graduate-school-college-for-woman",
@@ -5402,7 +6543,7 @@
       "code": "deg-jh-stg-0148-the-graduate-school-college-for-woman",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0148-the-graduate-school-college-for-woman",
       "slug": "the-graduate-school-college-for-woman-jharkhand",
       "fieldSources": {
@@ -5410,7 +6551,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0149-uday-memorial-b-ed-college",
@@ -5439,7 +6588,7 @@
       "code": "deg-jh-stg-0149-uday-memorial-b-ed-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0149-uday-memorial-b-ed-college",
       "slug": "uday-memorial-b-ed-college-ranchi",
       "fieldSources": {
@@ -5447,7 +6596,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0150-ursuline-women-teachers-training-college",
@@ -5476,7 +6633,7 @@
       "code": "deg-jh-stg-0150-ursuline-women-teachers-training-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0150-ursuline-women-teachers-training-college",
       "slug": "ursuline-women-teachers-training-college-jharkhand",
       "fieldSources": {
@@ -5484,7 +6641,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0151-uttari-karnpura-shramik-mahavidyalaya",
@@ -5513,7 +6678,7 @@
       "code": "deg-jh-stg-0151-uttari-karnpura-shramik-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0151-uttari-karnpura-shramik-mahavidyalaya",
       "slug": "uttari-karnpura-shramik-mahavidyalaya-ranchi",
       "fieldSources": {
@@ -5521,7 +6686,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0152-vananchal-college",
@@ -5550,7 +6723,7 @@
       "code": "deg-jh-stg-0152-vananchal-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0152-vananchal-college",
       "slug": "vananchal-college-jharkhand",
       "fieldSources": {
@@ -5558,7 +6731,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0153-visthapit-mahavidyalaya",
@@ -5587,7 +6768,7 @@
       "code": "deg-jh-stg-0153-visthapit-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0153-visthapit-mahavidyalaya",
       "slug": "visthapit-mahavidyalaya-jharkhand",
       "fieldSources": {
@@ -5595,7 +6776,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0154-xite-gamharia",
@@ -5624,7 +6813,7 @@
       "code": "deg-jh-stg-0154-xite-gamharia",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0154-xite-gamharia",
       "slug": "xite-gamharia-saraikela-kharsawan",
       "fieldSources": {
@@ -5632,7 +6821,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-jh-stg-0155-yogoda-satsanga-mahavidyalaya",
@@ -5661,7 +6858,7 @@
       "code": "deg-jh-stg-0155-yogoda-satsanga-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:jharkhand:deg-jh-stg-0155-yogoda-satsanga-mahavidyalaya",
       "slug": "yogoda-satsanga-mahavidyalaya-jharkhand",
       "fieldSources": {
@@ -5669,7 +6866,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

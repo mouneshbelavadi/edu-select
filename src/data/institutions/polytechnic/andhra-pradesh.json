@@ -28,7 +28,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-002-gpt-vijayawada",
@@ -50,7 +56,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-003-andhra-poly-kakinada",
@@ -73,7 +85,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-004-sv-gpt-tirupati",
@@ -95,7 +113,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-005-gpt-anantapur",
@@ -117,7 +141,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-006-mbts-gpt-guntur",
@@ -139,7 +169,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-007-gpt-nellore",
@@ -161,7 +197,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-008-gpt-srikakulam",
@@ -183,7 +225,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-009-m-r-a-g-r-government-polytechnic",
@@ -206,7 +254,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-010-government-polytechnic-gudur",
@@ -228,7 +282,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-011-government-polytechnic-proddatur",
@@ -250,7 +310,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyproddatur.ac.in",
+      "sourceName": "govtpolyproddatur.ac.in",
+      "sourceUrl": "https://govtpolyproddatur.ac.in",
+      "source_url": "https://govtpolyproddatur.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-012-e-s-c-government-polytechnic-nan",
@@ -272,7 +342,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-013-dasari-subba-rao-d-s-r-governmen",
@@ -294,7 +370,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-014-government-polytechnic-addanki",
@@ -316,7 +398,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyaddanki.ac.in",
+      "sourceName": "govtpolyaddanki.ac.in",
+      "sourceUrl": "https://govtpolyaddanki.ac.in",
+      "source_url": "https://govtpolyaddanki.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-015-government-model-residential-pol",
@@ -338,7 +430,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gmrpolysrisailam.ac.in",
+      "sourceName": "gmrpolysrisailam.ac.in",
+      "sourceUrl": "https://gmrpolysrisailam.ac.in",
+      "source_url": "https://gmrpolysrisailam.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-016-government-polytechnic-obulavari",
@@ -360,7 +462,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyobulavaripalli.ac.in",
+      "sourceName": "govtpolyobulavaripalli.ac.in",
+      "sourceUrl": "https://govtpolyobulavaripalli.ac.in",
+      "source_url": "https://govtpolyobulavaripalli.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-017-government-polytechnic-kalyandur",
@@ -382,7 +494,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-018-government-polytechnic-dharmavar",
@@ -404,7 +522,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-019-government-polytechnic-uravakond",
@@ -426,7 +550,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyuravakonda.ac.in",
+      "sourceName": "govtpolyuravakonda.ac.in",
+      "sourceUrl": "https://govtpolyuravakonda.ac.in",
+      "source_url": "https://govtpolyuravakonda.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-020-government-polytechnic-madakasir",
@@ -448,7 +582,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolymadakasira.ac.in",
+      "sourceName": "govtpolymadakasira.ac.in",
+      "sourceUrl": "https://govtpolymadakasira.ac.in",
+      "source_url": "https://govtpolymadakasira.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-021-government-polytechnic-tadipatri",
@@ -470,7 +614,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolytadipatri.ac.in",
+      "sourceName": "govtpolytadipatri.ac.in",
+      "sourceUrl": "https://govtpolytadipatri.ac.in",
+      "source_url": "https://govtpolytadipatri.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-022-government-polytechnic-rayadurg",
@@ -492,7 +646,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-023-government-polytechnic-rajampet",
@@ -514,7 +674,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyrajampeta.ac.in",
+      "sourceName": "govtpolyrajampeta.ac.in",
+      "sourceUrl": "https://govtpolyrajampeta.ac.in",
+      "source_url": "https://govtpolyrajampeta.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-024-government-polytechnic-jammalama",
@@ -536,7 +706,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-025-government-polytechnic-chinnacho",
@@ -558,7 +734,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-026-government-polytechnic-vempalli",
@@ -581,7 +763,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyvempalli.ac.in",
+      "sourceName": "govtpolyvempalli.ac.in",
+      "sourceUrl": "https://govtpolyvempalli.ac.in",
+      "source_url": "https://govtpolyvempalli.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-027-government-polytechnic-kavali",
@@ -603,7 +795,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-028-government-polytechnic-kandukur",
@@ -625,7 +823,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-029-government-polytechnic-atmakur",
@@ -647,7 +851,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-030-government-polytechnic-repalle",
@@ -669,7 +879,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-031-government-polytechnic-ongole",
@@ -691,7 +907,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-032-government-polytechnic-kadiri",
@@ -713,7 +935,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolykadiri.ac.in",
+      "sourceName": "govtpolykadiri.ac.in",
+      "sourceUrl": "https://govtpolykadiri.ac.in",
+      "source_url": "https://govtpolykadiri.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-033-government-polytechnic-kalikiri",
@@ -735,7 +967,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolykalikiri.ac.in",
+      "sourceName": "govtpolykalikiri.ac.in",
+      "sourceUrl": "https://govtpolykalikiri.ac.in",
+      "source_url": "https://govtpolykalikiri.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-034-government-polytechnic-chandragi",
@@ -757,7 +999,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolychandragiri.ac.in",
+      "sourceName": "govtpolychandragiri.ac.in",
+      "sourceUrl": "https://govtpolychandragiri.ac.in",
+      "source_url": "https://govtpolychandragiri.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-035-government-polytechnic-satyavedu",
@@ -779,7 +1031,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolysatyavedu.ac.in",
+      "sourceName": "govtpolysatyavedu.ac.in",
+      "sourceUrl": "https://govtpolysatyavedu.ac.in",
+      "source_url": "https://govtpolysatyavedu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-036-government-polytechnic-adoni",
@@ -801,7 +1063,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyadoni.ac.in",
+      "sourceName": "govtpolyadoni.ac.in",
+      "sourceUrl": "https://govtpolyadoni.ac.in",
+      "source_url": "https://govtpolyadoni.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-037-government-polytechnic-anaparthi",
@@ -823,7 +1095,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyanaparthy.ac.in",
+      "sourceName": "govtpolyanaparthy.ac.in",
+      "sourceUrl": "https://govtpolyanaparthy.ac.in",
+      "source_url": "https://govtpolyanaparthy.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-038-government-polytechnic-amadalava",
@@ -845,7 +1127,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-039-government-polytechnic-for-women",
@@ -866,7 +1154,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-040-government-polytechnic-for-women",
@@ -887,7 +1181,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyforwomenkakinada.ac.in",
+      "sourceName": "govtpolyforwomenkakinada.ac.in",
+      "sourceUrl": "https://govtpolyforwomenkakinada.ac.in",
+      "source_url": "https://govtpolyforwomenkakinada.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-041-government-polytechnic-for-women",
@@ -908,7 +1212,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyforwomenbheemunipatnam.ac.in",
+      "sourceName": "govtpolyforwomenbheemunipatnam.ac.in",
+      "sourceUrl": "https://govtpolyforwomenbheemunipatnam.ac.in",
+      "source_url": "https://govtpolyforwomenbheemunipatnam.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-042-government-polytechnic-for-women",
@@ -929,7 +1243,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyforwomenhindupur.ac.in",
+      "sourceName": "govtpolyforwomenhindupur.ac.in",
+      "sourceUrl": "https://govtpolyforwomenhindupur.ac.in",
+      "source_url": "https://govtpolyforwomenhindupur.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-043-government-polytechnic-for-women",
@@ -950,7 +1274,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyforwomenpalamaneru.ac.in",
+      "sourceName": "govtpolyforwomenpalamaneru.ac.in",
+      "sourceUrl": "https://govtpolyforwomenpalamaneru.ac.in",
+      "source_url": "https://govtpolyforwomenpalamaneru.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-044-government-polytechnic-for-women",
@@ -971,7 +1305,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyforwomensrikakulam.ac.in",
+      "sourceName": "govtpolyforwomensrikakulam.ac.in",
+      "sourceUrl": "https://govtpolyforwomensrikakulam.ac.in",
+      "source_url": "https://govtpolyforwomensrikakulam.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-045-government-polytechnic-for-women",
@@ -992,7 +1336,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyforwomenkadapa.ac.in",
+      "sourceName": "govtpolyforwomenkadapa.ac.in",
+      "sourceUrl": "https://govtpolyforwomenkadapa.ac.in",
+      "source_url": "https://govtpolyforwomenkadapa.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-046-government-polytechnic-for-women",
@@ -1012,7 +1366,17 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtpolyforwomennellore.ac.in",
+      "sourceName": "govtpolyforwomennellore.ac.in",
+      "sourceUrl": "https://govtpolyforwomennellore.ac.in",
+      "source_url": "https://govtpolyforwomennellore.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-047-dr-b-r-ambedkar-government-model",
@@ -1034,7 +1398,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-048-loyola-polytechnic-ysrr-pulivend",
@@ -1057,7 +1427,14 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://loyolapolytechnic.co.in",
+      "sourceName": "loyolapolytechnic.co.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "poly-ap-049-sir-c-r-reddy-polytechnic-eluru",
@@ -1080,7 +1457,13 @@
       "category": "polytechnic",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "poly-ap-stg-0001-indian-institute-of-technology-tirupati",
@@ -1102,16 +1485,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q20647464",
+      "source": "iittp.ac.in",
+      "sourceUrl": "https://iittp.ac.in",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-ap-stg-0001-indian-institute-of-technology-tirupati",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:andhra-pradesh:poly-ap-stg-0001-indian-institute-of-technology-tirupati",
-      "slug": "indian-institute-of-technology-tirupati-tirupati-district"
+      "slug": "indian-institute-of-technology-tirupati-tirupati-district",
+      "sourceName": "iittp.ac.in",
+      "source_url": "https://iittp.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "poly-ap-stg-0002-gandhi-institute-of-technology-and-managemen",
@@ -1134,15 +1525,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q5520696",
+      "sourceUrl": "https://www.wikidata.org/entity/Q5520696",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-ap-stg-0002-gandhi-institute-of-technology-and-managemen",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:andhra-pradesh:poly-ap-stg-0002-gandhi-institute-of-technology-and-managemen",
-      "slug": "gandhi-institute-of-technology-and-management-andhra-pradesh"
+      "slug": "gandhi-institute-of-technology-and-management-andhra-pradesh",
+      "source_url": "https://www.wikidata.org/entity/Q5520696",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

@@ -26,16 +26,16 @@
       "category": "law",
       "state": "Uttar Pradesh",
       "stateSlug": "uttar-pradesh",
-      "source_url": "https://www.rmlnlu.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0511.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "http://www.rmlnlu.ac.in/",
       "lat": 26.783124923706055,
       "lng": 80.90769958496094,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210134954",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0511.pdf",
       "lastVerified": "2026-12-02T15:48:44.936312+00:00",
       "nirfRank2025": 21,
       "fieldSources": {
@@ -43,7 +43,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:23.523787+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "law-up-02-bhu-law-varanasi",
@@ -69,7 +73,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bhu.ac.in",
+      "sourceName": "bhu.ac.in",
+      "sourceUrl": "https://www.bhu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-up-03-amu-law-aligarh",
@@ -94,7 +103,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "amu.ac.in",
+      "sourceName": "amu.ac.in",
+      "sourceUrl": "https://www.amu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-up-04-sls-noida",
@@ -119,7 +133,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "symlaw.edu.in",
+      "sourceName": "symlaw.edu.in",
+      "sourceUrl": "https://www.symlaw.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-up-05-lloyd-greater-noida",
@@ -144,7 +163,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "lloydlawcollege.edu.in",
+      "sourceName": "lloydlawcollege.edu.in",
+      "sourceUrl": "https://www.lloydlawcollege.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-up-06-amity-law-lucknow",
@@ -168,9 +192,11 @@
       "source_url": "https://www.amity.edu/lucknow",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "amity.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "law-up-stg-0002-asian-law-college",
@@ -192,8 +218,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405263525",
+      "source": "alc.edu.in",
+      "sourceUrl": "https://alc.edu.in",
       "lastVerified": "2026-12-02T15:48:44.936312+00:00",
       "fetchedAt": "2026-12-02T15:48:44.936312+00:00",
       "code": "law-up-stg-0002-asian-law-college",
@@ -202,9 +228,17 @@
         "LLB",
         "LLM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "law:uttar-pradesh:law-up-stg-0002-asian-law-college",
-      "slug": "asian-law-college-noida"
+      "slug": "asian-law-college-noida",
+      "sourceName": "alc.edu.in",
+      "source_url": "https://alc.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

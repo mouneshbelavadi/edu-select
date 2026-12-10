@@ -34,9 +34,11 @@
       "source_url": "https://kpanagaland.org.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "kpanagaland.org.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-nl-2-gp-kohima",
@@ -65,7 +67,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagaland.gov.in",
+      "sourceName": "nagaland.gov.in",
+      "sourceUrl": "https://nagaland.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-nl-3-gp-seithekema",
@@ -90,9 +97,11 @@
       "source_url": "https://gpscnagaland.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gpscnagaland.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-nl-4-gp-aboi",
@@ -119,7 +128,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagaland.gov.in",
+      "sourceName": "nagaland.gov.in",
+      "sourceUrl": "https://nagaland.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-nl-5-gp-tsunazho",
@@ -146,7 +160,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagaland.gov.in",
+      "sourceName": "nagaland.gov.in",
+      "sourceUrl": "https://nagaland.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-nl-6-gp-sedem",
@@ -173,7 +192,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagaland.gov.in",
+      "sourceName": "nagaland.gov.in",
+      "sourceUrl": "https://nagaland.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-nl-7-gp-peren",
@@ -200,7 +224,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagaland.gov.in",
+      "sourceName": "nagaland.gov.in",
+      "sourceUrl": "https://nagaland.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-nl-8-gp-doyang",
@@ -227,7 +256,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagaland.gov.in",
+      "sourceName": "nagaland.gov.in",
+      "sourceUrl": "https://nagaland.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-nl-9-icit-mokokchung",
@@ -255,7 +289,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagaland.gov.in",
+      "sourceName": "nagaland.gov.in",
+      "sourceUrl": "https://nagaland.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

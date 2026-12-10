@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sikkim.gov.in",
+      "sourceName": "sikkim.gov.in",
+      "sourceUrl": "https://sikkim.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-sk-2-icfai-law-sikkim",
@@ -62,7 +67,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iusikkim.edu.in",
+      "sourceName": "iusikkim.edu.in",
+      "sourceUrl": "https://iusikkim.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

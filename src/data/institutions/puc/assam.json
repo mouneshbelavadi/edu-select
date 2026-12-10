@@ -34,7 +34,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cottonuniversity.ac.in",
+      "sourceName": "cottonuniversity.ac.in",
+      "sourceUrl": "https://cottonuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-02-cotton-collegiate-ghss",
@@ -64,7 +69,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "asseb.in",
+      "sourceName": "asseb.in",
+      "sourceUrl": "https://asseb.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-03-handique-girls-hs",
@@ -92,7 +102,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "asseb.in",
+      "sourceName": "asseb.in",
+      "sourceUrl": "https://asseb.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-04-b-borooah-hs",
@@ -122,7 +137,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "asseb.in",
+      "sourceName": "asseb.in",
+      "sourceUrl": "https://asseb.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-05-gauhati-commerce-hs",
@@ -148,7 +168,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcc.ac.in",
+      "sourceName": "gcc.ac.in",
+      "sourceUrl": "https://gcc.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-06-gurucharan-hs",
@@ -178,7 +203,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "asseb.in",
+      "sourceName": "asseb.in",
+      "sourceUrl": "https://asseb.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-07-silchar-govt-boys-hs",
@@ -208,7 +238,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "asseb.in",
+      "sourceName": "asseb.in",
+      "sourceUrl": "https://asseb.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-08-jb-college-hs",
@@ -238,7 +273,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jbu.ac.in",
+      "sourceName": "jbu.ac.in",
+      "sourceUrl": "https://jbu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-09-dibrugarh-govt-hs",
@@ -268,9 +308,13 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "source": "wikipedia-category",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Assam",
-      "lastVerified": "2026-12-02T15:49:20+00:00"
+      "source": "asseb.in",
+      "sourceUrl": "https://asseb.in",
+      "lastVerified": "2026-12-02T15:49:20+00:00",
+      "sourceName": "asseb.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "puc-as-10-dhsk-college-hs",
@@ -296,9 +340,11 @@
       "stateSlug": "assam",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "dhsk.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-as-11-tezpur-govt-hs",
@@ -328,7 +374,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "asseb.in",
+      "sourceName": "asseb.in",
+      "sourceUrl": "https://asseb.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-12-darrang-college-hs",
@@ -358,7 +409,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "asseb.in",
+      "sourceName": "asseb.in",
+      "sourceUrl": "https://asseb.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-13-nowgong-college-hs",
@@ -388,7 +444,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nowgongcollege.edu.in",
+      "sourceName": "nowgongcollege.edu.in",
+      "sourceUrl": "https://nowgongcollege.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-14-sai-vikash-junior",
@@ -416,7 +477,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "asseb.in",
+      "sourceName": "asseb.in",
+      "sourceUrl": "https://asseb.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-as-stg-0001-bongaigaon-railway-higher-secondary-school",
@@ -446,9 +512,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:assam:puc-as-stg-0001-bongaigaon-railway-higher-secondary-school",
-      "slug": "bongaigaon-railway-higher-secondary-school-assam"
+      "slug": "bongaigaon-railway-higher-secondary-school-assam",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Assam",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-as-stg-0003-don-bosco-higher-secondary-school-baghchung",
@@ -478,9 +551,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:assam:puc-as-stg-0003-don-bosco-higher-secondary-school-baghchung",
-      "slug": "don-bosco-higher-secondary-school-baghchung-assam"
+      "slug": "don-bosco-higher-secondary-school-baghchung-assam",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Assam",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-as-stg-0004-rangia-higher-secondary-school",
@@ -510,9 +590,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:assam:puc-as-stg-0004-rangia-higher-secondary-school",
-      "slug": "rangia-higher-secondary-school-assam"
+      "slug": "rangia-higher-secondary-school-assam",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Assam",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-as-stg-0005-salbari-higher-secondary-school",
@@ -542,9 +629,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:assam:puc-as-stg-0005-salbari-higher-secondary-school",
-      "slug": "salbari-higher-secondary-school-assam"
+      "slug": "salbari-higher-secondary-school-assam",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Assam",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

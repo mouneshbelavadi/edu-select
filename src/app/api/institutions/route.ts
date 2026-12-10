@@ -2,11 +2,20 @@ import { NextRequest, NextResponse } from 'next/server';
 import { INSTITUTION_CATEGORIES, InstitutionCategory } from '@/types/institution';
 import {
   getInstitutionRegistry,
+  InstitutionSortOption,
   MAX_INSTITUTIONS_LIMIT,
   queryInstitutions,
 } from '@/lib/institutions/repository';
 
 export const dynamic = 'force-dynamic';
+
+const ALLOWED_SORTS: readonly InstitutionSortOption[] = [
+  'nirf',
+  'rating',
+  'fees_asc',
+  'fees_desc',
+  'name',
+];
 
 function parsePositiveInt(raw: string | null, fallback: number, max: number): number | null {
   if (raw === null || raw.trim() === '') return fallback;
@@ -15,6 +24,19 @@ function parsePositiveInt(raw: string | null, fallback: number, max: number): nu
   const n = Number.parseInt(trimmed, 10);
   if (!Number.isSafeInteger(n) || n < 1) return null;
   return Math.min(n, max);
+}
+
+function parseOptionalBoundedNumber(
+  raw: string | null,
+  min: number,
+  max?: number
+): number | undefined | null {
+  if (raw === null || raw.trim() === '') return undefined;
+  const num = Number(raw.trim());
+  if (!Number.isFinite(num) || num < min || (max !== undefined && num > max)) {
+    return null;
+  }
+  return num;
 }
 
 export async function GET(request: NextRequest) {
@@ -42,6 +64,35 @@ export async function GET(request: NextRequest) {
       );
     }
 
+    const minFees = parseOptionalBoundedNumber(sp.get('minFees'), 0);
+    const maxFees = parseOptionalBoundedNumber(sp.get('maxFees'), 0);
+    if (minFees === null || maxFees === null) {
+      return NextResponse.json(
+        { error: { message: 'Invalid fee bounds. minFees and maxFees must be non-negative numbers.' } },
+        { status: 400 }
+      );
+    }
+
+    const minRating = parseOptionalBoundedNumber(sp.get('minRating'), 0, 5);
+    if (minRating === null) {
+      return NextResponse.json(
+        { error: { message: 'Invalid minRating. Value must be between 0 and 5.' } },
+        { status: 400 }
+      );
+    }
+
+    const rawSort = (sp.get('sort') || 'nirf').trim().toLowerCase();
+    if (!ALLOWED_SORTS.includes(rawSort as InstitutionSortOption)) {
+      return NextResponse.json(
+        {
+          error: {
+            message: `Invalid sort "${rawSort}". Allowed: ${ALLOWED_SORTS.join(', ')}`,
+          },
+        },
+        { status: 400 }
+      );
+    }
+
     const rawSearch = sp.get('search') || undefined;
     if (rawSearch && rawSearch.length > 200) {
       return NextResponse.json(
@@ -59,6 +110,14 @@ export async function GET(request: NextRequest) {
       district: sp.get('district') || undefined,
       discipline: sp.get('discipline') || undefined,
       management: sp.get('management') || undefined,
+      type: sp.get('type') || undefined,
+      collegeCategory: sp.get('collegeCategory') || undefined,
+      exam: sp.get('exam') || undefined,
+      branch: sp.get('branch') || undefined,
+      minFees,
+      maxFees,
+      minRating,
+      sort: rawSort as InstitutionSortOption,
       stream: sp.get('stream') || undefined,
       search: rawSearch,
       page,

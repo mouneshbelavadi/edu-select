@@ -37,9 +37,13 @@
       "website": "https://nluo.ac.in",
       "lat": 20.464969635009766,
       "lng": 85.8792724609375,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210166301",
-      "lastVerified": "2026-12-02T15:48:44.936312+00:00"
+      "source": "nluo.ac.in",
+      "sourceUrl": "https://nluo.ac.in/",
+      "lastVerified": "2026-12-02T15:48:44.936312+00:00",
+      "sourceName": "nluo.ac.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "law-od-002-kiit-law-bhubaneswar",
@@ -68,7 +72,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "law.kiit.ac.in",
+      "sourceName": "law.kiit.ac.in",
+      "sourceUrl": "https://law.kiit.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-od-003-soa-snil-bhubaneswar",
@@ -96,7 +105,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "soa.ac.in",
+      "sourceName": "soa.ac.in",
+      "sourceUrl": "https://www.soa.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-od-004-madhusudan-law-cuttack",
@@ -123,7 +137,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mlu.ac.in",
+      "sourceName": "mlu.ac.in",
+      "sourceUrl": "https://mlu.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-od-005-utkal-ulc-bhubaneswar",
@@ -150,7 +169,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "utkaluniversity.ac.in",
+      "sourceName": "utkaluniversity.ac.in",
+      "sourceUrl": "https://utkaluniversity.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-od-006-xavier-law-school-bbsr",
@@ -176,7 +200,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ximb.edu.in",
+      "sourceName": "ximb.edu.in",
+      "sourceUrl": "https://ximb.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-od-007-sambalpur-law-burla",
@@ -203,7 +232,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "suniv.ac.in",
+      "sourceName": "suniv.ac.in",
+      "sourceUrl": "https://www.suniv.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-od-008-berhampur-univ-law",
@@ -229,7 +263,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "buodisha.edu.in",
+      "sourceName": "buodisha.edu.in",
+      "sourceUrl": "https://www.buodisha.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-od-stg-0002-maharishi-college-of-natural-law",
@@ -251,8 +290,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405282141",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
       "lastVerified": "2026-12-02T15:48:44.936312+00:00",
       "fetchedAt": "2026-12-02T15:48:44.936312+00:00",
       "code": "law-od-stg-0002-maharishi-college-of-natural-law",
@@ -261,9 +300,17 @@
         "LLB",
         "LLM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "law:odisha:law-od-stg-0002-maharishi-college-of-natural-law",
-      "slug": "maharishi-college-of-natural-law-bhubaneswar"
+      "slug": "maharishi-college-of-natural-law-bhubaneswar",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import { AlertCircleIcon, ArrowRightIcon, LinkIcon, ShieldCheckIcon } from '@/components/ui/Icons';
+import type { ProvenanceInput } from '@/types/provenance';
 import exams from '@/data/careers/exams.json';
 import { DataTrustBadge } from '@/components/features/DataTrustBadge';
 import { T } from '@/components/providers/LanguageProvider';
@@ -52,11 +54,16 @@ export default function ExamPage({ params }: { params: { id: string } }) {
   const hasSafeOfficialSite =
     typeof exam.officialSite === 'string' && exam.officialSite.startsWith('http');
 
+  const isVerifiedOfficial =
+    exam.provenance?.status === 'verified' && exam.provenance?.confidence === 'official';
+  const isStale = exam.provenance?.status === 'stale';
+
   return (
     <article className="mx-auto max-w-4xl px-4 py-10 space-y-6">
       <div>
-        <Link href="/exams" className="text-sm font-medium text-blue-800 underline hover:text-blue-950">
-          ← <T>{"All exams"}</T>
+        <Link href="/exams" className="inline-flex items-center gap-1.5 text-sm font-medium text-blue-800 underline hover:text-blue-950">
+          <ArrowRightIcon className="h-4 w-4 rotate-180" aria-hidden="true" />
+          <T>{"All exams"}</T>
         </Link>
       </div>
 
@@ -73,18 +80,45 @@ export default function ExamPage({ params }: { params: { id: string } }) {
         <p className="text-sm text-slate-600"><T>{"Conducted by"}</T> {exam.conductingBody}</p>
       </header>
 
-      <DataTrustBadge data={{}} />
+      <DataTrustBadge data={exam.provenance as ProvenanceInput} />
 
-      <aside
-        aria-label="Historical verification disclaimer"
-        className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950 space-y-1.5"
-      >
-        <p className="font-semibold"><T>{"Historical reference record — check current official notifications"}</T></p>
-        <p>
-          <T>{"This historical reference record has not yet been individually verified for the current admissions cycle. Always confirm current eligibility, dates, age limits, fees, and application instructions directly on the official conducting body portal."}</T>{' '}
-          (<T>{"Compiled:"}</T> {exams.meta.compiledOn})
-        </p>
-      </aside>
+      {isVerifiedOfficial ? (
+        <aside
+          aria-label="Official portal verification notice"
+          className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 text-sm text-slate-800 space-y-1.5"
+        >
+          <p className="flex items-center gap-2 font-semibold text-emerald-900">
+            <ShieldCheckIcon className="h-4 w-4 shrink-0 text-emerald-700" aria-hidden="true" />
+            <span>
+              <T>{"Verified against official exam-authority portals"}</T>{' '}
+              (<T>{"Last checked:"}</T> {exam.provenance?.last_verified_at || exams.meta.compiledOn})
+            </span>
+          </p>
+          <p className="text-slate-700">
+            <T>{"Always confirm current-cycle eligibility, dates, age limits, fees, and application instructions directly on the official conducting body portal before applying."}</T>
+          </p>
+        </aside>
+      ) : (
+        <aside
+          aria-label="Verification status disclaimer"
+          className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950 space-y-1.5"
+        >
+          <p className="flex items-center gap-2 font-semibold">
+            <AlertCircleIcon className="h-4 w-4 shrink-0 text-amber-700" aria-hidden="true" />
+            <span>
+              <T>
+                {isStale
+                  ? 'Discontinued / earlier-cycle exam — confirm current alternatives'
+                  : 'Multi-state summary entry — check your state official portal'}
+              </T>
+            </span>
+          </p>
+          <p>
+            <T>{"Always confirm current eligibility, dates, age limits, fees, and application instructions directly on the official conducting body or state authority portal."}</T>{' '}
+            (<T>{"Last checked:"}</T> {exams.meta.compiledOn})
+          </p>
+        </aside>
+      )}
 
       <section
         aria-label="Curated exam metadata"
@@ -174,7 +208,8 @@ export default function ExamPage({ params }: { params: { id: string } }) {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-lg bg-blue-700 px-4 py-2 text-xs font-semibold text-white hover:bg-blue-800 transition-colors"
                   >
-                    <span><T>{"Visit Official Portal"}</T> ↗</span>
+                    <span><T>{"Visit Official Portal"}</T></span>
+                    <LinkIcon className="h-3.5 w-3.5" aria-hidden="true" />
                   </a>
                   <span className="text-xs text-slate-500 break-all">{exam.officialSite}</span>
                 </>

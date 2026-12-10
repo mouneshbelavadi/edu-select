@@ -29,17 +29,22 @@
       "category": "mba",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://www.xlri.ac.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-132.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "http://www.xlri.ac.in/",
       "lat": 22.813364028930664,
       "lng": 86.19070434570312,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I301324184",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-132.pdf",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfRank2025": 10
     },
     {
       "id": "mba-jh-002-iim-ranchi-mba",
@@ -63,16 +68,16 @@
       "category": "mba",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://www.iimranchi.ac.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8904.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "https://iimranchi.ac.in/",
       "lat": 23.34316,
       "lng": 85.3094,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210162014",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8904.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 18,
       "fieldSources": {
@@ -80,7 +85,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-jh-003-xiss-ranchi",
@@ -108,7 +117,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "xiss.ac.in",
+      "sourceName": "xiss.ac.in",
+      "sourceUrl": "https://www.xiss.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-jh-004-bit-mesra-mba",
@@ -134,7 +148,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bitmesra.ac.in",
+      "sourceName": "bitmesra.ac.in",
+      "sourceUrl": "https://www.bitmesra.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-jh-005-cuj-ranchi-mba",
@@ -160,7 +179,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cuj.ac.in",
+      "sourceName": "cuj.ac.in",
+      "sourceUrl": "https://www.cuj.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-jh-stg-0003-institute-of-hotel-management-catering-techn",
@@ -191,9 +215,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:jharkhand:mba-jh-stg-0003-institute-of-hotel-management-catering-techn",
-      "slug": "institute-of-hotel-management-catering-technology-and-applied-nutrition-ranchi-ranchi"
+      "slug": "institute-of-hotel-management-catering-technology-and-applied-nutrition-ranchi-ranchi",
+      "source_url": "https://openalex.org/I4405259837",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-jh-stg-0004-netaji-subhas-university",
@@ -215,8 +246,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405283299",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-jh-stg-0004-netaji-subhas-university",
@@ -224,9 +255,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:jharkhand:mba-jh-stg-0004-netaji-subhas-university",
-      "slug": "netaji-subhas-university-jamshedpur"
+      "slug": "netaji-subhas-university-jamshedpur",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     }
   ]
 }

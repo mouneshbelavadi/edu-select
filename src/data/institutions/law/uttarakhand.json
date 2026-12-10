@@ -36,7 +36,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upes.ac.in",
+      "sourceName": "upes.ac.in",
+      "sourceUrl": "https://www.upes.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-uk-02-lcd-uudoon",
@@ -63,9 +68,11 @@
       "source_url": "https://www.uudoon.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "uudoon.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "law-uk-03-ims-law-ddn",
@@ -93,7 +100,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iuu.ac.in",
+      "sourceName": "iuu.ac.in",
+      "sourceUrl": "https://www.iuu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-uk-04-gehu-law-ddn",
@@ -121,7 +133,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gehu.ac.in",
+      "sourceName": "gehu.ac.in",
+      "sourceUrl": "https://gehu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-uk-05-hnbgu-law",
@@ -148,7 +165,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hnbgu.ac.in",
+      "sourceName": "hnbgu.ac.in",
+      "sourceUrl": "https://hnbgu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

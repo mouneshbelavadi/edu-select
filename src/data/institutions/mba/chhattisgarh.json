@@ -26,16 +26,16 @@
       "category": "mba",
       "state": "Chhattisgarh",
       "stateSlug": "chhattisgarh",
-      "source_url": "https://iimraipur.ac.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8868.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "https://iimraipur.ac.in",
       "lat": 21.23332977294922,
       "lng": 81.63333129882812,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I111245572",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8868.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 15,
       "fieldSources": {
@@ -43,7 +43,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-cg-02-iom-prsu-raipur",
@@ -67,7 +71,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "prsu.ac.in",
+      "sourceName": "prsu.ac.in",
+      "sourceUrl": "https://www.prsu.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-cg-03-amity-raipur",
@@ -89,9 +98,11 @@
       "source_url": "https://www.amity.edu/raipur",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "amity.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "mba-cg-04-itm-raipur",
@@ -113,9 +124,11 @@
       "source_url": "https://www.itmuniversity.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "itmuniversity.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "mba-cg-05-kalinga-raipur",
@@ -139,7 +152,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kalingauniversity.ac.in",
+      "sourceName": "kalingauniversity.ac.in",
+      "sourceUrl": "https://www.kalingauniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-cg-06-rungta-bhilai",
@@ -163,7 +181,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rungta.ac.in",
+      "sourceName": "rungta.ac.in",
+      "sourceUrl": "https://rungta.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-cg-stg-0002-maharishi-university-of-management-and-techn",
@@ -185,8 +208,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210133689",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-cg-stg-0002-maharishi-university-of-management-and-techn",
@@ -194,9 +217,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:chhattisgarh:mba-cg-stg-0002-maharishi-university-of-management-and-techn",
-      "slug": "maharishi-university-of-management-and-technology-ratanpur"
+      "slug": "maharishi-university-of-management-and-technology-ratanpur",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     }
   ]
 }

@@ -30,7 +30,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcc.ac.in",
+      "sourceName": "gcc.ac.in",
+      "sourceUrl": "https://gcc.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-as-02-kc-das-commerce-college",
@@ -54,7 +59,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gauhati.ac.in",
+      "sourceName": "gauhati.ac.in",
+      "sourceUrl": "https://www.gauhati.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-as-03-jb-university-jorhat",
@@ -78,7 +88,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jbu.ac.in",
+      "sourceName": "jbu.ac.in",
+      "sourceUrl": "https://jbu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-as-04-cms-dibrugarh-univ",
@@ -102,7 +117,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dibru.ac.in",
+      "sourceName": "dibru.ac.in",
+      "sourceUrl": "https://dibru.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-as-05-aim-guwahati",
@@ -126,7 +146,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aimguwahati.edu.in",
+      "sourceName": "aimguwahati.edu.in",
+      "sourceUrl": "https://aimguwahati.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-as-06-royal-school-business",
@@ -149,9 +174,11 @@
       "stateSlug": "assam",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "rgu.ac",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-as-07-nerim-guwahati",
@@ -175,7 +202,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nerimindia.in",
+      "sourceName": "nerimindia.in",
+      "sourceUrl": "https://nerimindia.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-as-08-adtu-guwahati",
@@ -191,15 +223,20 @@
       "entranceExam": "Institutional / Merit",
       "affiliation": "Assam Down Town University",
       "approval": "UGC",
-      "source_url": "https://adtu.in",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
       "category": "bba",
       "state": "Assam",
       "stateSlug": "assam",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-as-09-adbu-guwahati",
@@ -224,7 +261,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dbuniversity.ac.in",
+      "sourceName": "dbuniversity.ac.in",
+      "sourceUrl": "https://dbuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-as-10-kaziranga-univ-jorhat",
@@ -240,15 +282,20 @@
       "entranceExam": "Institutional / Merit",
       "affiliation": "The Assam Kaziranga University",
       "approval": "UGC",
-      "source_url": "https://www.kazirangauniversity.in",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
       "category": "bba",
       "state": "Assam",
       "stateSlug": "assam",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-as-stg-0008-girijananda-chowdhury-institute-of-managemen",
@@ -277,9 +324,17 @@
       "code": "bba-as-stg-0008-girijananda-chowdhury-institute-of-managemen",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:assam:bba-as-stg-0008-girijananda-chowdhury-institute-of-managemen",
-      "slug": "girijananda-chowdhury-institute-of-management-and-technology-gimt-sonitpur"
+      "slug": "girijananda-chowdhury-institute-of-management-and-technology-gimt-sonitpur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

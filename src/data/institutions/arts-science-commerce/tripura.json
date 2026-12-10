@@ -30,7 +30,7 @@
       "stateSlug": "tripura",
       "uid": "arts-science-commerce:tripura:deg-tr-1-mbb-college",
       "slug": "deg-tr-maharaja-bir-bikram-mbb-college-agartala",
-      "source_url": "https://mbbcollege.in/",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
@@ -45,7 +45,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-2-ramthakur-college",
@@ -75,7 +79,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://tripurauniv.ac.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1967,
       "fieldSources": {
@@ -83,7 +87,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-3-womens-college-agartala",
@@ -112,8 +120,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://tripurauniv.ac.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-4-gdc-dharmanagar",
@@ -143,8 +155,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://tripurauniv.ac.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-5-nsm-udaipur",
@@ -174,8 +190,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://tripurauniv.ac.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-6-icv-belonia",
@@ -205,8 +225,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://tripurauniv.ac.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-7-rkm-kailashahar",
@@ -236,7 +260,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://tripurauniv.ac.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "pincode": "799277",
       "establishedYear": 1950,
@@ -245,7 +269,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0001-ambedkar-college",
@@ -274,7 +302,7 @@
       "code": "deg-tr-stg-0001-ambedkar-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0001-ambedkar-college",
       "slug": "ambedkar-college-north-tripura",
       "fieldSources": {
@@ -282,7 +310,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0002-bhavan-s-tripura-college-of-teacher-educatio",
@@ -311,7 +347,7 @@
       "code": "deg-tr-stg-0002-bhavan-s-tripura-college-of-teacher-educatio",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0002-bhavan-s-tripura-college-of-teacher-educatio",
       "slug": "bhavan-s-tripura-college-of-teacher-education-tripura",
       "fieldSources": {
@@ -319,7 +355,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0003-bir-bikram-evening-college",
@@ -348,7 +392,7 @@
       "code": "deg-tr-stg-0003-bir-bikram-evening-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0003-bir-bikram-evening-college",
       "slug": "bir-bikram-evening-college-tripura",
       "fieldSources": {
@@ -356,7 +400,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0004-college-of-teacher-education-cte",
@@ -385,7 +437,7 @@
       "code": "deg-tr-stg-0004-college-of-teacher-education-cte",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0004-college-of-teacher-education-cte",
       "slug": "college-of-teacher-education-cte-tripura",
       "fieldSources": {
@@ -393,7 +445,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0005-dasarth-dev-memorial-college",
@@ -422,7 +482,7 @@
       "code": "deg-tr-stg-0005-dasarth-dev-memorial-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0005-dasarth-dev-memorial-college",
       "slug": "dasarth-dev-memorial-college-tripura",
       "fieldSources": {
@@ -430,7 +490,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0006-dharmanagar-government-college",
@@ -459,7 +527,7 @@
       "code": "deg-tr-stg-0006-dharmanagar-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0006-dharmanagar-government-college",
       "slug": "dharmanagar-government-college-tripura",
       "fieldSources": {
@@ -467,7 +535,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0007-government-college-of-arts-and-craft",
@@ -496,7 +572,7 @@
       "code": "deg-tr-stg-0007-government-college-of-arts-and-craft",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0007-government-college-of-arts-and-craft",
       "slug": "government-college-of-arts-and-craft-tripura",
       "fieldSources": {
@@ -504,7 +580,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0009-government-music-college",
@@ -533,7 +617,7 @@
       "code": "deg-tr-stg-0009-government-music-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0009-government-music-college",
       "slug": "government-music-college-tripura",
       "fieldSources": {
@@ -541,7 +625,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0011-holy-cross-college",
@@ -570,7 +662,7 @@
       "code": "deg-tr-stg-0011-holy-cross-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0011-holy-cross-college",
       "slug": "holy-cross-college-tripura",
       "fieldSources": {
@@ -578,7 +670,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0013-kabi-nazrul-mahavidyalaya",
@@ -607,7 +707,7 @@
       "code": "deg-tr-stg-0013-kabi-nazrul-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0013-kabi-nazrul-mahavidyalaya",
       "slug": "kabi-nazrul-mahavidyalaya-tripura",
       "fieldSources": {
@@ -615,7 +715,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0015-michael-madhusudan-dutta-college",
@@ -644,7 +752,7 @@
       "code": "deg-tr-stg-0015-michael-madhusudan-dutta-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0015-michael-madhusudan-dutta-college",
       "slug": "michael-madhusudan-dutta-college-tripura",
       "fieldSources": {
@@ -652,7 +760,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0017-rabindranath-thakur-mahavidyalaya",
@@ -681,7 +797,7 @@
       "code": "deg-tr-stg-0017-rabindranath-thakur-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0017-rabindranath-thakur-mahavidyalaya",
       "slug": "rabindranath-thakur-mahavidyalaya-sepahijala",
       "fieldSources": {
@@ -689,7 +805,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0020-regional-college-of-physical-education",
@@ -718,7 +842,7 @@
       "code": "deg-tr-stg-0020-regional-college-of-physical-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0020-regional-college-of-physical-education",
       "slug": "regional-college-of-physical-education-tripura",
       "fieldSources": {
@@ -726,7 +850,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0021-sri-aurobindo-general-degree-college-english",
@@ -755,7 +887,7 @@
       "code": "deg-tr-stg-0021-sri-aurobindo-general-degree-college-english",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0021-sri-aurobindo-general-degree-college-english",
       "slug": "sri-aurobindo-general-degree-college-english-medium-tripura",
       "fieldSources": {
@@ -763,7 +895,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0022-swami-vivekananda-mahavidyalaya",
@@ -792,7 +932,7 @@
       "code": "deg-tr-stg-0022-swami-vivekananda-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0022-swami-vivekananda-mahavidyalaya",
       "slug": "swami-vivekananda-mahavidyalaya-west-tripura",
       "fieldSources": {
@@ -800,7 +940,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0023-teacher-education-to-institute-of-advanced-s",
@@ -829,7 +977,7 @@
       "code": "deg-tr-stg-0023-teacher-education-to-institute-of-advanced-s",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0023-teacher-education-to-institute-of-advanced-s",
       "slug": "teacher-education-to-institute-of-advanced-studies-in-education-iase-tripura",
       "fieldSources": {
@@ -837,7 +985,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0024-tripura-engineering-college",
@@ -866,7 +1022,7 @@
       "code": "deg-tr-stg-0024-tripura-engineering-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0024-tripura-engineering-college",
       "slug": "tripura-engineering-college-tripura",
       "fieldSources": {
@@ -874,7 +1030,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0025-tripura-government-law-college",
@@ -903,7 +1067,7 @@
       "code": "deg-tr-stg-0025-tripura-government-law-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0025-tripura-government-law-college",
       "slug": "tripura-government-law-college-tripura",
       "fieldSources": {
@@ -911,7 +1075,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-tr-stg-0026-tripura-institute-of-technology",
@@ -940,7 +1112,7 @@
       "code": "deg-tr-stg-0026-tripura-institute-of-technology",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:tripura:deg-tr-stg-0026-tripura-institute-of-technology",
       "slug": "arts-science-commerce-tr-tripura-institute-of-technology-tripura",
       "fieldSources": {
@@ -948,7 +1120,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

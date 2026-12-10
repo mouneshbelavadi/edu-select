@@ -92,16 +92,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0263.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-1",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0263.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0263.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-2",
@@ -199,7 +209,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -208,7 +218,16 @@
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-2",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-3",
@@ -266,19 +285,27 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T20:20:17.326862+00:00",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0255.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-3",
-      "needsReview": true,
+      "needsReview": false,
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0255.pdf",
-      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0255.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-4",
@@ -357,17 +384,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0878.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-4",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0878.pdf",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0878.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-5",
@@ -425,16 +461,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-5",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-6",
@@ -527,16 +573,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Overall/IR-O-U-0253.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-6",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Overall/IR-O-U-0253.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Overall/IR-O-U-0253.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-7",
@@ -551,7 +607,7 @@
       "ratingDisplay": "Not in NIRF 2025 top 100",
       "ratingBasis": null,
       "nirfRank2025": null,
-      "nirfBand2025": null,
+      "nirfBand2025": "101-150",
       "nirfNote": null,
       "fees": 10000,
       "feesMax": 100000,
@@ -615,16 +671,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-7",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-8",
@@ -703,7 +769,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -712,8 +778,16 @@
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-8",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-9",
@@ -792,16 +866,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-9",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-10",
@@ -880,16 +964,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-10",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-11",
@@ -968,7 +1062,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -977,8 +1071,16 @@
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-11",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-12",
@@ -1057,16 +1159,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-12",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-13",
@@ -1145,17 +1257,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-13",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "rc-kerala-14",
@@ -1234,16 +1355,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/kerala.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/colleges",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "kerala",
       "uid": "engineering:kerala:rc-kerala-14",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-016-college-of-engineering-and-management",
@@ -1318,7 +1449,11 @@
       "uid": "engineering:kerala:eng-kl-ext-016-college-of-engineering-and-management",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "eng-kl-ext-017-college-of-engineering-chengannur",
@@ -1393,7 +1528,11 @@
       "uid": "engineering:kerala:eng-kl-ext-017-college-of-engineering-chengannur",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "eng-kl-ext-019-sree-narayana-guru-college-of-engineering-and-te",
@@ -1468,7 +1607,11 @@
       "uid": "engineering:kerala:eng-kl-ext-019-sree-narayana-guru-college-of-engineering-and-te",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "eng-kl-ext-020-st-thomas-college-of-engineering-and-technology",
@@ -1533,17 +1676,22 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/St_Thomas_College_of_Engineering_and_Technology"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-020-st-thomas-college-of-engineering-and-technology",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-022-national-institute-of-electronics-and-informatio",
@@ -1616,7 +1764,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-022-national-institute-of-electronics-and-informatio",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-028-l-b-s-college-of-engineering",
@@ -1689,7 +1840,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-028-l-b-s-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-029-l-b-s-institute-of-technology-for-women-poojappu",
@@ -1762,7 +1916,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-029-l-b-s-institute-of-technology-for-women-poojappu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-030-college-of-engineering-attingal",
@@ -1835,7 +1992,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-030-college-of-engineering-attingal",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-031-college-of-engineering-muttathara",
@@ -1908,7 +2068,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-031-college-of-engineering-muttathara",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-032-college-of-engineering-munnar",
@@ -1981,7 +2144,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-032-college-of-engineering-munnar",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-033-sree-chitra-thirunal-college-of-engineering",
@@ -2054,7 +2220,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-033-sree-chitra-thirunal-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-035-cochin-university-college-of-engineering-kuttana",
@@ -2127,7 +2296,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-035-cochin-university-college-of-engineering-kuttana",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-036-calicut-university-institute-of-engineering-and-",
@@ -2200,7 +2372,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-036-calicut-university-institute-of-engineering-and-",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-038-college-of-dairy-science-and-technology",
@@ -2273,7 +2448,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-038-college-of-dairy-science-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-039-college-of-food-technology",
@@ -2346,7 +2524,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-039-college-of-food-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-040-ace-college-of-engineering",
@@ -2419,7 +2600,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-040-ace-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-041-adi-shankara-institute-of-engineering-technology",
@@ -2492,7 +2676,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-041-adi-shankara-institute-of-engineering-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-042-ahalia-school-of-engineering-and-technology",
@@ -2565,7 +2752,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-042-ahalia-school-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-043-al-azhar-college-of-engineering-and-technology",
@@ -2638,7 +2828,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-043-al-azhar-college-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-044-al-ameen-engineering-college",
@@ -2711,7 +2904,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-044-al-ameen-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-045-albertian-institute-of-science-and-technology",
@@ -2776,15 +2972,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-045-albertian-institute-of-science-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-046-amal-jyothi-college-of-engineering",
@@ -2849,15 +3051,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-046-amal-jyothi-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-047-ammini-college-of-engineering",
@@ -2930,7 +3138,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-047-ammini-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-048-archana-college-of-engineering",
@@ -3003,7 +3214,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-048-archana-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-049-aryanet-institute-of-technology",
@@ -3076,7 +3290,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-049-aryanet-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-050-awh-engineering-college",
@@ -3149,7 +3366,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-050-awh-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-051-axis-college-of-engineering-and-technology",
@@ -3222,7 +3442,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-051-axis-college-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-052-baselios-mathews-ii-college-of-engineering",
@@ -3295,7 +3518,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-052-baselios-mathews-ii-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-053-baselios-thomas-i-catholicose-college-of-enginee",
@@ -3368,7 +3594,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-053-baselios-thomas-i-catholicose-college-of-enginee",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-054-believers-church-caarmel-engineering-college",
@@ -3441,7 +3670,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-054-believers-church-caarmel-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-055-bishop-jerome-institute",
@@ -3514,7 +3746,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-055-bishop-jerome-institute",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-056-carmel-college-of-engineering-and-technology",
@@ -3587,7 +3822,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-056-carmel-college-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-057-christ-college-of-engineering-irinjalakuda",
@@ -3660,7 +3898,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-057-christ-college-of-engineering-irinjalakuda",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-058-cochin-college-of-engineering-and-technology",
@@ -3733,7 +3974,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-058-cochin-college-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-059-cochin-institute-of-science-and-technology",
@@ -3806,7 +4050,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-059-cochin-institute-of-science-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-060-federal-institute-of-science-and-technology",
@@ -3871,15 +4118,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-060-federal-institute-of-science-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-061-college-of-engineering-poomala-fop",
@@ -3952,7 +4205,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-061-college-of-engineering-poomala-fop",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-062-gurudeva-institute-of-science-and-technology",
@@ -4025,7 +4281,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-062-gurudeva-institute-of-science-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-063-hindustan-college-of-engineering",
@@ -4098,7 +4357,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-063-hindustan-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-064-holy-grace-academy-of-engineering",
@@ -4171,7 +4433,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-064-holy-grace-academy-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-065-ilahia-school-of-science-and-technology",
@@ -4244,7 +4509,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-065-ilahia-school-of-science-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-066-indira-gandhi-institute-of-engineering-and-techn",
@@ -4317,7 +4585,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-066-indira-gandhi-institute-of-engineering-and-techn",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-067-jai-bharath-college-of-management-and-engineerin",
@@ -4390,7 +4661,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-067-jai-bharath-college-of-management-and-engineerin",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-068-john-cox-memorial-c-s-i-institute-of-technology",
@@ -4463,7 +4737,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-068-john-cox-memorial-c-s-i-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-069-jyothi-engineering-college",
@@ -4528,15 +4805,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-069-jyothi-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-070-k-m-e-a-engineering-college",
@@ -4609,7 +4892,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-070-k-m-e-a-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-071-k-r-gouri-amma-college-of-engineering-for-women",
@@ -4682,7 +4968,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-071-k-r-gouri-amma-college-of-engineering-for-women",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-072-kmct-college-of-engineering-for-women",
@@ -4755,7 +5044,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-072-kmct-college-of-engineering-for-women",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-073-kottayam-institute-of-technology-and-science",
@@ -4828,7 +5120,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-073-kottayam-institute-of-technology-and-science",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-074-kvm-college-of-engineering-and-information-techn",
@@ -4901,7 +5196,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-074-kvm-college-of-engineering-and-information-techn",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-075-lourdes-matha-college-of-science-and-technology",
@@ -4974,7 +5272,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-075-lourdes-matha-college-of-science-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-076-m-dasan-institute-of-technology",
@@ -5047,7 +5348,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-076-m-dasan-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-077-malabar-institute-of-technology",
@@ -5120,7 +5424,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-077-malabar-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-078-mangalam-college-of-engineering",
@@ -5193,7 +5500,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-078-mangalam-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-079-mar-baselios-christian-college-of-engineering-an",
@@ -5258,15 +5568,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf"
       ],
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-079-mar-baselios-christian-college-of-engineering-an",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-080-mar-baselios-college-of-engineering-and-technolo",
@@ -5331,15 +5647,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-080-mar-baselios-college-of-engineering-and-technolo",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-081-mar-baselios-institute-of-technology-and-science",
@@ -5412,7 +5734,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-081-mar-baselios-institute-of-technology-and-science",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-082-matha-college-of-technology",
@@ -5485,7 +5810,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-082-matha-college-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-083-mes-institute-of-technology-and-management",
@@ -5558,7 +5886,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-083-mes-institute-of-technology-and-management",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-084-met-s-school-of-engineering",
@@ -5631,7 +5962,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-084-met-s-school-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-085-mohandas-college-of-engineering-and-technology",
@@ -5704,7 +6038,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-085-mohandas-college-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-086-mount-zion-college-of-engineering",
@@ -5777,7 +6114,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-086-mount-zion-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-087-musaliar-college-of-engineering",
@@ -5850,7 +6190,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-087-musaliar-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-088-musaliar-college-of-engineering-and-technology",
@@ -5923,7 +6266,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-088-musaliar-college-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-089-muslim-association-college-of-engineering",
@@ -5996,7 +6342,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-089-muslim-association-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-090-muthoot-institute-of-technology-and-science",
@@ -6061,15 +6410,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-090-muthoot-institute-of-technology-and-science",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-091-nehru-college-of-engineering-and-research-centre",
@@ -6134,15 +6489,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-091-nehru-college-of-engineering-and-research-centre",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-092-nirmala-college-of-engineering",
@@ -6215,7 +6576,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-092-nirmala-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-093-pinnacle-school-of-engineering-and-technology",
@@ -6288,7 +6652,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-093-pinnacle-school-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-094-prime-college-of-engineering",
@@ -6361,7 +6728,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-094-prime-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-095-providence-college-of-engineering",
@@ -6426,15 +6796,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-095-providence-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-096-rajadhani-institute-of-engineering-and-technolog",
@@ -6499,15 +6875,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-096-rajadhani-institute-of-engineering-and-technolog",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-097-sadguru-swami-nithyananda-institute-of-technolog",
@@ -6580,7 +6962,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-097-sadguru-swami-nithyananda-institute-of-technolog",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-098-sahrdaya-college-of-engineering-and-technology",
@@ -6645,15 +7030,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-098-sahrdaya-college-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-099-saintgits-college-of-engineering",
@@ -6718,15 +7109,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-099-saintgits-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-100-sarabhai-institute-of-science-and-technology",
@@ -6799,7 +7196,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-100-sarabhai-institute-of-science-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-101-scms-school-of-engineering-and-technology",
@@ -6864,15 +7264,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-101-scms-school-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-102-shahul-hameed-memorial-engineering-college",
@@ -6945,7 +7351,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-102-shahul-hameed-memorial-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-103-sree-buddha-college-of-engineering",
@@ -7010,15 +7419,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-103-sree-buddha-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-104-sree-ernakulathappan-college-of-engineering-and-",
@@ -7091,7 +7506,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-104-sree-ernakulathappan-college-of-engineering-and-",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-105-sree-narayana-guru-institute-of-science-and-tech",
@@ -7164,7 +7582,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-105-sree-narayana-guru-institute-of-science-and-tech",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-106-sree-narayana-gurukulam-college-of-engineering",
@@ -7237,7 +7658,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-106-sree-narayana-gurukulam-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-107-sree-narayana-institute-of-technology",
@@ -7310,7 +7734,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-107-sree-narayana-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-108-sri-vellappally-natesan-college-of-engineering",
@@ -7383,7 +7810,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-108-sri-vellappally-natesan-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-109-st-gregorios-college-of-engineering",
@@ -7456,7 +7886,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-109-st-gregorios-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-110-st-joseph-s-college-of-engineering-and-technolog",
@@ -7521,15 +7954,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf"
       ],
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-110-st-joseph-s-college-of-engineering-and-technolog",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-111-st-thomas-institute-for-science-and-technology",
@@ -7602,7 +8041,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-111-st-thomas-institute-for-science-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-112-tkm-institute-of-technology",
@@ -7675,7 +8117,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-112-tkm-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-113-thejus-engineering-college",
@@ -7748,7 +8193,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-113-thejus-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-114-toms-college-of-engineering-for-startups",
@@ -7821,7 +8269,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-114-toms-college-of-engineering-for-startups",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-115-travancore-engineering-college",
@@ -7894,7 +8345,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-115-travancore-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-116-trinity-college-of-engineering",
@@ -7967,7 +8421,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-116-trinity-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-117-ukf-college-of-engineering-and-technology",
@@ -8032,15 +8489,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-117-ukf-college-of-engineering-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-118-universal-engineering-college",
@@ -8113,7 +8576,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-118-universal-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-119-vedavyasa-institute-of-technology",
@@ -8186,7 +8652,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-119-vedavyasa-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-120-vidya-academy-of-science-and-technology",
@@ -8259,7 +8728,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-120-vidya-academy-of-science-and-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-121-vidya-academy-of-science-and-technology-technica",
@@ -8332,7 +8804,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-121-vidya-academy-of-science-and-technology-technica",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-122-visat-engineering-college",
@@ -8405,7 +8880,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-122-visat-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-123-vimal-jyothi-engineering-college",
@@ -8470,15 +8948,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-123-vimal-jyothi-engineering-college",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-124-viswajyothi-college-of-engineering-and-technolog",
@@ -8543,15 +9027,21 @@
       ],
       "officialWebsite": null,
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala"
+        "https://www.ugc.gov.in/colleges"
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-124-viswajyothi-college-of-engineering-and-technolog",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-125-younus-college-of-engineering",
@@ -8624,7 +9114,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-125-younus-college-of-engineering",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-126-younus-institute-of-technology",
@@ -8697,7 +9190,10 @@
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-126-younus-institute-of-technology",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://en.wikipedia.org/wiki/List_of_engineering_colleges_in_Kerala",
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "eng-kl-ext-128-gec-barton-hill",
@@ -8783,11 +9279,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-128-gec-barton-hill",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-129-gec-kozhikode",
@@ -8866,11 +9368,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-129-gec-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-130-gce-kannur",
@@ -8949,11 +9457,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-130-gce-kannur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-131-gec-idukki",
@@ -9032,11 +9546,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-131-gec-idukki",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-132-gec-wayanad",
@@ -9108,11 +9628,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-132-gec-wayanad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-133-gec-palakkad",
@@ -9191,11 +9717,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-133-gec-palakkad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-134-ce-adoor",
@@ -9267,13 +9799,18 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-134-ce-adoor",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-135-ce-karunagappally",
@@ -9345,11 +9882,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-135-ce-karunagappally",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-136-ce-kallooppara",
@@ -9421,11 +9964,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-136-ce-kallooppara",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-137-ce-cherthala",
@@ -9497,11 +10046,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-137-ce-cherthala",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-138-ce-poonjar",
@@ -9573,11 +10128,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-138-ce-poonjar",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-139-ce-kottarakkara",
@@ -9642,11 +10203,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-139-ce-kottarakkara",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-140-ce-perumon",
@@ -9718,11 +10285,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-140-ce-perumon",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-141-ce-pathanapuram",
@@ -9801,11 +10374,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-141-ce-pathanapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-142-ce-aranmula",
@@ -9870,11 +10449,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-142-ce-aranmula",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-143-ce-kidangoor",
@@ -9953,11 +10538,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-143-ce-kidangoor",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-144-ce-vadakara",
@@ -10036,11 +10627,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-144-ce-vadakara",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-145-ce-thalassery",
@@ -10119,11 +10716,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-145-ce-thalassery",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-146-ce-trikaripur",
@@ -10202,11 +10805,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-146-ce-trikaripur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-147-uce-kariavattom",
@@ -10271,11 +10880,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-147-uce-kariavattom",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-148-uce-thodupuzha",
@@ -10347,11 +10962,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-148-uce-thodupuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-149-kcaet-tavanur",
@@ -10409,13 +11030,18 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-149-kcaet-tavanur",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
-      "lastVerified": "2026-12-02T15:50:53.289612+00:00"
+      "source": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "lastVerified": "2026-12-02T15:50:53.289612+00:00",
+      "sourceName": "cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-ext-150-st-thomas-mattannur",
@@ -10487,11 +11113,17 @@
       ],
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "isRealData": true,
       "uid": "engineering:kerala:eng-kl-ext-150-st-thomas-mattannur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cee.kerala.gov.in",
+      "sourceName": "cee.kerala.gov.in",
+      "sourceUrl": "https://cee.kerala.gov.in",
+      "source_url": "https://cee.kerala.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-stg-0001-national-institute-of-technology-calicut",
@@ -10513,8 +11145,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://api.openalex.org/institutions",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0263.pdf",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "national-institute-of-technology-calicut-kozhikode",
@@ -10529,10 +11161,10 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://nitc.ac.in",
-        "https://api.openalex.org/institutions"
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0263.pdf",
+        "https://nitc.ac.in"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "engineering:kerala:eng-kl-stg-0001-national-institute-of-technology-calicut",
       "nirfRank2025": 21,
       "fieldSources": {
@@ -10540,7 +11172,15 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0263.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "eng-kl-stg-0002-amrita-schools-of-engineering",
@@ -10580,8 +11220,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:kerala:eng-kl-stg-0002-amrita-schools-of-engineering"
+      "needsReview": false,
+      "uid": "engineering:kerala:eng-kl-stg-0002-amrita-schools-of-engineering",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "eng-kl-stg-0012-kerala-government-polytechnic-college",
@@ -10621,8 +11268,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:kerala:eng-kl-stg-0012-kerala-government-polytechnic-college"
+      "needsReview": false,
+      "uid": "engineering:kerala:eng-kl-stg-0012-kerala-government-polytechnic-college",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

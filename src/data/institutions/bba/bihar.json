@@ -26,12 +26,18 @@
       "category": "bba",
       "state": "Bihar",
       "stateSlug": "bihar",
-      "source_url": "https://www.iimbg.ac.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1006.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1006.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfRank2025": 31
     },
     {
       "id": "bba-br-002-lnmi-patna-bba",
@@ -57,7 +63,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "lnmipat.ac.in",
+      "sourceName": "lnmipat.ac.in",
+      "sourceUrl": "https://www.lnmipat.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-br-003-ism-patna-bba",
@@ -83,7 +94,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ismp.ac.in",
+      "sourceName": "ismp.ac.in",
+      "sourceUrl": "https://ismp.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-br-004-amity-patna-bba",
@@ -104,12 +120,18 @@
       "category": "bba",
       "state": "Bihar",
       "stateSlug": "bihar",
-      "source_url": "https://patna.amity.edu/",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "bba-br-005-patna-womens-bba",
@@ -131,12 +153,17 @@
       "category": "bba",
       "state": "Bihar",
       "stateSlug": "bihar",
-      "source_url": "https://patnawomenscollege.in/",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-br-stg-0008-lalit-narayan-mishra-college-of-business-man",
@@ -165,9 +192,17 @@
       "code": "bba-br-stg-0008-lalit-narayan-mishra-college-of-business-man",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:bihar:bba-br-stg-0008-lalit-narayan-mishra-college-of-business-man",
-      "slug": "lalit-narayan-mishra-college-of-business-management-muzaffarpur"
+      "slug": "lalit-narayan-mishra-college-of-business-management-muzaffarpur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

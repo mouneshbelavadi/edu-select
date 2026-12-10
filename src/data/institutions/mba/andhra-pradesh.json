@@ -29,8 +29,8 @@
       "website": "https://iimv.ac.in",
       "lat": 17.68009,
       "lng": 83.20161,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210156205",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1007.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 29,
       "fieldSources": {
@@ -38,7 +38,16 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-U-1007.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-002-andhra-university-mba",
@@ -57,7 +66,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "andhrauniversity.edu.in",
+      "sourceName": "andhrauniversity.edu.in",
+      "sourceUrl": "https://andhrauniversity.edu.in",
+      "source_url": "https://andhrauniversity.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-003-svu-mba",
@@ -76,7 +95,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "svuniversity.edu.in",
+      "sourceName": "svuniversity.edu.in",
+      "sourceUrl": "https://www.svuniversity.edu.in",
+      "source_url": "https://www.svuniversity.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-004-jntuk-mba",
@@ -95,7 +124,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jntuk.edu.in",
+      "sourceName": "jntuk.edu.in",
+      "sourceUrl": "https://jntuk.edu.in",
+      "source_url": "https://jntuk.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-005-gitam-mba",
@@ -114,7 +153,14 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.gitam.edu",
+      "sourceName": "gitam.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-ap-006-klu-mba",
@@ -133,7 +179,14 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.kluniversity.in",
+      "sourceName": "kluniversity.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-ap-ext-007-institute-for-financial-management-and-research",
@@ -156,9 +209,18 @@
       "website": "https://krea.edu.in/ifmrgsb/",
       "lat": 13.78049,
       "lng": 79.83503,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I3130082100",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "source": "krea.edu.in",
+      "sourceUrl": "https://krea.edu.in/ifmrgsb/",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "sourceName": "krea.edu.in",
+      "source_url": "https://krea.edu.in/ifmrgsb/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-008-anu-mba-guntur",
@@ -177,7 +239,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagarjunauniversity.ac.in",
+      "sourceName": "nagarjunauniversity.ac.in",
+      "sourceUrl": "https://www.nagarjunauniversity.ac.in",
+      "source_url": "https://www.nagarjunauniversity.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-009-jntua-sms-anantapur",
@@ -196,7 +268,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jntua.ac.in",
+      "sourceName": "jntua.ac.in",
+      "sourceUrl": "https://www.jntua.ac.in",
+      "source_url": "https://www.jntua.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-010-yvu-kadapa",
@@ -215,7 +297,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "yvu.edu.in",
+      "sourceName": "yvu.edu.in",
+      "sourceUrl": "https://www.yvu.edu.in",
+      "source_url": "https://www.yvu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-011-aknu-rajamahendravaram",
@@ -234,7 +326,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aknu.edu.in",
+      "sourceName": "aknu.edu.in",
+      "sourceUrl": "https://www.aknu.edu.in",
+      "source_url": "https://www.aknu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-012-vsu-nellore",
@@ -253,7 +355,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vsu.ac.in",
+      "sourceName": "vsu.ac.in",
+      "sourceUrl": "https://www.vsu.ac.in",
+      "source_url": "https://www.vsu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-013-rayalaseema-kurnool",
@@ -272,7 +384,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ruk.ac.in",
+      "sourceName": "ruk.ac.in",
+      "sourceUrl": "https://www.ruk.ac.in",
+      "source_url": "https://www.ruk.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-014-krishna-univ-machilipatnam",
@@ -291,7 +413,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kru.ac.in",
+      "sourceName": "kru.ac.in",
+      "sourceUrl": "https://kru.ac.in",
+      "source_url": "https://kru.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-015-dravidian-kuppam",
@@ -310,7 +442,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dravidianuniversity.ac.in",
+      "sourceName": "dravidianuniversity.ac.in",
+      "sourceUrl": "https://www.dravidianuniversity.ac.in",
+      "source_url": "https://www.dravidianuniversity.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-016-skim-sku-anantapur",
@@ -329,7 +471,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "skuniversity.ac.in",
+      "sourceName": "skuniversity.ac.in",
+      "sourceUrl": "https://skuniversity.ac.in",
+      "source_url": "https://skuniversity.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-017-spmvv-tirupati",
@@ -348,7 +500,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "spmvv.ac.in",
+      "sourceName": "spmvv.ac.in",
+      "sourceUrl": "https://www.spmvv.ac.in",
+      "source_url": "https://www.spmvv.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-018-vit-ap-business",
@@ -367,7 +529,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vitap.ac.in",
+      "sourceName": "vitap.ac.in",
+      "sourceUrl": "https://vitap.ac.in",
+      "source_url": "https://vitap.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-019-srm-ap-paari",
@@ -386,7 +558,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srmap.edu.in",
+      "sourceName": "srmap.edu.in",
+      "sourceUrl": "https://srmap.edu.in",
+      "source_url": "https://srmap.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-020-vr-siddhartha-vijayawada",
@@ -405,7 +587,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vrsiddhartha.ac.in",
+      "sourceName": "vrsiddhartha.ac.in",
+      "sourceUrl": "https://www.vrsiddhartha.ac.in",
+      "source_url": "https://www.vrsiddhartha.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-021-rvr-jc-guntur",
@@ -424,7 +616,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rvrjcce.ac.in",
+      "sourceName": "rvrjcce.ac.in",
+      "sourceUrl": "https://www.rvrjcce.ac.in",
+      "source_url": "https://www.rvrjcce.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-022-gvp-mba-visakhapatnam",
@@ -443,7 +645,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gvpcdpgc.edu.in",
+      "sourceName": "gvpcdpgc.edu.in",
+      "sourceUrl": "https://www.gvpcdpgc.edu.in",
+      "source_url": "https://www.gvpcdpgc.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-023-vignans-vfstr-vadlamudi",
@@ -462,7 +674,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vignan.ac.in",
+      "sourceName": "vignan.ac.in",
+      "sourceUrl": "https://www.vignan.ac.in",
+      "source_url": "https://www.vignan.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-024-pragati-surampalem",
@@ -481,7 +703,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pragati.ac.in",
+      "sourceName": "pragati.ac.in",
+      "sourceUrl": "https://pragati.ac.in",
+      "source_url": "https://pragati.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-025-aditya-surampalem",
@@ -500,7 +732,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aditya.ac.in",
+      "sourceName": "aditya.ac.in",
+      "sourceUrl": "https://www.aditya.ac.in",
+      "source_url": "https://www.aditya.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-026-srkr-bhimavaram",
@@ -519,7 +761,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srkrec.edu.in",
+      "sourceName": "srkrec.edu.in",
+      "sourceUrl": "https://srkrec.edu.in",
+      "source_url": "https://srkrec.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-027-pvpsit-vijayawada",
@@ -538,7 +790,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pvpsiddhartha.ac.in",
+      "sourceName": "pvpsiddhartha.ac.in",
+      "sourceUrl": "https://www.pvpsiddhartha.ac.in",
+      "source_url": "https://www.pvpsiddhartha.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-028-lbrce-mylavaram",
@@ -557,7 +819,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "lbrce.ac.in",
+      "sourceName": "lbrce.ac.in",
+      "sourceUrl": "https://lbrce.ac.in",
+      "source_url": "https://lbrce.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-029-vvit-nambur",
@@ -576,7 +848,14 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.vvitguntur.com",
+      "sourceName": "vvitguntur.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-ap-030-mbu-tirupati",
@@ -595,7 +874,14 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.mbu.asia",
+      "sourceName": "mbu.asia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-ap-031-mits-madanapalle",
@@ -614,7 +900,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mits.ac.in",
+      "sourceName": "mits.ac.in",
+      "sourceUrl": "https://mits.ac.in",
+      "source_url": "https://mits.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-032-mvgr-vizianagaram",
@@ -633,7 +929,14 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.mvgrce.com",
+      "sourceName": "mvgrce.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-ap-033-gmrit-rajam",
@@ -652,7 +955,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gmrit.edu.in",
+      "sourceName": "gmrit.edu.in",
+      "sourceUrl": "https://gmrit.edu.in",
+      "source_url": "https://gmrit.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-034-viit-visakhapatnam",
@@ -671,7 +984,17 @@
       "category": "mba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vignaniit.edu.in",
+      "sourceName": "vignaniit.edu.in",
+      "sourceUrl": "https://vignaniit.edu.in",
+      "source_url": "https://vignaniit.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-stg-0001-aditya-institute-of-technology-and-managemen",
@@ -693,8 +1016,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405270565",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-ap-stg-0001-aditya-institute-of-technology-and-managemen",
@@ -702,9 +1025,18 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:andhra-pradesh:mba-ap-stg-0001-aditya-institute-of-technology-and-managemen",
-      "slug": "mba-ap-aditya-institute-of-technology-and-management-tekkali"
+      "slug": "mba-ap-aditya-institute-of-technology-and-management-tekkali",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "mba-ap-stg-0003-gitam-university",
@@ -726,8 +1058,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I885392262",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0011.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-ap-stg-0003-gitam-university",
@@ -735,9 +1067,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:andhra-pradesh:mba-ap-stg-0003-gitam-university",
-      "slug": "gitam-university-visakhapatnam"
+      "slug": "gitam-university-visakhapatnam",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0011.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-ap-stg-0005-international-institute-of-technology-design",
@@ -759,8 +1099,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405279014",
+      "source": "iitdm.edu.in",
+      "sourceUrl": "https://www.iitdm.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-ap-stg-0005-international-institute-of-technology-design",
@@ -768,9 +1108,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:andhra-pradesh:mba-ap-stg-0005-international-institute-of-technology-design",
-      "slug": "international-institute-of-technology-design-and-management-visakhapatnam-visakhapatnam"
+      "slug": "international-institute-of-technology-design-and-management-visakhapatnam-visakhapatnam",
+      "sourceName": "iitdm.edu.in",
+      "source_url": "https://www.iitdm.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

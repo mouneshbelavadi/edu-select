@@ -27,7 +27,13 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-tn-002-tndalu-soel-chennai",
@@ -51,7 +57,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-003-draglc-chennai",
@@ -72,7 +88,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-004-glc-madurai",
@@ -93,7 +119,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "glcmadurai.ac.in",
+      "sourceName": "glcmadurai.ac.in",
+      "sourceUrl": "https://glcmadurai.ac.in",
+      "source_url": "https://glcmadurai.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-005-glc-coimbatore",
@@ -114,7 +150,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "glccbe.ac.in",
+      "sourceName": "glccbe.ac.in",
+      "sourceUrl": "https://glccbe.ac.in",
+      "source_url": "https://glccbe.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-006-glc-trichy",
@@ -135,7 +181,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "glctry.ac.in",
+      "sourceName": "glctry.ac.in",
+      "sourceUrl": "https://glctry.ac.in",
+      "source_url": "https://glctry.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-007-glc-tirunelveli",
@@ -156,7 +212,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "glctvl.ac.in",
+      "sourceName": "glctvl.ac.in",
+      "sourceUrl": "https://glctvl.ac.in",
+      "source_url": "https://glctvl.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-008-sastra-school-of-law",
@@ -177,7 +243,14 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://sastra.edu",
+      "sourceName": "sastra.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-tn-009-draglc-pattarai-perumpudur",
@@ -197,7 +270,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-010-glc-chengalpattu",
@@ -217,7 +300,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-011-glc-vellore",
@@ -237,7 +330,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-012-glc-villupuram",
@@ -257,7 +360,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-013-glc-dharmapuri",
@@ -277,7 +390,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-014-glc-ramanathapuram",
@@ -297,7 +420,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-015-glc-salem",
@@ -317,7 +450,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-016-glc-namakkal",
@@ -337,7 +480,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-017-glc-theni",
@@ -357,7 +510,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-018-glc-karaikudi",
@@ -377,7 +540,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tndalu.ac.in",
+      "sourceName": "tndalu.ac.in",
+      "sourceUrl": "https://tndalu.ac.in",
+      "source_url": "https://tndalu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-019-central-law-salem",
@@ -398,7 +571,14 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://centrallawcollege.com",
+      "sourceName": "centrallawcollege.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-tn-020-saraswathy-law-tindivanam",
@@ -418,7 +598,14 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://saraswathylawcollege.com",
+      "sourceName": "saraswathylawcollege.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-tn-021-vit-chennai-law",
@@ -439,7 +626,13 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-tn-022-srm-school-of-law",
@@ -461,7 +654,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srmist.edu.in",
+      "sourceName": "srmist.edu.in",
+      "sourceUrl": "https://www.srmist.edu.in",
+      "source_url": "https://www.srmist.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-023-saveetha-school-of-law",
@@ -483,7 +686,13 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-tn-024-crescent-school-of-law",
@@ -503,7 +712,13 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-tn-025-chettinad-school-of-law",
@@ -525,7 +740,13 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-tn-026-sathyabama-school-of-law",
@@ -548,7 +769,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sathyabama.ac.in",
+      "sourceName": "sathyabama.ac.in",
+      "sourceUrl": "https://www.sathyabama.ac.in",
+      "source_url": "https://www.sathyabama.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-027-vistas-school-of-law",
@@ -570,7 +801,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vistas.ac.in",
+      "sourceName": "vistas.ac.in",
+      "sourceUrl": "https://vistas.ac.in",
+      "source_url": "https://vistas.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-028-vel-tech-school-of-law",
@@ -591,7 +832,17 @@
       "category": "law",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "veltech.edu.in",
+      "sourceName": "veltech.edu.in",
+      "sourceUrl": "https://www.veltech.edu.in",
+      "source_url": "https://www.veltech.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-tn-stg-0001-tamil-nadu-dr-ambedkar-law-university",
@@ -623,9 +874,16 @@
         "LLB",
         "LLM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "law:tamil-nadu:law-tn-stg-0001-tamil-nadu-dr-ambedkar-law-university",
-      "slug": "tamil-nadu-dr-ambedkar-law-university-chennai"
+      "slug": "tamil-nadu-dr-ambedkar-law-university-chennai",
+      "source_url": "https://openalex.org/I2800591429",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

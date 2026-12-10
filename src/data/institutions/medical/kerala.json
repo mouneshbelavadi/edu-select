@@ -30,7 +30,17 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-001-gmctvm",
       "slug": "government-medical-college-thiruvananthapuram-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tmc.kerala.gov.in",
+      "sourceName": "tmc.kerala.gov.in",
+      "sourceUrl": "https://tmc.kerala.gov.in",
+      "source_url": "https://tmc.kerala.gov.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-002-gmckkd",
@@ -53,7 +63,17 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-002-gmckkd",
       "slug": "government-medical-college-kozhikode-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-003-gmcktm",
@@ -77,7 +97,7 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-003-gmcktm",
       "slug": "government-medical-college-kottayam-kottayam",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "KL/013/G/1",
       "establishedYear": 1960,
       "affiliation": "Kerala University of Health Sciences, Thrissur",
@@ -90,7 +110,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "lastVerified": "2026-12-02T17:52:42.031741+00:00",
-      "fetchedAt": "2026-12-02T17:52:42.031741+00:00"
+      "fetchedAt": "2026-12-02T17:52:42.031741+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-004-gmctcr",
@@ -113,7 +141,7 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-004-gmctcr",
       "slug": "government-medical-college-thrissur-thrissur",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "KL/017/G/1",
       "establishedYear": 1981,
       "affiliation": "Kerala University of Health Sciences, Thrissur",
@@ -126,7 +154,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "fetchedAt": "2026-12-02T17:52:43.581055+00:00"
+      "fetchedAt": "2026-12-02T17:52:43.581055+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-005-gmcekm",
@@ -149,7 +185,7 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-005-gmcekm",
       "slug": "government-medical-college-ernakulam-kochi",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "KL/010/G/1",
       "establishedYear": 2000,
       "affiliation": "Kerala University of Health Sciences, Thrissur",
@@ -162,7 +198,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "fetchedAt": "2026-12-02T17:52:43.581055+00:00"
+      "fetchedAt": "2026-12-02T17:52:43.581055+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-006-amrita",
@@ -187,7 +231,17 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-006-amrita",
       "slug": "amrita-school-of-medicine-kochi-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-007-gdctvm",
@@ -210,7 +264,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-007-gdctvm",
       "slug": "government-dental-college-thiruvananthapuram-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.gdctvm.org",
+      "sourceName": "gdctvm.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "med-kl-008-gdckkd",
@@ -233,7 +294,17 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-008-gdckkd",
       "slug": "government-dental-college-kozhikode-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-009-gcnt",
@@ -258,7 +329,17 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-009-gcnt",
       "slug": "government-college-of-nursing-thiruvananthapuram-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcnt.kerala.gov.in",
+      "sourceName": "gcnt.kerala.gov.in",
+      "sourceUrl": "https://gcnt.kerala.gov.in",
+      "source_url": "https://gcnt.kerala.gov.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-010-vpsv",
@@ -282,7 +363,17 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-010-vpsv",
       "slug": "vaidyaratnam-p-s-varier-ayurveda-college-kottakkal-kottakkal",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kottakkalayurvedacollege.ac.in",
+      "sourceName": "kottakkalayurvedacollege.ac.in",
+      "sourceUrl": "https://www.kottakkalayurvedacollege.ac.in",
+      "source_url": "https://www.kottakkalayurvedacollege.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-ext-011-believers-church-medical-college-hospital",
@@ -300,7 +391,7 @@
         "MD/MS"
       ],
       "officialWebsite": "https://www.bcmch.edu.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -308,7 +399,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-011-believers-church-medical-college-hospital",
       "slug": "believers-church-medical-college-hospital-thiruvalla-thiruvalla",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-ext-012-kannur-medical-college",
@@ -334,7 +432,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-012-kannur-medical-college",
       "slug": "kannur-medical-college-anjarakandy-anjarakandy",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kannurmedicalcollege.ac.in",
+      "sourceName": "kannurmedicalcollege.ac.in",
+      "sourceUrl": "https://www.kannurmedicalcollege.ac.in",
+      "source_url": "https://www.kannurmedicalcollege.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-ext-015-pushpagiri-institute-of-medical-sciences-thiruva",
@@ -352,7 +457,7 @@
         "MD/MS"
       ],
       "officialWebsite": "https://pimsrc.edu.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -360,7 +465,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-015-pushpagiri-institute-of-medical-sciences-thiruva",
       "slug": "pushpagiri-institute-of-medical-sciences-and-research-centre-thiruvalla-thiruvalla",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-ext-016-amala-institute-of-medical-sciences-amala-nagar-",
@@ -378,7 +490,7 @@
         "MD/MS"
       ],
       "officialWebsite": "http://amalaims.org",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -386,7 +498,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-016-amala-institute-of-medical-sciences-amala-nagar-",
       "slug": "amala-institute-of-medical-sciences-amala-nagar-thrissur-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-ext-017-jubilee-mission-medical-college-and-research-ins",
@@ -404,7 +523,7 @@
         "MD/MS"
       ],
       "officialWebsite": "https://jmmc.ac.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -412,7 +531,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-017-jubilee-mission-medical-college-and-research-ins",
       "slug": "jubilee-mission-medical-college-and-research-institute-nellikunnu-thrissur-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-ext-018-sree-gokulam-medical-college-venjaramoodu",
@@ -438,7 +564,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-018-sree-gokulam-medical-college-venjaramoodu",
       "slug": "sree-gokulam-medical-college-venjaramoodu-venjaramoodu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://sgmc.in",
+      "sourceName": "sgmc.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-ext-019-karuna-institute-of-medical-sciences-vilayodi-ch",
@@ -463,7 +593,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-019-karuna-institute-of-medical-sciences-vilayodi-ch",
       "slug": "karuna-medical-college-vilayodi-chittur-chittur",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://karunamedicalcollege.com",
+      "sourceName": "karunamedicalcollege.com",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-ext-020-travancore-medical-college-mylapore",
@@ -489,7 +623,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-020-travancore-medical-college-mylapore",
       "slug": "travancore-medical-college-mylapore-kollam",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "http://www.tmc.ac.in",
+      "sourceName": "tmc.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-ext-021-al-azhar-medical-college-and-super-speciality-ho",
@@ -506,7 +644,7 @@
         "MBBS"
       ],
       "officialWebsite": "https://www.aamc.org.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -514,7 +652,7 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-021-al-azhar-medical-college-and-super-speciality-ho",
       "slug": "al-azhar-medical-college-and-super-speciality-hospital-thodupuzha-thodupuzha",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "KL/001/P/3",
       "establishedYear": 2014,
       "affiliation": "Kerala University of Health Sciences, Thrissur",
@@ -527,7 +665,12 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "fetchedAt": "2026-12-02T17:52:43.581055+00:00"
+      "fetchedAt": "2026-12-02T17:52:43.581055+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-ext-022-kerala-medical-college-mangode-palakkad",
@@ -544,7 +687,7 @@
         "MBBS"
       ],
       "officialWebsite": null,
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -552,7 +695,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-022-kerala-medical-college-mangode-palakkad",
       "slug": "kerala-medical-college-mangode-palakkad-mangode",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-ext-023-kerala-university-of-health-sciences",
@@ -583,7 +733,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-ext-023-kerala-university-of-health-sciences",
       "slug": "kerala-university-of-health-sciences-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kuhs.ac.in",
+      "sourceName": "kuhs.ac.in",
+      "sourceUrl": "https://www.kuhs.ac.in",
+      "source_url": "https://www.kuhs.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-024-tdmcalp",
@@ -609,7 +766,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-024-tdmcalp",
       "slug": "government-t-d-medical-college-alappuzha-alappuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://tdmcalappuzha.org",
+      "sourceName": "tdmcalappuzha.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-025-gmcknr",
@@ -627,7 +788,7 @@
         "MD/MS"
       ],
       "officialWebsite": "https://gmckannur.edu.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -635,7 +796,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-025-gmcknr",
       "slug": "government-medical-college-kannur-pariyaram-pariyaram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-026-gmcklm",
@@ -652,7 +820,7 @@
         "MBBS"
       ],
       "officialWebsite": "http://www.gmckollam.edu.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -660,7 +828,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-026-gmcklm",
       "slug": "government-medical-college-kollam-parippally-parippally",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-027-gmcmnj",
@@ -686,7 +861,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-027-gmcmnj",
       "slug": "government-medical-college-manjeri-manjeri",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtmedicalcollegemanjeri.ac.in",
+      "sourceName": "govtmedicalcollegemanjeri.ac.in",
+      "sourceUrl": "https://www.govtmedicalcollegemanjeri.ac.in",
+      "source_url": "https://www.govtmedicalcollegemanjeri.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-028-gmcpkd",
@@ -703,7 +885,7 @@
         "MBBS"
       ],
       "officialWebsite": "https://www.gmcpalakkad.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -711,7 +893,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-028-gmcpkd",
       "slug": "government-medical-college-palakkad-palakkad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-029-gmckni",
@@ -728,7 +917,7 @@
         "MBBS"
       ],
       "officialWebsite": "https://konnimedicalcollege.org",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -736,7 +925,7 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-029-gmckni",
       "slug": "government-medical-college-konni-konni",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "KL/012/G/1",
       "establishedYear": 2022,
       "affiliation": "Kerala University of Health Sciences, Thrissur",
@@ -749,7 +938,12 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "fetchedAt": "2026-12-02T17:52:43.581055+00:00"
+      "fetchedAt": "2026-12-02T17:52:43.581055+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-030-gmcidk",
@@ -766,7 +960,7 @@
         "MBBS"
       ],
       "officialWebsite": "http://www.gmci.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -774,7 +968,7 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-030-gmcidk",
       "slug": "government-medical-college-idukki-idukki",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "KL/011/G/1",
       "establishedYear": 2022,
       "affiliation": "Kerala University of Health Sciences, Thrissur",
@@ -787,7 +981,12 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "fetchedAt": "2026-12-02T17:52:43.581055+00:00"
+      "fetchedAt": "2026-12-02T17:52:43.581055+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-031-gmcksd",
@@ -804,7 +1003,7 @@
         "MBBS"
       ],
       "officialWebsite": "https://gmcksd.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -812,7 +1011,7 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-031-gmcksd",
       "slug": "government-medical-college-kasaragod-kasaragod",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "KL/009/G/1",
       "establishedYear": 2025,
       "affiliation": "Kerala University of Health Sciences, Thrissur",
@@ -825,7 +1024,12 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "fetchedAt": "2026-12-02T17:52:43.581055+00:00"
+      "fetchedAt": "2026-12-02T17:52:43.581055+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-032-gmcwyd",
@@ -842,7 +1046,7 @@
         "MBBS"
       ],
       "officialWebsite": "https://gmcwyd.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -850,7 +1054,7 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-032-gmcwyd",
       "slug": "government-medical-college-wayanad-kalpetta",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "KL/018/G/1",
       "establishedYear": 2025,
       "affiliation": "Kerala University of Health Sciences, Thrissur",
@@ -863,7 +1067,12 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "fetchedAt": "2026-12-02T17:52:43.581055+00:00"
+      "fetchedAt": "2026-12-02T17:52:43.581055+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-033-moscmc",
@@ -881,7 +1090,7 @@
         "MD/MS"
       ],
       "officialWebsite": "https://moscmc.edu.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -889,7 +1098,7 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-033-moscmc",
       "slug": "malankara-orthodox-syrian-church-mosc-medical-college-kolenchery-kolenchery",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "KL/026/P/3",
       "establishedYear": 2001,
       "affiliation": "Kerala University of Health Sciences, Thrissur",
@@ -902,7 +1111,12 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "fetchedAt": "2026-12-02T17:52:43.581055+00:00"
+      "fetchedAt": "2026-12-02T17:52:43.581055+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-034-azeezia",
@@ -920,7 +1134,7 @@
         "MD/MS"
       ],
       "officialWebsite": "http://www.azeezia.com",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -928,7 +1142,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-034-azeezia",
       "slug": "azeezia-institute-of-medical-sciences-and-research-kollam-kollam",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-035-somervell",
@@ -954,7 +1175,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-035-somervell",
       "slug": "dr-somervell-memorial-csi-medical-college-karakonam-karakonam",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://smcsimch.in",
+      "sourceName": "smcsimch.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-036-kmctmc",
@@ -980,7 +1205,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-036-kmctmc",
       "slug": "kmct-medical-college-mukkam-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.kmctmedicalcollege.org",
+      "sourceName": "kmctmedicalcollege.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-037-mesmc",
@@ -1006,7 +1235,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-037-mesmc",
       "slug": "mes-medical-college-perinthalmanna-perinthalmanna",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mesmedicalcollege.edu.in",
+      "sourceName": "mesmedicalcollege.edu.in",
+      "sourceUrl": "https://mesmedicalcollege.edu.in",
+      "source_url": "https://mesmedicalcollege.edu.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-038-gdcktm",
@@ -1024,7 +1260,7 @@
         "MDS"
       ],
       "officialWebsite": "https://www.gdckottayam.org",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -1032,7 +1268,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-038-gdcktm",
       "slug": "government-dental-college-kottayam-kottayam",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-039-gdctcr",
@@ -1050,7 +1293,7 @@
         "MDS"
       ],
       "officialWebsite": "https://www.gdcthrissur.org",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -1058,7 +1301,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-039-gdctcr",
       "slug": "government-dental-college-thrissur-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-040-gdcalp",
@@ -1075,7 +1325,7 @@
         "BDS"
       ],
       "officialWebsite": "https://www.gdcalappuzha.org",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -1083,7 +1333,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-040-gdcalp",
       "slug": "government-dental-college-alappuzha-alappuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-041-gdcknr",
@@ -1109,7 +1366,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-041-gdcknr",
       "slug": "government-dental-college-kannur-pariyaram-pariyaram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gmckannur.edu.in",
+      "sourceName": "gmckannur.edu.in",
+      "sourceUrl": "https://gmckannur.edu.in",
+      "source_url": "https://gmckannur.edu.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-042-pushpagiridental",
@@ -1127,7 +1391,7 @@
         "MDS"
       ],
       "officialWebsite": "https://pushpagiri.in",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -1135,7 +1399,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-042-pushpagiridental",
       "slug": "pushpagiri-college-of-dental-sciences-thiruvalla-thiruvalla",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-043-marbaseliosdental",
@@ -1153,7 +1424,7 @@
         "MDS"
       ],
       "officialWebsite": null,
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -1161,7 +1432,7 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-043-marbaseliosdental",
       "slug": "mar-baselios-dental-college-kothamangalam-kothamangalam",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2002,
       "fieldSources": {
         "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d": {
@@ -1172,7 +1443,12 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-044-annoordental",
@@ -1190,7 +1466,7 @@
         "MDS"
       ],
       "officialWebsite": null,
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -1198,7 +1474,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-044-annoordental",
       "slug": "annoor-dental-college-and-hospital-muvattupuzha-muvattupuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-045-kmctdental",
@@ -1224,7 +1507,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-045-kmctdental",
       "slug": "kmct-dental-college-kozhikode-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://kmct.org",
+      "sourceName": "kmct.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-046-mesdental",
@@ -1244,13 +1531,16 @@
       "officialWebsite": null,
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "status": "verified",
+      "status": "pending_verification",
       "category": "medical",
       "state": "Kerala",
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-046-mesdental",
       "slug": "mes-dental-college-perinthalmanna-perinthalmanna",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified"
     },
     {
       "id": "med-kl-047-copstvm",
@@ -1276,7 +1566,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-047-copstvm",
       "slug": "college-of-pharmaceutical-sciences-government-medical-college-thiruvananthapuram-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tmc.kerala.gov.in",
+      "sourceName": "tmc.kerala.gov.in",
+      "sourceUrl": "https://tmc.kerala.gov.in",
+      "source_url": "https://tmc.kerala.gov.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-048-copskkd",
@@ -1302,7 +1599,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-048-copskkd",
       "slug": "college-of-pharmaceutical-sciences-government-medical-college-kozhikode-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source": "govtmedicalcollegekozhikode.ac.in",
+      "sourceName": "govtmedicalcollegekozhikode.ac.in",
+      "sourceUrl": "https://www.govtmedicalcollegekozhikode.ac.in",
+      "source_url": "https://www.govtmedicalcollegekozhikode.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-049-copsktm",
@@ -1328,7 +1632,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-049-copsktm",
       "slug": "college-of-pharmaceutical-sciences-government-medical-college-kottayam-kottayam",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.kottayammedicalcollege.org",
+      "sourceName": "kottayammedicalcollege.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-050-copsknr",
@@ -1354,7 +1662,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-050-copsknr",
       "slug": "college-of-pharmaceutical-sciences-government-medical-college-kannur-pariyaram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gmckannur.edu.in",
+      "sourceName": "gmckannur.edu.in",
+      "sourceUrl": "https://gmckannur.edu.in",
+      "source_url": "https://gmckannur.edu.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-051-copsalp",
@@ -1379,7 +1694,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-051-copsalp",
       "slug": "college-of-pharmaceutical-sciences-government-t-d-medical-college-alappuzha-alappuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://tdmcalappuzha.org",
+      "sourceName": "tdmcalappuzha.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-052-alshifapharm",
@@ -1407,7 +1726,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-052-alshifapharm",
       "slug": "al-shifa-college-of-pharmacy-perinthalmanna-perinthalmanna",
-      "needsReview": true
+      "needsReview": false,
+      "source": "alshifacollegeofpharmacy.ac.in",
+      "sourceName": "alshifacollegeofpharmacy.ac.in",
+      "sourceUrl": "https://www.alshifacollegeofpharmacy.ac.in",
+      "source_url": "https://www.alshifacollegeofpharmacy.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-053-nirmalapharm",
@@ -1435,7 +1761,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-053-nirmalapharm",
       "slug": "nirmala-college-of-pharmacy-muvattupuzha-muvattupuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://nirmalacp.org",
+      "sourceName": "nirmalacp.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-054-stjamespharm",
@@ -1463,7 +1793,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-054-stjamespharm",
       "slug": "st-james-college-of-pharmaceutical-sciences-chalakudy-chalakudy",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://stjamespharmacycollege.in",
+      "sourceName": "stjamespharmacycollege.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-055-nationalpharm",
@@ -1491,7 +1825,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-055-nationalpharm",
       "slug": "national-college-of-pharmacy-kozhikode-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.nationalcollegeofpharmacy.org",
+      "sourceName": "nationalcollegeofpharmacy.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-056-gactvm",
@@ -1518,7 +1856,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-056-gactvm",
       "slug": "government-ayurveda-college-thiruvananthapuram-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "trivandrumayurvedacollege.kerala.gov.in",
+      "sourceName": "trivandrumayurvedacollege.kerala.gov.in",
+      "sourceUrl": "https://trivandrumayurvedacollege.kerala.gov.in",
+      "source_url": "https://trivandrumayurvedacollege.kerala.gov.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-057-gactp",
@@ -1544,7 +1889,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-057-gactp",
       "slug": "government-ayurveda-college-tripunithura-tripunithura",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ayurvedacollege.ac.in",
+      "sourceName": "ayurvedacollege.ac.in",
+      "sourceUrl": "https://ayurvedacollege.ac.in",
+      "source_url": "https://ayurvedacollege.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-058-gacknr",
@@ -1564,13 +1916,16 @@
       "officialWebsite": null,
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "status": "verified",
+      "status": "pending_verification",
       "category": "medical",
       "state": "Kerala",
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-058-gacknr",
       "slug": "government-ayurveda-college-kannur-pariyaram-pariyaram",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified"
     },
     {
       "id": "med-kl-059-vaidyaratnamollur",
@@ -1596,7 +1951,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-059-vaidyaratnamollur",
       "slug": "vaidyaratnam-ayurveda-college-ollur-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://vaidyaratnamcollege.org",
+      "sourceName": "vaidyaratnamcollege.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-060-pkamc",
@@ -1622,7 +1981,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-060-pkamc",
       "slug": "pankajakasthuri-ayurveda-medical-college-and-pg-centre-kattakada-kattakada",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pkamc.ac.in",
+      "sourceName": "pkamc.ac.in",
+      "sourceUrl": "https://pkamc.ac.in",
+      "source_url": "https://pkamc.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-061-amritaayurveda",
@@ -1648,7 +2014,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-061-amritaayurveda",
       "slug": "amrita-school-of-ayurveda-vallikavu-kollam",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://ay.amrita.edu",
+      "sourceName": "ay.amrita.edu",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-062-ghmctvm",
@@ -1668,13 +2038,16 @@
       "officialWebsite": null,
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "status": "verified",
+      "status": "pending_verification",
       "category": "medical",
       "state": "Kerala",
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-062-ghmctvm",
       "slug": "government-homoeopathic-medical-college-thiruvananthapuram-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified"
     },
     {
       "id": "med-kl-063-ghmckkd",
@@ -1692,7 +2065,7 @@
         "MD (Homoeopathy)"
       ],
       "officialWebsite": null,
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "status": "verified",
       "category": "medical",
@@ -1700,7 +2073,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-063-ghmckkd",
       "slug": "government-homoeopathic-medical-college-kozhikode-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-064-gcnkkd",
@@ -1726,7 +2106,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-064-gcnkkd",
       "slug": "government-college-of-nursing-kozhikode-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.govcnc.org",
+      "sourceName": "govcnc.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-065-gcnktm",
@@ -1752,7 +2136,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-065-gcnktm",
       "slug": "government-college-of-nursing-kottayam-kottayam",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.gcnkottayam.org",
+      "sourceName": "gcnkottayam.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-066-gcntcr",
@@ -1778,7 +2166,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-066-gcntcr",
       "slug": "government-college-of-nursing-thrissur-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "contsr.kerala.gov.in",
+      "sourceName": "contsr.kerala.gov.in",
+      "sourceUrl": "https://contsr.kerala.gov.in",
+      "source_url": "https://contsr.kerala.gov.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-067-gcnalp",
@@ -1804,7 +2199,11 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-067-gcnalp",
       "slug": "government-college-of-nursing-alappuzha-alappuzha",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://gcnalappuzha.org",
+      "sourceName": "gcnalappuzha.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "med-kl-068-gcnekm",
@@ -1829,7 +2228,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-068-gcnekm",
       "slug": "government-college-of-nursing-ernakulam-kalamassery-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcne.kerala.gov.in",
+      "sourceName": "gcne.kerala.gov.in",
+      "sourceUrl": "https://gcne.kerala.gov.in",
+      "source_url": "https://gcne.kerala.gov.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "med-kl-069-gcnknr",
@@ -1854,7 +2260,14 @@
       "stateSlug": "kerala",
       "uid": "medical:kerala:med-kl-069-gcnknr",
       "slug": "government-college-of-nursing-kannur-pariyaram-pariyaram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dme.kerala.gov.in",
+      "sourceName": "dme.kerala.gov.in",
+      "sourceUrl": "https://dme.kerala.gov.in",
+      "source_url": "https://dme.kerala.gov.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "medical-official-99025a5594cf5d2b53",
@@ -1884,7 +2297,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:42.031741+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/035/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -1898,7 +2311,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-99025a5594cf5d2b53",
-      "slug": "t-d-medical-college-alleppey-allappuzha-kl"
+      "slug": "t-d-medical-college-alleppey-allappuzha-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-db49a644fd4cb598d3",
@@ -1928,7 +2349,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:42.031741+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/033/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -1942,7 +2363,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-db49a644fd4cb598d3",
-      "slug": "sree-narayana-instt-of-medical-sciences-chalakka-ernakulam-kl"
+      "slug": "sree-narayana-instt-of-medical-sciences-chalakka-ernakulam-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-2afdce7f680141419f",
@@ -1972,7 +2401,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:42.031741+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/024/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -1986,7 +2415,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-2afdce7f680141419f",
-      "slug": "m-e-s-medical-college-perintalmanna-malappuram-distt-kerala-kl"
+      "slug": "m-e-s-medical-college-perintalmanna-malappuram-distt-kerala-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-4b0a804695a0ba90ff",
@@ -2016,7 +2453,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:42.031741+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/007/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2030,7 +2467,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-4b0a804695a0ba90ff",
-      "slug": "dr-somervel-memorial-csi-hospital-and-medical-college-karakonam-thiruvananthapuram-kl"
+      "slug": "dr-somervel-memorial-csi-hospital-and-medical-college-karakonam-thiruvananthapuram-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-af130c3f131679ac0b",
@@ -2060,7 +2505,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/029/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2074,7 +2519,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-af130c3f131679ac0b",
-      "slug": "p-k-das-institute-of-medical-sciences-palakkad-kerala-kl"
+      "slug": "p-k-das-institute-of-medical-sciences-palakkad-kerala-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-b1d77870a67923f466",
@@ -2104,7 +2557,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/023/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2118,7 +2571,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-b1d77870a67923f466",
-      "slug": "kmct-medical-college-kozhikode-calicut-kl"
+      "slug": "kmct-medical-college-kozhikode-calicut-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-21606f060032032435",
@@ -2148,7 +2609,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/030/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2162,7 +2623,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-21606f060032032435",
-      "slug": "palakkad-institute-of-medical-sciences-palakkad-kl"
+      "slug": "palakkad-institute-of-medical-sciences-palakkad-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-f1dca886f05c500f4a",
@@ -2192,7 +2661,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/028/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -2206,7 +2675,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-f1dca886f05c500f4a",
-      "slug": "mount-zion-medical-college-chayalode-ezhamkulam-adoor-pathanamthitta-kl"
+      "slug": "mount-zion-medical-college-chayalode-ezhamkulam-adoor-pathanamthitta-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-3ac39c7bc3ff16baf0",
@@ -2236,7 +2713,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/032/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2250,7 +2727,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-3ac39c7bc3ff16baf0",
-      "slug": "sree-gokulam-medical-college-trust-and-research-foundation-trivandrum-kl"
+      "slug": "sree-gokulam-medical-college-trust-and-research-foundation-trivandrum-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-adb59a0283e77a0335",
@@ -2280,7 +2765,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/006/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2294,7 +2779,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-adb59a0283e77a0335",
-      "slug": "dr-moopen-medical-college-wayanad-kerala-kl"
+      "slug": "dr-moopen-medical-college-wayanad-kerala-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-6d567d527645ed9cf5",
@@ -2324,7 +2817,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/025/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2338,7 +2831,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-6d567d527645ed9cf5",
-      "slug": "malabar-medical-college-kozhikode-calicut-kl"
+      "slug": "malabar-medical-college-kozhikode-calicut-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-496406fe2d326a8d3b",
@@ -2368,7 +2869,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:43.581055+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "KL/034/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2382,7 +2883,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-496406fe2d326a8d3b",
-      "slug": "sree-uthradom-thiurnal-academy-of-medical-sciences-trivandrum-kl"
+      "slug": "sree-uthradom-thiurnal-academy-of-medical-sciences-trivandrum-kl",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=4",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-f5e94ab42d49427d35",
@@ -2402,7 +2911,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0105",
       "sourcePage": 3,
@@ -2412,7 +2921,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-f5e94ab42d49427d35",
       "managementType": "Private",
       "course": "BAMS",
@@ -2426,7 +2935,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-f5e94ab42d49427d35",
-      "slug": "nangelil-ayurveda-medical-college-p-o-nellikuzhi-taluka-kothamangalam-distt-ernakulam-686691-kerala-ernakulam"
+      "slug": "nangelil-ayurveda-medical-college-p-o-nellikuzhi-taluka-kothamangalam-distt-ernakulam-686691-kerala-ernakulam",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-398f68d83dc6661840",
@@ -2446,7 +2963,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0106",
       "sourcePage": 4,
@@ -2456,7 +2973,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-398f68d83dc6661840",
       "managementType": "Private",
       "course": "BAMS",
@@ -2470,7 +2987,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-398f68d83dc6661840",
-      "slug": "p-n-panicker-souhruda-trust-s-ayurveda-medical-college-p-o-parakalai-anandashram-via-distt-kasaragod-671531-kerala-kasaragod"
+      "slug": "p-n-panicker-souhruda-trust-s-ayurveda-medical-college-p-o-parakalai-anandashram-via-distt-kasaragod-671531-kerala-kasaragod",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-5f77cce4cc211ba6a9",
@@ -2490,7 +3015,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0107",
       "sourcePage": 4,
@@ -2500,7 +3025,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-5f77cce4cc211ba6a9",
       "managementType": "Private",
       "course": "BAMS",
@@ -2514,7 +3039,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-5f77cce4cc211ba6a9",
-      "slug": "santhigiri-ayurveda-medical-college-olassey-p-o-kodumbu-via-taluk-and-district-palakkadu-678551-kerala-palakkad"
+      "slug": "santhigiri-ayurveda-medical-college-olassey-p-o-kodumbu-via-taluk-and-district-palakkadu-678551-kerala-palakkad",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-deb5bbcc249a0a5ab9",
@@ -2544,7 +3077,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-deb5bbcc249a0a5ab9",
       "managementType": "Private",
       "course": "BAMS",
@@ -2558,7 +3091,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-deb5bbcc249a0a5ab9",
-      "slug": "vishnuayurvedacollege-p-ogovernment-press-shoranur-distt-palakkad-679122-kerala-kollappally"
+      "slug": "vishnuayurvedacollege-p-ogovernment-press-shoranur-distt-palakkad-679122-kerala-kollappally",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-644b455f5cf24d8df3",
@@ -2578,7 +3119,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0112",
       "sourcePage": 4,
@@ -2588,7 +3129,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-644b455f5cf24d8df3",
       "managementType": "Private",
       "course": "BAMS",
@@ -2602,7 +3143,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-644b455f5cf24d8df3",
-      "slug": "mannam-ayurveda-co-operative-medical-college-msm-p-o-pandalam-distt-pathanamthitta-689501-kerala-pandalam"
+      "slug": "mannam-ayurveda-co-operative-medical-college-msm-p-o-pandalam-distt-pathanamthitta-689501-kerala-pandalam",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-25236ac3a5ee1acd03",
@@ -2632,7 +3181,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-25236ac3a5ee1acd03",
       "managementType": "Private",
       "course": "BAMS",
@@ -2646,7 +3195,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-25236ac3a5ee1acd03",
-      "slug": "pankajakasthuri-ayurveda-medicalcollege-killy-kattakadaroad-thiruvanathapuram-695572-kerala-thiruvanantha-puram"
+      "slug": "pankajakasthuri-ayurveda-medicalcollege-killy-kattakadaroad-thiruvanathapuram-695572-kerala-thiruvanantha-puram",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-328550453921c7c15c",
@@ -2666,7 +3223,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0116",
       "sourcePage": 4,
@@ -2676,7 +3233,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-328550453921c7c15c",
       "managementType": "Private",
       "course": "BAMS",
@@ -2690,7 +3247,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-328550453921c7c15c",
-      "slug": "shree-narayan-institute-of-ayurvedic-studies-and-research-p-o-puthur-kottarakkara-via-distt-kollam-691507-kerala-kollam"
+      "slug": "shree-narayan-institute-of-ayurvedic-studies-and-research-p-o-puthur-kottarakkara-via-distt-kollam-691507-kerala-kollam",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-c6c1bad3025a832ce7",
@@ -2720,7 +3285,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-c6c1bad3025a832ce7",
       "managementType": "Deemed",
       "course": "BAMS",
@@ -2734,7 +3299,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-c6c1bad3025a832ce7",
-      "slug": "amrita-school-of-ayurveda-p-o-clappana-taluk-karunagappally-distt-kollam-690525-kerala-quilon"
+      "slug": "amrita-school-of-ayurveda-p-o-clappana-taluk-karunagappally-distt-kollam-690525-kerala-quilon",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-fa37d639d5b9d59439",
@@ -2754,7 +3327,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0120",
       "sourcePage": 4,
@@ -2764,7 +3337,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-fa37d639d5b9d59439",
       "managementType": "Private",
       "course": "BAMS",
@@ -2778,7 +3351,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-fa37d639d5b9d59439",
-      "slug": "ahalia-ayurveda-medical-college-kozhipara-palakkad-distt-678557-kerala-palakkad"
+      "slug": "ahalia-ayurveda-medical-college-kozhipara-palakkad-distt-678557-kerala-palakkad",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-f693243c33522c0db4",
@@ -2808,7 +3389,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-f693243c33522c0db4",
       "managementType": "Government",
       "course": "BHMS",
@@ -2822,7 +3403,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-f693243c33522c0db4",
-      "slug": "govt-homoeopathic-medical-college-irnamuttam-p-o-manacaud-thiruvananthapuram-695009-kl"
+      "slug": "govt-homoeopathic-medical-college-irnamuttam-p-o-manacaud-thiruvananthapuram-695009-kl",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-134f62682e178684bd",
@@ -2852,7 +3441,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-134f62682e178684bd",
       "managementType": "Government",
       "course": "BHMS",
@@ -2866,7 +3455,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-134f62682e178684bd",
-      "slug": "govt-homoeopathic-medical-college-karaparamba-kozhikode-dist-673010-principal-ghmc-kl"
+      "slug": "govt-homoeopathic-medical-college-karaparamba-kozhikode-dist-673010-principal-ghmc-kl",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-20c8478aca40b027ac",
@@ -2896,7 +3493,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-20c8478aca40b027ac",
       "managementType": "Government",
       "course": null,
@@ -2908,7 +3505,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "medical:kerala:medical-official-20c8478aca40b027ac",
-      "slug": "national-homoeopathy-research-institute-in-mental-health-nhrimh-at-cri-h-sachivothamapuram-p-o-kottayam-686532-kl"
+      "slug": "national-homoeopathy-research-institute-in-mental-health-nhrimh-at-cri-h-sachivothamapuram-p-o-kottayam-686532-kl",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-dfe20356cc0aec5dd6",
@@ -2938,7 +3543,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-dfe20356cc0aec5dd6",
       "managementType": "Aided",
       "course": "BHMS",
@@ -2952,7 +3557,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-dfe20356cc0aec5dd6",
-      "slug": "athurasramam-n-s-s-homoeopathic-medical-college-sachivothamapuram-p-o-kuricy-distt-kottayam-686532-kl"
+      "slug": "athurasramam-n-s-s-homoeopathic-medical-college-sachivothamapuram-p-o-kuricy-distt-kottayam-686532-kl",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-66b6f007c7e63b14cf",
@@ -2982,7 +3595,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-66b6f007c7e63b14cf",
       "managementType": "Aided",
       "course": "BHMS",
@@ -2996,7 +3609,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-66b6f007c7e63b14cf",
-      "slug": "dr-padiar-memorial-homoeopathic-medical-college-chottanikkara-ernakulam-682312-kl"
+      "slug": "dr-padiar-memorial-homoeopathic-medical-college-chottanikkara-ernakulam-682312-kl",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-c0294ac24626d2c12c",
@@ -3026,7 +3647,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-c0294ac24626d2c12c",
       "managementType": "Aided",
       "course": "BHMS",
@@ -3040,7 +3661,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-c0294ac24626d2c12c",
-      "slug": "shree-vidyadhiraja-homoeopathic-medical-college-nemom-thiruvananthapuram-695020-kl"
+      "slug": "shree-vidyadhiraja-homoeopathic-medical-college-nemom-thiruvananthapuram-695020-kl",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-22707ea4affc5e5caf",
@@ -3070,7 +3699,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:58:14.989Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-22707ea4affc5e5caf",
       "managementType": "Private",
       "course": "BSMS",
@@ -3084,7 +3713,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/List of Permitted Siddha Colleges for the A.Y. 2025-26 as on 29.08.2025.pdf",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-22707ea4affc5e5caf",
-      "slug": "santhigiri-siddha-medical-college-santhigiri-p-o-thiruvananthapuram-600106-kerala-kl"
+      "slug": "santhigiri-siddha-medical-college-santhigiri-p-o-thiruvananthapuram-600106-kerala-kl",
+      "sourceName": "NCISM-SIDDHA official permission list",
+      "source_url": "https://www.ncismindia.org/List of Permitted Siddha Colleges for the A.Y. 2025-26 as on 29.08.2025.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-5df7191800489231f0",
@@ -3114,7 +3751,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-5df7191800489231f0",
       "managementType": "Private",
       "course": "BDS",
@@ -3129,7 +3766,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-5df7191800489231f0",
-      "slug": "al-azhar-dental-college-kerala-kl"
+      "slug": "al-azhar-dental-college-kerala-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-825a55b1d76f9bfc80",
@@ -3159,7 +3804,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-825a55b1d76f9bfc80",
       "managementType": "Private",
       "course": "BDS",
@@ -3174,7 +3819,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-825a55b1d76f9bfc80",
-      "slug": "amrita-school-of-dentistry-kochi-kl"
+      "slug": "amrita-school-of-dentistry-kochi-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-be42026ba6c4683b36",
@@ -3204,7 +3857,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-be42026ba6c4683b36",
       "managementType": "Private",
       "course": "BDS",
@@ -3219,7 +3872,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-be42026ba6c4683b36",
-      "slug": "azeezia-college-of-dental-sciences-and-research-kollam-kl"
+      "slug": "azeezia-college-of-dental-sciences-and-research-kollam-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-a56fc6f2f8d7587709",
@@ -3249,7 +3910,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-a56fc6f2f8d7587709",
       "managementType": "Private",
       "course": "BDS",
@@ -3264,7 +3925,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-a56fc6f2f8d7587709",
-      "slug": "educare-institute-of-dental-sciences-malappuram-kl"
+      "slug": "educare-institute-of-dental-sciences-malappuram-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-ccdeee42a5152da30a",
@@ -3294,7 +3963,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-ccdeee42a5152da30a",
       "managementType": "Private",
       "course": "BDS",
@@ -3309,7 +3978,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-ccdeee42a5152da30a",
-      "slug": "indira-gandhi-institute-of-dental-sciences-kothamangalam-kl"
+      "slug": "indira-gandhi-institute-of-dental-sciences-kothamangalam-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-c130a17dbf3d3081d3",
@@ -3339,7 +4016,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-c130a17dbf3d3081d3",
       "managementType": "Private",
       "course": "BDS",
@@ -3354,7 +4031,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-c130a17dbf3d3081d3",
-      "slug": "kmct-dental-college-calicut-kl"
+      "slug": "kmct-dental-college-calicut-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-1b4092b977c6b1f684",
@@ -3384,7 +4069,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-1b4092b977c6b1f684",
       "managementType": "Private",
       "course": "BDS",
@@ -3399,7 +4084,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-1b4092b977c6b1f684",
-      "slug": "malabar-dental-college-and-research-centre-malappuram-kl"
+      "slug": "malabar-dental-college-and-research-centre-malappuram-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-ed4803f2de44e65ec7",
@@ -3429,7 +4122,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-ed4803f2de44e65ec7",
       "managementType": "Private",
       "course": "BDS",
@@ -3444,7 +4137,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-ed4803f2de44e65ec7",
-      "slug": "mes-dental-college-malappuram-kl"
+      "slug": "mes-dental-college-malappuram-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-1a45afc94795ca840e",
@@ -3474,7 +4175,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-1a45afc94795ca840e",
       "managementType": "Private",
       "course": "BDS",
@@ -3489,7 +4190,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-1a45afc94795ca840e",
-      "slug": "noorul-islam-college-of-dental-sciences-trivandrum-kl"
+      "slug": "noorul-islam-college-of-dental-sciences-trivandrum-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-deaa14dc30c7155b92",
@@ -3519,7 +4228,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-deaa14dc30c7155b92",
       "managementType": "Government",
       "course": "BDS",
@@ -3533,7 +4242,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-deaa14dc30c7155b92",
-      "slug": "pariyaram-dental-college-academy-of-medical-sciences-kannur-kl"
+      "slug": "pariyaram-dental-college-academy-of-medical-sciences-kannur-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-4bda5ed00b379c5d1a",
@@ -3563,7 +4280,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-4bda5ed00b379c5d1a",
       "managementType": "Private",
       "course": "BDS",
@@ -3578,7 +4295,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-4bda5ed00b379c5d1a",
-      "slug": "pms-college-of-dental-science-and-research-thiruvananthpuram-kl"
+      "slug": "pms-college-of-dental-science-and-research-thiruvananthpuram-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-69038bae0809e310fe",
@@ -3608,7 +4333,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-69038bae0809e310fe",
       "managementType": "Private",
       "course": "BDS",
@@ -3623,7 +4348,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-69038bae0809e310fe",
-      "slug": "psm-college-of-dental-sciences-and-research-trichur-kl"
+      "slug": "psm-college-of-dental-sciences-and-research-trichur-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-1b9f78bf33375b7118",
@@ -3653,7 +4386,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-1b9f78bf33375b7118",
       "managementType": "Private",
       "course": "BDS",
@@ -3668,7 +4401,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-1b9f78bf33375b7118",
-      "slug": "royal-dental-college-kerala-kl"
+      "slug": "royal-dental-college-kerala-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-4302b7f53c03ab1102",
@@ -3698,7 +4439,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-4302b7f53c03ab1102",
       "managementType": "Private",
       "course": "BDS",
@@ -3713,7 +4454,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-4302b7f53c03ab1102",
-      "slug": "sree-anjaneya-medical-trust-calicut-kl"
+      "slug": "sree-anjaneya-medical-trust-calicut-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-21a26de2ffed6dbe14",
@@ -3743,7 +4492,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-21a26de2ffed6dbe14",
       "managementType": "Private",
       "course": "BDS",
@@ -3758,7 +4507,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-21a26de2ffed6dbe14",
-      "slug": "sri-sankara-dental-college-thiruvananthapuram-kl"
+      "slug": "sri-sankara-dental-college-thiruvananthapuram-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-99b56b0e0bcbc400f5",
@@ -3788,7 +4545,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-99b56b0e0bcbc400f5",
       "managementType": "Private",
       "course": "BDS",
@@ -3803,7 +4560,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-99b56b0e0bcbc400f5",
-      "slug": "st-gregorios-dental-college-ernakulam-kl"
+      "slug": "st-gregorios-dental-college-ernakulam-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-f41c50366f42d31f64",
@@ -3833,7 +4598,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-f41c50366f42d31f64",
       "managementType": "Private",
       "course": "BDS",
@@ -3847,7 +4612,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:kerala:medical-official-f41c50366f42d31f64",
-      "slug": "travancore-dental-college-kl"
+      "slug": "travancore-dental-college-kl",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-c6f843f1805dc93230",
@@ -3877,7 +4650,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-c6f843f1805dc93230",
       "managementType": "Government",
       "course": "BAMS",
@@ -3891,7 +4664,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-c6f843f1805dc93230",
-      "slug": "government-ayurveda-college-dhanwantri-nagar-taluk-kanayannur-distt-ernakulam-tripunithura-682301-kerala-ernakulam"
+      "slug": "government-ayurveda-college-dhanwantri-nagar-taluk-kanayannur-distt-ernakulam-tripunithura-682301-kerala-ernakulam",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-4ae5ce63e504ffdef3",
@@ -3921,7 +4702,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-4ae5ce63e504ffdef3",
       "managementType": "Aided",
       "course": "BAMS",
@@ -3935,7 +4716,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-4ae5ce63e504ffdef3",
-      "slug": "vaidyaratnam-ayurveda-college-ollur-thaikkattussery-thrissur-680322-kerala-thrissur"
+      "slug": "vaidyaratnam-ayurveda-college-ollur-thaikkattussery-thrissur-680322-kerala-thrissur",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-4be51f41f59aa67059",
@@ -3965,7 +4754,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-4be51f41f59aa67059",
       "managementType": null,
       "course": "BAMS",
@@ -3979,7 +4768,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-4be51f41f59aa67059",
-      "slug": "vaidyaratnam-p-s-varier-ayurveda-college-kottakkal-p-o-edarikode-taluk-tirur-distt-malappuram-676501-kerala-malappuram"
+      "slug": "vaidyaratnam-p-s-varier-ayurveda-college-kottakkal-p-o-edarikode-taluk-tirur-distt-malappuram-676501-kerala-malappuram",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-1866f0e8bef84ed438",
@@ -4009,7 +4806,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-1866f0e8bef84ed438",
       "managementType": "Private",
       "course": "BAMS",
@@ -4023,7 +4820,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-1866f0e8bef84ed438",
-      "slug": "kmct-ayurveda-medical-college-manassery-p-o-taluk-and-district-kozhikkode-673602-kerala-calicut"
+      "slug": "kmct-ayurveda-medical-college-manassery-p-o-taluk-and-district-kozhikkode-673602-kerala-calicut",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-b36648e7a0d5ced04f",
@@ -4053,7 +4858,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-b36648e7a0d5ced04f",
       "managementType": "Private",
       "course": "BAMS",
@@ -4067,7 +4872,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-b36648e7a0d5ced04f",
-      "slug": "pnnm-poomulli-neelakandan-namboodirippad-memorial-ayurveda-medical-college-shoranur-p-o-cheruthuruthy-taluk-thalappilly-distt-thrissur-679531-kerala-thrissur"
+      "slug": "pnnm-poomulli-neelakandan-namboodirippad-memorial-ayurveda-medical-college-shoranur-p-o-cheruthuruthy-taluk-thalappilly-distt-thrissur-679531-kerala-thrissur",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-4929ddbe7a136a4fbc",
@@ -4097,7 +4910,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-4929ddbe7a136a4fbc",
       "managementType": "Government",
       "course": "BAMS",
@@ -4111,7 +4924,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-4929ddbe7a136a4fbc",
-      "slug": "govt-ayurveda-college-m-g-road-taluke-and-district-thiruvanathapuram-695001-kerala-thiruvanantha-puram"
+      "slug": "govt-ayurveda-college-m-g-road-taluke-and-district-thiruvanathapuram-695001-kerala-thiruvanantha-puram",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-0c36b24da8788dab6e",
@@ -4141,7 +4962,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-0c36b24da8788dab6e",
       "managementType": "Private",
       "course": "BAMS",
@@ -4155,7 +4976,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-0c36b24da8788dab6e",
-      "slug": "mvr-ayurveda-medical-college-parassinikadavu-nr-mvr-snake-park-and-zoo-parassinikkadavu-p-o-kannur-670563-kerala-kannur"
+      "slug": "mvr-ayurveda-medical-college-parassinikadavu-nr-mvr-snake-park-and-zoo-parassinikkadavu-p-o-kannur-670563-kerala-kannur",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-2517a105a3292e1c7d",
@@ -4185,7 +5014,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-2517a105a3292e1c7d",
       "managementType": "Government",
       "course": "BAMS",
@@ -4199,7 +5028,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-2517a105a3292e1c7d",
-      "slug": "government-ayurveda-college-p-o-pariyaram-medical-college-kannur-670503-kerala-kannur"
+      "slug": "government-ayurveda-college-p-o-pariyaram-medical-college-kannur-670503-kerala-kannur",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-231945fd44badd6ff1",
@@ -4229,7 +5066,7 @@
       "stateSlug": "kerala",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-231945fd44badd6ff1",
       "managementType": "Private",
       "course": "BAMS",
@@ -4243,7 +5080,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:kerala:medical-official-231945fd44badd6ff1",
-      "slug": "ashtamgam-ayurveda-chikisalyam-and-vidyapeedham-at-vavanoor-koottanad-distt-palakkad-679533-kerala-palakkad"
+      "slug": "ashtamgam-ayurveda-chikisalyam-and-vidyapeedham-at-vavanoor-koottanad-distt-palakkad-679533-kerala-palakkad",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

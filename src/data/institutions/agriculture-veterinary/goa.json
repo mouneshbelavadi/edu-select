@@ -28,7 +28,17 @@
       "stateSlug": "goa",
       "uid": "agriculture-veterinary:goa:agri-ga-001-ccari",
       "slug": "icar-central-coastal-agricultural-research-institute-ccari-ela-old-goa-old-goa",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ccari.icar.gov.in",
+      "sourceName": "ccari.icar.gov.in",
+      "sourceUrl": "https://ccari.icar.gov.in",
+      "source_url": "https://ccari.icar.gov.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-a10260eebef5c501ad",
@@ -58,7 +68,7 @@
       "stateSlug": "goa",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.413Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-a10260eebef5c501ad",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -72,7 +82,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:goa:agriculture-veterinary-official-a10260eebef5c501ad",
-      "slug": "goa-college-of-veterinary-and-animal-sciences-at-curli-ponda-goa-ga"
+      "slug": "goa-college-of-veterinary-and-animal-sciences-at-curli-ponda-goa-ga",
+      "sourceName": "VCI provisionally recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

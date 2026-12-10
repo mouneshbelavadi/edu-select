@@ -37,7 +37,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "zmc.edu.in",
+      "sourceName": "zmc.edu.in",
+      "sourceUrl": "https://zmc.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-mz-2-ripans-aizawl",
@@ -73,7 +78,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ripans.ac.in",
+      "sourceName": "ripans.ac.in",
+      "sourceUrl": "https://ripans.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-mz-3-mcon-falkawn",
@@ -104,7 +114,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mizoram.gov.in",
+      "sourceName": "mizoram.gov.in",
+      "sourceUrl": "https://mizoram.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-mz-4-synod-nursing",
@@ -131,9 +146,11 @@
       "source_url": "https://synodhospital.org/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "synodhospital.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "med-mz-5-acon-aizawl",
@@ -160,9 +177,11 @@
       "source_url": "https://aizawlcollegeofnursing.com/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "aizawlcollegeofnursing.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "med-mz-6-bn-nursing",
@@ -191,7 +210,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mzu.edu.in",
+      "sourceName": "mzu.edu.in",
+      "sourceUrl": "https://mzu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "medical-official-d5b8d7a209c58cbaf7",
@@ -221,7 +245,7 @@
       "stateSlug": "mizoram",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:45.232939+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "MZ/001/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -235,7 +259,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "seatAcademicYear": "2026-27",
       "uid": "medical:mizoram:medical-official-d5b8d7a209c58cbaf7",
-      "slug": "zoram-medical-college-mizoram-mz"
+      "slug": "zoram-medical-college-mizoram-mz",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

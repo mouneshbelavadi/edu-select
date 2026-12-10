@@ -28,18 +28,22 @@
       ],
       "affiliation": "North-Eastern Hill University (NEHU)",
       "approval": "NMC / MoHFW",
-      "source_url": "https://neigrihms.gov.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "category": "medical",
       "state": "Meghalaya",
       "stateSlug": "meghalaya",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2008,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ml-02-shillong-mc",
@@ -58,17 +62,17 @@
       ],
       "affiliation": "North-Eastern Hill University (NEHU)",
       "approval": "NMC",
-      "source_url": "https://meghalaya.gov.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "category": "medical",
       "state": "Meghalaya",
       "stateSlug": "meghalaya",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2025,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "ML/003/G/5",
       "fieldSources": {
@@ -76,7 +80,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:45.232939+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ml-03-pa-sangma-imc",
@@ -95,15 +103,20 @@
       ],
       "affiliation": "University of Science and Technology Meghalaya (USTM)",
       "approval": "NMC",
-      "source_url": "https://pimc.ac.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "category": "medical",
       "state": "Meghalaya",
       "stateSlug": "meghalaya",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-ml-04-neigrihms-nursing",
@@ -131,7 +144,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "neigrihms.gov.in",
+      "sourceName": "neigrihms.gov.in",
+      "sourceUrl": "https://neigrihms.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-ml-05-ustm-pharmacy",
@@ -160,7 +178,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ustm.ac.in",
+      "sourceName": "ustm.ac.in",
+      "sourceUrl": "https://ustm.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "medical-official-299d5fd6f7727263b1",
@@ -190,7 +213,7 @@
       "stateSlug": "meghalaya",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-299d5fd6f7727263b1",
       "managementType": "Private",
       "course": "BAMS",
@@ -204,7 +227,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:meghalaya:medical-official-299d5fd6f7727263b1",
-      "slug": "iaayurvedicmedicalcollege-iamc-south-zone-techno-city-kling-road-baridua-district-ri-bhoi-793101-meghalaya-ri-bhoi"
+      "slug": "iaayurvedicmedicalcollege-iamc-south-zone-techno-city-kling-road-baridua-district-ri-bhoi-793101-meghalaya-ri-bhoi",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-6f85f5def6998edcef",
@@ -234,7 +265,7 @@
       "stateSlug": "meghalaya",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-6f85f5def6998edcef",
       "managementType": "Government",
       "course": "BHMS",
@@ -248,7 +279,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:meghalaya:medical-official-6f85f5def6998edcef",
-      "slug": "north-eastern-institute-of-ayurveda-and-homoeopathy-mawdiangdiang-shillong-793018-ml"
+      "slug": "north-eastern-institute-of-ayurveda-and-homoeopathy-mawdiangdiang-shillong-793018-ml",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

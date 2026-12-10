@@ -32,14 +32,14 @@
       "stateSlug": "tripura",
       "uid": "medical:tripura:med-tr-1-agmc-agartala",
       "slug": "med-tr-agartala-government-medical-college-agmc-agartala",
-      "source_url": "https://nmc.org.in/",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2005,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "TR/001/G/1",
       "fieldSources": {
@@ -47,7 +47,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-tr-2-tmc-hapania",
@@ -73,12 +77,12 @@
       "stateSlug": "tripura",
       "uid": "medical:tripura:med-tr-2-tmc-hapania",
       "slug": "med-tr-tripura-medical-college-and-dr-b-r-a-m-teaching-hospital-agartala",
-      "source_url": "https://nmc.org.in/",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TR/002/P/4",
       "establishedYear": 2006,
       "fieldSources": {
@@ -90,7 +94,10 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-tr-3-tsmc-madhuban",
@@ -117,12 +124,15 @@
       "source_url": "https://tripurasmc.com/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
       "establishedYear": 2024,
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "wikipedia",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "med-tr-4-agdc-agartala",
@@ -151,7 +161,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tripurauniv.ac.in",
+      "sourceName": "tripurauniv.ac.in",
+      "sourceUrl": "https://tripurauniv.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-tr-5-ripsat-agartala",
@@ -181,7 +196,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pci.gov.in",
+      "sourceName": "pci.gov.in",
+      "sourceUrl": "https://pci.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-tr-6-tcn-hapania",
@@ -208,9 +228,11 @@
       "source_url": "https://indiannursingcouncil.org/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "indiannursingcouncil.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "med-tr-7-tips-hapania",
@@ -241,9 +263,11 @@
       "source_url": "https://tipscollege.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "tipscollege.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "medical-official-1fde81f43ec60a03aa",
@@ -273,7 +297,7 @@
       "stateSlug": "tripura",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-1fde81f43ec60a03aa",
       "managementType": "Government",
       "course": "BHMS",
@@ -287,7 +311,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:tripura:medical-official-1fde81f43ec60a03aa",
-      "slug": "tripura-govt-homoeopathic-medical-college-and-hospital-sadhutila-renters-colony-agartala-west-tripura-email-id-tr"
+      "slug": "tripura-govt-homoeopathic-medical-college-and-hospital-sadhutila-renters-colony-agartala-west-tripura-email-id-tr",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

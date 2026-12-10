@@ -8,6 +8,9 @@ import { ALL_INDIAN_STATES, findStateSlug } from '@/lib/constants';
 import {
   GraduationCapIcon,
   SparklesIcon,
+  MapPinIcon,
+  BuildingLibraryIcon,
+  LightningIcon,
 } from '@/components/ui/Icons';
 
 const fetcher = (url: string) => fetch(url).then((res) => res.json());
@@ -252,19 +255,25 @@ function PUCDirectoryContent() {
             </p>
             <div className="flex flex-wrap gap-3 pt-2 text-xs text-blue-200 font-medium">
               <span className="flex items-center gap-1.5 bg-white/15 border border-white/20 px-3 py-1 rounded-lg backdrop-blur-sm">
-                🗺️ <strong>All 28 States</strong>{' '}
-                {typeof metadata?.statesCount === 'number' && metadata.statesCount > 0
-                  ? `(${metadata.statesCount} Active)`
-                  : ''}
+                <MapPinIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span>
+                  <strong>All 28 States</strong>{' '}
+                  {typeof metadata?.statesCount === 'number' && metadata.statesCount > 0
+                    ? `(${metadata.statesCount} Active)`
+                    : ''}
+                </span>
               </span>
               <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                🏛️ <strong>{(metadata?.totalColleges ?? 0).toLocaleString()}</strong> PU / +2 Colleges
+                <BuildingLibraryIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span><strong>{(metadata?.totalColleges ?? 0).toLocaleString()}</strong> PU / +2 Colleges</span>
               </span>
               <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                📍 <strong>{metadata?.districtsCount ?? 0}</strong> Districts Covered
+                <MapPinIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span><strong>{metadata?.districtsCount ?? 0}</strong> Districts Covered</span>
               </span>
               <span className="flex items-center gap-1.5 bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                ⚡ Science • Commerce • Arts Streams
+                <LightningIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span>Science • Commerce • Arts Streams</span>
               </span>
             </div>
           </div>
@@ -403,7 +412,7 @@ function PUCDirectoryContent() {
         {selectedStream !== 'All' && (
           <div className="bg-indigo-50 border border-indigo-200 rounded-2xl px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs text-indigo-950 shadow-xs">
             <div className="flex items-center gap-2">
-              <span className="text-base">🏛️</span>
+              <BuildingLibraryIcon className="w-4 h-4 text-indigo-700 shrink-0" aria-hidden="true" />
               <span>
                 Filtered for <strong>{selectedStream} Stream</strong> colleges across{' '}
                 {stateScope === 'All' ? 'India' : stateScope} (2025–2026).
@@ -553,7 +562,7 @@ function PUCDirectoryContent() {
                         {col.name}
                       </h3>
                       <p className="text-xs text-surface-500 mt-0.5 flex items-center gap-1">
-                        <span>📍</span>
+                        <MapPinIcon className="w-3.5 h-3.5 text-surface-400 shrink-0" aria-hidden="true" />
                         <span className="truncate">{locationParts.join(' • ')}</span>
                       </p>
                     </div>

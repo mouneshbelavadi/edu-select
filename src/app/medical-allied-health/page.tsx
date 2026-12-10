@@ -10,6 +10,10 @@ import {
   SparklesIcon,
   ScaleIcon,
   GraduationCapIcon,
+  MapPinIcon,
+  PrinterIcon,
+  MicroscopeIcon,
+  ShieldCheckIcon,
 } from '@/components/ui/Icons';
 
 const fetcher = (url: string) => fetch(url).then((res) => res.json());
@@ -30,13 +34,13 @@ const DISCIPLINE_OPTIONS = [
 ];
 
 const HERO_DISCIPLINE_BADGES = [
-  { id: 'Medical', icon: '🩺', label: 'MBBS Colleges' },
-  { id: 'Dental', icon: '🦷', label: 'Dental (BDS)' },
-  { id: 'Pharmacy', icon: '💊', label: 'Pharmacy (B/D/Pharm.D)' },
-  { id: 'Nursing', icon: '💉', label: 'Nursing Colleges' },
-  { id: 'AYUSH', icon: '🌿', label: 'AYUSH (BAMS/BHMS)' },
-  { id: 'Physiotherapy', icon: '🏃', label: 'Physiotherapy (BPT)' },
-  { id: 'Allied Health', icon: '🔬', label: 'Allied Health (AHS)' },
+  { id: 'Medical', label: 'MBBS Colleges' },
+  { id: 'Dental', label: 'Dental (BDS)' },
+  { id: 'Pharmacy', label: 'Pharmacy (B/D/Pharm.D)' },
+  { id: 'Nursing', label: 'Nursing Colleges' },
+  { id: 'AYUSH', label: 'AYUSH (BAMS/BHMS)' },
+  { id: 'Physiotherapy', label: 'Physiotherapy (BPT)' },
+  { id: 'Allied Health', label: 'Allied Health (AHS)' },
 ] as const;
 
 const MANAGEMENT_TYPES = [
@@ -306,19 +310,28 @@ function MedicalSeatsContent() {
               Compare recorded intake (note: DCI Dental and NCISM Unani/Siddha retain 2025–26 published cycles; NMC MBBS, NCISM Ayurveda &amp; NCH reflect 2026–27 directories) and entrance exam requirements — confirm current seat approvals on official regulator portals.
             </p>
             <div className="flex flex-wrap gap-2 pt-2 text-xs text-rose-200 font-medium">
-              <span className="bg-white/15 border border-white/20 px-3 py-1 rounded-lg backdrop-blur-sm">
-                🗺️ <strong>All 28 States</strong>{' '}
-                {typeof metadata?.statesCount === 'number' && metadata.statesCount > 0
-                  ? `(${metadata.statesCount} Active)`
-                  : ''}
+              <span className="bg-white/15 border border-white/20 px-3 py-1 rounded-lg backdrop-blur-sm inline-flex items-center gap-1.5">
+                <MapPinIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                <span>
+                  <strong>All 28 States</strong>{' '}
+                  {typeof metadata?.statesCount === 'number' && metadata.statesCount > 0
+                    ? `(${metadata.statesCount} Active)`
+                    : ''}
+                </span>
               </span>
               {HERO_DISCIPLINE_BADGES.map((badge) => {
                 const count = metadata?.disciplineCounts?.[badge.id];
                 return (
-                  <span key={badge.id} className="bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm">
-                    {badge.icon}{' '}
-                    <strong>{typeof count === 'number' ? count.toLocaleString() : '—'}</strong>{' '}
-                    {badge.label}
+                  <span key={badge.id} className="bg-white/10 px-3 py-1 rounded-lg backdrop-blur-sm inline-flex items-center gap-1.5">
+                    {badge.id === 'Allied Health' ? (
+                      <MicroscopeIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    ) : (
+                      <ShieldCheckIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    )}
+                    <span>
+                      <strong>{typeof count === 'number' ? count.toLocaleString() : '—'}</strong>{' '}
+                      {badge.label}
+                    </span>
                   </span>
                 );
               })}
@@ -582,7 +595,7 @@ function MedicalSeatsContent() {
                         {col.name}
                       </h3>
                       <p className="text-xs text-surface-500 mt-0.5 flex items-center gap-1">
-                        <span>📍</span>
+                        <MapPinIcon className="w-3.5 h-3.5 text-surface-400 shrink-0" aria-hidden="true" />
                         <span className="truncate">{locationLine}</span>
                       </p>
                     </div>
@@ -772,9 +785,10 @@ function MedicalSeatsContent() {
                   <button
                     type="button"
                     onClick={() => window.print()}
-                    className="hidden sm:inline-flex px-3 py-1.5 text-xs font-bold rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 transition-colors"
+                    className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 transition-colors"
                   >
-                    🖨️ Print / Save
+                    <PrinterIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    <span>Print / Save</span>
                   </button>
                   <button
                     type="button"
@@ -829,7 +843,7 @@ function MedicalSeatsContent() {
                                 {col.name}
                               </h3>
                               <p className="text-xs text-surface-500 flex items-center gap-1">
-                                <span>📍</span>
+                                <MapPinIcon className="w-3.5 h-3.5 text-surface-400 shrink-0" aria-hidden="true" />
                                 <span>{locationLine}</span>
                               </p>
                             </div>

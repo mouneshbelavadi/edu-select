@@ -320,6 +320,23 @@ export function getStateGuideUrl(state?: string): string {
   return `/states/${findStateSlug(clean)}`;
 }
 
+/**
+ * Build a unified /institutions explorer URL with optional state and category filters.
+ */
+export function getInstitutionsUrlForState(state?: string, category?: string): string {
+  const params = new URLSearchParams();
+  const cleanCategory = (category || '').trim();
+  if (cleanCategory && cleanCategory !== 'all') {
+    params.set('category', cleanCategory);
+  }
+  const cleanState = (state || '').trim();
+  if (cleanState && cleanState !== 'All-India') {
+    params.set('state', cleanState);
+  }
+  const qs = params.toString();
+  return qs ? `/institutions?${qs}` : '/institutions';
+}
+
 interface StudentProfileStoreState {
   profile: StudentProfile;
   onboardingProfile: OnboardingProfile | null;

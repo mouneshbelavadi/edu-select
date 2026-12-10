@@ -34,11 +34,14 @@
       "stateSlug": "meghalaya",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
       "source": "wikipedia-category",
       "sourceUrl": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Meghalaya",
-      "lastVerified": "2026-12-02T15:49:20+00:00"
+      "lastVerified": "2026-12-02T15:49:20+00:00",
+      "sourceName": "wikipedia-category",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "puc-ml-02-st-edmunds-hss",
@@ -68,7 +71,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sehss.edu.in",
+      "sourceName": "sehss.edu.in",
+      "sourceUrl": "https://sehss.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-ml-03-laban-bengalee-boys-hss",
@@ -96,9 +104,11 @@
       "stateSlug": "meghalaya",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "mbose.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-ml-04-st-marys-hss",
@@ -126,9 +136,11 @@
       "stateSlug": "meghalaya",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "mbose.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-ml-05-don-bosco-hss-tura",
@@ -156,9 +168,11 @@
       "stateSlug": "meghalaya",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "mbose.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-ml-06-tura-govt-hss",
@@ -186,9 +200,11 @@
       "stateSlug": "meghalaya",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "mbose.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-ml-07-north-liberty-hss-jowai",
@@ -216,9 +232,11 @@
       "stateSlug": "meghalaya",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "mbose.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-ml-08-christian-girls-hss-tura",
@@ -244,9 +262,11 @@
       "stateSlug": "meghalaya",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "mbose.in",
+      "verificationStatus": "verified"
     }
   ]
 }

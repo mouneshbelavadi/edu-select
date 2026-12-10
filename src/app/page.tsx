@@ -12,6 +12,7 @@ import govtJobsData from '@/data/careers/govtJobs.json';
 import clustersData from '@/data/careers/careerClusters.json';
 import { HomeLevelCard } from '@/components/home/HomeLevelCard';
 import { OpenAiDrawerButton } from '@/components/home/HomeAiDrawer';
+import { ScrollReveal } from '@/components/home/ScrollReveal';
 import { CollegeCard, CollegeCardData } from '@/components/features/CollegeCard';
 import { CheckIcon } from '@/components/ui/Icons';
 
@@ -287,8 +288,6 @@ export default function HomePage() {
                   { href: '/predictors', label: 'Exam Predictors' },
                   { href: '/exams', label: 'Entrance Exams' },
                   { href: '/calendar', label: 'Admissions Calendar' },
-                  { href: '/documents', label: 'Document Checklist' },
-                  { href: '/cost-calculator', label: 'Cost Calculator' },
                   { href: '/scholarships', label: 'Scholarships' },
                 ].map((item) => (
                   <Link
@@ -397,22 +396,25 @@ export default function HomePage() {
       {/* ━━ SECTION B: "WHERE ARE YOU RIGHT NOW?" ━━ */}
       <section id="levels" className="bg-paper py-16 sm:py-24 scroll-mt-16 border-b border-[#E2E8F0]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"Where are you right now?"}</T> </h2>
-            <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"Select your current education level to view practical roadmaps, degrees, entrance tests, and career outcomes."}</T> </p>
-          </div>
+          <ScrollReveal>
+            <div className="max-w-2xl">
+              <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"Where are you right now?"}</T> </h2>
+              <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"Select your current education level to view practical roadmaps, degrees, entrance tests, and career outcomes."}</T> </p>
+            </div>
+          </ScrollReveal>
 
           {/* 8 Level Cards in 4x2 Grid (2 columns on mobile) */}
           <div className="mt-10 sm:mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-            {LEVEL_CARDS.map((card) => (
-              <HomeLevelCard
-                key={card.slug}
-                slug={card.slug}
-                title={card.title}
-                description={card.description}
-                imageSrc={card.imageSrc}
-                altText={card.altText}
-              />
+            {LEVEL_CARDS.map((card, idx) => (
+              <ScrollReveal key={card.slug} delayMs={idx * 60} className="h-full">
+                <HomeLevelCard
+                  slug={card.slug}
+                  title={card.title}
+                  description={card.description}
+                  imageSrc={card.imageSrc}
+                  altText={card.altText}
+                />
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -421,22 +423,25 @@ export default function HomePage() {
       {/* ━━ SECTION C: "EXPLORE BY CAREER" (BENTO GRID) ━━ */}
       <section className="bg-white py-16 sm:py-24 border-b border-[#E2E8F0]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-            <div className="max-w-2xl">
-              <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"Explore by career"}</T> </h2>
-              <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"Discover distinct professional industries and learn what qualifications and exams lead to each field."}</T> </p>
+          <ScrollReveal>
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div className="max-w-2xl">
+                <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"Explore by career"}</T> </h2>
+                <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"Discover distinct professional industries and learn what qualifications and exams lead to each field."}</T> </p>
+              </div>
+              <Link
+                href="/careers"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-ink-900 transition-colors shrink-0"
+              >
+                <span> <T>{"View all career areas"}</T> </span>
+                <span aria-hidden="true">→</span>
+              </Link>
             </div>
-            <Link
-              href="/careers"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-ink-900 transition-colors shrink-0"
-            >
-              <span> <T>{"View all career areas"}</T> </span>
-              <span aria-hidden="true">→</span>
-            </Link>
-          </div>
+          </ScrollReveal>
 
           {/* Bento Grid: Computing & Medicine large, 6 standard, 9th tile all areas */}
-          <div className="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:auto-rows-[190px] gap-4 sm:gap-6">
+          <ScrollReveal delayMs={100}>
+            <div className="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:auto-rows-[190px] gap-4 sm:gap-6">
             {/* 1. Computing (Large: 2 cols x 2 rows) */}
             <Link
               href="/careers?cluster=computing-ai"
@@ -639,20 +644,24 @@ export default function HomePage() {
                 <p className="text-xs sm:text-sm text-slate mt-1 line-clamp-2"> <T>{"Browse engineering, sciences, commerce, creative arts, and public sector disciplines."}</T> </p>
               </div>
             </Link>
-          </div>
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 
       {/* ━━ SECTION D: "HOW EDUSELECT WORKS" ━━ */}
       <section className="bg-paper py-16 sm:py-24 border-b border-[#E2E8F0]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"How EduSelect works"}</T> </h2>
-            <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"A straightforward sequence to help students and parents make informed educational decisions."}</T> </p>
-          </div>
+          <ScrollReveal>
+            <div className="max-w-2xl">
+              <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"How EduSelect works"}</T> </h2>
+              <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"A straightforward sequence to help students and parents make informed educational decisions."}</T> </p>
+            </div>
+          </ScrollReveal>
 
           {/* Horizontal timeline on desktop / Vertical on mobile */}
-          <div className="mt-12 sm:mt-16 relative">
+          <ScrollReveal delayMs={100}>
+            <div className="mt-12 sm:mt-16 relative">
             {/* Desktop connecting line */}
             <div
               className="hidden md:block absolute top-5 left-10 right-10 h-0.5 border-t-2 border-dashed border-slate-300 z-0"
@@ -684,31 +693,36 @@ export default function HomePage() {
                 </div>
               ))}
             </div>
-          </div>
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 
       {/* ━━ SECTION E: "TOP COLLEGES BY NIRF 2025" ━━ */}
       <section className="bg-white py-16 sm:py-24 border-b border-[#E2E8F0]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-            <div className="max-w-2xl">
-              <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"Top colleges by NIRF 2025"}</T> </h2>
-              <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"Explore premier institutions ranked by the Ministry of Education's National Institutional Ranking Framework."}</T> </p>
+          <ScrollReveal>
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div className="max-w-2xl">
+                <h2 className="font-fraunces text-[28px] sm:text-[36px] font-bold text-ink-900 tracking-[-0.02em]"> <T>{"Top colleges by NIRF 2025"}</T> </h2>
+                <p className="mt-3 text-[17px] leading-[1.6] text-slate"> <T>{"Explore premier institutions ranked by the Ministry of Education's National Institutional Ranking Framework."}</T> </p>
+              </div>
+              <Link
+                href="/institutions?category=engineering&sort=nirf"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-ink-900 transition-colors shrink-0"
+              >
+                <span> <T>{"See all colleges"}</T> </span>
+                <span aria-hidden="true">→</span>
+              </Link>
             </div>
-            <Link
-              href="/colleges?sortBy=nirf"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink hover:text-ink-900 transition-colors shrink-0"
-            >
-              <span> <T>{"See all colleges"}</T> </span>
-              <span aria-hidden="true">→</span>
-            </Link>
-          </div>
+          </ScrollReveal>
 
           {/* College Cards Grid */}
           <div className="mt-10 sm:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {topColleges.map((college) => (
-              <CollegeCard key={college.id} college={college} />
+            {topColleges.map((college, idx) => (
+              <ScrollReveal key={college.id} delayMs={idx * 80} className="h-full">
+                <CollegeCard college={college} />
+              </ScrollReveal>
             ))}
           </div>
         </div>
@@ -717,7 +731,8 @@ export default function HomePage() {
       {/* ━━ SECTION F: AI COUNSELLOR BAND ━━ */}
       <section className="bg-ink-900 text-white py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <ScrollReveal>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left Column: Photo */}
             <div className="lg:col-span-5 w-full">
               <div className="relative aspect-[4/3] w-full rounded-[20px] overflow-hidden bg-ink shadow-2xl border border-white/10">
@@ -757,13 +772,15 @@ export default function HomePage() {
               {/* Trust Disclaimer */}
               <p className="mt-5 text-xs text-slate-400"> <T>{"Answers come from EduSelect's curated data — always confirm with the official notification."}</T> </p>
             </div>
-          </div>
+            </div>
+          </ScrollReveal>
         </div>
       </section>
 
       {/* ━━ SECTION G: DATA TRUST STRIP ━━ */}
       <section className="bg-paper py-8 sm:py-10 border-t border-[#E2E8F0]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+        <ScrollReveal>
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-sm sm:text-base text-slate">
             <T>{"Combines NIRF 2025 rankings, official state portals, regulatory directories, and reference estimates — confirm current rules on official sites."}</T>
           </p>
@@ -790,7 +807,8 @@ export default function HomePage() {
               <T>{"Disclaimer"}</T>
             </Link>
           </div>
-        </div>
+          </div>
+        </ScrollReveal>
       </section>
     </div>
   );

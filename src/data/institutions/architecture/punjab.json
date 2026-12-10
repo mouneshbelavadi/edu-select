@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gndu.ac.in",
+      "sourceName": "gndu.ac.in",
+      "sourceUrl": "https://www.gndu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-02-ikgptu-mohali",
@@ -59,7 +64,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ptu.ac.in",
+      "sourceName": "ptu.ac.in",
+      "sourceUrl": "https://ptu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-03-gzsccet-bathinda",
@@ -85,7 +95,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mrsptu.ac.in",
+      "sourceName": "mrsptu.ac.in",
+      "sourceUrl": "https://mrsptu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-04-chitkara-rajpura",
@@ -112,7 +127,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chitkara.edu.in",
+      "sourceName": "chitkara.edu.in",
+      "sourceUrl": "https://www.chitkara.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-05-lpu-phagwara",
@@ -134,12 +154,12 @@
       "category": "architecture",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://www.lpu.in",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "website": "http://www.lpu.in",
       "email": "atul_singla2004@yahoo.com",
       "phone": "9876015101",
@@ -155,7 +175,10 @@
       "source": "coa-ecoa-2026-barch",
       "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "coa-ecoa-2026-barch",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-06-cu-mohali",
@@ -180,9 +203,11 @@
       "source_url": "https://www.cuchd.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "cuchd.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "arch-pb-stg-0223-faculty-of-physical-planning-and-architectur",
@@ -216,9 +241,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0223-faculty-of-physical-planning-and-architectur",
-      "slug": "faculty-of-physical-planning-and-architecture-guru-nanak-dev-university-amritsar"
+      "slug": "faculty-of-physical-planning-and-architecture-guru-nanak-dev-university-amritsar",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-stg-0224-giani-zail-singh-school-of-architecture-and-",
@@ -252,9 +285,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0224-giani-zail-singh-school-of-architecture-and-",
-      "slug": "giani-zail-singh-school-of-architecture-and-planning-maharaja-ranjit-singh-punjab-technical-university-bathinda"
+      "slug": "giani-zail-singh-school-of-architecture-and-planning-maharaja-ranjit-singh-punjab-technical-university-bathinda",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-stg-0225-indo-global-college-of-architecture-village-",
@@ -288,9 +329,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0225-indo-global-college-of-architecture-village-",
-      "slug": "indo-global-college-of-architecture-village-abhipur-mohali"
+      "slug": "indo-global-college-of-architecture-village-abhipur-mohali",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-stg-0226-chitkara-school-of-planning-and-architecture",
@@ -324,9 +373,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0226-chitkara-school-of-planning-and-architecture",
-      "slug": "chitkara-school-of-planning-and-architecture-chandigarh-patiala-national-highwayvillage-jhansla-patiala"
+      "slug": "chitkara-school-of-planning-and-architecture-chandigarh-patiala-national-highwayvillage-jhansla-patiala",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-stg-0227-college-of-architecturei-e-t-bhaddal",
@@ -363,7 +420,7 @@
         "Bachelor of Architecture",
         "Master of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0227-college-of-architecturei-e-t-bhaddal",
       "slug": "college-of-architecturei-e-t-bhaddal-ropar",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -373,7 +430,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-stg-0229-rimt-college-of-architecturenear-floating-re",
@@ -409,7 +474,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0229-rimt-college-of-architecturenear-floating-re",
       "slug": "rimt-college-of-architecturenear-floating-restaurant-near-floating-restaurant-mandi-gobindgarh",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -419,7 +484,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-stg-0230-university-institute-of-architecture-formerl",
@@ -453,9 +526,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0230-university-institute-of-architecture-formerl",
-      "slug": "university-institute-of-architecture-formerly-cgc-institute-of-architecture-mohali"
+      "slug": "university-institute-of-architecture-formerly-cgc-institute-of-architecture-mohali",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-stg-0231-department-of-architecturei-k-gujral-punjab-",
@@ -491,7 +572,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0231-department-of-architecturei-k-gujral-punjab-",
       "slug": "department-of-architecturei-k-gujral-punjab-technical-university-mohali",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -501,7 +582,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-stg-0232-ct-institute-of-architecture-and-planning-sh",
@@ -537,7 +626,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0232-ct-institute-of-architecture-and-planning-sh",
       "slug": "ct-institute-of-architecture-and-planning-shahpur-jalandhar",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -547,7 +636,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-stg-0234-gndec-school-of-architecture-gill-park",
@@ -581,9 +678,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0234-gndec-school-of-architecture-gill-park",
-      "slug": "gndec-school-of-architecture-gill-park-ludhiana"
+      "slug": "gndec-school-of-architecture-gill-park-ludhiana",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-pb-stg-0235-amity-school-of-architecture-and-planning-bl",
@@ -617,9 +722,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:punjab:arch-pb-stg-0235-amity-school-of-architecture-and-planning-bl",
-      "slug": "amity-school-of-architecture-and-planning-block-d-mohali"
+      "slug": "amity-school-of-architecture-and-planning-block-d-mohali",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

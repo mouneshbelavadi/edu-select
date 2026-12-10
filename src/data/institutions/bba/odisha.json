@@ -31,7 +31,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kiit.ac.in",
+      "sourceName": "kiit.ac.in",
+      "sourceUrl": "https://kiit.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-od-002-bgu-bhubaneswar-bba",
@@ -57,7 +62,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bgu.ac.in",
+      "sourceName": "bgu.ac.in",
+      "sourceUrl": "https://bgu.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-od-003-soa-ibcs-bba",
@@ -83,7 +93,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "soa.ac.in",
+      "sourceName": "soa.ac.in",
+      "sourceUrl": "https://www.soa.ac.in/ibcs",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-od-004-ravenshaw-bba",
@@ -109,7 +124,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ravenshawuniversity.ac.in",
+      "sourceName": "ravenshawuniversity.ac.in",
+      "sourceUrl": "https://www.ravenshawuniversity.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-od-005-rims-rourkela-bba",
@@ -137,8 +157,12 @@
       "status": "verified",
       "establishedYear": 1985,
       "source": "UGC Colleges Directory",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:50:02.027178+00:00"
+      "sourceUrl": "https://www.rimsedu.ac.in/",
+      "lastVerified": "2026-12-02T15:50:02.027178+00:00",
+      "sourceName": "UGC Colleges Directory",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "bba-od-stg-0014-biju-patnaik-institute-of-information-techno",
@@ -167,9 +191,17 @@
       "code": "bba-od-stg-0014-biju-patnaik-institute-of-information-techno",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:odisha:bba-od-stg-0014-biju-patnaik-institute-of-information-techno",
-      "slug": "biju-patnaik-institute-of-information-technology-and-management-studies-odisha"
+      "slug": "biju-patnaik-institute-of-information-technology-and-management-studies-odisha",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-od-stg-0018-college-of-accountancy-and-management-studie",
@@ -198,9 +230,17 @@
       "code": "bba-od-stg-0018-college-of-accountancy-and-management-studie",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:odisha:bba-od-stg-0018-college-of-accountancy-and-management-studie",
-      "slug": "college-of-accountancy-and-management-studies-odisha"
+      "slug": "college-of-accountancy-and-management-studies-odisha",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

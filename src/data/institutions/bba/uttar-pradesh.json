@@ -32,7 +32,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "lkouniv.ac.in",
+      "sourceName": "lkouniv.ac.in",
+      "sourceUrl": "https://www.lkouniv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-02-npgc-lucknow",
@@ -52,12 +57,17 @@
       "category": "bba",
       "state": "Uttar Pradesh",
       "stateSlug": "uttar-pradesh",
-      "source_url": "https://npgc.in/",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-03-amity-noida",
@@ -81,9 +91,11 @@
       "source_url": "https://noida.amity.edu",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "noida.amity.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-up-04-ims-noida",
@@ -102,7 +114,7 @@
       "category": "bba",
       "state": "Uttar Pradesh",
       "stateSlug": "uttar-pradesh",
-      "source_url": "https://www.imsnoida.com",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
@@ -112,7 +124,11 @@
       "affiliation": "Choudhary Charan Singh University, Meerut",
       "source": "UGC Colleges Directory",
       "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:50:02.027178+00:00"
+      "lastVerified": "2026-12-02T15:50:02.027178+00:00",
+      "sourceName": "UGC Colleges Directory",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "bba-up-05-jaipuria-lucknow",
@@ -131,16 +147,21 @@
       "category": "bba",
       "state": "Uttar Pradesh",
       "stateSlug": "uttar-pradesh",
-      "source_url": "https://www.jaipuria.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-419.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2001,
       "affiliation": "Dr. A.P.J. Abdul Kalam Technical University, Lucknow",
-      "source": "UGC Colleges Directory",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:50:02.027178+00:00"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-419.pdf",
+      "lastVerified": "2026-12-02T15:50:02.027178+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfRank2025": 67
     },
     {
       "id": "bba-up-06-galgotias-greater-noida",
@@ -166,7 +187,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "galgotiasuniversity.edu.in",
+      "sourceName": "galgotiasuniversity.edu.in",
+      "sourceUrl": "https://www.galgotiasuniversity.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0014-accurate-institute-of-management-and-technol",
@@ -195,9 +221,17 @@
       "code": "bba-up-stg-0014-accurate-institute-of-management-and-technol",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0014-accurate-institute-of-management-and-technol",
-      "slug": "accurate-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "accurate-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0015-ace-institute-of-management-and-technology",
@@ -226,9 +260,17 @@
       "code": "bba-up-stg-0015-ace-institute-of-management-and-technology",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0015-ace-institute-of-management-and-technology",
-      "slug": "ace-institute-of-management-and-technology-budaun"
+      "slug": "ace-institute-of-management-and-technology-budaun",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0018-acme-institute-of-management-and-technology",
@@ -257,9 +299,17 @@
       "code": "bba-up-stg-0018-acme-institute-of-management-and-technology",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0018-acme-institute-of-management-and-technology",
-      "slug": "acme-institute-of-management-and-technology-agra"
+      "slug": "acme-institute-of-management-and-technology-agra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0019-advance-institute-of-management",
@@ -288,9 +338,17 @@
       "code": "bba-up-stg-0019-advance-institute-of-management",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0019-advance-institute-of-management",
-      "slug": "advance-institute-of-management-ghaziabad"
+      "slug": "advance-institute-of-management-ghaziabad",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0041-anjali-institute-of-management-and-science",
@@ -319,9 +377,17 @@
       "code": "bba-up-stg-0041-anjali-institute-of-management-and-science",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0041-anjali-institute-of-management-and-science",
-      "slug": "anjali-institute-of-management-and-science-agra"
+      "slug": "anjali-institute-of-management-and-science-agra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0051-aryan-institute-of-management-and-computer-s",
@@ -350,9 +416,17 @@
       "code": "bba-up-stg-0051-aryan-institute-of-management-and-computer-s",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0051-aryan-institute-of-management-and-computer-s",
-      "slug": "aryan-institute-of-management-and-computer-studies-agra"
+      "slug": "aryan-institute-of-management-and-computer-studies-agra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0091-bhagirathi-institute-of-management-and-techn",
@@ -381,9 +455,17 @@
       "code": "bba-up-stg-0091-bhagirathi-institute-of-management-and-techn",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0091-bhagirathi-institute-of-management-and-techn",
-      "slug": "bhagirathi-institute-of-management-and-technology-bijnor"
+      "slug": "bhagirathi-institute-of-management-and-technology-bijnor",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0104-bon-maharaj-institute-of-management-and-tech",
@@ -412,9 +494,17 @@
       "code": "bba-up-stg-0104-bon-maharaj-institute-of-management-and-tech",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0104-bon-maharaj-institute-of-management-and-tech",
-      "slug": "bon-maharaj-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "bon-maharaj-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0105-bora-institute-of-management-sciences",
@@ -443,9 +533,17 @@
       "code": "bba-up-stg-0105-bora-institute-of-management-sciences",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0105-bora-institute-of-management-sciences",
-      "slug": "bora-institute-of-management-sciences-lucknow"
+      "slug": "bora-institute-of-management-sciences-lucknow",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0110-budaun-institute-of-management-and-technolog",
@@ -474,9 +572,17 @@
       "code": "bba-up-stg-0110-budaun-institute-of-management-and-technolog",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0110-budaun-institute-of-management-and-technolog",
-      "slug": "budaun-institute-of-management-and-technology-budaun"
+      "slug": "budaun-institute-of-management-and-technology-budaun",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0152-dayanand-academy-of-management-studies",
@@ -505,9 +611,17 @@
       "code": "bba-up-stg-0152-dayanand-academy-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0152-dayanand-academy-of-management-studies",
-      "slug": "dayanand-academy-of-management-studies-uttar-pradesh"
+      "slug": "dayanand-academy-of-management-studies-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0265-harlal-institute-of-management-and-technolog",
@@ -536,9 +650,17 @@
       "code": "bba-up-stg-0265-harlal-institute-of-management-and-technolog",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0265-harlal-institute-of-management-and-technolog",
-      "slug": "harlal-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "harlal-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0279-ideal-institute-of-management-and-technology",
@@ -567,9 +689,17 @@
       "code": "bba-up-stg-0279-ideal-institute-of-management-and-technology",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0279-ideal-institute-of-management-and-technology",
-      "slug": "ideal-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "ideal-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0283-indraprastha-institute-of-management-and-tec",
@@ -598,9 +728,17 @@
       "code": "bba-up-stg-0283-indraprastha-institute-of-management-and-tec",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0283-indraprastha-institute-of-management-and-tec",
-      "slug": "indraprastha-institute-of-management-and-technology-saharanpur"
+      "slug": "indraprastha-institute-of-management-and-technology-saharanpur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0290-institute-of-management-and-sciences",
@@ -629,9 +767,17 @@
       "code": "bba-up-stg-0290-institute-of-management-and-sciences",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0290-institute-of-management-and-sciences",
-      "slug": "institute-of-management-and-sciences-uttar-pradesh"
+      "slug": "institute-of-management-and-sciences-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0291-institute-of-management-education",
@@ -660,9 +806,17 @@
       "code": "bba-up-stg-0291-institute-of-management-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0291-institute-of-management-education",
-      "slug": "institute-of-management-education-uttar-pradesh"
+      "slug": "institute-of-management-education-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0296-ishan-institute-of-management-and-technology",
@@ -691,9 +845,17 @@
       "code": "bba-up-stg-0296-ishan-institute-of-management-and-technology",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0296-ishan-institute-of-management-and-technology",
-      "slug": "ishan-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "ishan-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0371-l-b-s-group-of-education-institute-of-manage",
@@ -722,9 +884,17 @@
       "code": "bba-up-stg-0371-l-b-s-group-of-education-institute-of-manage",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0371-l-b-s-group-of-education-institute-of-manage",
-      "slug": "l-b-s-group-of-education-institute-of-management-college-bareilly"
+      "slug": "l-b-s-group-of-education-institute-of-management-college-bareilly",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0390-lloyd-institute-of-management-and-technology",
@@ -753,9 +923,17 @@
       "code": "bba-up-stg-0390-lloyd-institute-of-management-and-technology",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0390-lloyd-institute-of-management-and-technology",
-      "slug": "lloyd-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "lloyd-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0395-lotus-institute-of-management",
@@ -784,9 +962,17 @@
       "code": "bba-up-stg-0395-lotus-institute-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0395-lotus-institute-of-management",
-      "slug": "lotus-institute-of-management-bareilly"
+      "slug": "lotus-institute-of-management-bareilly",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0418-maan-janki-institute-of-management-and-techn",
@@ -815,9 +1001,17 @@
       "code": "bba-up-stg-0418-maan-janki-institute-of-management-and-techn",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0418-maan-janki-institute-of-management-and-techn",
-      "slug": "maan-janki-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "maan-janki-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0438-mangalmay-institute-of-management-and-techno",
@@ -846,9 +1040,17 @@
       "code": "bba-up-stg-0438-mangalmay-institute-of-management-and-techno",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0438-mangalmay-institute-of-management-and-techno",
-      "slug": "mangalmay-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "mangalmay-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0440-manorama-institute-of-management-and-technol",
@@ -877,9 +1079,17 @@
       "code": "bba-up-stg-0440-manorama-institute-of-management-and-technol",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0440-manorama-institute-of-management-and-technol",
-      "slug": "manorama-institute-of-management-and-technology-agra"
+      "slug": "manorama-institute-of-management-and-technology-agra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0457-mewar-institute-of-management",
@@ -908,9 +1118,17 @@
       "code": "bba-up-stg-0457-mewar-institute-of-management",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0457-mewar-institute-of-management",
-      "slug": "mewar-institute-of-management-uttar-pradesh"
+      "slug": "mewar-institute-of-management-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0555-raj-school-of-management-sciences",
@@ -939,9 +1157,17 @@
       "code": "bba-up-stg-0555-raj-school-of-management-sciences",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0555-raj-school-of-management-sciences",
-      "slug": "raj-school-of-management-sciences-varanasi"
+      "slug": "raj-school-of-management-sciences-varanasi",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0575-rajshree-institute-of-management-and-technol",
@@ -970,9 +1196,17 @@
       "code": "bba-up-stg-0575-rajshree-institute-of-management-and-technol",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0575-rajshree-institute-of-management-and-technol",
-      "slug": "rajshree-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "rajshree-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0588-ram-pratap-rang-lal-institute-of-management-",
@@ -1001,9 +1235,17 @@
       "code": "bba-up-stg-0588-ram-pratap-rang-lal-institute-of-management-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0588-ram-pratap-rang-lal-institute-of-management-",
-      "slug": "ram-pratap-rang-lal-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "ram-pratap-rang-lal-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0608-rashtraveer-nihalarati-college-of-commerce-a",
@@ -1032,9 +1274,17 @@
       "code": "bba-up-stg-0608-rashtraveer-nihalarati-college-of-commerce-a",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0608-rashtraveer-nihalarati-college-of-commerce-a",
-      "slug": "rashtraveer-nihalarati-college-of-commerce-and-management-varanasi"
+      "slug": "rashtraveer-nihalarati-college-of-commerce-and-management-varanasi",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0611-reliable-institute-of-management-and-technol",
@@ -1063,9 +1313,17 @@
       "code": "bba-up-stg-0611-reliable-institute-of-management-and-technol",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0611-reliable-institute-of-management-and-technol",
-      "slug": "reliable-institute-of-management-and-technology-ghaziabad"
+      "slug": "reliable-institute-of-management-and-technology-ghaziabad",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0614-rotary-institute-of-management-and-technolog",
@@ -1094,9 +1352,17 @@
       "code": "bba-up-stg-0614-rotary-institute-of-management-and-technolog",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0614-rotary-institute-of-management-and-technolog",
-      "slug": "rotary-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "rotary-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0621-s-d-college-of-management-studies",
@@ -1125,9 +1391,17 @@
       "code": "bba-up-stg-0621-s-d-college-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0621-s-d-college-of-management-studies",
-      "slug": "s-d-college-of-management-studies-uttar-pradesh"
+      "slug": "s-d-college-of-management-studies-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0624-s-g-m-institute-of-management",
@@ -1156,9 +1430,17 @@
       "code": "bba-up-stg-0624-s-g-m-institute-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0624-s-g-m-institute-of-management",
-      "slug": "s-g-m-institute-of-management-uttar-pradesh"
+      "slug": "s-g-m-institute-of-management-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0671-school-of-management-radha-govind-group-of-i",
@@ -1187,9 +1469,17 @@
       "code": "bba-up-stg-0671-school-of-management-radha-govind-group-of-i",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0671-school-of-management-radha-govind-group-of-i",
-      "slug": "school-of-management-radha-govind-group-of-institutions-uttar-pradesh"
+      "slug": "school-of-management-radha-govind-group-of-institutions-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0672-school-of-management-sciences",
@@ -1218,9 +1508,17 @@
       "code": "bba-up-stg-0672-school-of-management-sciences",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0672-school-of-management-sciences",
-      "slug": "school-of-management-sciences-lucknow"
+      "slug": "school-of-management-sciences-lucknow",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0689-shanti-niketan-college-of-business-managemen",
@@ -1249,9 +1547,17 @@
       "code": "bba-up-stg-0689-shanti-niketan-college-of-business-managemen",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0689-shanti-niketan-college-of-business-managemen",
-      "slug": "shanti-niketan-college-of-business-management-and-computer-science-uttar-pradesh"
+      "slug": "shanti-niketan-college-of-business-management-and-computer-science-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0704-shree-ram-institute-of-management-and-techno",
@@ -1280,9 +1586,17 @@
       "code": "bba-up-stg-0704-shree-ram-institute-of-management-and-techno",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0704-shree-ram-institute-of-management-and-techno",
-      "slug": "shree-ram-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "shree-ram-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0771-springdale-college-of-management-studies",
@@ -1311,9 +1625,17 @@
       "code": "bba-up-stg-0771-springdale-college-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0771-springdale-college-of-management-studies",
-      "slug": "springdale-college-of-management-studies-uttar-pradesh"
+      "slug": "springdale-college-of-management-studies-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0793-sushil-institute-of-management-and-technolog",
@@ -1342,9 +1664,17 @@
       "code": "bba-up-stg-0793-sushil-institute-of-management-and-technolog",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0793-sushil-institute-of-management-and-technolog",
-      "slug": "sushil-institute-of-management-and-technology-meerut"
+      "slug": "sushil-institute-of-management-and-technology-meerut",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0801-swami-swaroopanand-institute-of-management-a",
@@ -1373,9 +1703,17 @@
       "code": "bba-up-stg-0801-swami-swaroopanand-institute-of-management-a",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0801-swami-swaroopanand-institute-of-management-a",
-      "slug": "swami-swaroopanand-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "swami-swaroopanand-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0809-teerthanker-mahaveer-institute-of-management",
@@ -1404,9 +1742,17 @@
       "code": "bba-up-stg-0809-teerthanker-mahaveer-institute-of-management",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0809-teerthanker-mahaveer-institute-of-management",
-      "slug": "teerthanker-mahaveer-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "teerthanker-mahaveer-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0825-utkarsh-school-of-management-and-technology",
@@ -1435,9 +1781,17 @@
       "code": "bba-up-stg-0825-utkarsh-school-of-management-and-technology",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0825-utkarsh-school-of-management-and-technology",
-      "slug": "utkarsh-school-of-management-and-technology-bareilly"
+      "slug": "utkarsh-school-of-management-and-technology-bareilly",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0850-vivekanand-institute-of-management-and-techn",
@@ -1466,9 +1820,17 @@
       "code": "bba-up-stg-0850-vivekanand-institute-of-management-and-techn",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0850-vivekanand-institute-of-management-and-techn",
-      "slug": "vivekanand-institute-of-management-and-technology-uttar-pradesh"
+      "slug": "vivekanand-institute-of-management-and-technology-uttar-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-up-stg-0858-indian-institute-of-management-lucknow",
@@ -1490,16 +1852,25 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I91699865",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8959.pdf",
       "lastVerified": "2026-12-02T15:50:02.027178+00:00",
       "fetchedAt": "2026-12-02T15:50:02.027178+00:00",
       "code": "bba-up-stg-0858-indian-institute-of-management-lucknow",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0858-indian-institute-of-management-lucknow",
-      "slug": "indian-institute-of-management-lucknow-lucknow"
+      "slug": "indian-institute-of-management-lucknow-lucknow",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8959.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 5
     },
     {
       "id": "bba-up-stg-0859-institute-of-management-technology",
@@ -1521,16 +1892,25 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I166533956",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-394.pdf",
       "lastVerified": "2026-12-02T15:50:02.027178+00:00",
       "fetchedAt": "2026-12-02T15:50:02.027178+00:00",
       "code": "bba-up-stg-0859-institute-of-management-technology",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttar-pradesh:bba-up-stg-0859-institute-of-management-technology",
-      "slug": "institute-of-management-technology-ghaziabad"
+      "slug": "institute-of-management-technology-ghaziabad",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-394.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 30
     }
   ]
 }

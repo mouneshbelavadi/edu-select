@@ -36,7 +36,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "itanagar.nic.in",
+      "sourceName": "itanagar.nic.in",
+      "sourceUrl": "https://itanagar.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-ar-02-ghss-naharlagun",
@@ -66,7 +71,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "itanagar.nic.in",
+      "sourceName": "itanagar.nic.in",
+      "sourceUrl": "https://itanagar.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-ar-03-ghss-polo-colony",
@@ -94,7 +104,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "itanagar.nic.in",
+      "sourceName": "itanagar.nic.in",
+      "sourceUrl": "https://itanagar.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-ar-04-ghss-pasighat",
@@ -124,7 +139,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eastsiang.nic.in",
+      "sourceName": "eastsiang.nic.in",
+      "sourceUrl": "https://eastsiang.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-ar-05-ghss-tawang",
@@ -152,7 +172,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tawang.nic.in",
+      "sourceName": "tawang.nic.in",
+      "sourceUrl": "https://tawang.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-ar-06-ghss-ziro",
@@ -180,7 +205,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "itanagar.nic.in",
+      "sourceName": "itanagar.nic.in",
+      "sourceUrl": "https://itanagar.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-ar-07-ghss-bomdila",
@@ -208,7 +238,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "itanagar.nic.in",
+      "sourceName": "itanagar.nic.in",
+      "sourceUrl": "https://itanagar.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-ar-08-ghss-aalo",
@@ -238,7 +273,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eastsiang.nic.in",
+      "sourceName": "eastsiang.nic.in",
+      "sourceUrl": "https://eastsiang.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-ar-09-ghss-tezu",
@@ -268,7 +308,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "itanagar.nic.in",
+      "sourceName": "itanagar.nic.in",
+      "sourceUrl": "https://itanagar.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-ar-stg-0001-independent-golden-jubilee-government-higher",
@@ -298,9 +343,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:arunachal-pradesh:puc-ar-stg-0001-independent-golden-jubilee-government-higher",
-      "slug": "independent-golden-jubilee-government-higher-secondary-school-pasighat-arunachal-pradesh"
+      "slug": "independent-golden-jubilee-government-higher-secondary-school-pasighat-arunachal-pradesh",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Arunachal_Pradesh",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

@@ -31,9 +31,11 @@
       "source_url": "https://icfaiuniversity.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "icfaiuniversity.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-nl-2-st-joseph-univ-bba",
@@ -58,9 +60,14 @@
       "source_url": "https://stjosephuniv.edu.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "stjosephuniv.edu.in",
+      "sourceName": "stjosephuniv.edu.in",
+      "sourceUrl": "https://stjosephuniv.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-nl-3-sjc-jakhama-bba",
@@ -87,7 +94,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagalanduniversity.ac.in",
+      "sourceName": "nagalanduniversity.ac.in",
+      "sourceUrl": "https://nagalanduniversity.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-nl-4-tetso-college-bba",
@@ -114,7 +126,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tetsocollege.edu.in",
+      "sourceName": "tetsocollege.edu.in",
+      "sourceUrl": "https://tetsocollege.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-nl-5-tgou-bba",
@@ -141,7 +158,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagaland.gov.in",
+      "sourceName": "nagaland.gov.in",
+      "sourceUrl": "https://nagaland.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

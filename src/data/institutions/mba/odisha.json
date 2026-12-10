@@ -35,7 +35,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ximb.edu.in",
+      "sourceName": "ximb.edu.in",
+      "sourceUrl": "https://ximb.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-od-002-iim-sambalpur",
@@ -57,16 +62,16 @@
       "category": "mba",
       "state": "Odisha",
       "stateSlug": "odisha",
-      "source_url": "https://iimsambalpur.ac.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-6.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "https://iimsambalpur.ac.in",
       "lat": 21.465269088745117,
       "lng": 83.9757308959961,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4403928386",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-6.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 34,
       "fieldSources": {
@@ -74,7 +79,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-od-003-kiit-ksom-mba",
@@ -100,7 +109,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kiit.ac.in",
+      "sourceName": "kiit.ac.in",
+      "sourceUrl": "https://kiit.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-od-004-soa-ibcs-mba",
@@ -126,7 +140,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "soa.ac.in",
+      "sourceName": "soa.ac.in",
+      "sourceUrl": "https://www.soa.ac.in/ibcs",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-od-005-utkal-imba-bhubaneswar",
@@ -153,7 +172,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "utkaluniversity.ac.in",
+      "sourceName": "utkaluniversity.ac.in",
+      "sourceUrl": "https://utkaluniversity.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-od-006-rims-rourkela-mba",
@@ -179,7 +203,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rimsedu.ac.in",
+      "sourceName": "rimsedu.ac.in",
+      "sourceUrl": "https://www.rimsedu.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-od-stg-0001-centurion-university-of-technology-and-manag",
@@ -201,8 +230,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I47639616",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-od-stg-0001-centurion-university-of-technology-and-manag",
@@ -210,9 +239,18 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:odisha:mba-od-stg-0001-centurion-university-of-technology-and-manag",
-      "slug": "centurion-university-of-technology-and-management-bhubaneswar"
+      "slug": "centurion-university-of-technology-and-management-bhubaneswar",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "mba-od-stg-0002-indian-institute-of-water-management",
@@ -243,9 +281,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:odisha:mba-od-stg-0002-indian-institute-of-water-management",
-      "slug": "indian-institute-of-water-management-bhubaneswar"
+      "slug": "indian-institute-of-water-management-bhubaneswar",
+      "source_url": "https://openalex.org/I4210133751",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-od-stg-0004-international-management-institute-bhubanesw",
@@ -267,8 +312,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405276820",
+      "source": "imibh.edu.in",
+      "sourceUrl": "https://imibh.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-od-stg-0004-international-management-institute-bhubanesw",
@@ -276,9 +321,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:odisha:mba-od-stg-0004-international-management-institute-bhubanesw",
-      "slug": "international-management-institute-bhubaneswar-bhubaneswar"
+      "slug": "international-management-institute-bhubaneswar-bhubaneswar",
+      "sourceName": "imibh.edu.in",
+      "source_url": "https://imibh.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-od-stg-0005-srusti-academy-of-management",
@@ -300,8 +353,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405257479",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-od-stg-0005-srusti-academy-of-management",
@@ -309,9 +362,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:odisha:mba-od-stg-0005-srusti-academy-of-management",
-      "slug": "srusti-academy-of-management-bhubaneswar"
+      "slug": "srusti-academy-of-management-bhubaneswar",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-od-stg-0006-mahendra-institute-of-management-and-technic",
@@ -342,9 +403,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:odisha:mba-od-stg-0006-mahendra-institute-of-management-and-technic",
-      "slug": "mahendra-institute-of-management-and-technical-studies-khordha"
+      "slug": "mahendra-institute-of-management-and-technical-studies-khordha",
+      "source_url": "https://openalex.org/I4210110868",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-od-stg-0007-asbm-university",
@@ -366,8 +434,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405283085",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-od-stg-0007-asbm-university",
@@ -375,9 +443,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:odisha:mba-od-stg-0007-asbm-university",
-      "slug": "asbm-university-bhubaneswar"
+      "slug": "asbm-university-bhubaneswar",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-od-stg-0008-p-g-centre-for-management-studies",
@@ -408,9 +484,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:odisha:mba-od-stg-0008-p-g-centre-for-management-studies",
-      "slug": "p-g-centre-for-management-studies-brahmapur"
+      "slug": "p-g-centre-for-management-studies-brahmapur",
+      "source_url": "https://openalex.org/I4405276672",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

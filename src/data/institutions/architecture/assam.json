@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "astu.ac.in",
+      "sourceName": "astu.ac.in",
+      "sourceUrl": "https://astu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-as-02-royal-school-arch",
@@ -59,9 +64,11 @@
       "stateSlug": "assam",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "rgu.ac",
+      "verificationStatus": "verified"
     },
     {
       "id": "arch-as-stg-0008-royal-school-of-architecture-betkuchiopp-tir",
@@ -95,9 +102,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:assam:arch-as-stg-0008-royal-school-of-architecture-betkuchiopp-tir",
-      "slug": "royal-school-of-architecture-betkuchiopp-tirupati-balaji-temple-guwahati"
+      "slug": "royal-school-of-architecture-betkuchiopp-tirupati-balaji-temple-guwahati",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-as-stg-0009-ham-ak-college-of-architecture",
@@ -119,8 +134,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-as-stg-0009-ham-ak-college-of-architecture",
@@ -131,9 +146,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:assam:arch-as-stg-0009-ham-ak-college-of-architecture",
-      "slug": "ham-ak-college-of-architecture-nagaon"
+      "slug": "ham-ak-college-of-architecture-nagaon",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     }
   ]
 }

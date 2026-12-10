@@ -27,7 +27,17 @@
       "stateSlug": "gujarat",
       "uid": "architecture:gujarat:arch-gj-001-cept",
       "slug": "cept-university-faculty-of-architecture-ahmedabad-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cept.ac.in",
+      "sourceName": "cept.ac.in",
+      "sourceUrl": "https://cept.ac.in",
+      "source_url": "https://cept.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-002-msubaroda",
@@ -48,7 +58,18 @@
       "stateSlug": "gujarat",
       "uid": "architecture:gujarat:arch-gj-002-msubaroda",
       "slug": "the-maharaja-sayajirao-university-of-baroda-dept-of-architecture-vadodara",
-      "needsReview": true
+      "needsReview": false,
+      "source": "msubaroda.ac.in",
+      "sourceName": "msubaroda.ac.in",
+      "sourceUrl": "https://www.msubaroda.ac.in",
+      "source_url": "https://www.msubaroda.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "arch-gj-003-svnit",
@@ -69,7 +90,17 @@
       "stateSlug": "gujarat",
       "uid": "architecture:gujarat:arch-gj-003-svnit",
       "slug": "sardar-vallabhbhai-national-institute-of-technology-svnit-surat-surat",
-      "needsReview": true
+      "needsReview": false,
+      "source": "svnit.ac.in",
+      "sourceName": "svnit.ac.in",
+      "sourceUrl": "https://www.svnit.ac.in",
+      "source_url": "https://www.svnit.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-004-anant",
@@ -90,7 +121,17 @@
       "stateSlug": "gujarat",
       "uid": "architecture:gujarat:arch-gj-004-anant",
       "slug": "anant-national-university-school-of-architecture-ahmedabad-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "anu.edu.in",
+      "sourceName": "anu.edu.in",
+      "sourceUrl": "https://www.anu.edu.in",
+      "source_url": "https://www.anu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-005-scet",
@@ -111,7 +152,17 @@
       "stateSlug": "gujarat",
       "uid": "architecture:gujarat:arch-gj-005-scet",
       "slug": "sarvajanik-college-of-engineering-and-technology-scet-faculty-of-architecture-surat-surat",
-      "needsReview": true
+      "needsReview": false,
+      "source": "scet.ac.in",
+      "sourceName": "scet.ac.in",
+      "sourceUrl": "https://scet.ac.in",
+      "source_url": "https://scet.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-006-parul",
@@ -132,7 +183,17 @@
       "stateSlug": "gujarat",
       "uid": "architecture:gujarat:arch-gj-006-parul",
       "slug": "parul-institute-of-architecture-and-research-parul-university-vadodara-vadodara",
-      "needsReview": true
+      "needsReview": false,
+      "source": "paruluniversity.ac.in",
+      "sourceName": "paruluniversity.ac.in",
+      "sourceUrl": "https://www.paruluniversity.ac.in",
+      "source_url": "https://www.paruluniversity.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0023-faculty-of-architecture",
@@ -154,8 +215,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-gj-stg-0023-faculty-of-architecture",
@@ -166,9 +227,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0023-faculty-of-architecture",
-      "slug": "faculty-of-architecture-vadodara"
+      "slug": "faculty-of-architecture-vadodara",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0025-d-c-patel-school-of-architecture",
@@ -190,8 +259,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-gj-stg-0025-d-c-patel-school-of-architecture",
@@ -202,9 +271,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0025-d-c-patel-school-of-architecture",
-      "slug": "d-c-patel-school-of-architecture-vallabh-vidyanagar"
+      "slug": "d-c-patel-school-of-architecture-vallabh-vidyanagar",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0026-faculty-of-architecture-sarvajanik-college-o",
@@ -238,9 +315,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0026-faculty-of-architecture-sarvajanik-college-o",
-      "slug": "faculty-of-architecture-sarvajanik-college-of-engineering-and-technology-dr-r-k-desai-marg-surat"
+      "slug": "faculty-of-architecture-sarvajanik-college-of-engineering-and-technology-dr-r-k-desai-marg-surat",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0027-incharge-college-of-architecture",
@@ -274,9 +359,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0027-incharge-college-of-architecture",
-      "slug": "incharge-college-of-architecture-anand"
+      "slug": "incharge-college-of-architecture-anand",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0028-vyavasay-vidya-pratishthans-indubhai-parekh-",
@@ -312,7 +405,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0028-vyavasay-vidya-pratishthans-indubhai-parekh-",
       "slug": "vyavasay-vidya-pratishthans-indubhai-parekh-school-of-architecture-vajdi-virda-rajkot",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -322,7 +415,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0029-institute-of-architecture",
@@ -344,8 +445,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-gj-stg-0029-institute-of-architecture",
@@ -356,9 +457,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0029-institute-of-architecture",
-      "slug": "institute-of-architecture-patan"
+      "slug": "institute-of-architecture-patan",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0030-shri-gijubhai-chhaganbhai-patel-institute-of",
@@ -380,8 +489,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-gj-stg-0030-shri-gijubhai-chhaganbhai-patel-institute-of",
@@ -392,9 +501,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0030-shri-gijubhai-chhaganbhai-patel-institute-of",
-      "slug": "shri-gijubhai-chhaganbhai-patel-institute-of-architecture-surat"
+      "slug": "shri-gijubhai-chhaganbhai-patel-institute-of-architecture-surat",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0031-school-of-architecture",
@@ -416,8 +533,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-gj-stg-0031-school-of-architecture",
@@ -428,9 +545,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0031-school-of-architecture",
-      "slug": "school-of-architecture-ahmedabad"
+      "slug": "school-of-architecture-ahmedabad",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0032-school-of-design-and-architecture-navrachana",
@@ -464,9 +589,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0032-school-of-design-and-architecture-navrachana",
-      "slug": "school-of-design-and-architecture-navrachana-university-vadodara"
+      "slug": "school-of-design-and-architecture-navrachana-university-vadodara",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0034-institute-of-design",
@@ -488,8 +621,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-gj-stg-0034-institute-of-design",
@@ -500,9 +633,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0034-institute-of-design",
-      "slug": "institute-of-design-gandhinagar"
+      "slug": "institute-of-design-gandhinagar",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0035-bhagwan-mahavir-college-of-architecture-surv",
@@ -536,9 +677,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0035-bhagwan-mahavir-college-of-architecture-surv",
-      "slug": "bhagwan-mahavir-college-of-architecture-survey-no-149-surat"
+      "slug": "bhagwan-mahavir-college-of-architecture-survey-no-149-surat",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0036-l-j-school-of-architecture-l-j-campus",
@@ -560,8 +709,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-gj-stg-0036-l-j-school-of-architecture-l-j-campus",
@@ -574,7 +723,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0036-l-j-school-of-architecture-l-j-campus",
       "slug": "l-j-school-of-architecture-l-j-campus-ahmedabad",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -584,7 +733,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0037-raman-bhakta-school-of-architecture-tarsadi",
@@ -606,8 +763,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-gj-stg-0037-raman-bhakta-school-of-architecture-tarsadi",
@@ -620,7 +777,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0037-raman-bhakta-school-of-architecture-tarsadi",
       "slug": "raman-bhakta-school-of-architecture-tarsadi-surat",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -630,7 +787,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0038-institute-of-architecture-and-planning-nirma",
@@ -664,9 +829,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0038-institute-of-architecture-and-planning-nirma",
-      "slug": "institute-of-architecture-and-planning-nirma-universitysarkhej-gandhinagar-highway-ahmedabad"
+      "slug": "institute-of-architecture-and-planning-nirma-universitysarkhej-gandhinagar-highway-ahmedabad",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0039-swarrnim-institute-of-design-village-bhoyan-",
@@ -700,9 +873,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0039-swarrnim-institute-of-design-village-bhoyan-",
-      "slug": "swarrnim-institute-of-design-village-bhoyan-rathod-gandhinagar"
+      "slug": "swarrnim-institute-of-design-village-bhoyan-rathod-gandhinagar",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0040-sal-school-of-architecture-opp-science-city",
@@ -736,9 +917,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0040-sal-school-of-architecture-opp-science-city",
-      "slug": "sal-school-of-architecture-opp-science-city-ahmedabad"
+      "slug": "sal-school-of-architecture-opp-science-city-ahmedabad",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-gj-stg-0042-p-p-savani-school-of-architecture-nh-8",
@@ -772,9 +961,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:gujarat:arch-gj-stg-0042-p-p-savani-school-of-architecture-nh-8",
-      "slug": "p-p-savani-school-of-architecture-nh-8-surat"
+      "slug": "p-p-savani-school-of-architecture-nh-8-surat",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

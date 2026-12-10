@@ -34,7 +34,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "igkv.ac.in",
+      "sourceName": "igkv.ac.in",
+      "sourceUrl": "https://www.igkv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-cg-02-btc-coa-bilaspur",
@@ -60,7 +65,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "igkv.ac.in",
+      "sourceName": "igkv.ac.in",
+      "sourceUrl": "https://www.igkv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-cg-03-coa-jagdalpur-igkv",
@@ -86,7 +96,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "igkv.ac.in",
+      "sourceName": "igkv.ac.in",
+      "sourceUrl": "https://www.igkv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-cg-04-coa-ambikapur-igkv",
@@ -112,7 +127,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "igkv.ac.in",
+      "sourceName": "igkv.ac.in",
+      "sourceUrl": "https://www.igkv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-cg-05-dsvckv-anjora-durg",
@@ -138,7 +158,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "durg.gov.in",
+      "sourceName": "durg.gov.in",
+      "sourceUrl": "https://durg.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-cg-06-cdsft-raipur-dsvckv",
@@ -164,7 +189,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "durg.gov.in",
+      "sourceName": "durg.gov.in",
+      "sourceUrl": "https://durg.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-378d75f3393f9388f9",
@@ -194,7 +224,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.413Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-378d75f3393f9388f9",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -208,7 +238,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:chhattisgarh:agriculture-veterinary-official-378d75f3393f9388f9",
-      "slug": "college-of-veterinary-science-and-animal-husbandry-bilaspur-cg"
+      "slug": "college-of-veterinary-science-and-animal-husbandry-bilaspur-cg",
+      "sourceName": "VCI provisionally recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-e9e0975f745dc5a6a5",
@@ -238,7 +276,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-e9e0975f745dc5a6a5",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -252,7 +290,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:chhattisgarh:agriculture-veterinary-official-e9e0975f745dc5a6a5",
-      "slug": "college-of-veterinary-science-and-animal-husbandry-durg-cg"
+      "slug": "college-of-veterinary-science-and-animal-husbandry-durg-cg",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

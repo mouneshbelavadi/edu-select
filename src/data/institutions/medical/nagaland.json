@@ -30,14 +30,14 @@
       "stateSlug": "nagaland",
       "uid": "medical:nagaland:med-nl-1-nimsr-kohima",
       "slug": "med-nl-nagaland-institute-of-medical-sciences-and-research-nimsr-kohima",
-      "source_url": "https://nagaland.gov.in/",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2022,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "NL/001/G/1",
       "fieldSources": {
@@ -45,7 +45,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:45.232939+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-nl-2-cihsr-nursing",
@@ -74,9 +78,11 @@
       "source_url": "https://concihsr.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "concihsr.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "med-nl-3-nhak-nursing",
@@ -105,7 +111,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagaland.gov.in",
+      "sourceName": "nagaland.gov.in",
+      "sourceUrl": "https://nagaland.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

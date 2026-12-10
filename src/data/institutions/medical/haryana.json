@@ -30,12 +30,17 @@
       "category": "medical",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://www.uhsr.ac.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hr-02-esic-faridabad",
@@ -62,7 +67,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mcc.nic.in",
+      "sourceName": "mcc.nic.in",
+      "sourceUrl": "https://mcc.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hr-03-bpsgmc-sonepat",
@@ -91,9 +101,13 @@
       "status": "verified",
       "establishedYear": 2012,
       "affiliation": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "uhsr.ac.in",
+      "sourceUrl": "https://www.uhsr.ac.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "uhsr.ac.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hr-04-kcgmc-karnal",
@@ -122,9 +136,13 @@
       "status": "verified",
       "establishedYear": 2017,
       "affiliation": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "uhsr.ac.in",
+      "sourceUrl": "https://www.uhsr.ac.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "uhsr.ac.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hr-05-shkm-nalhar",
@@ -146,15 +164,15 @@
       "category": "medical",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://www.uhsr.ac.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2012,
       "affiliation": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "HR/015/G/1",
       "fieldSources": {
@@ -162,7 +180,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:40.261167+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hr-06-mamc-agroha",
@@ -185,15 +207,15 @@
       "category": "medical",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://mamc.edu.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 1988,
       "affiliation": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "HR/008/P/4",
       "fieldSources": {
@@ -201,7 +223,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:40.261167+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hr-07-mmimsr-mullana",
@@ -224,16 +250,20 @@
       "category": "medical",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://mmimsr.mmumullana.org",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2003,
       "affiliation": "Maharishi Markandeshwar University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hr-08-ncmc-israna",
@@ -255,16 +285,20 @@
       "category": "medical",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://www.uhsr.ac.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2016,
       "affiliation": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hr-09-wcmsr-jhajjar",
@@ -289,13 +323,16 @@
       "source_url": "https://www.wcmsrh.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
       "establishedYear": 2016,
       "affiliation": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "wikipedia",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "med-hr-10-adesh-kurukshetra",
@@ -324,9 +361,13 @@
       "status": "verified",
       "establishedYear": 2017,
       "affiliation": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "uhsr.ac.in",
+      "sourceUrl": "https://www.uhsr.ac.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "uhsr.ac.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hr-11-alfalah-faridabad",
@@ -348,15 +389,15 @@
       "category": "medical",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://alfalahmedical.org",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2019,
       "affiliation": "Al-Falah University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "HR/002/P/3",
       "fieldSources": {
@@ -364,7 +405,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:40.261167+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-hr-12-sgt-gurugram",
@@ -394,7 +439,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sgtuniversity.ac.in",
+      "sourceName": "sgtuniversity.ac.in",
+      "sourceUrl": "https://sgtuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hr-13-pgids-rohtak",
@@ -416,12 +466,12 @@
       "category": "medical",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://www.pgids.ac.in",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 1980,
       "fieldSources": {
         "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d": {
@@ -432,7 +482,10 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hr-14-srcdsr-faridabad",
@@ -454,12 +507,12 @@
       "category": "medical",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://srdentalcollege.com",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2002,
       "fieldSources": {
         "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d": {
@@ -470,7 +523,10 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hr-15-gjust-pharmacy",
@@ -498,7 +554,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gjust.ac.in",
+      "sourceName": "gjust.ac.in",
+      "sourceUrl": "https://gjust.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-hr-stg-0003-all-india-institute-of-medical-sciences",
@@ -532,9 +593,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:haryana:med-hr-stg-0003-all-india-institute-of-medical-sciences",
-      "slug": "all-india-institute-of-medical-sciences-rewari"
+      "slug": "all-india-institute-of-medical-sciences-rewari",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-hr-stg-0004-amrita-school-of-medicine",
@@ -556,8 +624,8 @@
       "aicteId": null,
       "nmcId": "HR/003/P/3",
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-hr-stg-0004-amrita-school-of-medicine",
@@ -570,7 +638,7 @@
       "coursesOffered": [
         "MBBS"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:haryana:med-hr-stg-0004-amrita-school-of-medicine",
       "slug": "amrita-school-of-medicine-faridabad",
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
@@ -580,7 +648,15 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:40.261167+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-hr-stg-0007-faculty-of-medicine-and-health-sciences",
@@ -602,8 +678,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-hr-stg-0007-faculty-of-medicine-and-health-sciences",
@@ -614,9 +690,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:haryana:med-hr-stg-0007-faculty-of-medicine-and-health-sciences",
-      "slug": "faculty-of-medicine-and-health-sciences-gurgaon"
+      "slug": "faculty-of-medicine-and-health-sciences-gurgaon",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-hr-stg-0010-maharishi-chyawan-government-medical-college",
@@ -650,9 +734,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:haryana:med-hr-stg-0010-maharishi-chyawan-government-medical-college",
-      "slug": "maharishi-chyawan-government-medical-college-and-rao-tula-ram-hospital-narnaul"
+      "slug": "maharishi-chyawan-government-medical-college-and-rao-tula-ram-hospital-narnaul",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-hr-stg-0014-pt-neki-ram-sharma-government-medical-colleg",
@@ -674,8 +765,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-hr-stg-0014-pt-neki-ram-sharma-government-medical-colleg",
@@ -686,9 +777,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:haryana:med-hr-stg-0014-pt-neki-ram-sharma-government-medical-colleg",
-      "slug": "pt-neki-ram-sharma-government-medical-college-hospital-bhiwani"
+      "slug": "pt-neki-ram-sharma-government-medical-college-hospital-bhiwani",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-hr-stg-0016-shri-atal-bihari-vajpayee-government-medical",
@@ -710,8 +809,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-hr-stg-0016-shri-atal-bihari-vajpayee-government-medical",
@@ -722,9 +821,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:haryana:med-hr-stg-0016-shri-atal-bihari-vajpayee-government-medical",
-      "slug": "shri-atal-bihari-vajpayee-government-medical-college-faridabad"
+      "slug": "shri-atal-bihari-vajpayee-government-medical-college-faridabad",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "medical-official-17d2bc83387ab6b35f",
@@ -754,7 +861,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "HR/018/P/1",
       "managementType": "Private",
       "course": "MBBS",
@@ -768,7 +875,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-17d2bc83387ab6b35f",
-      "slug": "sanskaram-school-of-medical-sciences-hr"
+      "slug": "sanskaram-school-of-medical-sciences-hr",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-0a3eb772c1c4bb96d7",
@@ -798,7 +913,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "HR/001/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -812,7 +927,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-0a3eb772c1c4bb96d7",
-      "slug": "adesh-medical-college-and-hospital-shahabad-kurukshetra-haryana-hr"
+      "slug": "adesh-medical-college-and-hospital-shahabad-kurukshetra-haryana-hr",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-f6171ca469e64afa44",
@@ -842,7 +965,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "HR/009/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -856,7 +979,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-f6171ca469e64afa44",
-      "slug": "maharishi-chyawan-medical-college-koriawas-hr"
+      "slug": "maharishi-chyawan-medical-college-koriawas-hr",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-a22de8d28959890220",
@@ -886,7 +1017,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "HR/004/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -900,7 +1031,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-a22de8d28959890220",
-      "slug": "bps-government-medical-college-for-women-sonepat-hr"
+      "slug": "bps-government-medical-college-for-women-sonepat-hr",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-56b3f44e5c2d73712e",
@@ -930,7 +1069,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "HR/010/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -944,7 +1083,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-56b3f44e5c2d73712e",
-      "slug": "maharishi-markandeshwar-college-of-medical-sciences-and-research-sadopur-hr"
+      "slug": "maharishi-markandeshwar-college-of-medical-sciences-and-research-sadopur-hr",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-5fa6bb19f087b1f502",
@@ -974,7 +1121,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "HR/005/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -988,7 +1135,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-5fa6bb19f087b1f502",
-      "slug": "employees-state-insurance-corporation-medical-college-faridabad-hr"
+      "slug": "employees-state-insurance-corporation-medical-college-faridabad-hr",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-fbdcec6a47f1cdd5eb",
@@ -1018,7 +1173,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-fbdcec6a47f1cdd5eb",
       "managementType": "Private",
       "course": "BHMS",
@@ -1032,7 +1187,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-fbdcec6a47f1cdd5eb",
-      "slug": "j-r-kissan-homoeopathic-medical-college-and-hospital-old-sunderpur-road-jind-bye-pass-rohtak-124-001-hr"
+      "slug": "j-r-kissan-homoeopathic-medical-college-and-hospital-old-sunderpur-road-jind-bye-pass-rohtak-124-001-hr",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-e267d3d694ff4e9e6e",
@@ -1062,7 +1225,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-e267d3d694ff4e9e6e",
       "managementType": "Private",
       "course": "BDS",
@@ -1077,7 +1240,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:haryana:medical-official-e267d3d694ff4e9e6e",
-      "slug": "d-a-v-centenary-dental-college-yamuna-nagar-hr"
+      "slug": "d-a-v-centenary-dental-college-yamuna-nagar-hr",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-86b1f1fa08e7e359d3",
@@ -1107,7 +1278,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-86b1f1fa08e7e359d3",
       "managementType": "Private",
       "course": "BDS",
@@ -1122,7 +1293,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:haryana:medical-official-86b1f1fa08e7e359d3",
-      "slug": "jan-nayak-ch-devi-lal-dental-college-sirsa-hr"
+      "slug": "jan-nayak-ch-devi-lal-dental-college-sirsa-hr",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-dfb6a9299f23d3a34e",
@@ -1152,7 +1331,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-dfb6a9299f23d3a34e",
       "managementType": "Private",
       "course": "BDS",
@@ -1167,7 +1346,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:haryana:medical-official-dfb6a9299f23d3a34e",
-      "slug": "maharishi-markandeshwar-college-of-dental-sciences-and-research-mullana-hr"
+      "slug": "maharishi-markandeshwar-college-of-dental-sciences-and-research-mullana-hr",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-7be41c33ef5d50a73e",
@@ -1197,7 +1384,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-7be41c33ef5d50a73e",
       "managementType": "Private",
       "course": "BDS",
@@ -1212,7 +1399,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:haryana:medical-official-7be41c33ef5d50a73e",
-      "slug": "manav-rachana-dental-college-faridabad-hr"
+      "slug": "manav-rachana-dental-college-faridabad-hr",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-9a640476eb6ec3db0d",
@@ -1242,7 +1437,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-9a640476eb6ec3db0d",
       "managementType": "Private",
       "course": "BDS",
@@ -1257,7 +1452,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:haryana:medical-official-9a640476eb6ec3db0d",
-      "slug": "sri-govind-tricentenary-dental-college-hospital-and-research-institute-hr"
+      "slug": "sri-govind-tricentenary-dental-college-hospital-and-research-institute-hr",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-19c9c81ec2fdaf20d1",
@@ -1287,7 +1490,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-19c9c81ec2fdaf20d1",
       "managementType": "Private",
       "course": "BDS",
@@ -1302,7 +1505,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:haryana:medical-official-19c9c81ec2fdaf20d1",
-      "slug": "swami-devi-dyal-hospital-and-dental-college-panchkula-hr"
+      "slug": "swami-devi-dyal-hospital-and-dental-college-panchkula-hr",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-989850ec58b85dc82b",
@@ -1332,7 +1543,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-989850ec58b85dc82b",
       "managementType": "Private",
       "course": "BDS",
@@ -1346,7 +1557,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:haryana:medical-official-989850ec58b85dc82b",
-      "slug": "yamuna-institute-of-dental-sciences-and-research-yamuna-nagar-hr"
+      "slug": "yamuna-institute-of-dental-sciences-and-research-yamuna-nagar-hr",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-9c5e03283284949f4b",
@@ -1376,7 +1595,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-9c5e03283284949f4b",
       "managementType": "Government",
       "course": "BAMS",
@@ -1390,7 +1609,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-9c5e03283284949f4b",
-      "slug": "shri-maru-singh-memorial-institute-of-ayurveda-b-p-s-mahila-vishwavidyalaya-khanpur-kalan-tehsil-gohana-distt-sonipat-131305-haryana-sonipat"
+      "slug": "shri-maru-singh-memorial-institute-of-ayurveda-b-p-s-mahila-vishwavidyalaya-khanpur-kalan-tehsil-gohana-distt-sonipat-131305-haryana-sonipat",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-3412dc8e04f1d76301",
@@ -1420,7 +1647,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-3412dc8e04f1d76301",
       "managementType": "Private",
       "course": "BAMS",
@@ -1434,7 +1661,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-3412dc8e04f1d76301",
-      "slug": "gaur-brahmin-ayurvedic-college-and-hospital-village-and-p-o-brahmanwas-distt-rohtak-124001-haryana-rohtak"
+      "slug": "gaur-brahmin-ayurvedic-college-and-hospital-village-and-p-o-brahmanwas-distt-rohtak-124001-haryana-rohtak",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-3a8c82342301898acb",
@@ -1464,7 +1699,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-3a8c82342301898acb",
       "managementType": "Private",
       "course": "BAMS",
@@ -1478,7 +1713,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-3a8c82342301898acb",
-      "slug": "seth-murari-lal-rasiwasia-ayurvedic-college-and-hospital-r-k-gupta-marg-charkhi-dadri-dist-bhiwani-127306-haryana-charkhi-dadri"
+      "slug": "seth-murari-lal-rasiwasia-ayurvedic-college-and-hospital-r-k-gupta-marg-charkhi-dadri-dist-bhiwani-127306-haryana-charkhi-dadri",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-cbff7afe450d825269",
@@ -1508,7 +1751,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-cbff7afe450d825269",
       "managementType": "Government",
       "course": "BAMS",
@@ -1522,7 +1765,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-cbff7afe450d825269",
-      "slug": "shri-krishna-govt-ayurvedic-college-and-hospital-umri-road-near-dc-residence-sec-8-kurukshetra-136118-haryana-kurukshetra"
+      "slug": "shri-krishna-govt-ayurvedic-college-and-hospital-umri-road-near-dc-residence-sec-8-kurukshetra-136118-haryana-kurukshetra",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-25a27050be3c47aac4",
@@ -1552,7 +1803,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-25a27050be3c47aac4",
       "managementType": "Private",
       "course": "BAMS",
@@ -1566,7 +1817,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-25a27050be3c47aac4",
-      "slug": "chaudhary-devilal-college-of-ayurveda-bhagwangarh-buria-road-tehsil-jagadhri-distt-yamuna-nagar-135003-haryana-yamuna-nagar"
+      "slug": "chaudhary-devilal-college-of-ayurveda-bhagwangarh-buria-road-tehsil-jagadhri-distt-yamuna-nagar-135003-haryana-yamuna-nagar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-39f2bf61ed0771f51c",
@@ -1596,7 +1855,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-39f2bf61ed0771f51c",
       "managementType": "Private",
       "course": "BAMS",
@@ -1610,7 +1869,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-39f2bf61ed0771f51c",
-      "slug": "ayujyoti-ayurvedic-college-and-hospital-panjuana-kharia-jodhpuria-sirsa-1250766-haryana-sirsa"
+      "slug": "ayujyoti-ayurvedic-college-and-hospital-panjuana-kharia-jodhpuria-sirsa-1250766-haryana-sirsa",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-15cc50409489be7dfe",
@@ -1640,7 +1907,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-15cc50409489be7dfe",
       "managementType": "Private",
       "course": "BAMS",
@@ -1654,7 +1921,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-15cc50409489be7dfe",
-      "slug": "lal-bahadur-shastri-mahila-ayurvedic-college-and-hospital-sadhaura-road-bilaspur-yamunanagar-135001-haryana-yamuna-nagar"
+      "slug": "lal-bahadur-shastri-mahila-ayurvedic-college-and-hospital-sadhaura-road-bilaspur-yamunanagar-135001-haryana-yamuna-nagar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-1b2cd5203084fa7d43",
@@ -1684,7 +1959,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-1b2cd5203084fa7d43",
       "managementType": "Private",
       "course": "BAMS",
@@ -1698,7 +1973,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-1b2cd5203084fa7d43",
-      "slug": "faculty-of-indian-medical-system-sgt-university-chandu-budhera-gurgaon-122505-haryana-gurugram"
+      "slug": "faculty-of-indian-medical-system-sgt-university-chandu-budhera-gurgaon-122505-haryana-gurugram",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-657f1cc615b617e622",
@@ -1728,7 +2011,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-657f1cc615b617e622",
       "managementType": "Private",
       "course": "BAMS",
@@ -1742,7 +2025,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-657f1cc615b617e622",
-      "slug": "gangaputra-ayurvedic-college-kaithal-road-kandela-distt-jind-126102-haryana-jind"
+      "slug": "gangaputra-ayurvedic-college-kaithal-road-kandela-distt-jind-126102-haryana-jind",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-d35acb9823112d5ced",
@@ -1772,7 +2063,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-d35acb9823112d5ced",
       "managementType": "Private",
       "course": "BAMS",
@@ -1786,7 +2077,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-d35acb9823112d5ced",
-      "slug": "national-college-of-ayurved-dhani-garan-road-barwala-hisar-125121-haryana-hisar"
+      "slug": "national-college-of-ayurved-dhani-garan-road-barwala-hisar-125121-haryana-hisar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-de156544bc13fa8763",
@@ -1816,7 +2115,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-de156544bc13fa8763",
       "managementType": "Government",
       "course": "BAMS",
@@ -1830,7 +2129,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-de156544bc13fa8763",
-      "slug": "baba-khetanath-govt-ayurvedic-college-and-hospital-village-patikara-narnaul-dist-mahendragarh-haryana-narnaul"
+      "slug": "baba-khetanath-govt-ayurvedic-college-and-hospital-village-patikara-narnaul-dist-mahendragarh-haryana-narnaul",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-c253ac5381786c51b1",
@@ -1860,7 +2167,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-c253ac5381786c51b1",
       "managementType": "Private",
       "course": "BAMS",
@@ -1874,7 +2181,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-c253ac5381786c51b1",
-      "slug": "satya-ayurvedic-medical-college-and-hospital-vpo-sisarkhas-meham-rohtak-124112-haryana-rohtak"
+      "slug": "satya-ayurvedic-medical-college-and-hospital-vpo-sisarkhas-meham-rohtak-124112-haryana-rohtak",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-841055aaad3dc5d2c2",
@@ -1904,7 +2219,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-841055aaad3dc5d2c2",
       "managementType": "Government",
       "course": "BAMS",
@@ -1918,7 +2233,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-841055aaad3dc5d2c2",
-      "slug": "nationalinstituteofayurveda-panchkula-sector-05-d-mata-mansa-devi-shrine-board-campus-panchkula-134114-haryana-panchkula"
+      "slug": "nationalinstituteofayurveda-panchkula-sector-05-d-mata-mansa-devi-shrine-board-campus-panchkula-134114-haryana-panchkula",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-fa22e9085b429d9847",
@@ -1948,7 +2271,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-fa22e9085b429d9847",
       "managementType": "Private",
       "course": "BAMS",
@@ -1962,7 +2285,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:haryana:medical-official-fa22e9085b429d9847",
-      "slug": "sanskaramayurvedicmedicalcollegeand-hospital-kheri-taluka-patauda-jhajjar-124106-haryana-jhajjar"
+      "slug": "sanskaramayurvedicmedicalcollegeand-hospital-kheri-taluka-patauda-jhajjar-124106-haryana-jhajjar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

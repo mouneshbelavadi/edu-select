@@ -26,16 +26,16 @@
       "category": "mba",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://iimidr.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8918.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "http://www.iimidr.ac.in/",
       "lat": 22.71792,
       "lng": 75.8333,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I33003672",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8918.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 8,
       "fieldSources": {
@@ -43,7 +43,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-mp-02-ims-davv-indore",
@@ -69,7 +73,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dauniv.ac.in",
+      "sourceName": "dauniv.ac.in",
+      "sourceUrl": "https://www.dauniv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-mp-03-iips-davv-indore",
@@ -94,7 +103,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iips.edu.in",
+      "sourceName": "iips.edu.in",
+      "sourceUrl": "https://iips.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-mp-04-sgsits-dms-indore",
@@ -118,7 +132,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sgsits.ac.in",
+      "sourceName": "sgsits.ac.in",
+      "sourceUrl": "https://www.sgsits.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-mp-05-pimr-indore",
@@ -139,7 +158,7 @@
       "category": "mba",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://www.pimrindore.ac.in/",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
@@ -147,9 +166,13 @@
       "website": "https://www.pimrbhopal.ac.in",
       "lat": 23.254690170288086,
       "lng": 77.40289306640625,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4403386593",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "sourceName": "UGC Colleges Directory",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-mp-06-pimg-gwalior",
@@ -168,12 +191,17 @@
       "category": "mba",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://www.prestigegwl.org",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-mp-stg-0002-atal-bihari-vajpayee-indian-institute-of-inf",
@@ -195,8 +223,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I9747756",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0267.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mp-stg-0002-atal-bihari-vajpayee-indian-institute-of-inf",
@@ -204,7 +232,7 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:madhya-pradesh:mba-mp-stg-0002-atal-bihari-vajpayee-indian-institute-of-inf",
       "slug": "atal-bihari-vajpayee-indian-institute-of-information-technology-and-management-gwalior",
       "nirfRank2025": 93,
@@ -213,7 +241,15 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0267.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "mba-mp-stg-0003-indian-institute-of-forest-management",
@@ -235,8 +271,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I176010741",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mp-stg-0003-indian-institute-of-forest-management",
@@ -244,9 +280,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:madhya-pradesh:mba-mp-stg-0003-indian-institute-of-forest-management",
-      "slug": "indian-institute-of-forest-management-bhopal"
+      "slug": "indian-institute-of-forest-management-bhopal",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-mp-stg-0005-daly-college-of-business-management",
@@ -268,8 +312,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405291908",
+      "source": "dcbm.edu.in",
+      "sourceUrl": "https://dcbm.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mp-stg-0005-daly-college-of-business-management",
@@ -277,9 +321,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:madhya-pradesh:mba-mp-stg-0005-daly-college-of-business-management",
-      "slug": "daly-college-of-business-management-indore"
+      "slug": "daly-college-of-business-management-indore",
+      "sourceName": "dcbm.edu.in",
+      "source_url": "https://dcbm.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

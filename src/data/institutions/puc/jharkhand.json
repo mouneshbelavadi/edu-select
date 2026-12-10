@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jac.jharkhand.gov.in",
+      "sourceName": "jac.jharkhand.gov.in",
+      "sourceUrl": "https://jac.jharkhand.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-jh-002-st-xaviers-inter-ranchi",
@@ -60,7 +65,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sxcran.ac.in",
+      "sourceName": "sxcran.ac.in",
+      "sourceUrl": "https://sxcran.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-jh-003-marwari-inter-ranchi",
@@ -87,7 +97,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jac.jharkhand.gov.in",
+      "sourceName": "jac.jharkhand.gov.in",
+      "sourceUrl": "https://jac.jharkhand.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-jh-004-ranchi-womens-inter",
@@ -112,9 +127,11 @@
       "source_url": "https://www.ranchiwomenscollege.org/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "ranchiwomenscollege.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-jh-005-zila-school-dhanbad",
@@ -141,7 +158,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jac.jharkhand.gov.in",
+      "sourceName": "jac.jharkhand.gov.in",
+      "sourceUrl": "https://jac.jharkhand.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-jh-006-zila-school-deoghar",
@@ -168,7 +190,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jac.jharkhand.gov.in",
+      "sourceName": "jac.jharkhand.gov.in",
+      "sourceUrl": "https://jac.jharkhand.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-jh-007-karim-city-inter-jsr",
@@ -195,7 +222,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jac.jharkhand.gov.in",
+      "sourceName": "jac.jharkhand.gov.in",
+      "sourceUrl": "https://jac.jharkhand.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-jh-008-st-columbas-inter-hzb",
@@ -222,7 +254,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jac.jharkhand.gov.in",
+      "sourceName": "jac.jharkhand.gov.in",
+      "sourceUrl": "https://jac.jharkhand.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

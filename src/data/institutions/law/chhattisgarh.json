@@ -26,17 +26,21 @@
       "category": "law",
       "state": "Chhattisgarh",
       "stateSlug": "chhattisgarh",
-      "source_url": "https://hnlu.ac.in",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
       "website": "https://hnlu.ac.in",
       "lat": 21.23333,
       "lng": 81.63333,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I161765314",
-      "lastVerified": "2026-12-02T15:48:44.936312+00:00"
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "lastVerified": "2026-12-02T15:48:44.936312+00:00",
+      "sourceName": "UGC Recognized Universities Directory",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "law-cg-02-prsu-law-raipur",
@@ -61,7 +65,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "prsu.ac.in",
+      "sourceName": "prsu.ac.in",
+      "sourceUrl": "https://www.prsu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-cg-03-amity-law-raipur",
@@ -85,9 +94,11 @@
       "source_url": "https://www.amity.edu/raipur",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "amity.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "law-cg-04-kalinga-law-raipur",
@@ -113,7 +124,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kalingauniversity.ac.in",
+      "sourceName": "kalingauniversity.ac.in",
+      "sourceUrl": "https://www.kalingauniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-cg-05-mats-law-raipur",
@@ -139,7 +155,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "matsuniversity.ac.in",
+      "sourceName": "matsuniversity.ac.in",
+      "sourceUrl": "https://matsuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

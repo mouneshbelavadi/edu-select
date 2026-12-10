@@ -34,7 +34,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "smu.edu.in",
+      "sourceName": "smu.edu.in",
+      "sourceUrl": "https://smu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-sk-2-srm-sikkim-bba",
@@ -61,7 +66,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srmus.ac.in",
+      "sourceName": "srmus.ac.in",
+      "sourceUrl": "https://srmus.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-sk-3-icfai-sikkim-bba",
@@ -89,7 +99,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iusikkim.edu.in",
+      "sourceName": "iusikkim.edu.in",
+      "sourceUrl": "https://iusikkim.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

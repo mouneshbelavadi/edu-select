@@ -38,7 +38,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cau.ac.in",
+      "sourceName": "cau.ac.in",
+      "sourceUrl": "https://cau.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-sk-2-coh-bermiok",
@@ -67,7 +72,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cohskcau.ac.in",
+      "sourceName": "cohskcau.ac.in",
+      "sourceUrl": "https://cohskcau.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-sk-3-su-horticulture",
@@ -97,7 +107,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cus.ac.in",
+      "sourceName": "cus.ac.in",
+      "sourceUrl": "https://cus.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-sk-4-spu-agri",
@@ -126,9 +141,11 @@
       "source_url": "https://spu.ac/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "spu.ac",
+      "verificationStatus": "verified"
     }
   ]
 }

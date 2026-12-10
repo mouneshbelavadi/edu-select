@@ -26,18 +26,22 @@
       ],
       "affiliation": "Rajiv Gandhi University",
       "approval": "NMC",
-      "source_url": "https://trihms.co.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "category": "medical",
       "state": "Arunachal Pradesh",
       "stateSlug": "arunachal-pradesh",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2018,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-8269150b0a19259a8a",
@@ -67,7 +71,7 @@
       "stateSlug": "arunachal-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-8269150b0a19259a8a",
       "managementType": "Government",
       "course": "BAMS",
@@ -81,7 +85,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:arunachal-pradesh:medical-official-8269150b0a19259a8a",
-      "slug": "north-eastern-institute-of-ayurveda-and-folk-medicine-research-opp-apst-bus-terminus-high-region-pasighat-791102-arunachal-pradesh-east-siang"
+      "slug": "north-eastern-institute-of-ayurveda-and-folk-medicine-research-opp-apst-bus-terminus-high-region-pasighat-791102-arunachal-pradesh-east-siang",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

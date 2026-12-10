@@ -24,6 +24,7 @@ import {
   useStudentProfile,
   STAGE_LABELS,
   STREAM_LABELS,
+  getInstitutionsUrlForState,
   getPredictorUrlForState,
   getStateGuideUrl,
 } from '@/lib/store/useStudentProfile';
@@ -318,7 +319,7 @@ function SearchPageContent() {
                 {savedState && (
                   <>
                     <Link
-                      href={`/colleges?state=${encodeURIComponent(savedState)}`}
+                      href={getInstitutionsUrlForState(savedState)}
                       className="text-blue-700 hover:underline"
                     >
                       Colleges in {savedState}

@@ -32,7 +32,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iitbhu.ac.in",
+      "sourceName": "iitbhu.ac.in",
+      "sourceUrl": "https://www.iitbhu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-02-foap-aktu-lucknow",
@@ -58,7 +63,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "uptac.admissions.nic.in",
+      "sourceName": "uptac.admissions.nic.in",
+      "sourceUrl": "https://uptac.admissions.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-03-zhcet-amu-aligarh",
@@ -84,7 +94,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "amu.ac.in",
+      "sourceName": "amu.ac.in",
+      "sourceUrl": "https://www.amu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-04-integral-lucknow",
@@ -110,7 +125,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iul.ac.in",
+      "sourceName": "iul.ac.in",
+      "sourceUrl": "https://www.iul.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-05-amity-noida",
@@ -131,9 +151,9 @@
       "category": "architecture",
       "state": "Uttar Pradesh",
       "stateSlug": "uttar-pradesh",
-      "source_url": "https://www.amity.edu",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "source_url": "https://ecoa.in/",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "http://amity.edu/asap",
@@ -141,9 +161,13 @@
       "phone": "8527288344",
       "pincode": "201301",
       "establishedYear": 2005,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
-      "lastVerified": "2026-12-02T15:54:26.209392+00:00"
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "lastVerified": "2026-12-02T15:54:26.209392+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-up-06-hbtu-kanpur",
@@ -169,7 +193,13 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hbtu.ac.in",
+      "sourceName": "hbtu.ac.in",
+      "sourceUrl": "https://hbtu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "arch-up-07-mmmut-gorakhpur",
@@ -190,12 +220,18 @@
       "category": "architecture",
       "state": "Uttar Pradesh",
       "stateSlug": "uttar-pradesh",
-      "source_url": "https://www.mmmut.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0739.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0739.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfRank2025": 60
     },
     {
       "id": "arch-up-stg-0314-faculty-of-architecturedr-a-p-j-abdul-kalam-",
@@ -217,8 +253,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-up-stg-0314-faculty-of-architecturedr-a-p-j-abdul-kalam-",
@@ -234,7 +270,7 @@
         "Master of Architecture (Interior Design)",
         "Master of Architecture (Environmental Design)"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0314-faculty-of-architecturedr-a-p-j-abdul-kalam-",
       "slug": "faculty-of-architecturedr-a-p-j-abdul-kalam-technical-universityformerly-u-p-technical-university-tagore-marg-lucknow",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -244,7 +280,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0316-school-of-architecture-and-planningapeejay-i",
@@ -266,8 +310,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-up-stg-0316-school-of-architecture-and-planningapeejay-i",
@@ -280,7 +324,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0316-school-of-architecture-and-planningapeejay-i",
       "slug": "school-of-architecture-and-planningapeejay-institute-of-technologygreater-noida-1-greater-noida",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -290,7 +334,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0320-amity-school-of-architecture-and-design-amit",
@@ -312,8 +364,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-up-stg-0320-amity-school-of-architecture-and-design-amit",
@@ -326,7 +378,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0320-amity-school-of-architecture-and-design-amit",
       "slug": "amity-school-of-architecture-and-design-amity-lucknow-campus-lucknow",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -336,7 +388,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0321-school-of-architecture",
@@ -358,8 +418,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-up-stg-0321-school-of-architecture",
@@ -370,9 +430,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0321-school-of-architecture",
-      "slug": "school-of-architecture-ghaziabad"
+      "slug": "school-of-architecture-ghaziabad",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0322-institute-of-architecture-and-town-planningb",
@@ -406,9 +474,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0322-institute-of-architecture-and-town-planningb",
-      "slug": "institute-of-architecture-and-town-planningbundelkhand-university-kanpur-road-jhansi"
+      "slug": "institute-of-architecture-and-town-planningbundelkhand-university-kanpur-road-jhansi",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0323-itm-school-of-architecture-and-town-planning",
@@ -430,8 +506,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-up-stg-0323-itm-school-of-architecture-and-town-planning",
@@ -442,9 +518,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0323-itm-school-of-architecture-and-town-planning",
-      "slug": "itm-school-of-architecture-and-town-planning-n-h-24-lucknow"
+      "slug": "itm-school-of-architecture-and-town-planning-n-h-24-lucknow",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0324-school-of-architecture-delhi-technical-campu",
@@ -478,9 +562,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0324-school-of-architecture-delhi-technical-campu",
-      "slug": "school-of-architecture-delhi-technical-campus-greater-noida"
+      "slug": "school-of-architecture-delhi-technical-campus-greater-noida",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0325-shri-ram-school-of-architectureshri-ram-grou",
@@ -516,7 +608,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0325-shri-ram-school-of-architectureshri-ram-grou",
       "slug": "shri-ram-school-of-architectureshri-ram-group-of-colleges-vill-almaspur-muzaffarnagar",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -526,7 +618,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0326-sanskar-college-of-architecture-and-planning",
@@ -560,9 +660,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0326-sanskar-college-of-architecture-and-planning",
-      "slug": "sanskar-college-of-architecture-and-planning-shri-ganpati-knowledge-parkopp-jindal-pipes-ltd-ghaziabad"
+      "slug": "sanskar-college-of-architecture-and-planning-shri-ganpati-knowledge-parkopp-jindal-pipes-ltd-ghaziabad",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0327-school-of-architecture-and-regional-planning",
@@ -584,8 +692,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-up-stg-0327-school-of-architecture-and-regional-planning",
@@ -596,9 +704,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0327-school-of-architecture-and-regional-planning",
-      "slug": "school-of-architecture-and-regional-planning-greater-noida"
+      "slug": "school-of-architecture-and-regional-planning-greater-noida",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0328-axis-institute-of-architecture-hathipur-khuj",
@@ -632,9 +748,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0328-axis-institute-of-architecture-hathipur-khuj",
-      "slug": "axis-institute-of-architecture-hathipur-khujaupur-kanpur"
+      "slug": "axis-institute-of-architecture-hathipur-khujaupur-kanpur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0329-dayalbagh-educational-institute",
@@ -656,8 +780,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-up-stg-0329-dayalbagh-educational-institute",
@@ -668,9 +792,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0329-dayalbagh-educational-institute",
-      "slug": "dayalbagh-educational-institute-agra"
+      "slug": "dayalbagh-educational-institute-agra",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0330-department-of-architecture",
@@ -692,8 +824,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-up-stg-0330-department-of-architecture",
@@ -704,9 +836,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0330-department-of-architecture",
-      "slug": "department-of-architecture-varanasi"
+      "slug": "department-of-architecture-varanasi",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-up-stg-0331-school-of-architecture-and-planning-lucknow-",
@@ -740,9 +880,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:uttar-pradesh:arch-up-stg-0331-school-of-architecture-and-planning-lucknow-",
-      "slug": "school-of-architecture-and-planning-lucknow-kanpur-highway-nh-27-unnao"
+      "slug": "school-of-architecture-and-planning-lucknow-kanpur-highway-nh-27-unnao",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

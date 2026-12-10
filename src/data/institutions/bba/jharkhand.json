@@ -26,12 +26,18 @@
       "category": "bba",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://www.iimranchi.ac.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8904.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8904.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfRank2025": 18
     },
     {
       "id": "bba-jh-002-bit-mesra-bba",
@@ -57,7 +63,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bitmesra.ac.in",
+      "sourceName": "bitmesra.ac.in",
+      "sourceUrl": "https://www.bitmesra.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-jh-003-st-xaviers-ranchi-bba",
@@ -84,7 +95,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sxcran.ac.in",
+      "sourceName": "sxcran.ac.in",
+      "sourceUrl": "https://sxcran.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-jh-004-amity-ranchi-bba",
@@ -108,9 +124,11 @@
       "source_url": "https://ranchi.amity.edu/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "ranchi.amity.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-jh-005-usha-martin-bba",
@@ -135,7 +153,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "umu.ac.in",
+      "sourceName": "umu.ac.in",
+      "sourceUrl": "https://www.umu.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-jh-stg-0010-xavier-school-of-management",
@@ -164,9 +187,16 @@
       "code": "bba-jh-stg-0010-xavier-school-of-management",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:jharkhand:bba-jh-stg-0010-xavier-school-of-management",
-      "slug": "xavier-school-of-management-jamshedpur"
+      "slug": "xavier-school-of-management-jamshedpur",
+      "source_url": "https://openalex.org/I301324184",
+      "sourceName": "OpenAlex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

@@ -25,19 +25,19 @@
       "entranceExam": "CAT",
       "affiliation": "Autonomous (Institute of National Importance)",
       "approval": "MoE, Govt. of India",
-      "source_url": "https://www.iimshillong.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8937.pdf",
       "category": "mba",
       "state": "Meghalaya",
       "stateSlug": "meghalaya",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "http://www.iimshillong.ac.in/",
       "lat": 25.5836124420166,
       "lng": 91.88899993896484,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I2800084297",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8937.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 38,
       "fieldSources": {
@@ -45,7 +45,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-ml-02-nehu-management-shillong",
@@ -69,7 +73,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nehu.ac.in",
+      "sourceName": "nehu.ac.in",
+      "sourceUrl": "https://nehu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-ml-03-ustm-mba-baridua",
@@ -93,7 +102,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ustm.ac.in",
+      "sourceName": "ustm.ac.in",
+      "sourceUrl": "https://ustm.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-ml-04-icfai-univ-meghalaya-mba",
@@ -117,7 +131,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iumeghalaya.edu.in",
+      "sourceName": "iumeghalaya.edu.in",
+      "sourceUrl": "https://iumeghalaya.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-ml-05-mlcu-shillong-mba",
@@ -141,7 +160,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "megeducation.gov.in",
+      "sourceName": "megeducation.gov.in",
+      "sourceUrl": "https://megeducation.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-ml-06-william-carey-univ-mba",
@@ -165,7 +189,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "megeducation.gov.in",
+      "sourceName": "megeducation.gov.in",
+      "sourceUrl": "https://megeducation.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-ml-stg-0002-university-of-technology-and-management",
@@ -196,9 +225,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:meghalaya:mba-ml-stg-0002-university-of-technology-and-management",
-      "slug": "university-of-technology-and-management-shillong"
+      "slug": "university-of-technology-and-management-shillong",
+      "source_url": "https://openalex.org/I45533404",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }
