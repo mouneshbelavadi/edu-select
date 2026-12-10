@@ -14,6 +14,8 @@ import {
   BriefcaseIcon,
   BanknoteIcon,
   LinkIcon,
+  LightningIcon,
+  MicroscopeIcon,
 } from '@/components/ui/Icons';
 
 // Static datasets for generateStaticParams
@@ -307,7 +309,7 @@ export default async function CareerDetailPage({ params, searchParams }: CareerP
               <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                 <div className="flex items-center gap-2">
                   <div className="w-8 h-8 rounded-lg bg-blue-100 text-[#1D4ED8] flex items-center justify-center font-bold text-sm">
-                    🌐
+                    <LinkIcon className="w-4 h-4" aria-hidden="true" />
                   </div>
                   <div>
                     <h2 className="text-lg font-black text-[#0F172A]">
@@ -399,7 +401,7 @@ export default async function CareerDetailPage({ params, searchParams }: CareerP
               <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                 <div className="flex items-center gap-2">
                   <div className="w-8 h-8 rounded-lg bg-teal-100 text-[#0D9488] flex items-center justify-center font-bold text-sm">
-                    🏭
+                    <BriefcaseIcon className="w-4 h-4" aria-hidden="true" />
                   </div>
                   <div>
                     <h2 className="text-lg font-black text-[#0F172A]">
@@ -456,9 +458,10 @@ export default async function CareerDetailPage({ params, searchParams }: CareerP
                     {item.industrial_linkage.immediate_roles.map((role: string, idx: number) => (
                       <span
                         key={idx}
-                        className="px-2.5 py-1 rounded-lg text-xs font-medium bg-emerald-50 text-emerald-900 border border-emerald-200"
+                        className="px-2.5 py-1 rounded-lg text-xs font-medium bg-emerald-50 text-emerald-900 border border-emerald-200 inline-flex items-center gap-1"
                       >
-                        ⚡ {role}
+                        <LightningIcon className="w-3 h-3 text-emerald-700 shrink-0" aria-hidden="true" />
+                        <span>{role}</span>
                       </span>
                     ))}
                   </div>
@@ -473,7 +476,7 @@ export default async function CareerDetailPage({ params, searchParams }: CareerP
               <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                 <div className="flex items-center gap-2">
                   <div className="w-8 h-8 rounded-lg bg-rose-100 text-rose-700 flex items-center justify-center font-bold text-sm">
-                    ⚡
+                    <LightningIcon className="w-4 h-4" aria-hidden="true" />
                   </div>
                   <div>
                     <h2 className="text-lg font-black text-[#0F172A]">
@@ -885,7 +888,9 @@ export default async function CareerDetailPage({ params, searchParams }: CareerP
           {(item.clusterIds?.includes('medicine-health') || item.clusterIds?.includes('medicine-healthcare') || ['b-mbbs', 'b-bds', 'b-nursing', 'b-pharmacy', 'b-ayush', 'a-paramedical'].includes(item.id)) && (
             <section className="bg-gradient-to-r from-emerald-50 to-teal-50 rounded-3xl p-6 border border-emerald-200 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center gap-3">
-                <span className="text-3xl shrink-0">🩺</span>
+                <div className="w-10 h-10 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                  <MicroscopeIcon className="w-5 h-5" aria-hidden="true" />
+                </div>
                 <div>
                   <h3 className="font-bold text-slate-900 text-sm">Karnataka Medical & Allied Health Seats Directory</h3>
                   <p className="text-xs text-slate-600 mt-0.5">Explore 788 approved MBBS, BDS, Nursing & Pharmacy seats with verified KEA counseling matrices</p>
@@ -904,7 +909,9 @@ export default async function CareerDetailPage({ params, searchParams }: CareerP
           {item.level === 'CLASS_10' && (item.category?.includes('PU stream') || id.startsWith('a-pc') || id.startsWith('a-com') || id.startsWith('a-art')) && (
             <section className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-3xl p-6 border border-blue-200 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center gap-3">
-                <span className="text-3xl shrink-0">🏛️</span>
+                <div className="w-10 h-10 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
+                  <BuildingLibraryIcon className="w-5 h-5" aria-hidden="true" />
+                </div>
                 <div>
                   <h3 className="font-bold text-slate-900 text-sm">Karnataka Pre-University (PU) Colleges Directory</h3>
                   <p className="text-xs text-slate-600 mt-0.5">Explore 6,400+ Government, Aided and Private PU Colleges across all 32 districts</p>
@@ -1042,7 +1049,7 @@ export default async function CareerDetailPage({ params, searchParams }: CareerP
                         href={`/puc-colleges?stream=${pucStreamParam}`}
                         className="w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs rounded-xl text-center shadow-md transition-colors flex items-center justify-center gap-1.5"
                       >
-                        <span>🏛️</span>
+                        <BuildingLibraryIcon className="w-4 h-4 shrink-0" aria-hidden="true" />
                         <span>Explore 6,400+ PU Colleges ({pucStreamParam})</span>
                       </Link>
                       <Link
@@ -1062,7 +1069,7 @@ export default async function CareerDetailPage({ params, searchParams }: CareerP
                         href="/medical-allied-health"
                         className="w-full py-2.5 bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs rounded-xl text-center shadow-md transition-colors flex items-center justify-center gap-1.5"
                       >
-                        <span>🩺</span>
+                        <MicroscopeIcon className="w-4 h-4 shrink-0" aria-hidden="true" />
                         <span>Explore 788 Medical & Allied Seats</span>
                       </Link>
                       <Link

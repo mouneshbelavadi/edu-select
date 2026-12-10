@@ -31,7 +31,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iitg.ac.in",
+      "sourceName": "iitg.ac.in",
+      "sourceUrl": "https://www.iitg.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-as-02-tezpur-univ-mba",
@@ -54,9 +59,11 @@
       "stateSlug": "assam",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "tezu.ernet.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "mba-as-03-gauhati-univ-mba",
@@ -81,7 +88,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gauhati.ac.in",
+      "sourceName": "gauhati.ac.in",
+      "sourceUrl": "https://www.gauhati.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-as-04-cms-dibrugarh",
@@ -106,7 +118,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dibru.ac.in",
+      "sourceName": "dibru.ac.in",
+      "sourceUrl": "https://dibru.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-as-05-assam-univ-silchar-mba",
@@ -132,7 +149,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nerimindia.in",
+      "sourceName": "nerimindia.in",
+      "sourceUrl": "https://nerimindia.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-as-06-aim-guwahati-mba",
@@ -157,7 +179,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aimguwahati.edu.in",
+      "sourceName": "aimguwahati.edu.in",
+      "sourceUrl": "https://aimguwahati.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-as-07-nerim-guwahati-mba",
@@ -183,7 +210,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nerimindia.in",
+      "sourceName": "nerimindia.in",
+      "sourceUrl": "https://nerimindia.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-as-08-rgu-rsb-mba",
@@ -206,9 +238,11 @@
       "stateSlug": "assam",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "rgu.ac",
+      "verificationStatus": "verified"
     },
     {
       "id": "mba-as-09-dbim-adbu",
@@ -232,7 +266,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dbuniversity.ac.in",
+      "sourceName": "dbuniversity.ac.in",
+      "sourceUrl": "https://dbuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-as-10-adtu-mba",
@@ -248,15 +287,20 @@
       "entranceExam": "Institutional / CAT / MAT",
       "affiliation": "Assam Down Town University",
       "approval": "UGC",
-      "source_url": "https://adtu.in",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
       "category": "mba",
       "state": "Assam",
       "stateSlug": "assam",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-as-11-kaziranga-univ-mba",
@@ -272,15 +316,20 @@
       "entranceExam": "CAT / MAT / Institutional",
       "affiliation": "The Assam Kaziranga University",
       "approval": "UGC",
-      "source_url": "https://www.kazirangauniversity.in",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
       "category": "mba",
       "state": "Assam",
       "stateSlug": "assam",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

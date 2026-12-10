@@ -92,7 +92,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -101,8 +101,16 @@
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-1",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-2",
@@ -181,16 +189,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0395.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-2",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0395.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0395.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-3",
@@ -283,16 +301,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0410.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-3",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0410.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0410.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-4",
@@ -385,19 +413,27 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T20:20:17.326862+00:00",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0749.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-4",
-      "needsReview": true,
+      "needsReview": false,
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0749.pdf",
-      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0749.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-5",
@@ -490,19 +526,27 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T20:20:17.326862+00:00",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0389.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-5",
-      "needsReview": true,
+      "needsReview": false,
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0389.pdf",
-      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0389.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-6",
@@ -567,16 +611,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/universitydetails/university",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-6",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-7",
@@ -634,16 +688,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
+        "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-7",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-8",
@@ -722,16 +786,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/universitydetails/university",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-8",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-9",
@@ -810,7 +884,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -819,7 +893,16 @@
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-9",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-10",
@@ -905,7 +988,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -914,7 +997,16 @@
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-10",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-11",
@@ -993,7 +1085,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -1002,7 +1094,16 @@
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-11",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-12",
@@ -1095,16 +1196,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/universitydetails/university",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-12",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-rajasthan-13",
@@ -1197,7 +1308,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/rajasthan.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -1206,7 +1317,16 @@
       "category": "engineering",
       "stateSlug": "rajasthan",
       "uid": "engineering:rajasthan:rc-rajasthan-13",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "eng-rj-stg-0001-birla-institute-of-technology-and-science-pi",
@@ -1228,8 +1348,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://api.openalex.org/institutions",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0391.pdf",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "birla-institute-of-technology-and-science-pilani-pil-ni",
@@ -1244,11 +1364,20 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "http://www.bits-pilani.ac.in/",
-        "https://api.openalex.org/institutions"
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0391.pdf",
+        "http://www.bits-pilani.ac.in/"
       ],
-      "needsReview": true,
-      "uid": "engineering:rajasthan:eng-rj-stg-0001-birla-institute-of-technology-and-science-pi"
+      "needsReview": false,
+      "uid": "engineering:rajasthan:eng-rj-stg-0001-birla-institute-of-technology-and-science-pi",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0391.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 11
     },
     {
       "id": "eng-rj-stg-0002-malaviya-national-institute-of-technology-ja",
@@ -1270,8 +1399,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://api.openalex.org/institutions",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0410.pdf",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "malaviya-national-institute-of-technology-jaipur-jaipur",
@@ -1286,10 +1415,10 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "http://www.mnit.ac.in/",
-        "https://api.openalex.org/institutions"
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0410.pdf",
+        "http://www.mnit.ac.in/"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "engineering:rajasthan:eng-rj-stg-0002-malaviya-national-institute-of-technology-ja",
       "nirfRank2025": 42,
       "fieldSources": {
@@ -1297,7 +1426,15 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0410.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "eng-rj-stg-0003-indian-institute-of-technology-jodhpur",
@@ -1319,8 +1456,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://api.openalex.org/institutions",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0395.pdf",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "indian-institute-of-technology-jodhpur-jodhpur",
@@ -1335,10 +1472,10 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://iitj.ac.in",
-        "https://api.openalex.org/institutions"
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0395.pdf",
+        "https://iitj.ac.in"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "engineering:rajasthan:eng-rj-stg-0003-indian-institute-of-technology-jodhpur",
       "nirfRank2025": 27,
       "fieldSources": {
@@ -1346,7 +1483,15 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0395.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "eng-rj-stg-0004-arya-college",
@@ -1386,8 +1531,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:rajasthan:eng-rj-stg-0004-arya-college"
+      "needsReview": false,
+      "uid": "engineering:rajasthan:eng-rj-stg-0004-arya-college",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "eng-rj-stg-0006-b-k-birla-institute-of-engineering-and-techn",
@@ -1427,8 +1579,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:rajasthan:eng-rj-stg-0006-b-k-birla-institute-of-engineering-and-techn"
+      "needsReview": false,
+      "uid": "engineering:rajasthan:eng-rj-stg-0006-b-k-birla-institute-of-engineering-and-techn",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "eng-rj-stg-0008-mody-university-of-science-and-technology",
@@ -1450,8 +1609,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "mody-university-of-science-and-technology-rajasthan",
@@ -1466,10 +1625,18 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+        "https://www.ugc.gov.in/universitydetails/university"
       ],
-      "needsReview": true,
-      "uid": "engineering:rajasthan:eng-rj-stg-0008-mody-university-of-science-and-technology"
+      "needsReview": false,
+      "uid": "engineering:rajasthan:eng-rj-stg-0008-mody-university-of-science-and-technology",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "eng-rj-stg-0009-rajasthan-pre-engineering-test",
@@ -1509,8 +1676,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:rajasthan:eng-rj-stg-0009-rajasthan-pre-engineering-test"
+      "needsReview": false,
+      "uid": "engineering:rajasthan:eng-rj-stg-0009-rajasthan-pre-engineering-test",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

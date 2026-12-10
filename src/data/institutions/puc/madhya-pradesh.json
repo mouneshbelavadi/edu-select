@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mpbse.nic.in",
+      "sourceName": "mpbse.nic.in",
+      "sourceUrl": "https://mpbse.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-mp-02-cm-rise-mhow-indore",
@@ -58,9 +63,11 @@
       "source_url": "https://cmrisevidyalayamhow.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "cmrisevidyalayamhow.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-mp-03-cm-rise-fort-road-gwalior",
@@ -87,7 +94,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mpbse.nic.in",
+      "sourceName": "mpbse.nic.in",
+      "sourceUrl": "https://mpbse.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-mp-04-govt-model-hss-jabalpur",
@@ -114,7 +126,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mpbse.nic.in",
+      "sourceName": "mpbse.nic.in",
+      "sourceUrl": "https://mpbse.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-mp-05-govt-martand-1-rewa",
@@ -141,7 +158,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mpbse.nic.in",
+      "sourceName": "mpbse.nic.in",
+      "sourceUrl": "https://mpbse.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-mp-06-cm-rise-sirmour-rewa",
@@ -168,7 +190,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mpbse.nic.in",
+      "sourceName": "mpbse.nic.in",
+      "sourceUrl": "https://mpbse.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-mp-stg-0001-christ-church-boys-senior-secondary-school",
@@ -198,9 +225,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:madhya-pradesh:puc-mp-stg-0001-christ-church-boys-senior-secondary-school",
-      "slug": "christ-church-boys-senior-secondary-school-madhya-pradesh"
+      "slug": "christ-church-boys-senior-secondary-school-madhya-pradesh",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Madhya_Pradesh",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-mp-stg-0002-st-aloysius-senior-secondary-school",
@@ -230,9 +264,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:madhya-pradesh:puc-mp-stg-0002-st-aloysius-senior-secondary-school",
-      "slug": "st-aloysius-senior-secondary-school-madhya-pradesh"
+      "slug": "st-aloysius-senior-secondary-school-madhya-pradesh",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Madhya_Pradesh",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-mp-stg-0003-st-joseph-s-convent-girls-senior-secondary-s",
@@ -262,9 +303,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:madhya-pradesh:puc-mp-stg-0003-st-joseph-s-convent-girls-senior-secondary-s",
-      "slug": "st-joseph-s-convent-girls-senior-secondary-school-madhya-pradesh"
+      "slug": "st-joseph-s-convent-girls-senior-secondary-school-madhya-pradesh",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Madhya_Pradesh",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

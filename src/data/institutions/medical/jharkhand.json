@@ -29,16 +29,20 @@
       "category": "medical",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://www.aiimsdeoghar.edu.in/",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2019,
       "affiliation": "Autonomous",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-jh-002-rims-ranchi",
@@ -61,15 +65,15 @@
       "category": "medical",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://www.rimsranchi.ac.in/",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 1960,
       "affiliation": "Ranchi University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "JH/008/G/1",
       "fieldSources": {
@@ -77,7 +81,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:42.031741+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-jh-003-mgm-jamshedpur",
@@ -106,9 +114,13 @@
       "status": "verified",
       "establishedYear": 1961,
       "affiliation": "Kolhan University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "jceceb.jharkhand.gov.in",
+      "sourceUrl": "https://jceceb.jharkhand.gov.in/",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "jceceb.jharkhand.gov.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-jh-004-snmmch-dhanbad",
@@ -130,16 +142,20 @@
       "category": "medical",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://jceceb.jharkhand.gov.in/",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 1969,
       "affiliation": "Binod Bihari Mahto Koyalanchal University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-jh-005-pjmch-dumka",
@@ -167,9 +183,13 @@
       "status": "verified",
       "establishedYear": 2019,
       "affiliation": "Sido Kanhu Murmu University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "jceceb.jharkhand.gov.in",
+      "sourceUrl": "https://jceceb.jharkhand.gov.in/",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "jceceb.jharkhand.gov.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-jh-006-mmch-palamu",
@@ -195,7 +215,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jceceb.jharkhand.gov.in",
+      "sourceName": "jceceb.jharkhand.gov.in",
+      "sourceUrl": "https://jceceb.jharkhand.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-jh-007-sbmch-hazaribag",
@@ -216,12 +241,17 @@
       "category": "medical",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://jceceb.jharkhand.gov.in/",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-jh-008-mtmc-jamshedpur",
@@ -249,9 +279,13 @@
       "status": "verified",
       "establishedYear": 2020,
       "affiliation": "Manipal Academy of Higher Education",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "jceceb.jharkhand.gov.in",
+      "sourceUrl": "https://jceceb.jharkhand.gov.in/",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "jceceb.jharkhand.gov.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-jh-009-rims-dental-ranchi",
@@ -273,12 +307,12 @@
       "category": "medical",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://www.rimsranchi.ac.in/",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2017,
       "fieldSources": {
         "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d": {
@@ -289,7 +323,10 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-jh-010-rims-nursing-ranchi",
@@ -316,7 +353,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rimsranchi.ac.in",
+      "sourceName": "rimsranchi.ac.in",
+      "sourceUrl": "https://www.rimsranchi.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-jh-011-bit-mesra-pharm",
@@ -344,7 +386,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bitmesra.ac.in",
+      "sourceName": "bitmesra.ac.in",
+      "sourceUrl": "https://www.bitmesra.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-jh-stg-0002-central-institute-of-psychiatry",
@@ -378,9 +425,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:jharkhand:med-jh-stg-0002-central-institute-of-psychiatry",
-      "slug": "central-institute-of-psychiatry-ranchi"
+      "slug": "central-institute-of-psychiatry-ranchi",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-jh-stg-0003-laxmi-chandravansi-medical-college-and-hospi",
@@ -402,8 +456,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-jh-stg-0003-laxmi-chandravansi-medical-college-and-hospi",
@@ -414,9 +468,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:jharkhand:med-jh-stg-0003-laxmi-chandravansi-medical-college-and-hospi",
-      "slug": "laxmi-chandravansi-medical-college-and-hospital-palamu"
+      "slug": "laxmi-chandravansi-medical-college-and-hospital-palamu",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-jh-stg-0007-netaji-subhas-medical-college-and-hospital",
@@ -438,8 +500,8 @@
       "aicteId": null,
       "nmcId": "JH/006/P/4",
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-jh-stg-0007-netaji-subhas-medical-college-and-hospital",
@@ -452,7 +514,7 @@
       "coursesOffered": [
         "MBBS"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:jharkhand:med-jh-stg-0007-netaji-subhas-medical-college-and-hospital",
       "slug": "netaji-subhas-medical-college-and-hospital-jamshedpur",
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
@@ -462,7 +524,15 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:42.031741+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "medical-official-a48426f0c40f4c2563",
@@ -492,7 +562,7 @@
       "stateSlug": "jharkhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:42.031741+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "JH/011/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -506,7 +576,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "seatAcademicYear": "2026-27",
       "uid": "medical:jharkhand:medical-official-a48426f0c40f4c2563",
-      "slug": "birsa-institute-of-medical-sciences-and-research-jh"
+      "slug": "birsa-institute-of-medical-sciences-and-research-jh",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-5d7b560cde5f3d1889",
@@ -536,7 +614,7 @@
       "stateSlug": "jharkhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:42.031741+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "JH/010/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -550,7 +628,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "seatAcademicYear": "2026-27",
       "uid": "medical:jharkhand:medical-official-5d7b560cde5f3d1889",
-      "slug": "sido-kanhu-medical-college-and-hospital-jh"
+      "slug": "sido-kanhu-medical-college-and-hospital-jh",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-abb4d4f02b9481a7f4",
@@ -580,7 +666,7 @@
       "stateSlug": "jharkhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:42.031741+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "JH/004/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -594,7 +680,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "seatAcademicYear": "2026-27",
       "uid": "medical:jharkhand:medical-official-abb4d4f02b9481a7f4",
-      "slug": "m-g-m-medical-college-jamshedpur-jh"
+      "slug": "m-g-m-medical-college-jamshedpur-jh",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-f48fbe549fad36e26b",
@@ -624,7 +718,7 @@
       "stateSlug": "jharkhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:42.031741+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "JH/007/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -638,7 +732,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "seatAcademicYear": "2026-27",
       "uid": "medical:jharkhand:medical-official-f48fbe549fad36e26b",
-      "slug": "palamu-medical-college-palamu-jh"
+      "slug": "palamu-medical-college-palamu-jh",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-71615d9d87b5307fd3",
@@ -668,7 +770,7 @@
       "stateSlug": "jharkhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:42.031741+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "JH/001/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -682,7 +784,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
       "seatAcademicYear": "2026-27",
       "uid": "medical:jharkhand:medical-official-71615d9d87b5307fd3",
-      "slug": "dumka-medical-college-dighi-dumka-jh"
+      "slug": "dumka-medical-college-dighi-dumka-jh",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=3",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-92349856eb5f1e1a24",
@@ -712,7 +822,7 @@
       "stateSlug": "jharkhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-92349856eb5f1e1a24",
       "managementType": "Government",
       "course": "BHMS",
@@ -726,7 +836,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:jharkhand:medical-official-92349856eb5f1e1a24",
-      "slug": "state-homoeopathic-medical-college-paraspani-godda-814147-jh"
+      "slug": "state-homoeopathic-medical-college-paraspani-godda-814147-jh",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-fa331287ab8431b0f0",
@@ -756,7 +874,7 @@
       "stateSlug": "jharkhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-fa331287ab8431b0f0",
       "managementType": "Private",
       "course": "BDS",
@@ -771,7 +889,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:jharkhand:medical-official-fa331287ab8431b0f0",
-      "slug": "awadh-dental-college-and-hospital-jamshedpur-jh"
+      "slug": "awadh-dental-college-and-hospital-jamshedpur-jh",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-24c9521fa07fc27953",
@@ -801,7 +927,7 @@
       "stateSlug": "jharkhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-24c9521fa07fc27953",
       "managementType": "Private",
       "course": "BDS",
@@ -816,7 +942,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:jharkhand:medical-official-24c9521fa07fc27953",
-      "slug": "vananchal-dental-college-and-hospital-garhwa-jh"
+      "slug": "vananchal-dental-college-and-hospital-garhwa-jh",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

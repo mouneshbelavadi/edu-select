@@ -12,6 +12,7 @@ import {
   CheckIcon,
   ArrowRightIcon,
   ShieldCheckIcon,
+  BuildingLibraryIcon,
 } from '@/components/ui/Icons';
 import toast from 'react-hot-toast';
 
@@ -31,7 +32,7 @@ export default function TelegramIntegrationPage() {
     {
       id: '1',
       sender: 'bot',
-      text: `🎓 *Welcome to EduSelect AI Bot!*
+      text: `*Welcome to EduSelect AI Bot!*
 
 Your 24/7 personal college admissions and career counselling assistant for Indian students.
 
@@ -87,7 +88,7 @@ Try clicking the buttons below or type any question!`,
         const fallbackMsg: ChatMessage = {
           id: (Date.now() + 1).toString(),
           sender: 'bot',
-          text: `🤖 I received "${textToSend.trim()}". Send /start or /help to see all admission tools!`,
+          text: `I received "${textToSend.trim()}". Send /start or /help to see all admission tools!`,
           timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
         };
         setMessages((prev) => [...prev, fallbackMsg]);
@@ -145,9 +146,23 @@ Try clicking the buttons below or type any question!`,
 
               <a
                 href="#qrcode"
-                className="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm border border-white/20 transition-colors flex items-center gap-1.5"
+                className="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs sm:text-sm border border-white/20 transition-colors flex items-center gap-2"
               >
-                <span>📷 Scan QR Code</span>
+                <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect width="5" height="5" x="3" y="3" rx="1" />
+                  <rect width="5" height="5" x="16" y="3" rx="1" />
+                  <rect width="5" height="5" x="3" y="16" rx="1" />
+                  <path d="M21 16h-3a2 2 0 0 0-2 2v3" />
+                  <path d="M21 21v.01" />
+                  <path d="M12 7v3a2 2 0 0 1-2 2H7" />
+                  <path d="M3 12h.01" />
+                  <path d="M12 3h.01" />
+                  <path d="M12 16v.01" />
+                  <path d="M16 12h1" />
+                  <path d="M21 12v.01" />
+                  <path d="M12 21v-1" />
+                </svg>
+                <span>Scan QR Code</span>
                 <span aria-hidden="true">↓</span>
               </a>
             </div>
@@ -175,7 +190,7 @@ Try clicking the buttons below or type any question!`,
                 <div className="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-300 flex items-center justify-center font-bold text-xs">
                   ✓
                 </div>
-                <span>455 Verified College Directory</span>
+                <span>26,900+ Institutions Directory</span>
               </div>
               <div className="flex items-center gap-2.5">
                 <div className="w-6 h-6 rounded-lg bg-purple-500/20 text-purple-300 flex items-center justify-center font-bold text-xs">
@@ -266,7 +281,10 @@ Try clicking the buttons below or type any question!`,
 
               {isSimulating && (
                 <div className="self-start bg-[#182533] text-slate-400 rounded-2xl rounded-tl-none p-3 border border-slate-700/40 flex items-center gap-2">
-                  <span className="animate-spin text-sm">⏳</span>
+                  <svg className="w-4 h-4 animate-spin text-[#24A1DE] shrink-0" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" />
+                    <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z" />
+                  </svg>
                   <span>EduSelect Bot is typing response...</span>
                 </div>
               )}
@@ -335,7 +353,14 @@ Try clicking the buttons below or type any question!`,
 
             <div className="flex flex-col gap-3.5 text-xs text-slate-700">
               <div className="flex items-start gap-3 p-3 rounded-2xl bg-blue-50/60 border border-blue-100">
-                <span className="text-xl">📊</span>
+                <div className="w-9 h-9 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M3 3v18h18" />
+                    <path d="M18 17V9" />
+                    <path d="M13 17V5" />
+                    <path d="M8 17v-3" />
+                  </svg>
+                </div>
                 <div>
                   <div className="font-extrabold text-slate-900">Instant KCET 2026 Predictions</div>
                   <p className="text-slate-600 mt-0.5 leading-snug">
@@ -345,17 +370,21 @@ Try clicking the buttons below or type any question!`,
               </div>
 
               <div className="flex items-start gap-3 p-3 rounded-2xl bg-emerald-50/60 border border-emerald-100">
-                <span className="text-xl">🏛️</span>
+                <div className="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
+                  <BuildingLibraryIcon className="w-4 h-4" aria-hidden="true" />
+                </div>
                 <div>
                   <div className="font-extrabold text-slate-900">Accredited College Details</div>
                   <p className="text-slate-600 mt-0.5 leading-snug">
-                    Search 455 verified colleges with <code>/colleges RV</code> or <code>/colleges Mysore</code> for verified fee bands and placement packages.
+                    Search 26,900+ institutions with <code>/colleges RV</code> or <code>/colleges Mysore</code> for verified fee bands and placement packages.
                   </p>
                 </div>
               </div>
 
               <div className="flex items-start gap-3 p-3 rounded-2xl bg-amber-50/60 border border-amber-100">
-                <span className="text-xl">🧭</span>
+                <div className="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+                  <CompassIcon className="w-4 h-4" aria-hidden="true" />
+                </div>
                 <div>
                   <div className="font-extrabold text-slate-900">4-Phase Career Milestones</div>
                   <p className="text-slate-600 mt-0.5 leading-snug">
@@ -365,7 +394,11 @@ Try clicking the buttons below or type any question!`,
               </div>
 
               <div className="flex items-start gap-3 p-3 rounded-2xl bg-purple-50/60 border border-purple-100">
-                <span className="text-xl">💬</span>
+                <div className="w-9 h-9 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
+                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  </svg>
+                </div>
                 <div>
                   <div className="font-extrabold text-slate-900">Private AI Counsellor DMs</div>
                   <p className="text-slate-600 mt-0.5 leading-snug">
@@ -536,9 +569,13 @@ Try clicking the buttons below or type any question!`,
               <button
                 type="button"
                 onClick={handleCopyLink}
-                className="px-4 py-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs transition-colors cursor-pointer border border-slate-200"
+                className="px-4 py-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs transition-colors cursor-pointer border border-slate-200 inline-flex items-center justify-center gap-1.5"
               >
-                Copy Link 📋
+                <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+                </svg>
+                <span>Copy Link</span>
               </button>
             </div>
 

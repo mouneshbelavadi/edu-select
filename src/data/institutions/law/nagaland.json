@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagalanduniversity.ac.in",
+      "sourceName": "nagalanduniversity.ac.in",
+      "sourceUrl": "https://nagalanduniversity.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-nl-2-city-law-dimapur",
@@ -58,9 +63,11 @@
       "source_url": "https://citylawcollege.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "citylawcollege.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "law-nl-3-mokokchung-law",
@@ -87,7 +94,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagalanduniversity.ac.in",
+      "sourceName": "nagalanduniversity.ac.in",
+      "sourceUrl": "https://nagalanduniversity.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

@@ -36,7 +36,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mizoram.gov.in",
+      "sourceName": "mizoram.gov.in",
+      "sourceUrl": "https://mizoram.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-mz-2-wpa-aizawl",
@@ -66,7 +71,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "womenspolytechnicaizawl.edu.in",
+      "sourceName": "womenspolytechnicaizawl.edu.in",
+      "sourceUrl": "https://womenspolytechnicaizawl.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-mz-stg-0001-national-institute-of-technology-mizoram",
@@ -89,15 +99,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q6973735",
+      "sourceUrl": "https://www.wikidata.org/entity/Q6973735",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-mz-stg-0001-national-institute-of-technology-mizoram",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:mizoram:poly-mz-stg-0001-national-institute-of-technology-mizoram",
-      "slug": "national-institute-of-technology-mizoram-aizawl-district"
+      "slug": "national-institute-of-technology-mizoram-aizawl-district",
+      "source_url": "https://www.wikidata.org/entity/Q6973735",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

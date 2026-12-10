@@ -37,7 +37,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpambala.ac.in",
+      "sourceName": "gpambala.ac.in",
+      "sourceUrl": "https://gpambala.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-hr-02-gpw-ambala",
@@ -66,7 +71,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpwambala.ac.in",
+      "sourceName": "gpwambala.ac.in",
+      "sourceUrl": "https://gpwambala.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-hr-03-gp-nilokheri",
@@ -95,9 +105,11 @@
       "source_url": "https://www.hstes.org.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "hstes.org.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-hr-04-gp-hisar",
@@ -128,7 +140,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gphisar.ac.in",
+      "sourceName": "gphisar.ac.in",
+      "sourceUrl": "https://gphisar.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-hr-05-gp-sonipat",
@@ -158,7 +175,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpsonipat.ac.in",
+      "sourceName": "gpsonipat.ac.in",
+      "sourceUrl": "https://gpsonipat.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-hr-06-gp-panchkula",
@@ -185,9 +207,11 @@
       "source_url": "https://www.hstes.org.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "hstes.org.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-hr-07-gp-manesar",
@@ -214,9 +238,11 @@
       "source_url": "https://www.hstes.org.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "hstes.org.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-hr-stg-0001-national-institute-of-technology-kurukshetra",
@@ -239,15 +265,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q6973715",
+      "sourceUrl": "https://www.wikidata.org/entity/Q6973715",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-hr-stg-0001-national-institute-of-technology-kurukshetra",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:haryana:poly-hr-stg-0001-national-institute-of-technology-kurukshetra",
-      "slug": "polytechnic-hr-national-institute-of-technology-kurukshetra-kurukshetra"
+      "slug": "polytechnic-hr-national-institute-of-technology-kurukshetra-kurukshetra",
+      "source_url": "https://www.wikidata.org/entity/Q6973715",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

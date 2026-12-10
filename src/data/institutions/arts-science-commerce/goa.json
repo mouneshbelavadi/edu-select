@@ -30,7 +30,16 @@
       "affiliation": "Goa University, Goa",
       "source": "UGC 2(f)/12(B)",
       "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "asc-ga-002-chowgule",
@@ -61,7 +70,16 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "asc-ga-003-dhempe",
@@ -81,7 +99,17 @@
       "stateSlug": "goa",
       "uid": "arts-science-commerce:goa:asc-ga-003-dhempe",
       "slug": "dhempe-college-of-arts-and-science-panaji-panaji",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dhempecollege.edu.in",
+      "sourceName": "dhempecollege.edu.in",
+      "sourceUrl": "https://dhempecollege.edu.in",
+      "source_url": "https://dhempecollege.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "asc-ga-004-pesrsn",
@@ -101,7 +129,14 @@
       "stateSlug": "goa",
       "uid": "arts-science-commerce:goa:asc-ga-004-pesrsn",
       "slug": "p-e-s-shri-ravi-s-naik-college-of-arts-and-science-farmagudi-ponda",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "http://pesrsncollege.edu.in",
+      "sourceName": "pesrsncollege.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "asc-ga-005-khandola",
@@ -125,7 +160,16 @@
       "affiliation": "Goa University, Goa",
       "source": "UGC 2(f)/12(B)",
       "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "asc-ga-006-quepem",
@@ -146,7 +190,17 @@
       "stateSlug": "goa",
       "uid": "arts-science-commerce:goa:asc-ga-006-quepem",
       "slug": "government-college-of-arts-science-and-commerce-quepem-quepem",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcq.ac.in",
+      "sourceName": "gcq.ac.in",
+      "sourceUrl": "https://www.gcq.ac.in",
+      "source_url": "https://www.gcq.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "asc-ga-007-sanquelim",
@@ -167,7 +221,17 @@
       "stateSlug": "goa",
       "uid": "arts-science-commerce:goa:asc-ga-007-sanquelim",
       "slug": "government-college-of-arts-science-and-commerce-sanquelim-sanquelim",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcascs.ac.in",
+      "sourceName": "gcascs.ac.in",
+      "sourceUrl": "https://gcascs.ac.in",
+      "source_url": "https://gcascs.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "asc-ga-008-carmel",
@@ -199,7 +263,16 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0002-ces-college-of-arts-and-commerce",
@@ -228,7 +301,7 @@
       "code": "deg-ga-stg-0002-ces-college-of-arts-and-commerce",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0002-ces-college-of-arts-and-commerce",
       "slug": "ces-college-of-arts-and-commerce-goa",
       "fieldSources": {
@@ -236,7 +309,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0003-college-of-engineering",
@@ -265,7 +346,7 @@
       "code": "deg-ga-stg-0003-college-of-engineering",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0003-college-of-engineering",
       "slug": "college-of-engineering-goa",
       "fieldSources": {
@@ -273,7 +354,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0004-dempo-charities-trust-s-dhempe-college-of-ar",
@@ -302,7 +391,7 @@
       "code": "deg-ga-stg-0004-dempo-charities-trust-s-dhempe-college-of-ar",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0004-dempo-charities-trust-s-dhempe-college-of-ar",
       "slug": "dempo-charities-trust-s-dhempe-college-of-arts-and-science-goa",
       "fieldSources": {
@@ -310,7 +399,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0005-dnyan-prabodhini-mandal-s-shree-mallikarjun-",
@@ -339,7 +436,7 @@
       "code": "deg-ga-stg-0005-dnyan-prabodhini-mandal-s-shree-mallikarjun-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0005-dnyan-prabodhini-mandal-s-shree-mallikarjun-",
       "slug": "dnyan-prabodhini-mandal-s-shree-mallikarjun-college-of-arts-and-commerce-goa",
       "fieldSources": {
@@ -347,7 +444,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0006-dnyanprassarak-mandal-s-college-and-research",
@@ -376,7 +481,7 @@
       "code": "deg-ga-stg-0006-dnyanprassarak-mandal-s-college-and-research",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0006-dnyanprassarak-mandal-s-college-and-research",
       "slug": "dnyanprassarak-mandal-s-college-and-research-centre-goa",
       "fieldSources": {
@@ -384,7 +489,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0007-don-bosco-college",
@@ -413,7 +526,7 @@
       "code": "deg-ga-stg-0007-don-bosco-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0007-don-bosco-college",
       "slug": "don-bosco-college-goa",
       "fieldSources": {
@@ -421,7 +534,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0008-don-bosco-college-of-engineering",
@@ -450,7 +571,7 @@
       "code": "deg-ga-stg-0008-don-bosco-college-of-engineering",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0008-don-bosco-college-of-engineering",
       "slug": "arts-science-commerce-ga-don-bosco-college-of-engineering-goa",
       "fieldSources": {
@@ -458,7 +579,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0009-fr-angel-college-of-arts-and-commerce",
@@ -487,7 +616,7 @@
       "code": "deg-ga-stg-0009-fr-angel-college-of-arts-and-commerce",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0009-fr-angel-college-of-arts-and-commerce",
       "slug": "fr-angel-college-of-arts-and-commerce-goa",
       "fieldSources": {
@@ -495,7 +624,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0010-goa-college-of-architecture",
@@ -524,7 +661,7 @@
       "code": "deg-ga-stg-0010-goa-college-of-architecture",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0010-goa-college-of-architecture",
       "slug": "goa-college-of-architecture-goa",
       "fieldSources": {
@@ -532,7 +669,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0011-goa-college-of-home-science",
@@ -561,7 +706,7 @@
       "code": "deg-ga-stg-0011-goa-college-of-home-science",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0011-goa-college-of-home-science",
       "slug": "goa-college-of-home-science-goa",
       "fieldSources": {
@@ -569,7 +714,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0012-goa-college-of-music",
@@ -598,7 +751,7 @@
       "code": "deg-ga-stg-0012-goa-college-of-music",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0012-goa-college-of-music",
       "slug": "goa-college-of-music-goa",
       "fieldSources": {
@@ -606,7 +759,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0013-goa-college-of-pharmacy",
@@ -635,7 +796,7 @@
       "code": "deg-ga-stg-0013-goa-college-of-pharmacy",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0013-goa-college-of-pharmacy",
       "slug": "goa-college-of-pharmacy-goa",
       "fieldSources": {
@@ -643,7 +804,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0014-goa-medical-college",
@@ -672,7 +841,7 @@
       "code": "deg-ga-stg-0014-goa-medical-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0014-goa-medical-college",
       "slug": "goa-medical-college-goa",
       "fieldSources": {
@@ -680,7 +849,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0015-goa-vidya-prasarak-mandal-s-dr-dada-vaidya-c",
@@ -709,7 +886,7 @@
       "code": "deg-ga-stg-0015-goa-vidya-prasarak-mandal-s-dr-dada-vaidya-c",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0015-goa-vidya-prasarak-mandal-s-dr-dada-vaidya-c",
       "slug": "goa-vidya-prasarak-mandal-s-dr-dada-vaidya-college-of-education-goa",
       "fieldSources": {
@@ -717,7 +894,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0016-goa-vidyaprasarak-mandal-s-gopal-govind-poy-",
@@ -746,7 +931,7 @@
       "code": "deg-ga-stg-0016-goa-vidyaprasarak-mandal-s-gopal-govind-poy-",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0016-goa-vidyaprasarak-mandal-s-gopal-govind-poy-",
       "slug": "goa-vidyaprasarak-mandal-s-gopal-govind-poy-raiturcar-college-of-commerce-and-economics-goa",
       "fieldSources": {
@@ -754,7 +939,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0017-government-college-of-commerce-and-economics",
@@ -783,7 +976,7 @@
       "code": "deg-ga-stg-0017-government-college-of-commerce-and-economics",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0017-government-college-of-commerce-and-economics",
       "slug": "government-college-of-commerce-and-economics-goa",
       "fieldSources": {
@@ -791,7 +984,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0018-govind-ramnath-kare-college-of-law",
@@ -820,7 +1021,7 @@
       "code": "deg-ga-stg-0018-govind-ramnath-kare-college-of-law",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0018-govind-ramnath-kare-college-of-law",
       "slug": "govind-ramnath-kare-college-of-law-goa",
       "fieldSources": {
@@ -828,7 +1029,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0019-govind-ramnath-kare-of-law",
@@ -857,7 +1066,7 @@
       "code": "deg-ga-stg-0019-govind-ramnath-kare-of-law",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0019-govind-ramnath-kare-of-law",
       "slug": "govind-ramnath-kare-of-law-goa",
       "fieldSources": {
@@ -865,7 +1074,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0020-govt-college-of-arts-and-science-and-commerc",
@@ -894,7 +1111,7 @@
       "code": "deg-ga-stg-0020-govt-college-of-arts-and-science-and-commerc",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0020-govt-college-of-arts-and-science-and-commerc",
       "slug": "govt-college-of-arts-and-science-and-commerce-goa",
       "fieldSources": {
@@ -902,7 +1119,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0024-gvm-s-college-of-education",
@@ -931,7 +1156,7 @@
       "code": "deg-ga-stg-0024-gvm-s-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0024-gvm-s-college-of-education",
       "slug": "gvm-s-college-of-education-goa",
       "fieldSources": {
@@ -939,7 +1164,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0025-harmal-panchakroshi-shikshan-mandal-s-ganpat",
@@ -968,7 +1201,7 @@
       "code": "deg-ga-stg-0025-harmal-panchakroshi-shikshan-mandal-s-ganpat",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0025-harmal-panchakroshi-shikshan-mandal-s-ganpat",
       "slug": "harmal-panchakroshi-shikshan-mandal-s-ganpat-parsekar-college-of-education-goa",
       "fieldSources": {
@@ -976,7 +1209,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0026-murgaon-education-society-s-college-of-arts-",
@@ -1005,7 +1246,7 @@
       "code": "deg-ga-stg-0026-murgaon-education-society-s-college-of-arts-",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0026-murgaon-education-society-s-college-of-arts-",
       "slug": "murgaon-education-society-s-college-of-arts-and-commerce-goa",
       "fieldSources": {
@@ -1013,7 +1254,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0027-narayan-zantye-college-of-commerce",
@@ -1042,7 +1291,7 @@
       "code": "deg-ga-stg-0027-narayan-zantye-college-of-commerce",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0027-narayan-zantye-college-of-commerce",
       "slug": "narayan-zantye-college-of-commerce-goa",
       "fieldSources": {
@@ -1050,7 +1299,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0028-nirmala-institute-of-education",
@@ -1079,7 +1336,7 @@
       "code": "deg-ga-stg-0028-nirmala-institute-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0028-nirmala-institute-of-education",
       "slug": "nirmala-institute-of-education-goa",
       "fieldSources": {
@@ -1087,7 +1344,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0030-ponda-education-society-s-ravi-s-naik-colleg",
@@ -1116,7 +1381,7 @@
       "code": "deg-ga-stg-0030-ponda-education-society-s-ravi-s-naik-colleg",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0030-ponda-education-society-s-ravi-s-naik-colleg",
       "slug": "ponda-education-society-s-ravi-s-naik-college-of-arts-and-science-goa",
       "fieldSources": {
@@ -1124,7 +1389,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0031-rosary-college-of-commerce-and-arts",
@@ -1153,7 +1426,7 @@
       "code": "deg-ga-stg-0031-rosary-college-of-commerce-and-arts",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0031-rosary-college-of-commerce-and-arts",
       "slug": "rosary-college-of-commerce-and-arts-goa",
       "fieldSources": {
@@ -1161,7 +1434,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0032-s-s-dempo-college-of-commerce-and-economics",
@@ -1190,7 +1471,7 @@
       "code": "deg-ga-stg-0032-s-s-dempo-college-of-commerce-and-economics",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0032-s-s-dempo-college-of-commerce-and-economics",
       "slug": "s-s-dempo-college-of-commerce-and-economics-goa",
       "fieldSources": {
@@ -1198,7 +1479,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0033-saraswat-vidayala-ssridara-cawlo-college-of-",
@@ -1227,7 +1516,7 @@
       "code": "deg-ga-stg-0033-saraswat-vidayala-ssridara-cawlo-college-of-",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0033-saraswat-vidayala-ssridara-cawlo-college-of-",
       "slug": "arts-science-commerce-ga-saraswat-vidayala-ssridara-cawlo-college-of-commerce-and-management-studies-goa",
       "fieldSources": {
@@ -1235,7 +1524,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0034-sateri-pisani-education-society-s-shri-gopal",
@@ -1264,7 +1561,7 @@
       "code": "deg-ga-stg-0034-sateri-pisani-education-society-s-shri-gopal",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0034-sateri-pisani-education-society-s-shri-gopal",
       "slug": "sateri-pisani-education-society-s-shri-gopal-gaonkar-memorial-goa-multi-faculty-college-south-goa",
       "fieldSources": {
@@ -1272,7 +1569,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0035-st-joseph-vaz-college",
@@ -1301,7 +1606,7 @@
       "code": "deg-ga-stg-0035-st-joseph-vaz-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0035-st-joseph-vaz-college",
       "slug": "st-joseph-vaz-college-goa",
       "fieldSources": {
@@ -1309,7 +1614,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0037-swami-vivekanand-vidyaprasarak-mandal-s-coll",
@@ -1338,7 +1651,7 @@
       "code": "deg-ga-stg-0037-swami-vivekanand-vidyaprasarak-mandal-s-coll",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0037-swami-vivekanand-vidyaprasarak-mandal-s-coll",
       "slug": "swami-vivekanand-vidyaprasarak-mandal-s-college-of-commerce-north-goa",
       "fieldSources": {
@@ -1346,7 +1659,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0038-v-m-salgaocar-college-of-law",
@@ -1375,7 +1696,7 @@
       "code": "deg-ga-stg-0038-v-m-salgaocar-college-of-law",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0038-v-m-salgaocar-college-of-law",
       "slug": "v-m-salgaocar-college-of-law-goa",
       "fieldSources": {
@@ -1383,7 +1704,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0039-v-m-salgaocar-institute-of-international-hos",
@@ -1412,7 +1741,7 @@
       "code": "deg-ga-stg-0039-v-m-salgaocar-institute-of-international-hos",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0039-v-m-salgaocar-institute-of-international-hos",
       "slug": "v-m-salgaocar-institute-of-international-hospitality-education-north-goa",
       "fieldSources": {
@@ -1420,7 +1749,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0040-vidya-prabodhini-college-of-commerce-educati",
@@ -1449,7 +1786,7 @@
       "code": "deg-ga-stg-0040-vidya-prabodhini-college-of-commerce-educati",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0040-vidya-prabodhini-college-of-commerce-educati",
       "slug": "vidya-prabodhini-college-of-commerce-education-goa",
       "fieldSources": {
@@ -1457,7 +1794,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0041-vidya-vikas-mandal-s-shree-damodar-college-o",
@@ -1486,7 +1831,7 @@
       "code": "deg-ga-stg-0041-vidya-vikas-mandal-s-shree-damodar-college-o",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0041-vidya-vikas-mandal-s-shree-damodar-college-o",
       "slug": "vidya-vikas-mandal-s-shree-damodar-college-of-commerce-and-economics-goa",
       "fieldSources": {
@@ -1494,7 +1839,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-ga-stg-0042-vikas-parishad-s-mandre-college-of-commerce-",
@@ -1523,7 +1876,7 @@
       "code": "deg-ga-stg-0042-vikas-parishad-s-mandre-college-of-commerce-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:goa:deg-ga-stg-0042-vikas-parishad-s-mandre-college-of-commerce-",
       "slug": "vikas-parishad-s-mandre-college-of-commerce-economics-and-management-goa",
       "fieldSources": {
@@ -1531,7 +1884,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

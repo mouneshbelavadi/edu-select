@@ -31,7 +31,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ubter.in",
+      "sourceName": "ubter.in",
+      "sourceUrl": "https://ubter.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-uk-02-gic-dehradun",
@@ -58,7 +63,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "uk.gov.in",
+      "sourceName": "uk.gov.in",
+      "sourceUrl": "https://uk.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-uk-03-augic-kalsi-ddn",
@@ -85,7 +95,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "uk.gov.in",
+      "sourceName": "uk.gov.in",
+      "sourceUrl": "https://uk.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-uk-04-augic-betalghat",
@@ -109,9 +124,11 @@
       "source_url": "https://augicbetalghat.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "augicbetalghat.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-uk-05-augic-masi-almora",
@@ -136,9 +153,11 @@
       "source_url": "https://augicmasi.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "augicmasi.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-uk-06-augic-lamgara",
@@ -162,9 +181,11 @@
       "source_url": "https://augiclamgara.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "augiclamgara.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-uk-07-augic-kanskhet",
@@ -190,7 +211,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "augickanskhet.ac.in",
+      "sourceName": "augickanskhet.ac.in",
+      "sourceUrl": "https://augickanskhet.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-uk-08-augic-paurikhal",
@@ -214,9 +240,11 @@
       "source_url": "https://augicpaurikhal.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "augicpaurikhal.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-uk-09-augic-didihat",
@@ -241,9 +269,11 @@
       "source_url": "https://augicdidihat.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "augicdidihat.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-uk-10-augic-dineshpur",
@@ -268,9 +298,11 @@
       "source_url": "https://pmsaulcrgicdineshpur.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "pmsaulcrgicdineshpur.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-uk-11-gic-banskhera-usn",
@@ -294,9 +326,11 @@
       "source_url": "https://pmsgmicbanskhera.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "pmsgmicbanskhera.in",
+      "verificationStatus": "verified"
     }
   ]
 }

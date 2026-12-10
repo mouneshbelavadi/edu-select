@@ -32,7 +32,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nehu.ac.in",
+      "sourceName": "nehu.ac.in",
+      "sourceUrl": "https://nehu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-ml-02-shillong-law-college",
@@ -49,7 +54,7 @@
       "entranceExam": "Institutional / Merit",
       "affiliation": "North-Eastern Hill University (NEHU)",
       "approval": "Bar Council of India (BCI)",
-      "source_url": "https://shillonglawcollege.in",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "category": "law",
       "state": "Meghalaya",
       "stateSlug": "meghalaya",
@@ -57,7 +62,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-ml-03-tura-law-college",
@@ -81,7 +91,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nehu.ac.in",
+      "sourceName": "nehu.ac.in",
+      "sourceUrl": "https://nehu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-ml-04-ustm-school-legal-studies",
@@ -108,7 +123,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ustm.ac.in",
+      "sourceName": "ustm.ac.in",
+      "sourceUrl": "https://ustm.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-ml-stg-0001-national-law-university-meghalaya",
@@ -130,8 +150,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405270315",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:44.936312+00:00",
       "fetchedAt": "2026-12-02T15:48:44.936312+00:00",
       "code": "law-ml-stg-0001-national-law-university-meghalaya",
@@ -140,9 +160,17 @@
         "LLB",
         "LLM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "law:meghalaya:law-ml-stg-0001-national-law-university-meghalaya",
-      "slug": "national-law-university-meghalaya-shillong"
+      "slug": "national-law-university-meghalaya-shillong",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     }
   ]
 }

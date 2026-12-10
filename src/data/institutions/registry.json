@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generatedAt": "2026-12-02T20:29:44.921Z",
+  "generatedAt": "2026-12-09T07:14:15.151Z",
   "totalInstitutions": 26904,
   "categories": {
     "engineering": {
@@ -198,6 +198,12 @@
           "file": "src/data/institutions/engineering/haryana.json",
           "topInstitutes": [
             {
+              "id": "rc-haryana-10",
+              "name": "BML Munjal University",
+              "city": "Gurugram",
+              "nirfRank2025": 77
+            },
+            {
               "id": "rc-haryana-1",
               "name": "NIT Kurukshetra",
               "city": "Kurukshetra",
@@ -208,12 +214,6 @@
               "name": "National Institute of Technology Kurukshetra",
               "city": "Kurukshetra",
               "nirfRank2025": 85
-            },
-            {
-              "id": "rc-haryana-2",
-              "name": "IIIT Sonepat",
-              "city": "Sonepat",
-              "nirfRank2025": null
             }
           ]
         },
@@ -542,14 +542,14 @@
               "nirfRank2025": 11
             },
             {
-              "id": "rc-rajasthan-2",
-              "name": "IIT Jodhpur",
-              "city": "Jodhpur",
-              "nirfRank2025": 27
+              "id": "eng-rj-stg-0001-birla-institute-of-technology-and-science-pi",
+              "name": "Birla Institute of Technology and Science, Pilani",
+              "city": "Pilāni",
+              "nirfRank2025": 11
             },
             {
-              "id": "eng-rj-stg-0003-indian-institute-of-technology-jodhpur",
-              "name": "Indian Institute of Technology Jodhpur",
+              "id": "rc-rajasthan-2",
+              "name": "IIT Jodhpur",
               "city": "Jodhpur",
               "nirfRank2025": 27
             }
@@ -600,10 +600,10 @@
               "nirfRank2025": 9
             },
             {
-              "id": "rc-tamil-nadu-3",
-              "name": "SRM Institute of Science & Technology",
-              "city": "Chennai",
-              "nirfRank2025": 14
+              "id": "eng-tn-stg-0003-national-institute-of-technology-tiruchirapp",
+              "name": "National Institute of Technology Tiruchirappalli",
+              "city": "Tiruchchirappalli",
+              "nirfRank2025": 9
             }
           ]
         },
@@ -620,14 +620,14 @@
               "nirfRank2025": 7
             },
             {
-              "id": "rc-telangana-2",
-              "name": "NIT Warangal",
-              "city": "Warangal",
-              "nirfRank2025": 28
+              "id": "eng-ts-stg-0001-indian-institute-of-technology-hyderabad",
+              "name": "Indian Institute of Technology Hyderabad",
+              "city": "Sangāreddi",
+              "nirfRank2025": 7
             },
             {
-              "id": "eng-ts-stg-0002-national-institute-of-technology-warangal",
-              "name": "National Institute of Technology Warangal",
+              "id": "rc-telangana-2",
+              "name": "NIT Warangal",
               "city": "Warangal",
               "nirfRank2025": 28
             }
@@ -752,6 +752,12 @@
           "file": "src/data/institutions/medical/andhra-pradesh.json",
           "topInstitutes": [
             {
+              "id": "med-ap-012-au-pharmacy",
+              "name": "Andhra University College of Pharmaceutical Sciences, Visakhapatnam",
+              "city": "Visakhapatnam",
+              "nirfRank2025": 31
+            },
+            {
               "id": "med-ap-001-aiims-mangalagiri",
               "name": "All India Institute of Medical Sciences (AIIMS), Mangalagiri",
               "city": "Mangalagiri",
@@ -761,12 +767,6 @@
               "id": "med-ap-002-andhra-medical",
               "name": "Andhra Medical College, Visakhapatnam",
               "city": "Visakhapatnam",
-              "nirfRank2025": null
-            },
-            {
-              "id": "med-ap-003-guntur-medical",
-              "name": "Guntur Medical College, Guntur",
-              "city": "Guntur",
               "nirfRank2025": null
             }
           ]
@@ -908,16 +908,16 @@
               "nirfRank2025": 21
             },
             {
-              "id": "med-gj-001-bjmc",
-              "name": "B.J. Medical College, Ahmedabad",
+              "id": "med-gj-stg-0029-the-gujarat-cancer-and-research-institute",
+              "name": "The Gujarat Cancer and Research Institute",
               "city": "Ahmedabad",
-              "nirfRank2025": null
+              "nirfRank2025": 44
             },
             {
-              "id": "med-gj-002-baroda",
-              "name": "Baroda Medical College (Faculty of Medicine, MSU Baroda)",
-              "city": "Vadodara",
-              "nirfRank2025": null
+              "id": "med-gj-007-lmcp",
+              "name": "L.M. College of Pharmacy, Ahmedabad",
+              "city": "Ahmedabad",
+              "nirfRank2025": 45
             }
           ]
         },
@@ -1217,7 +1217,7 @@
               "id": "med-od-001-aiims-bhubaneswar",
               "name": "All India Institute of Medical Sciences (AIIMS), Bhubaneswar",
               "city": "Bhubaneswar",
-              "nirfRank2025": null
+              "nirfRank2025": 14
             },
             {
               "id": "med-od-002-scb-cuttack",
@@ -2218,6 +2218,12 @@
           "file": "src/data/institutions/bba/andhra-pradesh.json",
           "topInstitutes": [
             {
+              "id": "bba-ap-010-vignans-vfstr-vadlamudi",
+              "name": "Vignan's Foundation for Science, Technology and Research (VFSTR), Vadlamudi",
+              "city": "Guntur",
+              "nirfRank2025": 80
+            },
+            {
               "id": "bba-ap-001-andhra-loyola",
               "name": "Andhra Loyola College (Autonomous), Vijayawada",
               "city": "Vijayawada",
@@ -2227,12 +2233,6 @@
               "id": "bba-ap-002-pb-siddhartha",
               "name": "Parvathaneni Brahmayya Siddhartha College of Arts and Science, Vijayawada",
               "city": "Vijayawada",
-              "nirfRank2025": null
-            },
-            {
-              "id": "bba-ap-003-govt-college-rajahmundry",
-              "name": "Government College (Autonomous), Rajahmundry",
-              "city": "Rajahmundry",
               "nirfRank2025": null
             }
           ]
@@ -2299,7 +2299,7 @@
               "id": "bba-br-001-iim-bodh-gaya-ipm",
               "name": "Indian Institute of Management (IIM) Bodh Gaya — IPM (BBA + MBA)",
               "city": "Bodh Gaya",
-              "nirfRank2025": null
+              "nirfRank2025": 31
             },
             {
               "id": "bba-br-002-lnmi-patna-bba",
@@ -2374,21 +2374,21 @@
           "file": "src/data/institutions/bba/gujarat.json",
           "topInstitutes": [
             {
-              "id": "bba-gj-001-nirma",
-              "name": "Institute of Management, Nirma University (Integrated BBA-MBA)",
+              "id": "bba-gj-stg-0235-indian-institute-of-management-ahmedabad",
+              "name": "Indian Institute of Management Ahmedabad",
               "city": "Ahmedabad",
-              "nirfRank2025": null
-            },
-            {
-              "id": "bba-gj-002-msubaroda",
-              "name": "The Maharaja Sayajirao University of Baroda (BBA Programme)",
-              "city": "Vadodara",
-              "nirfRank2025": null
+              "nirfRank2025": 1
             },
             {
               "id": "bba-gj-003-pdeu",
               "name": "Pandit Deendayal Energy University (PDEU - School of Liberal Studies)",
               "city": "Gandhinagar",
+              "nirfRank2025": 98
+            },
+            {
+              "id": "bba-gj-001-nirma",
+              "name": "Institute of Management, Nirma University (Integrated BBA-MBA)",
+              "city": "Ahmedabad",
               "nirfRank2025": null
             }
           ]
@@ -2455,7 +2455,7 @@
               "id": "bba-jh-001-iim-ranchi-ipm",
               "name": "Indian Institute of Management (IIM) Ranchi — IPM (BBA + MBA)",
               "city": "Ranchi",
-              "nirfRank2025": null
+              "nirfRank2025": 18
             },
             {
               "id": "bba-jh-002-bit-mesra-bba",
@@ -2504,6 +2504,12 @@
           "file": "src/data/institutions/bba/kerala.json",
           "topInstitutes": [
             {
+              "id": "bba-kl-stg-0057-indian-institute-of-management-kozhikode",
+              "name": "Indian Institute of Management Kozhikode",
+              "city": "Kozhikode",
+              "nirfRank2025": 3
+            },
+            {
               "id": "bba-kl-001-rajagiri",
               "name": "Rajagiri College of Social Sciences (Autonomous), Kalamassery",
               "city": "Kochi",
@@ -2512,12 +2518,6 @@
             {
               "id": "bba-kl-002-teresas",
               "name": "St. Teresa's College (Autonomous), Ernakulam",
-              "city": "Kochi",
-              "nirfRank2025": null
-            },
-            {
-              "id": "bba-kl-003-sh",
-              "name": "Sacred Heart College (Autonomous), Thevara",
               "city": "Kochi",
               "nirfRank2025": null
             }
@@ -2556,21 +2556,21 @@
           "file": "src/data/institutions/bba/maharashtra.json",
           "topInstitutes": [
             {
+              "id": "bba-mh-stg-0684-indian-institute-of-management-mumbai",
+              "name": "Indian Institute of Management Mumbai",
+              "city": "Mumbai",
+              "nirfRank2025": 6
+            },
+            {
+              "id": "bba-mh-stg-0409-prin-l-n-welingkar-institute-of-management-d",
+              "name": "Prin. L. N. Welingkar Institute of Management Development & Research",
+              "city": "Mumbai",
+              "nirfRank2025": 75
+            },
+            {
               "id": "bba-mh-001-scms",
               "name": "Symbiosis Centre for Management Studies (SCMS), Pune",
               "city": "Pune",
-              "nirfRank2025": null
-            },
-            {
-              "id": "bba-mh-002-nmims",
-              "name": "NMIMS Anil Surendra Modi School of Commerce (ASMSOC), Mumbai",
-              "city": "Mumbai",
-              "nirfRank2025": null
-            },
-            {
-              "id": "bba-mh-003-hr",
-              "name": "H.R. College of Commerce and Economics, Mumbai",
-              "city": "Mumbai",
               "nirfRank2025": null
             }
           ]
@@ -2599,7 +2599,7 @@
               "id": "bba-ml-01-iim-shillong-ipm",
               "name": "Indian Institute of Management (IIM) Shillong",
               "city": "Shillong",
-              "nirfRank2025": null
+              "nirfRank2025": 38
             },
             {
               "id": "bba-ml-02-st-anthonys-shillong",
@@ -2720,20 +2720,20 @@
           "file": "src/data/institutions/bba/rajasthan.json",
           "topInstitutes": [
             {
+              "id": "bba-rj-03-muj-jaipur",
+              "name": "Manipal University Jaipur (MUJ)",
+              "city": "Jaipur",
+              "nirfRank2025": 58
+            },
+            {
               "id": "bba-rj-01-banasthali-vidyapith",
               "name": "Banasthali Vidyapith",
               "city": "Banasthali",
-              "nirfRank2025": null
+              "nirfRank2025": 71
             },
             {
               "id": "bba-rj-02-st-xaviers-jaipur",
               "name": "St. Xavier's College, Jaipur",
-              "city": "Jaipur",
-              "nirfRank2025": null
-            },
-            {
-              "id": "bba-rj-03-muj-jaipur",
-              "name": "Manipal University Jaipur (MUJ)",
               "city": "Jaipur",
               "nirfRank2025": null
             }
@@ -2772,22 +2772,22 @@
           "file": "src/data/institutions/bba/tamil-nadu.json",
           "topInstitutes": [
             {
-              "id": "bba-tn-001-loyola-chennai",
-              "name": "Loyola College (Autonomous), Chennai",
+              "id": "bba-tn-028-srmist-kattankulathur-bba",
+              "name": "SRM Institute of Science and Technology (SRMIST), Kattankulathur",
               "city": "Chennai",
-              "nirfRank2025": null
+              "nirfRank2025": 14
             },
             {
-              "id": "bba-tn-002-mcc-chennai",
-              "name": "Madras Christian College (MCC), Tambaram, Chennai",
+              "id": "bba-tn-032-sathyabama-chennai-bba",
+              "name": "Sathyabama Institute of Science and Technology, Chennai",
               "city": "Chennai",
-              "nirfRank2025": null
+              "nirfRank2025": 67
             },
             {
-              "id": "bba-tn-003-psg-cas-coimbatore",
-              "name": "PSG College of Arts and Science (PSGCAS), Coimbatore",
-              "city": "Coimbatore",
-              "nirfRank2025": null
+              "id": "bba-tn-stg-0216-thiagarajar-school-of-management",
+              "name": "Thiagarajar School of Management",
+              "city": "Madurai",
+              "nirfRank2025": 80
             }
           ]
         },
@@ -2844,22 +2844,22 @@
           "file": "src/data/institutions/bba/uttar-pradesh.json",
           "topInstitutes": [
             {
-              "id": "bba-up-01-lu-lucknow",
-              "name": "University of Lucknow - Department of Business Administration",
+              "id": "bba-up-stg-0858-indian-institute-of-management-lucknow",
+              "name": "Indian Institute of Management Lucknow",
               "city": "Lucknow",
-              "nirfRank2025": null
+              "nirfRank2025": 5
             },
             {
-              "id": "bba-up-02-npgc-lucknow",
-              "name": "National Post Graduate College (NPGC), Lucknow",
-              "city": "Lucknow",
-              "nirfRank2025": null
+              "id": "bba-up-stg-0859-institute-of-management-technology",
+              "name": "Institute of Management Technology",
+              "city": "Ghaziabad",
+              "nirfRank2025": 30
             },
             {
-              "id": "bba-up-03-amity-noida",
-              "name": "Amity University, Noida",
-              "city": "Noida",
-              "nirfRank2025": null
+              "id": "bba-up-05-jaipuria-lucknow",
+              "name": "Jaipuria Institute of Management, Lucknow",
+              "city": "Lucknow",
+              "nirfRank2025": 67
             }
           ]
         },
@@ -2896,6 +2896,12 @@
           "file": "src/data/institutions/bba/west-bengal.json",
           "topInstitutes": [
             {
+              "id": "bba-wb-stg-0034-indian-institute-of-management-calcutta",
+              "name": "Indian Institute of Management Calcutta",
+              "city": "Kolkata",
+              "nirfRank2025": 7
+            },
+            {
               "id": "bba-wb-001-st-xaviers-kolkata-bba",
               "name": "St. Xavier's College (Autonomous), Kolkata",
               "city": "Kolkata",
@@ -2904,12 +2910,6 @@
             {
               "id": "bba-wb-002-bhawanipur-kolkata-bba",
               "name": "The Bhawanipur Education Society College, Kolkata",
-              "city": "Kolkata",
-              "nirfRank2025": null
-            },
-            {
-              "id": "bba-wb-003-jd-birla-kolkata-bba",
-              "name": "J. D. Birla Institute (Management Department), Kolkata",
               "city": "Kolkata",
               "nirfRank2025": null
             }
@@ -3135,7 +3135,7 @@
               "id": "mba-hp-01-iim-sirmaur",
               "name": "Indian Institute of Management (IIM) Sirmaur",
               "city": "Paonta Sahib",
-              "nirfRank2025": null
+              "nirfRank2025": 51
             },
             {
               "id": "mba-hp-02-hpubs-shimla",
@@ -3158,16 +3158,16 @@
           "file": "src/data/institutions/mba/jharkhand.json",
           "topInstitutes": [
             {
+              "id": "mba-jh-001-xlri-jamshedpur",
+              "name": "XLRI — Xavier School of Management, Jamshedpur",
+              "city": "Jamshedpur",
+              "nirfRank2025": 10
+            },
+            {
               "id": "mba-jh-002-iim-ranchi-mba",
               "name": "Indian Institute of Management (IIM) Ranchi",
               "city": "Ranchi",
               "nirfRank2025": 18
-            },
-            {
-              "id": "mba-jh-001-xlri-jamshedpur",
-              "name": "XLRI — Xavier School of Management, Jamshedpur",
-              "city": "Jamshedpur",
-              "nirfRank2025": null
             },
             {
               "id": "mba-jh-003-xiss-ranchi",
@@ -3645,19 +3645,19 @@
               "id": "arch-ap-001-spa-vijayawada",
               "name": "School of Planning and Architecture (SPA), Vijayawada",
               "city": "Vijayawada",
-              "nirfRank2025": null
+              "nirfRank2025": 19
             },
             {
-              "id": "arch-ap-002-auce-arch",
-              "name": "Andhra University College of Engineering (Department of Architecture), Visakhapatnam",
-              "city": "Visakhapatnam",
-              "nirfRank2025": null
+              "id": "arch-ap-009-maestro-vijayawada",
+              "name": "Maestro School of Planning and Architecture, Vijayawada",
+              "city": "Vijayawada",
+              "nirfRank2025": 19
             },
             {
-              "id": "arch-ap-003-anu-arch",
-              "name": "ANU College of Architecture and Planning, Acharya Nagarjuna University, Guntur",
-              "city": "Guntur",
-              "nirfRank2025": null
+              "id": "arch-ap-011-vaishnavi-vijayawada",
+              "name": "Vaishnavi School of Architecture and Planning, Vijayawada",
+              "city": "Vijayawada",
+              "nirfRank2025": 19
             }
           ]
         },
@@ -3793,6 +3793,12 @@
           "file": "src/data/institutions/architecture/haryana.json",
           "topInstitutes": [
             {
+              "id": "arch-hr-stg-0059-national-institute-of-technology-kurukshetra",
+              "name": "National Institute of Technology Kurukshetra National Institute of Technology",
+              "city": "Kurukshetra",
+              "nirfRank2025": 85
+            },
+            {
               "id": "arch-hr-01-dcrust-murthal",
               "name": "Deenbandhu Chhotu Ram University of Science & Technology (DCRUST), Murthal",
               "city": "Sonipat",
@@ -3802,12 +3808,6 @@
               "id": "arch-hr-02-supva-rohtak",
               "name": "Dada Lakhmi Chand State University of Performing and Visual Arts (DLC SUPVA), Rohtak",
               "city": "Rohtak",
-              "nirfRank2025": null
-            },
-            {
-              "id": "arch-hr-03-sushant-gurugram",
-              "name": "Sushant School of Art & Architecture, Sushant University, Gurugram",
-              "city": "Gurugram",
               "nirfRank2025": null
             }
           ]
@@ -3917,16 +3917,16 @@
           "file": "src/data/institutions/architecture/madhya-pradesh.json",
           "topInstitutes": [
             {
+              "id": "arch-mp-01-spa-bhopal",
+              "name": "School of Planning and Architecture (SPA), Bhopal",
+              "city": "Bhopal",
+              "nirfRank2025": 11
+            },
+            {
               "id": "arch-mp-02-manit-bhopal",
               "name": "Maulana Azad National Institute of Technology (MANIT), Bhopal",
               "city": "Bhopal",
               "nirfRank2025": 17
-            },
-            {
-              "id": "arch-mp-01-spa-bhopal",
-              "name": "School of Planning and Architecture (SPA), Bhopal",
-              "city": "Bhopal",
-              "nirfRank2025": null
             },
             {
               "id": "arch-mp-03-mits-gwalior",
@@ -4174,6 +4174,12 @@
           "file": "src/data/institutions/architecture/uttar-pradesh.json",
           "topInstitutes": [
             {
+              "id": "arch-up-07-mmmut-gorakhpur",
+              "name": "Madan Mohan Malaviya University of Technology (MMMUT), Gorakhpur",
+              "city": "Gorakhpur",
+              "nirfRank2025": 60
+            },
+            {
               "id": "arch-up-01-iit-bhu-varanasi",
               "name": "IIT (BHU) Varanasi - Department of Architecture, Planning and Design",
               "city": "Varanasi",
@@ -4183,12 +4189,6 @@
               "id": "arch-up-02-foap-aktu-lucknow",
               "name": "Faculty of Architecture and Planning (FOAP), AKTU Lucknow",
               "city": "Lucknow",
-              "nirfRank2025": null
-            },
-            {
-              "id": "arch-up-03-zhcet-amu-aligarh",
-              "name": "Zakir Husain College of Engineering & Technology, AMU Aligarh",
-              "city": "Aligarh",
               "nirfRank2025": null
             }
           ]
@@ -4260,6 +4260,12 @@
           "file": "src/data/institutions/agriculture-veterinary/andhra-pradesh.json",
           "topInstitutes": [
             {
+              "id": "agri-ap-ext-009-acharya-n-g-ranga-agricultural-university",
+              "name": "Acharya N.G. Ranga Agricultural University (ANGRAU), Lam",
+              "city": "Guntur",
+              "nirfRank2025": 31
+            },
+            {
               "id": "agri-ap-001-angrau-bapatla",
               "name": "Agricultural College, Bapatla (ANGRAU)",
               "city": "Bapatla",
@@ -4269,12 +4275,6 @@
               "id": "agri-ap-002-angrau-tirupati",
               "name": "S.V. Agricultural College, Tirupati (ANGRAU)",
               "city": "Tirupati",
-              "nirfRank2025": null
-            },
-            {
-              "id": "agri-ap-003-angrau-naira",
-              "name": "Agricultural College, Naira (ANGRAU)",
-              "city": "Srikakulam",
               "nirfRank2025": null
             }
           ]
@@ -4972,6 +4972,12 @@
           "file": "src/data/institutions/arts-science-commerce/andhra-pradesh.json",
           "topInstitutes": [
             {
+              "id": "deg-ap-stg-0013-a-u-college-of-engineering",
+              "name": "A.U. College of Engineering",
+              "city": "Visakhapatnam",
+              "nirfRank2025": 88
+            },
+            {
               "id": "deg-ap-001-andhra-loyola",
               "name": "Andhra Loyola College (Autonomous), Vijayawada",
               "city": "Vijayawada",
@@ -4981,12 +4987,6 @@
               "id": "deg-ap-002-pb-siddhartha",
               "name": "Parvathaneni Brahmayya Siddhartha College of Arts and Science, Vijayawada",
               "city": "Vijayawada",
-              "nirfRank2025": null
-            },
-            {
-              "id": "deg-ap-003-govt-college-rajahmundry",
-              "name": "Government College (Autonomous), Rajahmundry",
-              "city": "Rajahmundry",
               "nirfRank2025": null
             }
           ]
@@ -5310,6 +5310,12 @@
           "file": "src/data/institutions/arts-science-commerce/maharashtra.json",
           "topInstitutes": [
             {
+              "id": "deg-mh-stg-1001-prin-l-n-welingkar-institute-of-management-d",
+              "name": "Prin. L. N. Welingkar Institute of Management Development & Research",
+              "city": "Mumbai",
+              "nirfRank2025": 75
+            },
+            {
               "id": "asc-mh-001-xaviers",
               "name": "St. Xavier's College (Autonomous), Mumbai",
               "city": "Mumbai",
@@ -5319,12 +5325,6 @@
               "id": "asc-mh-002-fergusson",
               "name": "Fergusson College (Autonomous), Pune",
               "city": "Pune",
-              "nirfRank2025": null
-            },
-            {
-              "id": "asc-mh-003-elphinstone",
-              "name": "Elphinstone College (Dr. Homi Bhabha State University), Mumbai",
-              "city": "Mumbai",
               "nirfRank2025": null
             }
           ]
@@ -5544,22 +5544,22 @@
           "file": "src/data/institutions/arts-science-commerce/tamil-nadu.json",
           "topInstitutes": [
             {
-              "id": "deg-tn-001-loyola-chennai",
-              "name": "Loyola College (Autonomous), Chennai",
-              "city": "Chennai",
-              "nirfRank2025": null
+              "id": "deg-tn-stg-0713-sri-sivasubramaniya-nadar-college-of-enginee",
+              "name": "Sri Sivasubramaniya Nadar College of Engineering",
+              "city": null,
+              "nirfRank2025": 47
             },
             {
-              "id": "deg-tn-002-mcc-chennai",
-              "name": "Madras Christian College (MCC), Tambaram, Chennai",
-              "city": "Chennai",
-              "nirfRank2025": null
+              "id": "deg-tn-stg-0495-p-s-g-college-of-technology",
+              "name": "P.S.G. College of Technology",
+              "city": "Coimbatore",
+              "nirfRank2025": 67
             },
             {
-              "id": "deg-tn-003-presidency-chennai",
-              "name": "Presidency College (Autonomous), Chennai",
-              "city": "Chennai",
-              "nirfRank2025": null
+              "id": "deg-tn-stg-0804-thiagarajar-school-of-management",
+              "name": "Thiagarajar School of Management",
+              "city": "Madurai",
+              "nirfRank2025": 80
             }
           ]
         },
@@ -5622,6 +5622,12 @@
           "file": "src/data/institutions/arts-science-commerce/uttar-pradesh.json",
           "topInstitutes": [
             {
+              "id": "deg-up-stg-1159-jaipuria-institute-of-management",
+              "name": "Jaipuria Institute of Management",
+              "city": null,
+              "nirfRank2025": 41
+            },
+            {
               "id": "deg-up-01-bhu-varanasi",
               "name": "Banaras Hindu University (BHU), Varanasi",
               "city": "Varanasi",
@@ -5631,12 +5637,6 @@
               "id": "deg-up-02-allahabad-university",
               "name": "University of Allahabad, Prayagraj",
               "city": "Prayagraj",
-              "nirfRank2025": null
-            },
-            {
-              "id": "deg-up-03-lucknow-university",
-              "name": "University of Lucknow, Lucknow",
-              "city": "Lucknow",
               "nirfRank2025": null
             }
           ]
@@ -6585,7 +6585,7 @@
               "id": "law-gj-001-gnlu",
               "name": "Gujarat National Law University (GNLU), Gandhinagar",
               "city": "Gandhinagar",
-              "nirfRank2025": null
+              "nirfRank2025": 5
             },
             {
               "id": "law-gj-002-ilnu",
@@ -6637,7 +6637,7 @@
               "id": "law-hp-01-hpnlu-shimla",
               "name": "Himachal Pradesh National Law University (HPNLU), Shimla",
               "city": "Shimla",
-              "nirfRank2025": null
+              "nirfRank2025": 34
             },
             {
               "id": "law-hp-02-hpu-law-shimla",

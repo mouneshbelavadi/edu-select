@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nehu.ac.in",
+      "sourceName": "nehu.ac.in",
+      "sourceUrl": "https://nehu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-ml-02-caup-tura",
@@ -60,7 +65,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "megeducation.gov.in",
+      "sourceName": "megeducation.gov.in",
+      "sourceUrl": "https://megeducation.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-ml-stg-0201-department-of-architectureschool-of-technolo",
@@ -94,9 +104,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:meghalaya:arch-ml-stg-0201-department-of-architectureschool-of-technolo",
-      "slug": "department-of-architectureschool-of-technology-north-eastern-hill-university-shillong"
+      "slug": "department-of-architectureschool-of-technology-north-eastern-hill-university-shillong",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

@@ -49,3 +49,5 @@ LOOM_WALKTHROUGH_SCRIPT.md
 .agents/
 skills-lock.json
 raw-data/
+__pycache__/
+*.pyc

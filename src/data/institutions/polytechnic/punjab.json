@@ -37,7 +37,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tpc.ac.in",
+      "sourceName": "tpc.ac.in",
+      "sourceUrl": "https://www.tpc.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-pb-02-gpcg-patiala",
@@ -65,9 +70,11 @@
       "source_url": "https://www.punjabteched.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "punjabteched.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-pb-03-gndp-ludhiana",
@@ -97,9 +104,11 @@
       "source_url": "https://gndpoly.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gndpoly.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-pb-04-gpc-amritsar",
@@ -129,7 +138,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpcamritsar.edu.in",
+      "sourceName": "gpcamritsar.edu.in",
+      "sourceUrl": "https://gpcamritsar.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-pb-05-maibhago-gpcg-asr",
@@ -156,9 +170,11 @@
       "source_url": "https://gpcgasr.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gpcgasr.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-pb-06-ptjrgpc-hoshiarpur",
@@ -187,9 +203,11 @@
       "source_url": "https://www.ptjrgph.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "ptjrgph.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-pb-07-gpc-mohali",
@@ -219,9 +237,11 @@
       "source_url": "https://gpckhunimajramohali.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gpckhunimajramohali.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-pb-08-gpcg-jalandhar",
@@ -248,9 +268,11 @@
       "source_url": "https://www.punjabteched.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "punjabteched.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-pb-09-gpc-bathinda",
@@ -278,9 +300,11 @@
       "source_url": "https://www.punjabteched.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "punjabteched.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-pb-stg-0001-indian-institute-of-technology-ropar",
@@ -303,15 +327,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q1814795",
+      "sourceUrl": "https://www.wikidata.org/entity/Q1814795",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-pb-stg-0001-indian-institute-of-technology-ropar",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:punjab:poly-pb-stg-0001-indian-institute-of-technology-ropar",
-      "slug": "indian-institute-of-technology-ropar-rupnagar-district"
+      "slug": "indian-institute-of-technology-ropar-rupnagar-district",
+      "source_url": "https://www.wikidata.org/entity/Q1814795",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-pb-stg-0002-dr-b-r-ambedkar-national-institute-of-techno",
@@ -334,15 +365,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q12430577",
+      "sourceUrl": "https://www.wikidata.org/entity/Q12430577",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-pb-stg-0002-dr-b-r-ambedkar-national-institute-of-techno",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:punjab:poly-pb-stg-0002-dr-b-r-ambedkar-national-institute-of-techno",
-      "slug": "dr-b-r-ambedkar-national-institute-of-technology-jalandhar-jalandhar-district"
+      "slug": "dr-b-r-ambedkar-national-institute-of-technology-jalandhar-jalandhar-district",
+      "source_url": "https://www.wikidata.org/entity/Q12430577",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-pb-stg-0003-rayat-college-of-polytechnic",
@@ -364,16 +402,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405279336",
+      "source": "rgi.ac.in",
+      "sourceUrl": "https://rgi.ac.in/rayat-college-of-polytechnic/",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-pb-stg-0003-rayat-college-of-polytechnic",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:punjab:poly-pb-stg-0003-rayat-college-of-polytechnic",
-      "slug": "rayat-college-of-polytechnic-ropar"
+      "slug": "rayat-college-of-polytechnic-ropar",
+      "sourceName": "rgi.ac.in",
+      "source_url": "https://rgi.ac.in/rayat-college-of-polytechnic/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

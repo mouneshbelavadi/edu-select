@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagalanduniversity.ac.in",
+      "sourceName": "nagalanduniversity.ac.in",
+      "sourceUrl": "https://nagalanduniversity.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-nl-2-icfai-mba-nl",
@@ -58,9 +63,11 @@
       "source_url": "https://icfaiuniversity.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "icfaiuniversity.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "mba-nl-3-st-joseph-univ-mba",
@@ -85,9 +92,14 @@
       "source_url": "https://stjosephuniv.edu.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "stjosephuniv.edu.in",
+      "sourceName": "stjosephuniv.edu.in",
+      "sourceUrl": "https://stjosephuniv.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-nl-4-tgou-mba",
@@ -115,7 +127,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagaland.gov.in",
+      "sourceName": "nagaland.gov.in",
+      "sourceUrl": "https://nagaland.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

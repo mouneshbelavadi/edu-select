@@ -34,7 +34,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aau.ac.in",
+      "sourceName": "aau.ac.in",
+      "sourceUrl": "https://aau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-02-aau-covsc-khanapara",
@@ -62,7 +67,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aau.ac.in",
+      "sourceName": "aau.ac.in",
+      "sourceUrl": "https://aau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-03-bnca-biswanath",
@@ -89,7 +99,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aau.ac.in",
+      "sourceName": "aau.ac.in",
+      "sourceUrl": "https://aau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-04-scsca-dhubri",
@@ -115,7 +130,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aau.ac.in",
+      "sourceName": "aau.ac.in",
+      "sourceUrl": "https://aau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-05-chfsr-nalbari",
@@ -141,7 +161,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aau.ac.in",
+      "sourceName": "aau.ac.in",
+      "sourceUrl": "https://aau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-06-cos-titabor",
@@ -167,7 +192,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aau.ac.in",
+      "sourceName": "aau.ac.in",
+      "sourceUrl": "https://aau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-07-cocs-jorhat",
@@ -195,7 +225,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aau.ac.in",
+      "sourceName": "aau.ac.in",
+      "sourceUrl": "https://aau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-08-lakhimpur-covsc",
@@ -213,15 +248,20 @@
       ],
       "affiliation": "Assam Agricultural University / Assam Veterinary and Fishery University",
       "approval": "VCI",
-      "source_url": "https://aau.ac.in",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
       "category": "agriculture-veterinary",
       "state": "Assam",
       "stateSlug": "assam",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "VCI recognized colleges",
+      "sourceName": "VCI recognized colleges",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-09-cof-raha",
@@ -248,7 +288,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aau.ac.in",
+      "sourceName": "aau.ac.in",
+      "sourceUrl": "https://aau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-10-neriwalm-tezpur",
@@ -275,7 +320,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "neriwalm.gov.in",
+      "sourceName": "neriwalm.gov.in",
+      "sourceUrl": "https://neriwalm.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-stg-0001-assam-agricultural-university",
@@ -297,8 +347,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Assam_Agricultural_University",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:51:26.423580+00:00",
       "fetchedAt": "2026-12-02T15:51:26.423580+00:00",
       "code": "agri-as-stg-0001-assam-agricultural-university",
@@ -309,9 +359,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "agriculture-veterinary:assam:agri-as-stg-0001-assam-agricultural-university",
-      "slug": "assam-agricultural-university-assam"
+      "slug": "assam-agricultural-university-assam",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agri-as-stg-0002-assam-veterinary-and-fishery-university",
@@ -333,8 +391,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Assam_Veterinary_and_Fishery_University",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:51:26.423580+00:00",
       "fetchedAt": "2026-12-02T15:51:26.423580+00:00",
       "code": "agri-as-stg-0002-assam-veterinary-and-fishery-university",
@@ -345,9 +403,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "agriculture-veterinary:assam:agri-as-stg-0002-assam-veterinary-and-fishery-university",
-      "slug": "assam-veterinary-and-fishery-university-assam"
+      "slug": "assam-veterinary-and-fishery-university-assam",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-a91e61adc230f87699",
@@ -377,7 +443,7 @@
       "stateSlug": "assam",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-a91e61adc230f87699",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -391,7 +457,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:assam:agriculture-veterinary-official-a91e61adc230f87699",
-      "slug": "college-of-veterinary-science-guwahati-as"
+      "slug": "college-of-veterinary-science-guwahati-as",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

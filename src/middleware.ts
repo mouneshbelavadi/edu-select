@@ -52,7 +52,5 @@ export const config = {
     '/_next/image',
     '/',
     '/states/:path*',
-    '/cost-calculator',
-    '/documents',
   ],
 };

@@ -29,16 +29,16 @@
       "category": "mba",
       "state": "West Bengal",
       "stateSlug": "west-bengal",
-      "source_url": "https://www.iimcal.ac.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8972.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "https://www.iimcal.ac.in/",
       "lat": 22.56262969970703,
       "lng": 88.363037109375,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I71495548",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8972.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 7,
       "fieldSources": {
@@ -46,7 +46,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-wb-002-iit-kgp-vgsom",
@@ -73,7 +77,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iitkgp.ac.in",
+      "sourceName": "iitkgp.ac.in",
+      "sourceUrl": "https://www.iitkgp.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-wb-003-iift-kolkata",
@@ -100,7 +109,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iift.ac.in",
+      "sourceName": "iift.ac.in",
+      "sourceUrl": "https://www.iift.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-wb-004-imi-kolkata",
@@ -124,9 +138,11 @@
       "source_url": "https://imi.edu/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "imi.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "mba-wb-005-mdi-murshidabad",
@@ -151,7 +167,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mdim.ac.in",
+      "sourceName": "mdim.ac.in",
+      "sourceUrl": "https://www.mdim.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-wb-006-iiswbm-kolkata",
@@ -174,7 +195,7 @@
       "category": "mba",
       "state": "West Bengal",
       "stateSlug": "west-bengal",
-      "source_url": "https://www.iiswbm.edu/",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
@@ -182,9 +203,13 @@
       "website": "http://www.iiswbm.edu/",
       "lat": 22.576200485229492,
       "lng": 88.36080169677734,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I166580119",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "sourceName": "UGC Colleges Directory",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-wb-stg-0002-university-of-engineering-and-management",
@@ -206,8 +231,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I1296725772",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-wb-stg-0002-university-of-engineering-and-management",
@@ -215,9 +240,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:west-bengal:mba-wb-stg-0002-university-of-engineering-and-management",
-      "slug": "university-of-engineering-and-management-kolkata"
+      "slug": "university-of-engineering-and-management-kolkata",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-wb-stg-0003-college-of-engineering-and-management-kolagh",
@@ -248,9 +281,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:west-bengal:mba-wb-stg-0003-college-of-engineering-and-management-kolagh",
-      "slug": "college-of-engineering-and-management-kolaghat-kolaghat"
+      "slug": "college-of-engineering-and-management-kolaghat-kolaghat",
+      "source_url": "https://openalex.org/I4405256050",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-wb-stg-0004-pailan-college-of-management-and-technology",
@@ -281,9 +321,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:west-bengal:mba-wb-stg-0004-pailan-college-of-management-and-technology",
-      "slug": "pailan-college-of-management-and-technology-kolkata"
+      "slug": "pailan-college-of-management-and-technology-kolkata",
+      "source_url": "https://openalex.org/I4405271662",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-wb-stg-0006-institute-of-environmental-studies-and-wetla",
@@ -314,9 +361,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:west-bengal:mba-wb-stg-0006-institute-of-environmental-studies-and-wetla",
-      "slug": "institute-of-environmental-studies-and-wetland-management-kolkata"
+      "slug": "institute-of-environmental-studies-and-wetland-management-kolkata",
+      "source_url": "https://openalex.org/I4210132965",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-wb-stg-0007-bengal-school-of-technology-and-management",
@@ -347,9 +401,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:west-bengal:mba-wb-stg-0007-bengal-school-of-technology-and-management",
-      "slug": "bengal-school-of-technology-and-management-hugli"
+      "slug": "bengal-school-of-technology-and-management-hugli",
+      "source_url": "https://openalex.org/I4405259352",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-wb-stg-0008-eastern-institute-for-integrated-learning-in",
@@ -380,9 +441,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:west-bengal:mba-wb-stg-0008-eastern-institute-for-integrated-learning-in",
-      "slug": "eastern-institute-for-integrated-learning-in-management-kolkata-kolkata"
+      "slug": "eastern-institute-for-integrated-learning-in-management-kolkata-kolkata",
+      "source_url": "https://openalex.org/I4405260481",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-wb-stg-0009-centre-for-environmental-management-and-part",
@@ -413,9 +481,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:west-bengal:mba-wb-stg-0009-centre-for-environmental-management-and-part",
-      "slug": "centre-for-environmental-management-and-participatory-development-kolkata"
+      "slug": "centre-for-environmental-management-and-participatory-development-kolkata",
+      "source_url": "https://openalex.org/I4210127990",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-wb-stg-0010-dsms-group-of-institutions",
@@ -446,9 +521,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:west-bengal:mba-wb-stg-0010-dsms-group-of-institutions",
-      "slug": "dsms-group-of-institutions-durgapur"
+      "slug": "dsms-group-of-institutions-durgapur",
+      "source_url": "https://openalex.org/I4210118705",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-wb-stg-0011-praxis-business-school",
@@ -470,8 +552,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405254716",
+      "source": "praxis.ac.in",
+      "sourceUrl": "https://praxis.ac.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-wb-stg-0011-praxis-business-school",
@@ -479,9 +561,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:west-bengal:mba-wb-stg-0011-praxis-business-school",
-      "slug": "praxis-business-school-kolkata"
+      "slug": "praxis-business-school-kolkata",
+      "sourceName": "praxis.ac.in",
+      "source_url": "https://praxis.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

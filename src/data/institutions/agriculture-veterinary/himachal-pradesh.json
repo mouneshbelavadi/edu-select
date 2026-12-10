@@ -31,14 +31,18 @@
       "category": "agriculture-veterinary",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "source_url": "https://www.hillagric.ac.in",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
-      "source": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Chaudhary_Sarwan_Kumar_Himachal_Pradesh_Krishi_Vishvavidyalaya",
-      "lastVerified": "2026-12-02T15:51:26.423580+00:00"
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "lastVerified": "2026-12-02T15:51:26.423580+00:00",
+      "sourceName": "UGC Recognized Universities Directory",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agri-hp-02-yspuhf-nauni",
@@ -69,9 +73,13 @@
       "confidence": "official",
       "status": "verified",
       "website": "https://www.yspuniversity.ac.in",
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I211055903",
-      "lastVerified": "2026-12-02T15:51:26.423580+00:00"
+      "source": "uhf.ac.in",
+      "sourceUrl": "https://www.uhf.ac.in",
+      "lastVerified": "2026-12-02T15:51:26.423580+00:00",
+      "sourceName": "uhf.ac.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agri-hp-03-eternal-agri",
@@ -98,7 +106,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eternaluniversity.edu.in",
+      "sourceName": "eternaluniversity.edu.in",
+      "sourceUrl": "https://www.eternaluniversity.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-d69290afe6a915601a",
@@ -128,7 +141,7 @@
       "stateSlug": "himachal-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.413Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-d69290afe6a915601a",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -142,7 +155,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:himachal-pradesh:agriculture-veterinary-official-d69290afe6a915601a",
-      "slug": "school-of-veterinary-sciences-chailchowk-tehsil-chachyot-district-mandi-himachal-pradesh-hp"
+      "slug": "school-of-veterinary-sciences-chailchowk-tehsil-chachyot-district-mandi-himachal-pradesh-hp",
+      "sourceName": "VCI provisionally recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-8efb7029971e7b5915",
@@ -172,7 +193,7 @@
       "stateSlug": "himachal-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-8efb7029971e7b5915",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -186,7 +207,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:himachal-pradesh:agriculture-veterinary-official-8efb7029971e7b5915",
-      "slug": "dr-g-c-negi-college-of-veterinary-and-animal-sciences-palampur-hp"
+      "slug": "dr-g-c-negi-college-of-veterinary-and-animal-sciences-palampur-hp",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

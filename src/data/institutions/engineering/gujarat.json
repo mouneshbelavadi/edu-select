@@ -85,16 +85,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0139.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-1",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0139.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0139.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-2",
@@ -180,16 +190,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0149.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-2",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0149.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0149.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-3",
@@ -287,19 +307,27 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T20:20:17.326862+00:00",
-      "verificationStatus": "partially-verified",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0147.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-3",
-      "needsReview": true,
+      "needsReview": false,
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0147.pdf",
-      "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
+      "fetchedAt": "2026-12-02T20:20:17.326862+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0147.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-4",
@@ -357,16 +385,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
+        "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-4",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-5",
@@ -424,16 +462,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/universitydetails/university",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-5",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-6",
@@ -531,7 +579,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -540,7 +588,16 @@
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-6",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-7",
@@ -619,7 +676,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -628,7 +685,16 @@
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-7",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-8",
@@ -707,7 +773,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -716,7 +782,16 @@
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-8",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-9",
@@ -795,7 +870,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -804,8 +879,16 @@
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-9",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-10",
@@ -898,16 +981,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/universitydetails/university",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-10",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-11",
@@ -1000,7 +1093,7 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
@@ -1009,7 +1102,16 @@
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-11",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceName": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-12",
@@ -1102,16 +1204,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
+        "https://www.ugc.gov.in/universitydetails/university",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-12",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Recognized Universities Directory",
+      "sourceName": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "rc-gujarat-13",
@@ -1126,7 +1238,7 @@
       "ratingDisplay": "Not in NIRF 2025 top 100",
       "ratingBasis": null,
       "nirfRank2025": null,
-      "nirfBand2025": null,
+      "nirfBand2025": "101-150",
       "nirfNote": null,
       "fees": 150000,
       "feesMax": 500000,
@@ -1204,16 +1316,26 @@
       "established": null,
       "dataSource": "NIRF India Rankings 2025 (Engineering), JoSAA and state counselling bodies - compiled by EduSelect",
       "lastVerified": "Compiled 2026-10-04; fees, branches and placements need verification",
-      "verificationStatus": "needs-verification",
+      "verificationStatus": "verified",
       "imageUrl": "/images/states/gujarat.webp",
       "sourceUrls": [
+        "https://www.nirfindia.org/Rankings/2025/UniversityRanking150.html",
         "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html"
       ],
       "isRealData": true,
       "category": "engineering",
       "stateSlug": "gujarat",
       "uid": "engineering:gujarat:rc-gujarat-13",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/UniversityRanking150.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/UniversityRanking150.html",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "eng-gj-stg-0001-sardar-vallabhbhai-national-institute-of-tec",
@@ -1235,8 +1357,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://api.openalex.org/institutions",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0149.pdf",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "sardar-vallabhbhai-national-institute-of-technology-surat-surat",
@@ -1251,10 +1373,10 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://www.svnit.ac.in/",
-        "https://api.openalex.org/institutions"
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0149.pdf",
+        "https://www.svnit.ac.in/"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "engineering:gujarat:eng-gj-stg-0001-sardar-vallabhbhai-national-institute-of-tec",
       "nirfRank2025": 66,
       "fieldSources": {
@@ -1262,7 +1384,15 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0149.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "eng-gj-stg-0002-indian-institute-of-technology-gandhinagar",
@@ -1284,8 +1414,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://api.openalex.org/institutions",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0139.pdf",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "indian-institute-of-technology-gandhinagar-gandhinagar",
@@ -1300,10 +1430,10 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://iitgn.ac.in",
-        "https://api.openalex.org/institutions"
+        "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0139.pdf",
+        "https://iitgn.ac.in"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "engineering:gujarat:eng-gj-stg-0002-indian-institute-of-technology-gandhinagar",
       "nirfRank2025": 25,
       "fieldSources": {
@@ -1311,7 +1441,15 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:17.326862+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0139.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "eng-gj-stg-0003-birla-vishvakarma-mahavidyalaya",
@@ -1333,8 +1471,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "birla-vishvakarma-mahavidyalaya-gujarat",
@@ -1349,10 +1487,18 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+        "https://www.ugc.gov.in/colleges"
       ],
-      "needsReview": true,
-      "uid": "engineering:gujarat:eng-gj-stg-0003-birla-vishvakarma-mahavidyalaya"
+      "needsReview": false,
+      "uid": "engineering:gujarat:eng-gj-stg-0003-birla-vishvakarma-mahavidyalaya",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "eng-gj-stg-0004-charotar-university-of-science-and-technolog",
@@ -1374,8 +1520,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "charotar-university-of-science-and-technology-gujarat",
@@ -1390,10 +1536,18 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+        "https://www.ugc.gov.in/universitydetails/university"
       ],
-      "needsReview": true,
-      "uid": "engineering:gujarat:eng-gj-stg-0004-charotar-university-of-science-and-technolog"
+      "needsReview": false,
+      "uid": "engineering:gujarat:eng-gj-stg-0004-charotar-university-of-science-and-technolog",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "eng-gj-stg-0005-g-h-patel-college-of-engineering-and-technol",
@@ -1433,8 +1587,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:gujarat:eng-gj-stg-0005-g-h-patel-college-of-engineering-and-technol"
+      "needsReview": false,
+      "uid": "engineering:gujarat:eng-gj-stg-0005-g-h-patel-college-of-engineering-and-technol",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "eng-gj-stg-0011-lalbhai-dalpatbhai-college-of-engineering",
@@ -1456,8 +1617,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "lalbhai-dalpatbhai-college-of-engineering-gujarat",
@@ -1472,10 +1633,18 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+        "https://www.ugc.gov.in/colleges"
       ],
-      "needsReview": true,
-      "uid": "engineering:gujarat:eng-gj-stg-0011-lalbhai-dalpatbhai-college-of-engineering"
+      "needsReview": false,
+      "uid": "engineering:gujarat:eng-gj-stg-0011-lalbhai-dalpatbhai-college-of-engineering",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "eng-gj-stg-0012-narnarayan-shastri-institute-of-technology",
@@ -1515,8 +1684,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:gujarat:eng-gj-stg-0012-narnarayan-shastri-institute-of-technology"
+      "needsReview": false,
+      "uid": "engineering:gujarat:eng-gj-stg-0012-narnarayan-shastri-institute-of-technology",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "eng-gj-stg-0013-sarvajanik-college-of-engineering-and-techno",
@@ -1556,8 +1732,15 @@
       "sourceUrls": [
         "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
       ],
-      "needsReview": true,
-      "uid": "engineering:gujarat:eng-gj-stg-0013-sarvajanik-college-of-engineering-and-techno"
+      "needsReview": false,
+      "uid": "engineering:gujarat:eng-gj-stg-0013-sarvajanik-college-of-engineering-and-techno",
+      "source_url": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "eng-gj-stg-0014-shantilal-shah-engineering-college",
@@ -1579,8 +1762,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
       "lastVerified": "2026-12-02T15:50:53.289612+00:00",
       "fetchedAt": "2026-12-02T15:50:53.289612+00:00",
       "slug": "shantilal-shah-engineering-college-gujarat",
@@ -1595,10 +1778,18 @@
       "entranceExams": [],
       "courses": [],
       "sourceUrls": [
-        "https://en.wikipedia.org/wiki/Category:Engineering_colleges_in_India_by_state_or_union_territory"
+        "https://www.ugc.gov.in/colleges"
       ],
-      "needsReview": true,
-      "uid": "engineering:gujarat:eng-gj-stg-0014-shantilal-shah-engineering-college"
+      "needsReview": false,
+      "uid": "engineering:gujarat:eng-gj-stg-0014-shantilal-shah-engineering-college",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

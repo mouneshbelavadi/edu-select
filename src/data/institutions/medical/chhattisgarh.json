@@ -28,15 +28,15 @@
       "category": "medical",
       "state": "Chhattisgarh",
       "stateSlug": "chhattisgarh",
-      "source_url": "https://www.aiimsraipur.edu.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Medical/IR-D-U-0690.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2012,
       "affiliation": "Autonomous",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Medical/IR-D-U-0690.pdf",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nirfRank2025": 31,
       "fieldSources": {
@@ -44,7 +44,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:27.000204+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-cg-02-pt-jnm-raipur",
@@ -70,13 +74,16 @@
       "source_url": "https://ptjnmcraipur.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
       "establishedYear": 1963,
       "affiliation": "Pt. Deendayal Upadhyay Memorial Health Sciences and Ayush University of Chhattisgarh",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "wikipedia",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "med-cg-03-cims-bilaspur",
@@ -99,15 +106,15 @@
       "category": "medical",
       "state": "Chhattisgarh",
       "stateSlug": "chhattisgarh",
-      "source_url": "https://www.cimsbilaspur.ac.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2001,
       "affiliation": "Pt. Deendayal Upadhyay Memorial Health Sciences and Ayush University of Chhattisgarh",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "CG/003/G/1",
       "fieldSources": {
@@ -115,7 +122,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:40.261167+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-cg-04-gmc-jagdalpur",
@@ -138,16 +149,20 @@
       "category": "medical",
       "state": "Chhattisgarh",
       "stateSlug": "chhattisgarh",
-      "source_url": "https://www.gmcjagdalpur.ac.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2006,
       "affiliation": "Pt. Deendayal Upadhyay Memorial Health Sciences and Ayush University of Chhattisgarh",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-cg-05-gmc-raigarh",
@@ -170,15 +185,15 @@
       "category": "medical",
       "state": "Chhattisgarh",
       "stateSlug": "chhattisgarh",
-      "source_url": "https://gmcraigarh.edu.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2013,
       "affiliation": "Pt. Deendayal Upadhyay Memorial Health Sciences and Ayush University of Chhattisgarh",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "CG/009/G/1",
       "fieldSources": {
@@ -186,7 +201,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:40.261167+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-cg-06-gdc-raipur",
@@ -208,12 +227,17 @@
       "category": "medical",
       "state": "Chhattisgarh",
       "stateSlug": "chhattisgarh",
-      "source_url": "https://cgdme.in",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-cg-07-rungta-dental-bhilai",
@@ -235,12 +259,17 @@
       "category": "medical",
       "state": "Chhattisgarh",
       "stateSlug": "chhattisgarh",
-      "source_url": "https://www.rungtacolleges.com",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-cg-08-maitri-dental-durg",
@@ -262,12 +291,12 @@
       "category": "medical",
       "state": "Chhattisgarh",
       "stateSlug": "chhattisgarh",
-      "source_url": "https://www.maitricollege.in",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2005,
       "fieldSources": {
         "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d": {
@@ -278,7 +307,10 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-cg-09-columbia-pharmacy-raipur",
@@ -306,7 +338,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "columbiaiop.ac.in",
+      "sourceName": "columbiaiop.ac.in",
+      "sourceUrl": "https://columbiaiop.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-cg-10-govt-nursing-raipur",
@@ -332,9 +369,11 @@
       "source_url": "https://cgdme.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "cgdme.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "med-cg-stg-0001-abhishek-i-mishra-memorial-medical-college-a",
@@ -368,9 +407,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:chhattisgarh:med-cg-stg-0001-abhishek-i-mishra-memorial-medical-college-a",
-      "slug": "abhishek-i-mishra-memorial-medical-college-and-research-bhilai"
+      "slug": "abhishek-i-mishra-memorial-medical-college-and-research-bhilai",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-cg-stg-0003-atal-bihari-vajpayee-memorial-government-med",
@@ -404,9 +450,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:chhattisgarh:med-cg-stg-0003-atal-bihari-vajpayee-memorial-government-med",
-      "slug": "atal-bihari-vajpayee-memorial-government-medical-college-rajnandgaon"
+      "slug": "atal-bihari-vajpayee-memorial-government-medical-college-rajnandgaon",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-cg-stg-0004-chandulal-chandrakar-memorial-government-med",
@@ -428,8 +481,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-cg-stg-0004-chandulal-chandrakar-memorial-government-med",
@@ -440,9 +493,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:chhattisgarh:med-cg-stg-0004-chandulal-chandrakar-memorial-government-med",
-      "slug": "chandulal-chandrakar-memorial-government-medical-college-durg"
+      "slug": "chandulal-chandrakar-memorial-government-medical-college-durg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-cg-stg-0008-late-smt-indira-gandhi-memorial-government-m",
@@ -476,9 +537,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:chhattisgarh:med-cg-stg-0008-late-smt-indira-gandhi-memorial-government-m",
-      "slug": "late-smt-indira-gandhi-memorial-government-medical-college-kanker"
+      "slug": "late-smt-indira-gandhi-memorial-government-medical-college-kanker",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-cg-stg-0011-rajmata-smt-devendra-kumari-singhdeo-governm",
@@ -512,9 +580,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:chhattisgarh:med-cg-stg-0011-rajmata-smt-devendra-kumari-singhdeo-governm",
-      "slug": "rajmata-smt-devendra-kumari-singhdeo-government-medical-college-ambikapur"
+      "slug": "rajmata-smt-devendra-kumari-singhdeo-government-medical-college-ambikapur",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-cg-stg-0012-shri-balaji-institute-of-medical-science",
@@ -536,8 +611,8 @@
       "aicteId": null,
       "nmcId": "CG/012/P/4",
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-cg-stg-0012-shri-balaji-institute-of-medical-science",
@@ -550,7 +625,7 @@
       "coursesOffered": [
         "MBBS"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:chhattisgarh:med-cg-stg-0012-shri-balaji-institute-of-medical-science",
       "slug": "shri-balaji-institute-of-medical-science-raipur",
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
@@ -560,7 +635,15 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:40.261167+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-cg-stg-0013-shri-rawatpura-sarkar-institute-of-medical-s",
@@ -594,9 +677,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:chhattisgarh:med-cg-stg-0013-shri-rawatpura-sarkar-institute-of-medical-s",
-      "slug": "shri-rawatpura-sarkar-institute-of-medical-sciences-and-research-nava-raipur"
+      "slug": "shri-rawatpura-sarkar-institute-of-medical-sciences-and-research-nava-raipur",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-cg-stg-0014-shri-shankaracharya-institute-of-medical-sci",
@@ -618,8 +708,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-cg-stg-0014-shri-shankaracharya-institute-of-medical-sci",
@@ -630,9 +720,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:chhattisgarh:med-cg-stg-0014-shri-shankaracharya-institute-of-medical-sci",
-      "slug": "shri-shankaracharya-institute-of-medical-sciences-bhilai"
+      "slug": "shri-shankaracharya-institute-of-medical-sciences-bhilai",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "medical-official-57650d9e0a68b312df",
@@ -662,7 +760,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/021/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -676,7 +774,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-57650d9e0a68b312df",
-      "slug": "maa-padmavati-institute-of-medical-sciences-cg"
+      "slug": "maa-padmavati-institute-of-medical-sciences-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-b4c54b17ae44b203cb",
@@ -706,7 +812,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/020/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -720,7 +826,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-b4c54b17ae44b203cb",
-      "slug": "govt-medical-collage-manendragarh-cg"
+      "slug": "govt-medical-collage-manendragarh-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-b7b433ec9eea2f60cd",
@@ -750,7 +864,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/019/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -764,7 +878,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-b7b433ec9eea2f60cd",
-      "slug": "govt-medical-college-kabirdham-cg"
+      "slug": "govt-medical-college-kabirdham-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-34260d9ea2edcec69c",
@@ -794,7 +916,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/018/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -808,7 +930,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-34260d9ea2edcec69c",
-      "slug": "government-medical-college-jashpur-kunkuri-cg"
+      "slug": "government-medical-college-jashpur-kunkuri-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-a6207b412f633ca4f5",
@@ -838,7 +968,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/017/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -852,7 +982,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-a6207b412f633ca4f5",
-      "slug": "government-medical-college-janjgir-champa-cg"
+      "slug": "government-medical-college-janjgir-champa-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-9e4829421297732cd4",
@@ -882,7 +1020,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/016/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -896,7 +1034,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-9e4829421297732cd4",
-      "slug": "government-medical-college-dantewada-cg"
+      "slug": "government-medical-college-dantewada-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-036f77e77aa05d4551",
@@ -926,7 +1072,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/007/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -940,7 +1086,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-036f77e77aa05d4551",
-      "slug": "government-medical-college-mahasamund-cg"
+      "slug": "government-medical-college-mahasamund-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-11ed8bfb7d098699b2",
@@ -970,7 +1124,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/006/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -984,7 +1138,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-11ed8bfb7d098699b2",
-      "slug": "government-medical-college-korba-cg"
+      "slug": "government-medical-college-korba-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-d58687b5ccbbb86b0a",
@@ -1014,7 +1176,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/010/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -1028,7 +1190,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-d58687b5ccbbb86b0a",
-      "slug": "pt-j-n-m-medical-college-raipur-cg"
+      "slug": "pt-j-n-m-medical-college-raipur-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-d7feef8fc498606280",
@@ -1058,7 +1228,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/015/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -1072,7 +1242,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-d7feef8fc498606280",
-      "slug": "shrimati-indira-gandhi-memorial-govt-medical-college-kanker-chattisgarh-previously-government-medical-college-kanker-cg"
+      "slug": "shrimati-indira-gandhi-memorial-govt-medical-college-kanker-chattisgarh-previously-government-medical-college-kanker-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-8fbe0d002d00d60354",
@@ -1102,7 +1280,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/004/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -1116,7 +1294,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-8fbe0d002d00d60354",
-      "slug": "government-medical-college-bharat-ratna-shri-atal-bihari-vajpyee-memorial-med-col-rajnandgaon-cg"
+      "slug": "government-medical-college-bharat-ratna-shri-atal-bihari-vajpyee-memorial-med-col-rajnandgaon-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-b403e65f76c2f48757",
@@ -1146,7 +1332,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "CG/001/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -1160,7 +1346,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-b403e65f76c2f48757",
-      "slug": "abhishek-mishra-memorial-medical-college-and-rc-bhiali-distt-durg-cg-cg"
+      "slug": "abhishek-mishra-memorial-medical-college-and-rc-bhiali-distt-durg-cg-cg",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-7f60c65b865b193ac6",
@@ -1180,7 +1374,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0337",
       "sourcePage": 13,
@@ -1190,7 +1384,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-7f60c65b865b193ac6",
       "managementType": "Government",
       "course": "BAMS",
@@ -1204,7 +1398,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-7f60c65b865b193ac6",
-      "slug": "govt-ayurved-college-and-hospital-ashok-nagar-sarkanda-sendri-bilaspur-495001-chhattisgarh-bilaspur"
+      "slug": "govt-ayurved-college-and-hospital-ashok-nagar-sarkanda-sendri-bilaspur-495001-chhattisgarh-bilaspur",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-7d1a674270312020e1",
@@ -1234,7 +1436,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-7d1a674270312020e1",
       "managementType": "Private",
       "course": "BHMS",
@@ -1248,7 +1450,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-7d1a674270312020e1",
-      "slug": "raipur-homoeopathic-medical-college-and-hospital-ram-kund-chaube-colony-raipur-492001-cg"
+      "slug": "raipur-homoeopathic-medical-college-and-hospital-ram-kund-chaube-colony-raipur-492001-cg",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-a401e850c6b19e245e",
@@ -1278,7 +1488,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-a401e850c6b19e245e",
       "managementType": "Government",
       "course": "BHMS",
@@ -1292,7 +1502,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-a401e850c6b19e245e",
-      "slug": "university-college-of-homoeopathy-sector-40-uparwara-atal-nagar-nava-raipur-chhattisgarh-493661-email-id-cg"
+      "slug": "university-college-of-homoeopathy-sector-40-uparwara-atal-nagar-nava-raipur-chhattisgarh-493661-email-id-cg",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-82d196aa1a5f781153",
@@ -1322,7 +1540,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-82d196aa1a5f781153",
       "managementType": "Private",
       "course": "BDS",
@@ -1337,7 +1555,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:chhattisgarh:medical-official-82d196aa1a5f781153",
-      "slug": "chattisgarh-dental-college-and-research-institute-rajnandgaon-cg"
+      "slug": "chattisgarh-dental-college-and-research-institute-rajnandgaon-cg",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-11233aac9eae5ae5ee",
@@ -1367,7 +1593,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-11233aac9eae5ae5ee",
       "managementType": "Private",
       "course": "BDS",
@@ -1382,7 +1608,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:chhattisgarh:medical-official-11233aac9eae5ae5ee",
-      "slug": "new-horizon-dental-college-and-research-instiute-bilaspur-cg"
+      "slug": "new-horizon-dental-college-and-research-instiute-bilaspur-cg",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-ff849a198ddacab86e",
@@ -1412,7 +1646,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-ff849a198ddacab86e",
       "managementType": null,
       "course": "BDS",
@@ -1426,7 +1660,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:chhattisgarh:medical-official-ff849a198ddacab86e",
-      "slug": "shri-balaji-institute-of-dental-sciences-raipur-cg"
+      "slug": "shri-balaji-institute-of-dental-sciences-raipur-cg",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-5ff886e79fa0f50dc6",
@@ -1456,7 +1698,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-5ff886e79fa0f50dc6",
       "managementType": "Private",
       "course": "BDS",
@@ -1471,7 +1713,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:chhattisgarh:medical-official-5ff886e79fa0f50dc6",
-      "slug": "triveni-institute-of-dental-sciences-hosptial-and-research-centre-bilaspur-cg"
+      "slug": "triveni-institute-of-dental-sciences-hosptial-and-research-centre-bilaspur-cg",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-f2b8d7845db7d2e31c",
@@ -1501,7 +1751,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-f2b8d7845db7d2e31c",
       "managementType": "Government",
       "course": "BAMS",
@@ -1515,7 +1765,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-f2b8d7845db7d2e31c",
-      "slug": "shrinarayanprasadawasthigovernment-ayurvedic-college-g-e-road-raipur-492001-chhattisgarh-raipur"
+      "slug": "shrinarayanprasadawasthigovernment-ayurvedic-college-g-e-road-raipur-492001-chhattisgarh-raipur",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-93bee15851c7e78cf8",
@@ -1545,7 +1803,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-93bee15851c7e78cf8",
       "managementType": "Private",
       "course": "BAMS",
@@ -1559,7 +1817,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-93bee15851c7e78cf8",
-      "slug": "rajiv-lochan-ayurved-medical-college-village-and-post-chandkhuri-gunderdehi-road-distt-durg-491221-chhattisgarh-durg"
+      "slug": "rajiv-lochan-ayurved-medical-college-village-and-post-chandkhuri-gunderdehi-road-distt-durg-491221-chhattisgarh-durg",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-070410f698fb3dd036",
@@ -1589,7 +1855,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-070410f698fb3dd036",
       "managementType": "Private",
       "course": "BAMS",
@@ -1603,7 +1869,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-070410f698fb3dd036",
-      "slug": "chhattisgarh-ayurved-medical-college-g-e-road-village-manki-dist-rajnandgaon-491441-chhattisgarh-rajnandgaon"
+      "slug": "chhattisgarh-ayurved-medical-college-g-e-road-village-manki-dist-rajnandgaon-491441-chhattisgarh-rajnandgaon",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-316c9e2bb46a29eeb1",
@@ -1633,7 +1907,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-316c9e2bb46a29eeb1",
       "managementType": "Private",
       "course": "BAMS",
@@ -1647,7 +1921,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-316c9e2bb46a29eeb1",
-      "slug": "mahaveer-college-of-ayurvedic-science-vill-sundra-g-e-road-rajnandgaon-491441-chhattisgarh-rajnandgaon"
+      "slug": "mahaveer-college-of-ayurvedic-science-vill-sundra-g-e-road-rajnandgaon-491441-chhattisgarh-rajnandgaon",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-dc75fd3c7ad8eacad3",
@@ -1677,7 +1959,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-dc75fd3c7ad8eacad3",
       "managementType": "Private",
       "course": "BAMS",
@@ -1691,7 +1973,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-dc75fd3c7ad8eacad3",
-      "slug": "raigarh-medical-college-and-hospital-of-ayurveda-kotarliya-raigarh-chhattisgarh-raigarh"
+      "slug": "raigarh-medical-college-and-hospital-of-ayurveda-kotarliya-raigarh-chhattisgarh-raigarh",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-0ebf5ca0e9cb4fb2c5",
@@ -1721,7 +2011,7 @@
       "stateSlug": "chhattisgarh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-0ebf5ca0e9cb4fb2c5",
       "managementType": "Private",
       "course": "BAMS",
@@ -1735,7 +2025,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:chhattisgarh:medical-official-0ebf5ca0e9cb4fb2c5",
-      "slug": "chouksey-college-of-ayurved-research-center-and-hospital-lal-khadan-masturi-road-nh-49-bilaspur-495004-chhattisgarh-bilaspur"
+      "slug": "chouksey-college-of-ayurved-research-center-and-hospital-lal-khadan-masturi-road-nh-49-bilaspur-495004-chhattisgarh-bilaspur",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

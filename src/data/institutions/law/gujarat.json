@@ -32,9 +32,19 @@
       "website": "http://www.gnlu.ac.in/",
       "lat": 23.15397834777832,
       "lng": 72.6610336303711,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I266678185",
-      "lastVerified": "2026-12-02T15:48:44.936312+00:00"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0134.pdf",
+      "lastVerified": "2026-12-02T15:48:44.936312+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0134.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfRank2025": 5
     },
     {
       "id": "law-gj-002-ilnu",
@@ -56,7 +66,17 @@
       "stateSlug": "gujarat",
       "uid": "law:gujarat:law-gj-002-ilnu",
       "slug": "institute-of-law-nirma-university-ilnu-ahmedabad-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "law.nirmauni.ac.in",
+      "sourceName": "law.nirmauni.ac.in",
+      "sourceUrl": "https://law.nirmauni.ac.in",
+      "source_url": "https://law.nirmauni.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-gj-003-msubaroda",
@@ -77,7 +97,17 @@
       "stateSlug": "gujarat",
       "uid": "law:gujarat:law-gj-003-msubaroda",
       "slug": "faculty-of-law-the-maharaja-sayajirao-university-of-baroda-vadodara",
-      "needsReview": true
+      "needsReview": false,
+      "source": "msubaroda.ac.in",
+      "sourceName": "msubaroda.ac.in",
+      "sourceUrl": "https://www.msubaroda.ac.in",
+      "source_url": "https://www.msubaroda.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-gj-004-glslaw",
@@ -97,7 +127,14 @@
       "stateSlug": "gujarat",
       "uid": "law:gujarat:law-gj-004-glslaw",
       "slug": "gls-law-college-gls-university-ahmedabad-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.glslaw.org",
+      "sourceName": "glslaw.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-gj-005-uwsl",
@@ -118,7 +155,17 @@
       "stateSlug": "gujarat",
       "uid": "law:gujarat:law-gj-005-uwsl",
       "slug": "unitedworld-school-of-law-uwsl-karnavati-university-gandhinagar-gandhinagar",
-      "needsReview": true
+      "needsReview": false,
+      "source": "karnavatiuniversity.edu.in",
+      "sourceName": "karnavatiuniversity.edu.in",
+      "sourceUrl": "https://karnavatiuniversity.edu.in",
+      "source_url": "https://karnavatiuniversity.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-gj-stg-0002-v-t-choksi-sarvajanik-law-college",
@@ -140,8 +187,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405270304",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
       "lastVerified": "2026-12-02T15:48:44.936312+00:00",
       "fetchedAt": "2026-12-02T15:48:44.936312+00:00",
       "code": "law-gj-stg-0002-v-t-choksi-sarvajanik-law-college",
@@ -150,9 +197,17 @@
         "LLB",
         "LLM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "law:gujarat:law-gj-stg-0002-v-t-choksi-sarvajanik-law-college",
-      "slug": "v-t-choksi-sarvajanik-law-college-surat"
+      "slug": "v-t-choksi-sarvajanik-law-college-surat",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

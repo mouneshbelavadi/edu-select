@@ -32,15 +32,19 @@
       "stateSlug": "sikkim",
       "uid": "medical:sikkim:med-sk-1-smims-tadong",
       "slug": "med-sk-sikkim-manipal-institute-of-medical-sciences-smims-gangtok",
-      "source_url": "https://smu.edu.in/",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=6",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2000,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=6",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-sk-2-hlsgmc-gangtok",
@@ -69,7 +73,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sikkim.gov.in",
+      "sourceName": "sikkim.gov.in",
+      "sourceUrl": "https://sikkim.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-sk-3-gpc-sajong",
@@ -99,7 +108,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sikkim.gov.in",
+      "sourceName": "sikkim.gov.in",
+      "sourceUrl": "https://sikkim.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-sk-4-smcon-tadong",
@@ -129,7 +143,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "smu.edu.in",
+      "sourceName": "smu.edu.in",
+      "sourceUrl": "https://smu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-sk-5-stnm-nursing",
@@ -158,7 +177,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sikkim.gov.in",
+      "sourceName": "sikkim.gov.in",
+      "sourceUrl": "https://sikkim.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

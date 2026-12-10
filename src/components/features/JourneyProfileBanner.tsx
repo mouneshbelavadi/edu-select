@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { useStudentProfile } from '@/lib/store/useStudentProfile';
+import { useStudentProfile, getInstitutionsUrlForState } from '@/lib/store/useStudentProfile';
 import { StudentLevel, StudentStream } from '@/types/studentProfile';
 import { isMedicalEligible, isEngineeringEligible } from '@/lib/journey/journeyEngine';
 import { ALL_INDIAN_STATES } from '@/lib/constants';
@@ -19,7 +19,7 @@ interface JourneyProfileBannerProps {
 }
 
 export default function JourneyProfileBanner({ currentPage }: JourneyProfileBannerProps) {
-  const { profile, resolution, updateProfile, isLoaded } = useStudentProfile();
+  const { profile, onboardingProfile, hasSavedProfile, updateProfile, isLoaded } = useStudentProfile();
   const [isEditing, setIsEditing] = useState(false);
 
   if (!isLoaded) return null;
@@ -211,7 +211,10 @@ export default function JourneyProfileBanner({ currentPage }: JourneyProfileBann
               {alertType === 'warning' && currentPage === 'medical' && (
                 <div className="mt-1">
                   <Link
-                    href="/colleges"
+                    href={getInstitutionsUrlForState(
+                      hasSavedProfile ? onboardingProfile?.state || profile.state : undefined,
+                      'engineering'
+                    )}
                     className="inline-flex items-center gap-1 font-bold text-blue-700 hover:underline"
                   >
                     <span>Browse Engineering Colleges Directory</span>

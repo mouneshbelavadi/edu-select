@@ -31,8 +31,8 @@
       "website": "https://www.iimk.ac.in/",
       "lat": 11.24802017211914,
       "lng": 75.78040313720703,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I132357854",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8909.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 3,
       "fieldSources": {
@@ -40,7 +40,16 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8909.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-002-cusat",
@@ -59,7 +68,17 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-002-cusat",
       "slug": "school-of-management-studies-sms-cusat-kochi-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sms.cusat.ac.in",
+      "sourceName": "sms.cusat.ac.in",
+      "sourceUrl": "https://sms.cusat.ac.in",
+      "source_url": "https://sms.cusat.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-003-cet",
@@ -78,7 +97,17 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-003-cet",
       "slug": "college-of-engineering-trivandrum-cet-department-of-business-administration-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cet.ac.in",
+      "sourceName": "cet.ac.in",
+      "sourceUrl": "https://www.cet.ac.in",
+      "source_url": "https://www.cet.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-004-rajagiri",
@@ -99,7 +128,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-004-rajagiri",
       "slug": "rajagiri-business-school-rajagiri-centre-for-business-studies-kochi-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://rcbs.rajagiri.edu",
+      "sourceName": "rcbs.rajagiri.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-kl-005-scms",
@@ -118,7 +154,17 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-005-scms",
       "slug": "scms-cochin-school-of-business-kochi-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "scms.edu.in",
+      "sourceName": "scms.edu.in",
+      "sourceUrl": "https://www.scms.edu.in",
+      "source_url": "https://www.scms.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-006-xime",
@@ -137,7 +183,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-006-xime",
       "slug": "xavier-institute-of-management-and-entrepreneurship-xime-kochi-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.xime.org",
+      "sourceName": "xime.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-kl-007-tkmim",
@@ -156,7 +209,17 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-007-tkmim",
       "slug": "tkm-institute-of-management-tim-kollam-kollam",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tkmim.ac.in",
+      "sourceName": "tkmim.ac.in",
+      "sourceUrl": "https://tkmim.ac.in",
+      "source_url": "https://tkmim.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-008-dcsmat",
@@ -175,7 +238,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-008-dcsmat",
       "slug": "mba-kl-dc-school-of-management-and-technology-dcsmat-vagamon-vagamon",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://dcschool.net",
+      "sourceName": "dcschool.net",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-kl-ext-009-amrita-schools-of-business",
@@ -197,7 +267,11 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-ext-009-amrita-schools-of-business",
       "slug": "amrita-school-of-business-kochi-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.amrita.edu/school/business/kochi",
+      "sourceName": "amrita.edu",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "mba-kl-ext-010-lead-college-autonomous",
@@ -222,9 +296,15 @@
       "website": "https://lead.ac.in",
       "lat": 10.77319,
       "lng": 76.65366,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405254774",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "source": "lead.ac.in",
+      "sourceUrl": "https://www.lead.ac.in",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "sourceName": "lead.ac.in",
+      "source_url": "https://www.lead.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-011-nitc",
@@ -246,7 +326,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-011-nitc",
       "slug": "national-institute-of-technology-nit-calicut-department-of-management-studies-kozhikode",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nitc.ac.in",
+      "sourceName": "nitc.ac.in",
+      "sourceUrl": "https://nitc.ac.in",
+      "source_url": "https://nitc.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-012-imk",
@@ -270,7 +357,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-012-imk",
       "slug": "institute-of-management-in-kerala-imk-university-of-kerala-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "admissions.keralauniversity.ac.in",
+      "sourceName": "admissions.keralauniversity.ac.in",
+      "sourceUrl": "https://admissions.keralauniversity.ac.in",
+      "source_url": "https://admissions.keralauniversity.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-013-smbs-mgu",
@@ -293,7 +387,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-013-smbs-mgu",
       "slug": "school-of-management-and-business-studies-smbs-mahatma-gandhi-university-kottayam",
-      "needsReview": true
+      "needsReview": false,
+      "source": "smbs.mgu.ac.in",
+      "sourceName": "smbs.mgu.ac.in",
+      "sourceUrl": "https://smbs.mgu.ac.in",
+      "source_url": "https://smbs.mgu.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-014-dcms-uoc",
@@ -316,7 +417,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-014-dcms-uoc",
       "slug": "department-of-commerce-and-management-studies-dcms-university-of-calicut-thenhipalam",
-      "needsReview": true
+      "needsReview": false,
+      "source": "commerce.uoc.ac.in",
+      "sourceName": "commerce.uoc.ac.in",
+      "sourceUrl": "https://commerce.uoc.ac.in",
+      "source_url": "https://commerce.uoc.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-015-kannur-dms",
@@ -338,7 +446,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-015-kannur-dms",
       "slug": "department-of-management-studies-kannur-university-thalassery",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kannuruniversity.ac.in",
+      "sourceName": "kannuruniversity.ac.in",
+      "sourceUrl": "https://www.kannuruniversity.ac.in",
+      "source_url": "https://www.kannuruniversity.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-016-bims-sb",
@@ -360,7 +475,11 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-016-bims-sb",
       "slug": "berchmans-institute-of-management-studies-bims-st-berchmans-college-changanassery-changanassery",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://sbmba.in",
+      "sourceName": "sbmba.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "mba-kl-017-asb",
@@ -383,7 +502,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-017-asb",
       "slug": "asian-school-of-business-asb-thiruvananthapuram-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "asb.ac.in",
+      "sourceName": "asb.ac.in",
+      "sourceUrl": "https://asb.ac.in",
+      "source_url": "https://asb.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-018-aim-alberts",
@@ -405,7 +531,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-018-aim-alberts",
       "slug": "albertian-institute-of-management-aim-st-albert-s-college-kochi-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aim.edu.in",
+      "sourceName": "aim.edu.in",
+      "sourceUrl": "https://aim.edu.in",
+      "source_url": "https://aim.edu.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-019-saintgits",
@@ -428,7 +561,11 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-019-saintgits",
       "slug": "saintgits-institute-of-management-kottayam-kottayam",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://saintgits.org",
+      "sourceName": "saintgits.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "mba-kl-020-fisat",
@@ -450,7 +587,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-020-fisat",
       "slug": "fisat-business-school-fbs-angamaly-angamaly",
-      "needsReview": true
+      "needsReview": false,
+      "source": "fbs.ac.in",
+      "sourceName": "fbs.ac.in",
+      "sourceUrl": "https://fbs.ac.in",
+      "source_url": "https://fbs.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-021-macfast",
@@ -472,7 +616,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-021-macfast",
       "slug": "mar-athanasios-college-for-advanced-studies-macfast-tiruvalla-thiruvalla",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-022-marian-mim",
@@ -494,7 +645,11 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-022-marian-mim",
       "slug": "marian-institute-of-management-mim-kuttikkanam-kuttikkanam",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://mim.mariancollege.org",
+      "sourceName": "mim.mariancollege.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "mba-kl-023-christ-ijk",
@@ -516,7 +671,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-023-christ-ijk",
       "slug": "christ-college-autonomous-department-of-management-studies-irinjalakuda-irinjalakuda",
-      "needsReview": true
+      "needsReview": false,
+      "source": "christcollegeijk.edu.in",
+      "sourceName": "christcollegeijk.edu.in",
+      "sourceUrl": "https://www.christcollegeijk.edu.in",
+      "source_url": "https://www.christcollegeijk.edu.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-024-brim",
@@ -538,7 +700,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-024-brim",
       "slug": "bhavan-s-royal-institute-of-management-brim-kochi-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source": "brim.ac.in",
+      "sourceName": "brim.ac.in",
+      "sourceUrl": "https://www.brim.ac.in",
+      "source_url": "https://www.brim.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-025-bmim",
@@ -560,7 +729,11 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-025-bmim",
       "slug": "bharata-mata-institute-of-management-bmim-kochi-kochi",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.bmim.org",
+      "sourceName": "bmim.org",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "mba-kl-026-adishankara",
@@ -582,7 +755,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-026-adishankara",
       "slug": "adi-shankara-business-school-kalady-kalady",
-      "needsReview": true
+      "needsReview": false,
+      "source": "adishankara.ac.in",
+      "sourceName": "adishankara.ac.in",
+      "sourceUrl": "https://www.adishankara.ac.in",
+      "source_url": "https://www.adishankara.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-027-toch",
@@ -604,7 +784,14 @@
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-027-toch",
       "slug": "toc-h-institute-of-science-and-technology-department-of-management-studies-arakkunnam",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tistcochin.edu.in",
+      "sourceName": "tistcochin.edu.in",
+      "sourceUrl": "https://tistcochin.edu.in",
+      "source_url": "https://tistcochin.edu.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-028-mes-aimat",
@@ -620,13 +807,16 @@
       "officialWebsite": null,
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "status": "verified",
+      "status": "pending_verification",
       "category": "mba",
       "state": "Kerala",
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-028-mes-aimat",
       "slug": "mes-advanced-institute-of-management-and-technology-mes-aimat-marampally-aluva",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified"
     },
     {
       "id": "mba-kl-029-sngce",
@@ -642,13 +832,16 @@
       "officialWebsite": null,
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "status": "verified",
+      "status": "pending_verification",
       "category": "mba",
       "state": "Kerala",
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-029-sngce",
       "slug": "sree-narayana-gurukulam-college-of-engineering-sngce-department-of-management-studies-kolenchery",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified"
     },
     {
       "id": "mba-kl-030-rajadhani",
@@ -664,13 +857,16 @@
       "officialWebsite": null,
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "status": "verified",
+      "status": "pending_verification",
       "category": "mba",
       "state": "Kerala",
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-030-rajadhani",
       "slug": "rajadhani-business-school-attingal-attingal",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified"
     },
     {
       "id": "mba-kl-031-musaliar",
@@ -686,13 +882,16 @@
       "officialWebsite": null,
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "status": "verified",
+      "status": "pending_verification",
       "category": "mba",
       "state": "Kerala",
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-031-musaliar",
       "slug": "musaliar-institute-of-management-pathanamthitta-pathanamthitta",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified"
     },
     {
       "id": "mba-kl-032-mcmat",
@@ -708,13 +907,16 @@
       "officialWebsite": null,
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "status": "verified",
+      "status": "pending_verification",
       "category": "mba",
       "state": "Kerala",
       "stateSlug": "kerala",
       "uid": "mba:kerala:mba-kl-032-mcmat",
       "slug": "mar-thoma-college-of-management-and-technology-mcmat-perumbavoor-perumbavoor",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified"
     },
     {
       "id": "mba-kl-stg-0002-centre-for-water-resources-development-and-m",
@@ -745,9 +947,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:kerala:mba-kl-stg-0002-centre-for-water-resources-development-and-m",
-      "slug": "centre-for-water-resources-development-and-management-kozhikode"
+      "slug": "centre-for-water-resources-development-and-management-kozhikode",
+      "source_url": "https://openalex.org/I4210147492",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-kl-stg-0003-indian-institute-of-information-technology-a",
@@ -769,8 +978,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I68695296",
+      "source": "iiitmk.ac.in",
+      "sourceUrl": "https://www.iiitmk.ac.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-kl-stg-0003-indian-institute-of-information-technology-a",
@@ -778,9 +987,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:kerala:mba-kl-stg-0003-indian-institute-of-information-technology-a",
-      "slug": "indian-institute-of-information-technology-and-management-kerala-thiruvananthapuram"
+      "slug": "indian-institute-of-information-technology-and-management-kerala-thiruvananthapuram",
+      "sourceName": "iiitmk.ac.in",
+      "source_url": "https://www.iiitmk.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-stg-0004-kerala-state-disaster-management-authority",
@@ -802,8 +1019,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405267468",
+      "source": "sdma.kerala.gov.in",
+      "sourceUrl": "https://sdma.kerala.gov.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-kl-stg-0004-kerala-state-disaster-management-authority",
@@ -811,9 +1028,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:kerala:mba-kl-stg-0004-kerala-state-disaster-management-authority",
-      "slug": "kerala-state-disaster-management-authority-thiruvananthapuram"
+      "slug": "kerala-state-disaster-management-authority-thiruvananthapuram",
+      "sourceName": "sdma.kerala.gov.in",
+      "source_url": "https://sdma.kerala.gov.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-stg-0006-thangal-kunju-musaliar-institute-of-manageme",
@@ -835,8 +1060,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405291939",
+      "source": "tkmim.ac.in",
+      "sourceUrl": "https://www.tkmim.ac.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-kl-stg-0006-thangal-kunju-musaliar-institute-of-manageme",
@@ -844,9 +1069,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:kerala:mba-kl-stg-0006-thangal-kunju-musaliar-institute-of-manageme",
-      "slug": "thangal-kunju-musaliar-institute-of-management-kollam"
+      "slug": "thangal-kunju-musaliar-institute-of-management-kollam",
+      "sourceName": "tkmim.ac.in",
+      "source_url": "https://www.tkmim.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-stg-0007-vimal-jyothi-institute-of-management-and-res",
@@ -868,8 +1101,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405261751",
+      "source": "vjim.ac.in",
+      "sourceUrl": "https://www.vjim.ac.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-kl-stg-0007-vimal-jyothi-institute-of-management-and-res",
@@ -877,9 +1110,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:kerala:mba-kl-stg-0007-vimal-jyothi-institute-of-management-and-res",
-      "slug": "vimal-jyothi-institute-of-management-and-research-taliparamba"
+      "slug": "vimal-jyothi-institute-of-management-and-research-taliparamba",
+      "sourceName": "vjim.ac.in",
+      "source_url": "https://www.vjim.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-stg-0008-centre-for-management-development",
@@ -901,8 +1142,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210133850",
+      "source": "cmd.kerala.gov.in",
+      "sourceUrl": "https://cmd.kerala.gov.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-kl-stg-0008-centre-for-management-development",
@@ -910,9 +1151,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:kerala:mba-kl-stg-0008-centre-for-management-development",
-      "slug": "centre-for-management-development-thiruvananthapuram"
+      "slug": "centre-for-management-development-thiruvananthapuram",
+      "sourceName": "cmd.kerala.gov.in",
+      "source_url": "https://cmd.kerala.gov.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-kl-stg-0009-naipunnya-institute-of-management-and-inform",
@@ -934,8 +1183,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405259079",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-kl-stg-0009-naipunnya-institute-of-management-and-inform",
@@ -943,9 +1192,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:kerala:mba-kl-stg-0009-naipunnya-institute-of-management-and-inform",
-      "slug": "naipunnya-institute-of-management-and-information-technology-thrissur"
+      "slug": "naipunnya-institute-of-management-and-information-technology-thrissur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

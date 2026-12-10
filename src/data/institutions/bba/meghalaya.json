@@ -22,15 +22,21 @@
       "entranceExam": "IPM Aptitude / National Entrance",
       "affiliation": "Autonomous (Institute of National Importance)",
       "approval": "MoE, Govt. of India",
-      "source_url": "https://www.iimshillong.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8937.pdf",
       "category": "bba",
       "state": "Meghalaya",
       "stateSlug": "meghalaya",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8937.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfRank2025": 38
     },
     {
       "id": "bba-ml-02-st-anthonys-shillong",
@@ -54,7 +60,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "anthonys.ac.in",
+      "sourceName": "anthonys.ac.in",
+      "sourceUrl": "https://anthonys.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-ml-03-ustm-bba-baridua",
@@ -78,7 +89,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ustm.ac.in",
+      "sourceName": "ustm.ac.in",
+      "sourceUrl": "https://ustm.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-ml-04-icfai-univ-meghalaya",
@@ -102,7 +118,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iumeghalaya.edu.in",
+      "sourceName": "iumeghalaya.edu.in",
+      "sourceUrl": "https://iumeghalaya.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-ml-05-mlcu-shillong",
@@ -126,7 +147,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "megeducation.gov.in",
+      "sourceName": "megeducation.gov.in",
+      "sourceUrl": "https://megeducation.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-ml-06-william-carey-univ",
@@ -150,7 +176,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "megeducation.gov.in",
+      "sourceName": "megeducation.gov.in",
+      "sourceUrl": "https://megeducation.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

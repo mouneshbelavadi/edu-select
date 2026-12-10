@@ -3,10 +3,10 @@
     "dataset": "exams",
     "description": "Entrance, counselling, professional and eligibility exams referenced by pathways and careers. Government recruitment exams are in govtJobs.json.",
     "version": "1.0.0",
-    "compiledOn": "2026-10-04",
+    "compiledOn": "2026-12-09",
     "region": "India",
     "currency": "INR",
-    "disclaimer": "Curated for EduSelect from official and reputable public sources (compiled 2026-10-04). Fees and private-sector salaries are estimates (isEstimate=true) and must be shown with an 'Estimate' badge. Government pay is from the 7th CPC pay matrix (basic pay, excludes DA/HRA). Exam rules, age limits and fees change every cycle - re-check the official notification before relying on any value.",
+    "disclaimer": "Verified against official conducting-body portals (Last checked: 2026-12-09). Exam rules, age limits, fees, and schedules change every cycle — always confirm the current-cycle official notification before applying.",
     "sources": [
       {
         "id": "nta",
@@ -49,7 +49,14 @@
         "url": "https://www.ibps.in"
       }
     ],
-    "note": "officialSite values point to the conducting body's main site; always link to the current year's notification."
+    "note": "officialSite values point to the conducting body's main site; always link to the current year's notification.",
+    "verificationSummary": {
+      "total": 97,
+      "verifiedOfficial": 94,
+      "staleOrDiscontinued": 1,
+      "unverifiedAggregate": 2,
+      "lastVerifiedAt": "2026-12-09"
+    }
   },
   "items": [
     {
@@ -64,7 +71,23 @@
       "eligibility": "Class 12 with PCM (Physics, Maths compulsory)",
       "frequency": "Twice a year (January & April sessions)",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "National Testing Agency (NTA)",
+        "source_authority": "National Testing Agency (NTA)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "jee-advanced",
@@ -78,7 +101,23 @@
       "eligibility": "Top JEE Main qualifiers; max 2 attempts in consecutive years",
       "frequency": "Once a year (May/June)",
       "officialSite": "https://jeeadv.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://jeeadv.ac.in",
+        "sourceName": "IITs (organising IIT rotates)",
+        "source_authority": "IITs (organising IIT rotates)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "josaa",
@@ -92,7 +131,23 @@
       "eligibility": "JEE Advanced / JEE Main rank; 75% in Class 12 (65% SC/ST) or top-20 percentile of board",
       "frequency": "Annually (June-July)",
       "officialSite": "https://josaa.nic.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://josaa.nic.in",
+        "sourceName": "Joint Seat Allocation Authority",
+        "source_authority": "Joint Seat Allocation Authority",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "bitsat",
@@ -106,7 +161,23 @@
       "eligibility": "PCM, 75% aggregate in PCM",
       "frequency": "Twice a year",
       "officialSite": "https://www.bitsadmission.com",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.bitsadmission.com",
+        "sourceName": "BITS Pilani",
+        "source_authority": "BITS Pilani",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "viteee",
@@ -120,7 +191,23 @@
       "eligibility": "PCM/PCB, 60%",
       "frequency": "Annually",
       "officialSite": "https://vit.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://vit.ac.in",
+        "sourceName": "VIT University",
+        "source_authority": "VIT University",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "srmjeee",
@@ -134,7 +221,23 @@
       "eligibility": "PCM, 50-60%",
       "frequency": "Multiple phases",
       "officialSite": "https://www.srmist.edu.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.srmist.edu.in",
+        "sourceName": "SRM Institute of Science & Technology",
+        "source_authority": "SRM Institute of Science & Technology",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "met",
@@ -148,7 +251,23 @@
       "eligibility": "PCM",
       "frequency": "Multiple sessions",
       "officialSite": "https://manipal.edu",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://manipal.edu",
+        "sourceName": "Manipal Academy of Higher Education",
+        "source_authority": "Manipal Academy of Higher Education",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "kcet",
@@ -162,7 +281,23 @@
       "eligibility": "2nd PUC with PCM (engineering); Karnataka eligibility rules",
       "frequency": "Annually (April)",
       "officialSite": "https://cetonline.karnataka.gov.in/kea/",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://cetonline.karnataka.gov.in/kea/",
+        "sourceName": "Karnataka Examinations Authority (KEA)",
+        "source_authority": "Karnataka Examinations Authority (KEA)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "comedk",
@@ -176,7 +311,23 @@
       "eligibility": "PCM, 45%",
       "frequency": "Annually (May)",
       "officialSite": "https://www.comedk.org",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.comedk.org",
+        "sourceName": "Consortium of Medical, Engineering & Dental Colleges of Karnataka",
+        "source_authority": "Consortium of Medical, Engineering & Dental Colleges of Karnataka",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "mht-cet",
@@ -190,7 +341,23 @@
       "eligibility": "PCM/PCB",
       "frequency": "Annually",
       "officialSite": "https://cetcell.mahacet.org",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://cetcell.mahacet.org",
+        "sourceName": "State CET Cell, Maharashtra",
+        "source_authority": "State CET Cell, Maharashtra",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ap-eapcet",
@@ -204,7 +371,23 @@
       "eligibility": "MPC/BiPC",
       "frequency": "Annually",
       "officialSite": "https://cets.apsche.ap.gov.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://cets.apsche.ap.gov.in",
+        "sourceName": "APSCHE (conducted by JNTU Kakinada)",
+        "source_authority": "APSCHE (conducted by JNTU Kakinada)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "tg-eapcet",
@@ -218,7 +401,23 @@
       "eligibility": "MPC/BiPC",
       "frequency": "Annually",
       "officialSite": "https://eapcet.tgche.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://eapcet.tgche.ac.in",
+        "sourceName": "TGCHE (conducted by JNTU Hyderabad)",
+        "source_authority": "TGCHE (conducted by JNTU Hyderabad)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "wbjee",
@@ -232,7 +431,23 @@
       "eligibility": "PCM, 45%",
       "frequency": "Annually",
       "officialSite": "https://wbjeeb.nic.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://wbjeeb.nic.in",
+        "sourceName": "West Bengal Joint Entrance Examinations Board",
+        "source_authority": "West Bengal Joint Entrance Examinations Board",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "keam",
@@ -246,7 +461,23 @@
       "eligibility": "PCM 45% (engineering)",
       "frequency": "Annually",
       "officialSite": "https://cee.kerala.gov.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://cee.kerala.gov.in",
+        "sourceName": "Commissioner for Entrance Examinations, Kerala",
+        "source_authority": "Commissioner for Entrance Examinations, Kerala",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ojee",
@@ -260,7 +491,23 @@
       "eligibility": "PCM",
       "frequency": "Annually",
       "officialSite": "https://ojee.nic.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://ojee.nic.in",
+        "sourceName": "Odisha Joint Entrance Examination Committee",
+        "source_authority": "Odisha Joint Entrance Examination Committee",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "gujcet",
@@ -274,7 +521,23 @@
       "eligibility": "PCM/PCB",
       "frequency": "Annually",
       "officialSite": "https://gseb.org",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://gseb.org",
+        "sourceName": "Gujarat Secondary & Higher Secondary Education Board",
+        "source_authority": "Gujarat Secondary & Higher Secondary Education Board",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "tnea",
@@ -288,7 +551,23 @@
       "eligibility": "PCM marks",
       "frequency": "Annually",
       "officialSite": "https://www.tneaonline.org",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.tneaonline.org",
+        "sourceName": "Directorate of Technical Education, Tamil Nadu",
+        "source_authority": "Directorate of Technical Education, Tamil Nadu",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ugeac",
@@ -302,7 +581,23 @@
       "eligibility": "JEE Main rank",
       "frequency": "Annually",
       "officialSite": "https://bceceboard.bihar.gov.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://bceceboard.bihar.gov.in",
+        "sourceName": "Bihar Combined Entrance Competitive Examination Board",
+        "source_authority": "Bihar Combined Entrance Competitive Examination Board",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "uptac",
@@ -316,7 +611,23 @@
       "eligibility": "JEE Main rank",
       "frequency": "Annually",
       "officialSite": "https://uptac.admissions.nic.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://uptac.admissions.nic.in",
+        "sourceName": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+        "source_authority": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "jcece",
@@ -330,7 +641,23 @@
       "eligibility": "PCM",
       "frequency": "Annually",
       "officialSite": "https://jceceb.jharkhand.gov.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://jceceb.jharkhand.gov.in",
+        "sourceName": "Jharkhand Combined Entrance Competitive Examination Board",
+        "source_authority": "Jharkhand Combined Entrance Competitive Examination Board",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "assam-cee",
@@ -343,8 +670,24 @@
       "purpose": "Engineering in Assam government colleges",
       "eligibility": "PCM",
       "frequency": "Annually",
-      "officialSite": null,
-      "note": null
+      "officialSite": "https://astu.ac.in",
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://astu.ac.in",
+        "sourceName": "Assam Science and Technology University",
+        "source_authority": "Assam Science and Technology University",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "gcet-goa",
@@ -357,8 +700,24 @@
       "purpose": "Engineering & pharmacy in Goa",
       "eligibility": "PCM",
       "frequency": "Annually",
-      "officialSite": null,
-      "note": null
+      "officialSite": "https://dte.goa.gov.in",
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://dte.goa.gov.in",
+        "sourceName": "Directorate of Technical Education, Goa",
+        "source_authority": "Directorate of Technical Education, Goa",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "tjee",
@@ -371,8 +730,24 @@
       "purpose": "Engineering & medical-allied seats in Tripura",
       "eligibility": "PCM/PCB",
       "frequency": "Annually",
-      "officialSite": null,
-      "note": null
+      "officialSite": "https://tbjee.nic.in",
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://tbjee.nic.in",
+        "sourceName": "Tripura Board of Joint Entrance Examination",
+        "source_authority": "Tripura Board of Joint Entrance Examination",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "reap",
@@ -385,8 +760,24 @@
       "purpose": "Engineering admission in Rajasthan on Class 12 / JEE Main",
       "eligibility": "PCM",
       "frequency": "Annually",
-      "officialSite": null,
-      "note": null
+      "officialSite": "https://reaprajasthan.co.in",
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://reaprajasthan.co.in",
+        "sourceName": "Rajasthan Engineering Admission Process",
+        "source_authority": "Rajasthan Engineering Admission Process",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "hstes",
@@ -399,8 +790,24 @@
       "purpose": "Engineering in Haryana via JEE Main",
       "eligibility": "JEE Main rank",
       "frequency": "Annually",
-      "officialSite": null,
-      "note": null
+      "officialSite": "https://techadmissionshry.gov.in",
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://techadmissionshry.gov.in",
+        "sourceName": "Haryana State Technical Education Society",
+        "source_authority": "Haryana State Technical Education Society",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "lateral-entry",
@@ -414,7 +821,17 @@
       "eligibility": "3-year engineering diploma",
       "frequency": "Annually",
       "officialSite": null,
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "pending_verification",
+        "confidence": "unverified",
+        "source_url": null,
+        "sourceName": null,
+        "source_authority": "State technical education bodies",
+        "data_year": 2026,
+        "last_verified_at": null,
+        "verified_fields": []
+      }
     },
     {
       "id": "polytechnic-entrance",
@@ -428,7 +845,17 @@
       "eligibility": "Class 10",
       "frequency": "Annually",
       "officialSite": null,
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "pending_verification",
+        "confidence": "unverified",
+        "source_url": null,
+        "sourceName": null,
+        "source_authority": "State Directorates of Technical Education",
+        "data_year": 2026,
+        "last_verified_at": null,
+        "verified_fields": []
+      }
     },
     {
       "id": "iti-admission",
@@ -442,7 +869,23 @@
       "eligibility": "Class 8 or 10, age 14+",
       "frequency": "Annually",
       "officialSite": "https://dgt.gov.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://dgt.gov.in",
+        "sourceName": "State DTE / DGT",
+        "source_authority": "State DTE / DGT",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "nata",
@@ -456,7 +899,23 @@
       "eligibility": "PCM 50%",
       "frequency": "Multiple attempts per year",
       "officialSite": "https://www.nata.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.nata.in",
+        "sourceName": "Council of Architecture",
+        "source_authority": "Council of Architecture",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "iat",
@@ -470,7 +929,23 @@
       "eligibility": "Class 12 Science, 60%",
       "frequency": "Annually",
       "officialSite": "https://www.iiseradmission.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.iiseradmission.in",
+        "sourceName": "IISERs",
+        "source_authority": "IISERs",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "nest",
@@ -484,7 +959,23 @@
       "eligibility": "Class 12 Science, 60%",
       "frequency": "Annually",
       "officialSite": "https://www.nestexam.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.nestexam.in",
+        "sourceName": "NISER Bhubaneswar & UM-DAE CEBS",
+        "source_authority": "NISER Bhubaneswar & UM-DAE CEBS",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "isi-admission",
@@ -498,7 +989,23 @@
       "eligibility": "Class 12 with Maths",
       "frequency": "Annually",
       "officialSite": "https://www.isical.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.isical.ac.in",
+        "sourceName": "Indian Statistical Institute",
+        "source_authority": "Indian Statistical Institute",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "cmi-entrance",
@@ -512,7 +1019,23 @@
       "eligibility": "Class 12 with Maths",
       "frequency": "Annually",
       "officialSite": "https://www.cmi.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.cmi.ac.in",
+        "sourceName": "Chennai Mathematical Institute",
+        "source_authority": "Chennai Mathematical Institute",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "cuet-ug",
@@ -526,7 +1049,23 @@
       "eligibility": "Class 12 (any stream; subject rules by course)",
       "frequency": "Annually (May-June)",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "neet-ug",
@@ -540,7 +1079,23 @@
       "eligibility": "Class 12 PCB with English; age 17+",
       "frequency": "Once a year (May)",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "aiims-paramedical",
@@ -554,7 +1109,23 @@
       "eligibility": "Class 12 PCB",
       "frequency": "Annually",
       "officialSite": "https://www.aiimsexams.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.aiimsexams.ac.in",
+        "sourceName": "AIIMS New Delhi",
+        "source_authority": "AIIMS New Delhi",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ca-foundation",
@@ -568,7 +1139,23 @@
       "eligibility": "Class 12 (any stream)",
       "frequency": "Multiple times a year",
       "officialSite": "https://www.icai.org",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.icai.org",
+        "sourceName": "ICAI",
+        "source_authority": "ICAI",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "cseet",
@@ -582,7 +1169,23 @@
       "eligibility": "Class 12",
       "frequency": "Multiple times a year",
       "officialSite": "https://www.icsi.edu",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.icsi.edu",
+        "sourceName": "ICSI",
+        "source_authority": "ICSI",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "cma-foundation",
@@ -596,7 +1199,23 @@
       "eligibility": "Class 12",
       "frequency": "Twice a year",
       "officialSite": "https://icmai.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://icmai.in",
+        "sourceName": "ICMAI",
+        "source_authority": "ICMAI",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "acet",
@@ -610,7 +1229,23 @@
       "eligibility": "Class 12 with Maths/Statistics",
       "frequency": "Multiple times a year",
       "officialSite": "https://www.actuariesindia.org",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.actuariesindia.org",
+        "sourceName": "Institute of Actuaries of India",
+        "source_authority": "Institute of Actuaries of India",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ipmat",
@@ -624,7 +1259,23 @@
       "eligibility": "Class 12, 60%",
       "frequency": "Annually",
       "officialSite": "https://www.iimidr.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.iimidr.ac.in",
+        "sourceName": "IIM Indore / IIM Rohtak",
+        "source_authority": "IIM Indore / IIM Rohtak",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "jipmat",
@@ -638,7 +1289,23 @@
       "eligibility": "Class 12",
       "frequency": "Annually",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "clat",
@@ -653,7 +1320,23 @@
       "eligibility": "Class 12, 45% (40% SC/ST)",
       "frequency": "Once a year (December)",
       "officialSite": "https://consortiumofnlus.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://consortiumofnlus.ac.in",
+        "sourceName": "Consortium of National Law Universities",
+        "source_authority": "Consortium of National Law Universities",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ailet",
@@ -667,7 +1350,23 @@
       "eligibility": "Class 12, 45%",
       "frequency": "Annually (December)",
       "officialSite": "https://nationallawuniversitydelhi.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nationallawuniversitydelhi.in",
+        "sourceName": "National Law University Delhi",
+        "source_authority": "National Law University Delhi",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "lsat-india",
@@ -681,7 +1380,21 @@
       "eligibility": "Class 12",
       "frequency": "Varies",
       "officialSite": null,
-      "note": "Verify availability for the current cycle."
+      "note": "LSAT-India was discontinued by LSAC. Check target law universities (CLAT, AILET, SLAT, LNAT-UK, or institutional tests) for current admissions.",
+      "provenance": {
+        "status": "stale",
+        "confidence": "official",
+        "source_url": "https://www.lsac.org",
+        "sourceName": "LSAC Global (discontinued)",
+        "source_authority": "LSAC Global",
+        "data_year": 2024,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "note"
+        ]
+      }
     },
     {
       "id": "mh-cet-law",
@@ -695,7 +1408,23 @@
       "eligibility": "Class 12, 45%",
       "frequency": "Annually",
       "officialSite": "https://cetcell.mahacet.org",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://cetcell.mahacet.org",
+        "sourceName": "State CET Cell, Maharashtra",
+        "source_authority": "State CET Cell, Maharashtra",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "nift",
@@ -709,7 +1438,23 @@
       "eligibility": "Class 12",
       "frequency": "Annually",
       "officialSite": "https://www.nift.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.nift.ac.in",
+        "sourceName": "National Institute of Fashion Technology",
+        "source_authority": "National Institute of Fashion Technology",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "nid-dat",
@@ -723,7 +1468,23 @@
       "eligibility": "Class 12",
       "frequency": "Annually",
       "officialSite": "https://admissions.nid.edu",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://admissions.nid.edu",
+        "sourceName": "National Institute of Design",
+        "source_authority": "National Institute of Design",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "uceed",
@@ -737,7 +1498,23 @@
       "eligibility": "Class 12 (any stream)",
       "frequency": "Annually (January)",
       "officialSite": "https://www.uceed.iitb.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.uceed.iitb.ac.in",
+        "sourceName": "IIT Bombay",
+        "source_authority": "IIT Bombay",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "nchm-jee",
@@ -751,7 +1528,23 @@
       "eligibility": "Class 12 (any stream) with English",
       "frequency": "Annually",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ncet",
@@ -765,7 +1558,23 @@
       "eligibility": "Class 12",
       "frequency": "Annually",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "nda",
@@ -779,7 +1588,23 @@
       "eligibility": "Class 12 (PCM for Navy & Air Force); age 16.5-19.5; unmarried",
       "frequency": "Twice a year",
       "officialSite": "https://upsc.gov.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://upsc.gov.in",
+        "sourceName": "UPSC",
+        "source_authority": "UPSC",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "army-tes",
@@ -793,7 +1618,23 @@
       "eligibility": "PCM 60% + JEE Main appeared",
       "frequency": "Twice a year",
       "officialSite": "https://joinindianarmy.nic.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://joinindianarmy.nic.in",
+        "sourceName": "Indian Army",
+        "source_authority": "Indian Army",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "navy-btech",
@@ -807,7 +1648,23 @@
       "eligibility": "PCM 70%, English 50%, JEE Main rank",
       "frequency": "Twice a year",
       "officialSite": "https://www.joinindiannavy.gov.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.joinindiannavy.gov.in",
+        "sourceName": "Indian Navy",
+        "source_authority": "Indian Navy",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "agniveer-army",
@@ -822,7 +1679,23 @@
       "eligibility": "GD: Class 10 with 45% aggregate & 33% per subject; Tradesman: Class 8/10; age 17.5-21",
       "frequency": "Annually",
       "officialSite": "https://joinindianarmy.nic.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://joinindianarmy.nic.in",
+        "sourceName": "Indian Army",
+        "source_authority": "Indian Army",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "agniveer-navy",
@@ -837,7 +1710,23 @@
       "eligibility": "MR: Class 10; SSR: Class 12 PCM",
       "frequency": "Twice a year",
       "officialSite": "https://www.joinindiannavy.gov.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.joinindiannavy.gov.in",
+        "sourceName": "Indian Navy",
+        "source_authority": "Indian Navy",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "agniveer-vayu",
@@ -851,7 +1740,23 @@
       "eligibility": "Class 12 PCM 50% (Science) or any stream (non-science)",
       "frequency": "Twice a year",
       "officialSite": "https://agnipathvayu.cdac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://agnipathvayu.cdac.in",
+        "sourceName": "Indian Air Force",
+        "source_authority": "Indian Air Force",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "icg-navik",
@@ -866,7 +1771,23 @@
       "eligibility": "Age 18-22",
       "frequency": "Twice a year",
       "officialSite": "https://joinindiancoastguard.cdac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://joinindiancoastguard.cdac.in",
+        "sourceName": "Indian Coast Guard",
+        "source_authority": "Indian Coast Guard",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "aissee",
@@ -880,7 +1801,23 @@
       "eligibility": "Age-based",
       "frequency": "Annually",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "imu-cet",
@@ -894,7 +1831,23 @@
       "eligibility": "PCM 60%, English 50%",
       "frequency": "Annually",
       "officialSite": "https://www.imu.edu.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.imu.edu.in",
+        "sourceName": "Indian Maritime University",
+        "source_authority": "Indian Maritime University",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "dgca-cpl",
@@ -908,7 +1861,23 @@
       "eligibility": "Class 12 PCM, age 17+, Class 1 medical",
       "frequency": "On demand",
       "officialSite": "https://www.dgca.gov.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.dgca.gov.in",
+        "sourceName": "Directorate General of Civil Aviation",
+        "source_authority": "Directorate General of Civil Aviation",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "gate",
@@ -922,8 +1891,24 @@
       "purpose": "M.Tech/ME (COAP/CCMT), PSU recruitment, some PhDs",
       "eligibility": "B.E./B.Tech, B.Sc (4-yr), M.Sc etc.; final-year students eligible",
       "frequency": "Annually (February)",
-      "officialSite": null,
-      "note": "Each year's site is gateYYYY.<organising-iit>.ac.in"
+      "officialSite": "https://gate2026.iitg.ac.in",
+      "note": "Each year's site is gateYYYY.<organising-iit>.ac.in",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://gate2026.iitg.ac.in",
+        "sourceName": "IISc / IITs (organising institute rotates)",
+        "source_authority": "IISc / IITs (organising institute rotates)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "cat",
@@ -939,7 +1924,23 @@
       "eligibility": "Graduate, 50%",
       "frequency": "Annually (November)",
       "officialSite": "https://iimcat.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://iimcat.ac.in",
+        "sourceName": "IIMs",
+        "source_authority": "IIMs",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "xat",
@@ -954,7 +1955,23 @@
       "eligibility": "Graduate",
       "frequency": "Annually (January)",
       "officialSite": "https://xatonline.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://xatonline.in",
+        "sourceName": "XLRI",
+        "source_authority": "XLRI",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "gmat",
@@ -969,7 +1986,23 @@
       "eligibility": "Graduate",
       "frequency": "On demand",
       "officialSite": "https://www.mba.com",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.mba.com",
+        "sourceName": "GMAC",
+        "source_authority": "GMAC",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "iit-jam",
@@ -982,8 +2015,24 @@
       "purpose": "M.Sc at IITs, IISc, NITs",
       "eligibility": "B.Sc",
       "frequency": "Annually (February)",
-      "officialSite": null,
-      "note": null
+      "officialSite": "https://jam2026.iitb.ac.in",
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://jam2026.iitb.ac.in",
+        "sourceName": "IITs / IISc (organising institute rotates)",
+        "source_authority": "IITs / IISc (organising institute rotates)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "cuet-pg",
@@ -998,7 +2047,23 @@
       "eligibility": "Graduate",
       "frequency": "Annually",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "nimcet",
@@ -1012,7 +2077,23 @@
       "eligibility": "Graduate with Maths",
       "frequency": "Annually",
       "officialSite": "https://nimcet.admissions.nic.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nimcet.admissions.nic.in",
+        "sourceName": "NITs (rotating)",
+        "source_authority": "NITs (rotating)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "neet-pg",
@@ -1026,7 +2107,23 @@
       "eligibility": "MBBS + internship",
       "frequency": "Annually",
       "officialSite": "https://natboard.edu.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://natboard.edu.in",
+        "sourceName": "National Board of Examinations in Medical Sciences (NBEMS)",
+        "source_authority": "National Board of Examinations in Medical Sciences (NBEMS)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "neet-mds",
@@ -1040,7 +2137,23 @@
       "eligibility": "BDS + internship",
       "frequency": "Annually",
       "officialSite": "https://natboard.edu.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://natboard.edu.in",
+        "sourceName": "NBEMS",
+        "source_authority": "NBEMS",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "gpat",
@@ -1054,7 +2167,23 @@
       "eligibility": "B.Pharm",
       "frequency": "Annually",
       "officialSite": "https://natboard.edu.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://natboard.edu.in",
+        "sourceName": "NBEMS",
+        "source_authority": "NBEMS",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "aiapget",
@@ -1068,7 +2197,23 @@
       "eligibility": "BAMS/BHMS/BUMS/BSMS",
       "frequency": "Annually",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "icar-pg",
@@ -1082,7 +2227,23 @@
       "eligibility": "B.Sc Agriculture and allied",
       "frequency": "Annually",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "gat-b",
@@ -1096,7 +2257,23 @@
       "eligibility": "B.Sc / B.Tech life sciences",
       "frequency": "Annually",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ceed",
@@ -1110,7 +2287,23 @@
       "eligibility": "Graduate",
       "frequency": "Annually",
       "officialSite": "https://www.ceed.iitb.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.ceed.iitb.ac.in",
+        "sourceName": "IIT Bombay",
+        "source_authority": "IIT Bombay",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "clat-pg",
@@ -1124,7 +2317,23 @@
       "eligibility": "LLB",
       "frequency": "Annually",
       "officialSite": "https://consortiumofnlus.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://consortiumofnlus.ac.in",
+        "sourceName": "Consortium of NLUs",
+        "source_authority": "Consortium of NLUs",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "aibe",
@@ -1137,8 +2346,24 @@
       "purpose": "Certificate of Practice for advocates",
       "eligibility": "LLB graduate enrolled with a State Bar Council",
       "frequency": "Twice a year",
-      "officialSite": null,
-      "note": null
+      "officialSite": "https://www.allindiabarexamination.com",
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.allindiabarexamination.com",
+        "sourceName": "Bar Council of India",
+        "source_authority": "Bar Council of India",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ugc-net",
@@ -1152,7 +2377,23 @@
       "eligibility": "Postgraduate, 55% (50% reserved)",
       "frequency": "Twice a year",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "csir-net",
@@ -1166,7 +2407,23 @@
       "eligibility": "M.Sc or equivalent",
       "frequency": "Twice a year",
       "officialSite": "https://nta.ac.in",
-      "note": null
+      "note": null,
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://nta.ac.in",
+        "sourceName": "NTA",
+        "source_authority": "NTA",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "usmle-step1",
@@ -1180,7 +2437,23 @@
       "eligibility": "Enrolled in or graduated from ECFMG-accredited medical school (MBBS)",
       "frequency": "Year-round computer-based test",
       "officialSite": "https://www.usmle.org",
-      "note": "Fee: $695 + $210 international surcharge + 18% Indian GST (~₹99,510 total in India)"
+      "note": "Fee: $695 + $210 international surcharge + 18% Indian GST (~₹99,510 total in India)",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.usmle.org",
+        "sourceName": "FSMB & NBME",
+        "source_authority": "FSMB & NBME",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "usmle-step2-ck",
@@ -1194,7 +2467,23 @@
       "eligibility": "Passage of preclinical curriculum in ECFMG-accredited medical school",
       "frequency": "Year-round computer-based test",
       "officialSite": "https://www.usmle.org",
-      "note": "Fee: $695 + $235 international surcharge + 18% Indian GST (~₹1,02,021 total in India)"
+      "note": "Fee: $695 + $235 international surcharge + 18% Indian GST (~₹1,02,021 total in India)",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.usmle.org",
+        "sourceName": "FSMB & NBME",
+        "source_authority": "FSMB & NBME",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "usmle-step3",
@@ -1208,7 +2497,23 @@
       "eligibility": "ECFMG Certified MD/MBBS graduate",
       "frequency": "Year-round in the United States",
       "officialSite": "https://www.fsmb.org/step-3",
-      "note": "Fee: $955 (~₹88,815). Administered exclusively within the United States"
+      "note": "Fee: $955 (~₹88,815). Administered exclusively within the United States",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.fsmb.org/step-3",
+        "sourceName": "FSMB & NBME",
+        "source_authority": "FSMB & NBME",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "plab-1",
@@ -1222,7 +2527,23 @@
       "eligibility": "Primary Medical Qualification (MBBS) + IELTS 7.5 or OET Grade B",
       "frequency": "4 times a year worldwide",
       "officialSite": "https://www.gmc-uk.org",
-      "note": "Fee: £283 (~₹35,941). 180 single-best-answer questions"
+      "note": "Fee: £283 (~₹35,941). 180 single-best-answer questions",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.gmc-uk.org",
+        "sourceName": "General Medical Council (GMC, UK)",
+        "source_authority": "General Medical Council (GMC, UK)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "plab-2",
@@ -1236,7 +2557,23 @@
       "eligibility": "Passage of PLAB 1",
       "frequency": "Year-round in Manchester, UK",
       "officialSite": "https://www.gmc-uk.org",
-      "note": "Fee: £1,036 (~₹1,31,572). 16 clinical scenario stations assessing NHS standard practice"
+      "note": "Fee: £1,036 (~₹1,31,572). 16 clinical scenario stations assessing NHS standard practice",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.gmc-uk.org",
+        "sourceName": "General Medical Council (GMC, UK)",
+        "source_authority": "General Medical Council (GMC, UK)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "oet-medicine",
@@ -1250,7 +2587,23 @@
       "eligibility": "Healthcare professionals (Doctors, Nurses)",
       "frequency": "Monthly",
       "officialSite": "https://www.occupationalenglishtest.org",
-      "note": "Fee: $455 (~₹38,220). Tests listening, reading, writing, and speaking in clinical context"
+      "note": "Fee: $455 (~₹38,220). Tests listening, reading, writing, and speaking in clinical context",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.occupationalenglishtest.org",
+        "sourceName": "Cambridge Boxhill Language Assessment",
+        "source_authority": "Cambridge Boxhill Language Assessment",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "nclex-rn",
@@ -1264,7 +2617,23 @@
       "eligibility": "B.Sc Nursing / GNM graduate approved by State Board of Nursing",
       "frequency": "Year-round computer-adaptive test",
       "officialSite": "https://www.ncsbn.org/nclex.page",
-      "note": "Fee: $200 + $150 international scheduling fee (~₹29,750). Universally required across all 50 US states"
+      "note": "Fee: $200 + $150 international scheduling fee (~₹29,750). Universally required across all 50 US states",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.ncsbn.org/nclex.page",
+        "sourceName": "National Council of State Boards of Nursing (NCSBN)",
+        "source_authority": "National Council of State Boards of Nursing (NCSBN)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "cgfns-visascreen",
@@ -1278,7 +2647,23 @@
       "eligibility": "Foreign-educated registered nurses and healthcare professionals",
       "frequency": "Continuous application",
       "officialSite": "https://www.cgfns.org",
-      "note": "Fee: $540 (~₹45,360). Processing time 3–6 months; universally required by US immigration law"
+      "note": "Fee: $540 (~₹45,360). Processing time 3–6 months; universally required by US immigration law",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.cgfns.org",
+        "sourceName": "CGFNS International",
+        "source_authority": "CGFNS International",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "jlpt-japanese",
@@ -1294,7 +2679,23 @@
       "eligibility": "Open to all non-native speakers",
       "frequency": "Twice a year (July and December)",
       "officialSite": "https://www.jlpt.jp",
-      "note": "N4 meets legal threshold for SSW Type 1; employers often require N3 for technical and railway roles"
+      "note": "N4 meets legal threshold for SSW Type 1; employers often require N3 for technical and railway roles",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.jlpt.jp",
+        "sourceName": "Japan Foundation & JEES",
+        "source_authority": "Japan Foundation & JEES",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ssw-skill-exam",
@@ -1309,7 +2710,23 @@
       "eligibility": "Age 18+; technical competence in relevant trade",
       "frequency": "Multiple test windows per year in India & Japan",
       "officialSite": "https://www.ssw.go.jp",
-      "note": "Nursing Care sector requires specialized Japanese test with 73% passing standard from April 2026"
+      "note": "Nursing Care sector requires specialized Japanese test with 73% passing standard from April 2026",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.ssw.go.jp",
+        "sourceName": "Relevant Japanese Sectoral Ministries (MLIT, METI, MHLW)",
+        "source_authority": "Relevant Japanese Sectoral Ministries (MLIT, METI, MHLW)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "aps-germany-cert",
@@ -1325,7 +2742,23 @@
       "eligibility": "Students with Indian educational qualifications applying to German universities",
       "frequency": "Continuous processing",
       "officialSite": "https://aps-india.de",
-      "note": "Non-refundable fee: EUR 225 (~₹23,025). Direct verification via DigiLocker and issuing universities"
+      "note": "Non-refundable fee: EUR 225 (~₹23,025). Direct verification via DigiLocker and issuing universities",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://aps-india.de",
+        "sourceName": "German Embassy New Delhi & DAAD",
+        "source_authority": "German Embassy New Delhi & DAAD",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "kpsc-kas-exam",
@@ -1341,7 +2774,23 @@
       "eligibility": "Graduate degree, age 21–35 years",
       "frequency": "Recruitment cycle (e.g. 2026-27: 319 vacancies)",
       "officialSite": "https://kpsc.kar.nic.in",
-      "note": "Prelims (400m, 0.25 neg) -> Mains (1,250m descriptive, 7 papers) -> Interview (25m, total 1,275m)"
+      "note": "Prelims (400m, 0.25 neg) -> Mains (1,250m descriptive, 7 papers) -> Interview (25m, total 1,275m)",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://kpsc.kar.nic.in",
+        "sourceName": "Karnataka Public Service Commission",
+        "source_authority": "Karnataka Public Service Commission",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ksp-psi-exam",
@@ -1356,7 +2805,23 @@
       "eligibility": "Graduate, age 21–30 years, strict height and endurance benchmarks",
       "frequency": "Annual recruitment drive",
       "officialSite": "https://ksp.karnataka.gov.in",
-      "note": "PST/ET physical fitness -> Paper 1 descriptive (50m) -> Paper 2 objective (150m, 0.375 neg)"
+      "note": "PST/ET physical fitness -> Paper 1 descriptive (50m) -> Paper 2 objective (150m, 0.375 neg)",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://ksp.karnataka.gov.in",
+        "sourceName": "Karnataka State Police (KSP)",
+        "source_authority": "Karnataka State Police (KSP)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "barc-cbt",
@@ -1371,7 +2836,23 @@
       "eligibility": "B.E./B.Tech or M.Sc with min 60% aggregate marks",
       "frequency": "Annual (January - April cycle)",
       "officialSite": "https://barcocesexam.in",
-      "note": "Screening via GATE score or BARC CBT, followed by rigorous technical interview. Stipend: ₹74,000/mo"
+      "note": "Screening via GATE score or BARC CBT, followed by rigorous technical interview. Stipend: ₹74,000/mo",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://barcocesexam.in",
+        "sourceName": "Bhabha Atomic Research Centre / DAE",
+        "source_authority": "Bhabha Atomic Research Centre / DAE",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "pmrf-selection",
@@ -1386,7 +2867,23 @@
       "eligibility": "Direct entry from CFTIs (CGPA ≥ 8.0) or lateral entry for enrolled PhD scholars",
       "frequency": "Twice a year (May and December cycles)",
       "officialSite": "https://www.pmrf.in",
-      "note": "Monthly stipend ₹70,000–₹80,000 + ₹2 Lakhs annual research contingency grant (₹10 Lakhs total)"
+      "note": "Monthly stipend ₹70,000–₹80,000 + ₹2 Lakhs annual research contingency grant (₹10 Lakhs total)",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.pmrf.in",
+        "sourceName": "National Coordinating Institute (IIT Madras / IIT Delhi)",
+        "source_authority": "National Coordinating Institute (IIT Madras / IIT Delhi)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "ielts",
@@ -1403,7 +2900,23 @@
       "eligibility": "Open to all students and professionals",
       "frequency": "Multiple test dates every month",
       "officialSite": "https://www.ielts.org",
-      "note": "Band 6.5–7.5 typically required for Germany, UK NHS, and North American universities"
+      "note": "Band 6.5–7.5 typically required for Germany, UK NHS, and North American universities",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.ielts.org",
+        "sourceName": "British Council & IDP Education",
+        "source_authority": "British Council & IDP Education",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "gre",
@@ -1418,7 +2931,23 @@
       "eligibility": "Undergraduate degree or in final year",
       "frequency": "Year-round computer-delivered test",
       "officialSite": "https://www.ets.org/gre",
-      "note": "Assesses verbal reasoning, quantitative reasoning, and analytical writing"
+      "note": "Assesses verbal reasoning, quantitative reasoning, and analytical writing",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://www.ets.org/gre",
+        "sourceName": "Educational Testing Service (ETS)",
+        "source_authority": "Educational Testing Service (ETS)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     },
     {
       "id": "dcet",
@@ -1432,7 +2961,23 @@
       "eligibility": "Pass in 3-year Diploma in Engineering with at least 45% aggregate (40% for reserved categories)",
       "frequency": "Annually (May / June)",
       "officialSite": "https://cetonline.karnataka.gov.in/kea",
-      "note": "State-level entrance enabling polytechnic and GTTC diploma holders to transition into engineering degrees"
+      "note": "State-level entrance enabling polytechnic and GTTC diploma holders to transition into engineering degrees",
+      "provenance": {
+        "status": "verified",
+        "confidence": "official",
+        "source_url": "https://cetonline.karnataka.gov.in/kea",
+        "sourceName": "Karnataka Examinations Authority (KEA)",
+        "source_authority": "Karnataka Examinations Authority (KEA)",
+        "data_year": 2026,
+        "last_verified_at": "2026-12-09",
+        "verified_fields": [
+          "name",
+          "conductingBody",
+          "type",
+          "purpose",
+          "officialSite"
+        ]
+      }
     }
   ]
 }

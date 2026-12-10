@@ -30,16 +30,16 @@
       "category": "mba",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://www.iimrohtak.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8895.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "http://www.iimrohtak.ac.in/",
       "lat": 28.89447021484375,
       "lng": 76.58917236328125,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I56308077",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8895.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 19,
       "fieldSources": {
@@ -47,7 +47,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-02-mdi-gurgaon",
@@ -79,9 +83,13 @@
       "website": "http://www.mdi.ac.in/",
       "lat": 28.47228240966797,
       "lng": 77.05870819091797,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I110930757",
-      "lastVerified": "2026-12-02T15:48:19Z"
+      "source": "mdi.ac.in",
+      "sourceUrl": "https://www.mdi.ac.in",
+      "lastVerified": "2026-12-02T15:48:19Z",
+      "sourceName": "mdi.ac.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-03-xlri-jhajjar",
@@ -107,7 +115,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "xlri.ac.in",
+      "sourceName": "xlri.ac.in",
+      "sourceUrl": "https://www.xlri.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-04-bmu-gurugram",
@@ -134,7 +147,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bmu.edu.in",
+      "sourceName": "bmu.edu.in",
+      "sourceUrl": "https://www.bmu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-05-jgu-sonipat",
@@ -161,7 +179,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jgu.edu.in",
+      "sourceName": "jgu.edu.in",
+      "sourceUrl": "https://jgu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-06-kuk-kurukshetra",
@@ -188,7 +211,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kuk.ac.in",
+      "sourceName": "kuk.ac.in",
+      "sourceUrl": "https://kuk.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-07-mdu-imsar-rohtak",
@@ -215,7 +243,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mdu.ac.in",
+      "sourceName": "mdu.ac.in",
+      "sourceUrl": "https://mdu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-08-gurugram-univ",
@@ -242,7 +275,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gurugramuniversity.ac.in",
+      "sourceName": "gurugramuniversity.ac.in",
+      "sourceUrl": "https://www.gurugramuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-stg-0002-national-institute-of-food-technology-entrep",
@@ -273,9 +311,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:haryana:mba-hr-stg-0002-national-institute-of-food-technology-entrep",
-      "slug": "national-institute-of-food-technology-entrepreneurship-and-management-son-pat"
+      "slug": "national-institute-of-food-technology-entrepreneurship-and-management-son-pat",
+      "source_url": "https://openalex.org/I342702707",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-hr-stg-0004-st-andrews-institute-of-technology-and-manag",
@@ -297,8 +342,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405255584",
+      "source": "saitm.ac.in",
+      "sourceUrl": "https://saitm.ac.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-hr-stg-0004-st-andrews-institute-of-technology-and-manag",
@@ -306,9 +351,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:haryana:mba-hr-stg-0004-st-andrews-institute-of-technology-and-manag",
-      "slug": "st-andrews-institute-of-technology-and-management-gurugram"
+      "slug": "st-andrews-institute-of-technology-and-management-gurugram",
+      "sourceName": "saitm.ac.in",
+      "source_url": "https://saitm.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-stg-0005-national-institute-of-financial-management",
@@ -330,8 +383,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210122998",
+      "source": "ajnifm.ac.in",
+      "sourceUrl": "https://www.ajnifm.ac.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-hr-stg-0005-national-institute-of-financial-management",
@@ -339,9 +392,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:haryana:mba-hr-stg-0005-national-institute-of-financial-management",
-      "slug": "national-institute-of-financial-management-faridabad"
+      "slug": "national-institute-of-financial-management-faridabad",
+      "sourceName": "ajnifm.ac.in",
+      "source_url": "https://www.ajnifm.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-stg-0006-haryana-college-of-technology-and-management",
@@ -372,9 +433,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:haryana:mba-hr-stg-0006-haryana-college-of-technology-and-management",
-      "slug": "haryana-college-of-technology-and-management-kaithal"
+      "slug": "haryana-college-of-technology-and-management-kaithal",
+      "source_url": "https://openalex.org/I4405277690",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-hr-stg-0007-manav-rachna-international-institute-of-rese",
@@ -396,8 +464,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I55016150",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0169.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-hr-stg-0007-manav-rachna-international-institute-of-rese",
@@ -405,9 +473,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:haryana:mba-hr-stg-0007-manav-rachna-international-institute-of-rese",
-      "slug": "manav-rachna-international-institute-of-research-and-studies-faridabad"
+      "slug": "manav-rachna-international-institute-of-research-and-studies-faridabad",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0169.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-stg-0008-lingaya-s-vidyapeeth",
@@ -429,8 +505,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I182663762",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-hr-stg-0008-lingaya-s-vidyapeeth",
@@ -438,9 +514,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:haryana:mba-hr-stg-0008-lingaya-s-vidyapeeth",
-      "slug": "lingaya-s-vidyapeeth-faridabad"
+      "slug": "lingaya-s-vidyapeeth-faridabad",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-hr-stg-0009-iilm-university-gurugram",
@@ -462,8 +546,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405263562",
+      "source": "iilm.edu.in",
+      "sourceUrl": "https://iilm.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-hr-stg-0009-iilm-university-gurugram",
@@ -471,9 +555,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:haryana:mba-hr-stg-0009-iilm-university-gurugram",
-      "slug": "iilm-university-gurugram-gurugram"
+      "slug": "iilm-university-gurugram-gurugram",
+      "sourceName": "iilm.edu.in",
+      "source_url": "https://iilm.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

@@ -30,15 +30,15 @@
       "category": "medical",
       "state": "Uttarakhand",
       "stateSlug": "uttarakhand",
-      "source_url": "https://mcc.nic.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Medical/IR-D-U-0691.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2012,
       "affiliation": "Autonomous",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Medical/IR-D-U-0691.pdf",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nirfRank2025": 13,
       "fieldSources": {
@@ -46,7 +46,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:27.000204+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-uk-02-gdmc-dehradun",
@@ -65,19 +69,23 @@
         "MD / MS"
       ],
       "officialWebsite": "https://www.hnbumu.ac.in",
-      "source_url": "https://medicaleducation.uk.gov.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
       "category": "medical",
       "state": "Uttarakhand",
       "stateSlug": "uttarakhand",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2016,
       "affiliation": "Hemwati Nandan Bahuguna Uttarakhand Medical Education University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-uk-03-gmc-haldwani",
@@ -96,18 +104,18 @@
         "MD / MS"
       ],
       "officialWebsite": "https://www.hnbumu.ac.in",
-      "source_url": "https://medicaleducation.uk.gov.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
       "category": "medical",
       "state": "Uttarakhand",
       "stateSlug": "uttarakhand",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2001,
       "affiliation": "Hemwati Nandan Bahuguna Uttarakhand Medical Education University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "UK/003/G/1",
       "fieldSources": {
@@ -115,7 +123,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:50.147973+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-uk-04-vcsg-srinagar",
@@ -140,13 +152,16 @@
       "source_url": "https://vcsgsrinagar.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
       "establishedYear": 2008,
       "affiliation": "Hemwati Nandan Bahuguna Uttarakhand Medical Education University",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "wikipedia",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "med-uk-05-ssj-almora",
@@ -164,18 +179,18 @@
         "MBBS"
       ],
       "officialWebsite": "https://www.hnbumu.ac.in",
-      "source_url": "https://medicaleducation.uk.gov.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
       "category": "medical",
       "state": "Uttarakhand",
       "stateSlug": "uttarakhand",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2021,
       "affiliation": "Hemwati Nandan Bahuguna Uttarakhand Medical Education University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "UK/008/G/1",
       "fieldSources": {
@@ -183,7 +198,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:50.147973+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-uk-06-hims-dehradun",
@@ -214,9 +233,13 @@
       "status": "verified",
       "establishedYear": 1995,
       "affiliation": "Swami Rama Himalayan University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "srhu.edu.in",
+      "sourceUrl": "https://srhu.edu.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "srhu.edu.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-uk-07-sgrrimhs-dehradun",
@@ -239,15 +262,15 @@
       "category": "medical",
       "state": "Uttarakhand",
       "stateSlug": "uttarakhand",
-      "source_url": "https://www.sgrrmc.com",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2006,
       "affiliation": "Shri Guru Ram Rai University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "UK/007/P/4",
       "fieldSources": {
@@ -255,7 +278,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:50.147973+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-uk-08-gbcm-dehradun",
@@ -276,16 +303,20 @@
       "category": "medical",
       "state": "Uttarakhand",
       "stateSlug": "uttarakhand",
-      "source_url": "https://www.hnbumu.ac.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2022,
       "affiliation": "Ras Bihari Bose Subharti University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-uk-09-seema-dental-rsk",
@@ -307,12 +338,12 @@
       "category": "medical",
       "state": "Uttarakhand",
       "stateSlug": "uttarakhand",
-      "source_url": "https://www.seemadentalcollege.org",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2003,
       "fieldSources": {
         "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d": {
@@ -323,7 +354,10 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-uk-10-hnbgu-pharm",
@@ -350,7 +384,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hnbgu.ac.in",
+      "sourceName": "hnbgu.ac.in",
+      "sourceUrl": "https://hnbgu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "medical-official-eca4687c7711c0b4a2",
@@ -380,7 +419,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:50.147973+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "UK/010/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -394,7 +433,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-eca4687c7711c0b4a2",
-      "slug": "late-jagjivan-ram-goverment-medical-college-pithoragarh-uttarakhand-uk"
+      "slug": "late-jagjivan-ram-goverment-medical-college-pithoragarh-uttarakhand-uk",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-4ddebaf6c622d8e0bb",
@@ -424,7 +471,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:50.147973+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "UK/009/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -438,7 +485,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-4ddebaf6c622d8e0bb",
-      "slug": "veer-chandra-singh-garhwali-govt-medical-sc-and-research-instt-srinagar-pauri-garhwal-uk"
+      "slug": "veer-chandra-singh-garhwali-govt-medical-sc-and-research-instt-srinagar-pauri-garhwal-uk",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-e79ea76906ebd17a9f",
@@ -468,7 +523,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:50.147973+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "UK/005/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -482,7 +537,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-e79ea76906ebd17a9f",
-      "slug": "graphic-era-institute-of-medical-sciences-dehradun-uttrakhand-uk"
+      "slug": "graphic-era-institute-of-medical-sciences-dehradun-uttrakhand-uk",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-aba759aa6631953814",
@@ -512,7 +575,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:50.147973+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "UK/001/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -526,7 +589,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-aba759aa6631953814",
-      "slug": "doon-medical-college-dehradun-uttarakhand-uk"
+      "slug": "doon-medical-college-dehradun-uttarakhand-uk",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=8",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-1131e27c02b9dc16a3",
@@ -546,7 +617,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0454",
       "sourcePage": 15,
@@ -556,7 +627,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-1131e27c02b9dc16a3",
       "managementType": "Private",
       "course": "BAMS",
@@ -570,7 +641,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-1131e27c02b9dc16a3",
-      "slug": "doon-institute-of-medical-sciences-faculty-of-ayurved-village-shankarpur-shahaspur-th-vikash-nagar-distt-dehradun-248197-uttarakhand-dehradun"
+      "slug": "doon-institute-of-medical-sciences-faculty-of-ayurved-village-shankarpur-shahaspur-th-vikash-nagar-distt-dehradun-248197-uttarakhand-dehradun",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-c86d71cc6f6c3677ac",
@@ -590,7 +669,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0457",
       "sourcePage": 15,
@@ -600,7 +679,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-c86d71cc6f6c3677ac",
       "managementType": "Private",
       "course": "BAMS",
@@ -614,7 +693,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-c86d71cc6f6c3677ac",
-      "slug": "shivalik-institute-of-ayurved-and-research-jhajra-chakrata-road-dehradun-248007-uttarakhand-dehradun"
+      "slug": "shivalik-institute-of-ayurved-and-research-jhajra-chakrata-road-dehradun-248007-uttarakhand-dehradun",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-26dd98ad16261066b0",
@@ -634,7 +721,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0546",
       "sourcePage": 16,
@@ -644,7 +731,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-26dd98ad16261066b0",
       "managementType": "Private",
       "course": "BAMS",
@@ -658,7 +745,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-26dd98ad16261066b0",
-      "slug": "surajmal-medical-college-of-ayurveda-and-hospital-kichha-distt-udham-singh-nagar-263148-uttarakhand-udham-singh-nagar"
+      "slug": "surajmal-medical-college-of-ayurveda-and-hospital-kichha-distt-udham-singh-nagar-263148-uttarakhand-udham-singh-nagar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-93b95b9f9dfaf2a843",
@@ -688,7 +783,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-93b95b9f9dfaf2a843",
       "managementType": "Private",
       "course": "BAMS",
@@ -702,7 +797,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-93b95b9f9dfaf2a843",
-      "slug": "kayaayurvediccollege-utarakhandsurya-gaon-paati-chopra-bhujya-ghat-near-ballot-camp-haldwani-kichha-263126-distt-nainital-uttarakhand-nainital"
+      "slug": "kayaayurvediccollege-utarakhandsurya-gaon-paati-chopra-bhujya-ghat-near-ballot-camp-haldwani-kichha-263126-distt-nainital-uttarakhand-nainital",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-693cb928456a887c0c",
@@ -722,7 +825,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0849",
       "sourcePage": 18,
@@ -732,7 +835,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-693cb928456a887c0c",
       "managementType": "Private",
       "course": "BAMS",
@@ -746,7 +849,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-693cb928456a887c0c",
-      "slug": "uttaranchal-medical-college-of-ayurveda-and-research-arcadia-grant-po-chandanwari-permnagar-dehradun-248007-uttarakhand-dehradun"
+      "slug": "uttaranchal-medical-college-of-ayurveda-and-research-arcadia-grant-po-chandanwari-permnagar-dehradun-248007-uttarakhand-dehradun",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-cacd8f746e50065ea4",
@@ -776,7 +887,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-cacd8f746e50065ea4",
       "managementType": "Private",
       "course": "BDS",
@@ -791,7 +902,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:uttarakhand:medical-official-cacd8f746e50065ea4",
-      "slug": "uttaranchal-dental-college-and-medical-research-institute-dehradun-uk"
+      "slug": "uttaranchal-dental-college-and-medical-research-institute-dehradun-uk",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-0a95c485387f228616",
@@ -821,7 +940,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-0a95c485387f228616",
       "managementType": "Government",
       "course": "BAMS",
@@ -835,7 +954,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-0a95c485387f228616",
-      "slug": "rishikul-govt-p-g-ayurvedic-college-and-hospital-haridwar-249401-uttarakhand-haridwar"
+      "slug": "rishikul-govt-p-g-ayurvedic-college-and-hospital-haridwar-249401-uttarakhand-haridwar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-ec4e26882c7f8ebd16",
@@ -865,7 +992,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-ec4e26882c7f8ebd16",
       "managementType": "Government",
       "course": "BAMS",
@@ -879,7 +1006,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-ec4e26882c7f8ebd16",
-      "slug": "govt-gurukul-ayurved-college-gurukul-kangri-uttrakhand-ayurved-university-haridwar-249404-uttarakhand-haridwar"
+      "slug": "govt-gurukul-ayurved-college-gurukul-kangri-uttrakhand-ayurved-university-haridwar-249404-uttarakhand-haridwar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-ffd039b603b56c09ef",
@@ -909,7 +1044,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-ffd039b603b56c09ef",
       "managementType": "Private",
       "course": "BAMS",
@@ -923,7 +1058,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-ffd039b603b56c09ef",
-      "slug": "himalayiya-ayurved-yoga-avam-prakartic-chikitsa-sansthan-himalayiya-ayurvedic-pg-medical-college-and-hospital-gram-fatehpur-tanda-post-via-doiwala-jeevanwala-dehradun-248140-uttarakhand-dehradun"
+      "slug": "himalayiya-ayurved-yoga-avam-prakartic-chikitsa-sansthan-himalayiya-ayurvedic-pg-medical-college-and-hospital-gram-fatehpur-tanda-post-via-doiwala-jeevanwala-dehradun-248140-uttarakhand-dehradun",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-8c38f8f2d103911054",
@@ -953,7 +1096,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-8c38f8f2d103911054",
       "managementType": "Private",
       "course": "BAMS",
@@ -967,7 +1110,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-8c38f8f2d103911054",
-      "slug": "patanjali-bhartiya-ayurvigyan-avum-anusandhan-sansthan-maharishi-dayanandgram-delhiharidwarhighway-near-bahadrabad-haridwar-249405-uttarakhand-haridwar"
+      "slug": "patanjali-bhartiya-ayurvigyan-avum-anusandhan-sansthan-maharishi-dayanandgram-delhiharidwarhighway-near-bahadrabad-haridwar-249405-uttarakhand-haridwar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-3e3d540057fdf05e45",
@@ -997,7 +1148,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-3e3d540057fdf05e45",
       "managementType": "Private",
       "course": "BAMS",
@@ -1011,7 +1162,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-3e3d540057fdf05e45",
-      "slug": "chaudhary-harchand-singh-atmaram-education-trust-quadra-institute-of-ayurveda-nh-58-haridwarroad-roorke-roorkee-247667-district-haridwar-uttarakhand-roorkee"
+      "slug": "chaudhary-harchand-singh-atmaram-education-trust-quadra-institute-of-ayurveda-nh-58-haridwarroad-roorke-roorkee-247667-district-haridwar-uttarakhand-roorkee",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-a0eb8fd7baafbb894e",
@@ -1041,7 +1200,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-a0eb8fd7baafbb894e",
       "managementType": "Government",
       "course": "BAMS",
@@ -1055,7 +1214,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-a0eb8fd7baafbb894e",
-      "slug": "faculty-of-ayurveda-uttarakhand-ayurved-university-harrawala-dehradun-248001-uttarakhand-dehradun"
+      "slug": "faculty-of-ayurveda-uttarakhand-ayurved-university-harrawala-dehradun-248001-uttarakhand-dehradun",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-c8283dc4a04fe01e6a",
@@ -1085,7 +1252,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-c8283dc4a04fe01e6a",
       "managementType": "Private",
       "course": "BAMS",
@@ -1099,7 +1266,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-c8283dc4a04fe01e6a",
-      "slug": "motherhood-ayurveda-medical-college-villagekaroundi-postbhagwanpur-tehsil-roorkee-distt-haridwar-247661-uttarakhand-roorkee"
+      "slug": "motherhood-ayurveda-medical-college-villagekaroundi-postbhagwanpur-tehsil-roorkee-distt-haridwar-247661-uttarakhand-roorkee",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-76bbc435956fd76730",
@@ -1129,7 +1304,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-76bbc435956fd76730",
       "managementType": "Private",
       "course": "BAMS",
@@ -1143,7 +1318,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-76bbc435956fd76730",
-      "slug": "beehive-ayurved-medical-college-and-hospital-central-hopetown-selaqui-dehradun-248197-uttarakhand-dehradun"
+      "slug": "beehive-ayurved-medical-college-and-hospital-central-hopetown-selaqui-dehradun-248197-uttarakhand-dehradun",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-46f6364def5c339f13",
@@ -1173,7 +1356,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-46f6364def5c339f13",
       "managementType": "Private",
       "course": "BAMS",
@@ -1187,7 +1370,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-46f6364def5c339f13",
-      "slug": "dev-bhoomi-medical-college-of-ayurveda-and-hospital-navgaon-manduwala-dehradun-248007-uttarakhand-dehradun"
+      "slug": "dev-bhoomi-medical-college-of-ayurveda-and-hospital-navgaon-manduwala-dehradun-248007-uttarakhand-dehradun",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-11a7718ee492d255a6",
@@ -1217,7 +1408,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-11a7718ee492d255a6",
       "managementType": "Private",
       "course": "BAMS",
@@ -1231,7 +1422,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-11a7718ee492d255a6",
-      "slug": "aroma-ayurvedic-medical-college-and-hospital-vill-shantershah-patanjali-near-phase-2-post-daulatpur-distt-haridwar-249402-uttarakhand-haridwar"
+      "slug": "aroma-ayurvedic-medical-college-and-hospital-vill-shantershah-patanjali-near-phase-2-post-daulatpur-distt-haridwar-249402-uttarakhand-haridwar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-32bc119a209c475670",
@@ -1261,7 +1460,7 @@
       "stateSlug": "uttarakhand",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-32bc119a209c475670",
       "managementType": "Private",
       "course": "BAMS",
@@ -1275,7 +1474,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:uttarakhand:medical-official-32bc119a209c475670",
-      "slug": "coer-medical-college-of-ayurveda-and-hospital-post-box-no-27-7th-km-roorkee-haridwar-road-vardhamanpuram-roorkee-247667-uttarakhand-roorkee"
+      "slug": "coer-medical-college-of-ayurveda-and-hospital-post-box-no-27-7th-km-roorkee-haridwar-road-vardhamanpuram-roorkee-247667-uttarakhand-roorkee",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

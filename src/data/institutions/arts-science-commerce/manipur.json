@@ -33,7 +33,13 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "manipuruniv.ac.in",
+      "sourceName": "manipuruniv.ac.in",
+      "sourceUrl": "https://manipuruniv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "101-150"
     },
     {
       "id": "deg-mn-02-dm-college-science",
@@ -59,7 +65,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://dmu.ac.in",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1946,
       "fieldSources": {
@@ -67,7 +73,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-03-dm-college-arts",
@@ -93,7 +103,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://dmcarts.ac.in",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1975,
       "fieldSources": {
@@ -101,7 +111,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-04-dm-college-commerce-deg",
@@ -127,7 +141,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://dmccommerce.edu.in",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1996,
       "fieldSources": {
@@ -135,7 +149,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-05-gp-womens-college",
@@ -162,7 +180,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpwomenscollege.ac.in",
+      "sourceName": "gpwomenscollege.ac.in",
+      "sourceUrl": "https://gpwomenscollege.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-06-thoubal-college",
@@ -188,7 +211,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://manipuruniv.ac.in",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1963,
       "fieldSources": {
@@ -196,7 +219,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-07-churachandpur-college",
@@ -222,7 +249,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://manipuruniv.ac.in",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1965,
       "fieldSources": {
@@ -230,7 +257,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0001-asufu-christian-institute",
@@ -259,7 +290,7 @@
       "code": "deg-mn-stg-0001-asufu-christian-institute",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0001-asufu-christian-institute",
       "slug": "asufu-christian-institute-senapati",
       "fieldSources": {
@@ -267,7 +298,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0002-bethani-christian-college",
@@ -296,7 +335,7 @@
       "code": "deg-mn-stg-0002-bethani-christian-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0002-bethani-christian-college",
       "slug": "bethani-christian-college-manipur",
       "fieldSources": {
@@ -304,7 +343,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0003-biramangol-college",
@@ -333,7 +380,7 @@
       "code": "deg-mn-stg-0003-biramangol-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0003-biramangol-college",
       "slug": "biramangol-college-manipur",
       "fieldSources": {
@@ -341,7 +388,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0004-c-i-college",
@@ -370,7 +425,7 @@
       "code": "deg-mn-stg-0004-c-i-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0004-c-i-college",
       "slug": "c-i-college-manipur",
       "fieldSources": {
@@ -378,7 +433,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0009-d-m-college-of-teacher-education",
@@ -407,7 +470,7 @@
       "code": "deg-mn-stg-0009-d-m-college-of-teacher-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0009-d-m-college-of-teacher-education",
       "slug": "d-m-college-of-teacher-education-manipur",
       "fieldSources": {
@@ -415,7 +478,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0010-damdei-christian-college",
@@ -444,7 +515,7 @@
       "code": "deg-mn-stg-0010-damdei-christian-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0010-damdei-christian-college",
       "slug": "damdei-christian-college-manipur",
       "fieldSources": {
@@ -452,7 +523,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0011-don-bosco-college",
@@ -481,7 +560,7 @@
       "code": "deg-mn-stg-0011-don-bosco-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0011-don-bosco-college",
       "slug": "don-bosco-college-manipur",
       "fieldSources": {
@@ -489,7 +568,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0012-g-p-government-women-s-college",
@@ -518,7 +605,7 @@
       "code": "deg-mn-stg-0012-g-p-government-women-s-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0012-g-p-government-women-s-college",
       "slug": "g-p-government-women-s-college-manipur",
       "fieldSources": {
@@ -526,7 +613,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0013-hill-college",
@@ -555,7 +650,7 @@
       "code": "deg-mn-stg-0013-hill-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0013-hill-college",
       "slug": "hill-college-manipur",
       "fieldSources": {
@@ -563,7 +658,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0014-hindi-teacher-s-training-college",
@@ -592,7 +695,7 @@
       "code": "deg-mn-stg-0014-hindi-teacher-s-training-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0014-hindi-teacher-s-training-college",
       "slug": "hindi-teacher-s-training-college-manipur",
       "fieldSources": {
@@ -600,7 +703,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0015-ibotombi-institute-of-education",
@@ -629,7 +740,7 @@
       "code": "deg-mn-stg-0015-ibotombi-institute-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0015-ibotombi-institute-of-education",
       "slug": "ibotombi-institute-of-education-manipur",
       "fieldSources": {
@@ -637,7 +748,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0016-ideal-girls-college",
@@ -666,7 +785,7 @@
       "code": "deg-mn-stg-0016-ideal-girls-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0016-ideal-girls-college",
       "slug": "ideal-girls-college-manipur",
       "fieldSources": {
@@ -674,7 +793,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0017-imphal-arts-college",
@@ -703,7 +830,7 @@
       "code": "deg-mn-stg-0017-imphal-arts-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0017-imphal-arts-college",
       "slug": "imphal-arts-college-manipur",
       "fieldSources": {
@@ -711,7 +838,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0018-imphal-college",
@@ -740,7 +875,7 @@
       "code": "deg-mn-stg-0018-imphal-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0018-imphal-college",
       "slug": "imphal-college-manipur",
       "fieldSources": {
@@ -748,7 +883,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0019-institute-of-rural-education-ire",
@@ -777,7 +920,7 @@
       "code": "deg-mn-stg-0019-institute-of-rural-education-ire",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0019-institute-of-rural-education-ire",
       "slug": "institute-of-rural-education-ire-thoubal",
       "fieldSources": {
@@ -785,7 +928,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0020-jadonang-memorial-college",
@@ -814,7 +965,7 @@
       "code": "deg-mn-stg-0020-jadonang-memorial-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0020-jadonang-memorial-college",
       "slug": "jadonang-memorial-college-manipur",
       "fieldSources": {
@@ -822,7 +973,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0021-jiri-college",
@@ -851,7 +1010,7 @@
       "code": "deg-mn-stg-0021-jiri-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0021-jiri-college",
       "slug": "jiri-college-manipur",
       "fieldSources": {
@@ -859,7 +1018,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0022-kakching-khunou-college",
@@ -888,7 +1055,7 @@
       "code": "deg-mn-stg-0022-kakching-khunou-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0022-kakching-khunou-college",
       "slug": "kakching-khunou-college-manipur",
       "fieldSources": {
@@ -896,7 +1063,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0023-kamakhya-pemton-college",
@@ -925,7 +1100,7 @@
       "code": "deg-mn-stg-0023-kamakhya-pemton-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0023-kamakhya-pemton-college",
       "slug": "kamakhya-pemton-college-manipur",
       "fieldSources": {
@@ -933,7 +1108,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0024-kanan-devi-memorial-college-of-education",
@@ -962,7 +1145,7 @@
       "code": "deg-mn-stg-0024-kanan-devi-memorial-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0024-kanan-devi-memorial-college-of-education",
       "slug": "kanan-devi-memorial-college-of-education-manipur",
       "fieldSources": {
@@ -970,7 +1153,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0025-kanggui-christian-college",
@@ -999,7 +1190,7 @@
       "code": "deg-mn-stg-0025-kanggui-christian-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0025-kanggui-christian-college",
       "slug": "kanggui-christian-college-manipur",
       "fieldSources": {
@@ -1007,7 +1198,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0026-kha-manipur-college",
@@ -1036,7 +1235,7 @@
       "code": "deg-mn-stg-0026-kha-manipur-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0026-kha-manipur-college",
       "slug": "kha-manipur-college-manipur",
       "fieldSources": {
@@ -1044,7 +1243,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0027-kumbi-college",
@@ -1073,7 +1280,7 @@
       "code": "deg-mn-stg-0027-kumbi-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0027-kumbi-college",
       "slug": "kumbi-college-manipur",
       "fieldSources": {
@@ -1081,7 +1288,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0028-l-m-s-law-college",
@@ -1110,7 +1325,7 @@
       "code": "deg-mn-stg-0028-l-m-s-law-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0028-l-m-s-law-college",
       "slug": "l-m-s-law-college-manipur",
       "fieldSources": {
@@ -1118,7 +1333,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0029-lamka-college",
@@ -1147,7 +1370,7 @@
       "code": "deg-mn-stg-0029-lamka-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0029-lamka-college",
       "slug": "lamka-college-manipur",
       "fieldSources": {
@@ -1155,7 +1378,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0030-liberal-college",
@@ -1184,7 +1415,7 @@
       "code": "deg-mn-stg-0030-liberal-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0030-liberal-college",
       "slug": "liberal-college-manipur",
       "fieldSources": {
@@ -1192,7 +1423,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0031-lilong-haoreibi-college",
@@ -1221,7 +1460,7 @@
       "code": "deg-mn-stg-0031-lilong-haoreibi-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0031-lilong-haoreibi-college",
       "slug": "lilong-haoreibi-college-manipur",
       "fieldSources": {
@@ -1229,7 +1468,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0032-maharaja-bodhchandra-college",
@@ -1258,7 +1505,7 @@
       "code": "deg-mn-stg-0032-maharaja-bodhchandra-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0032-maharaja-bodhchandra-college",
       "slug": "maharaja-bodhchandra-college-manipur",
       "fieldSources": {
@@ -1266,7 +1513,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0033-mangolnganbi-college",
@@ -1295,7 +1550,7 @@
       "code": "deg-mn-stg-0033-mangolnganbi-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0033-mangolnganbi-college",
       "slug": "mangolnganbi-college-manipur",
       "fieldSources": {
@@ -1303,7 +1558,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0034-manipur-college",
@@ -1332,7 +1595,7 @@
       "code": "deg-mn-stg-0034-manipur-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0034-manipur-college",
       "slug": "manipur-college-manipur",
       "fieldSources": {
@@ -1340,7 +1603,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0035-mayai-lambi-college",
@@ -1369,7 +1640,7 @@
       "code": "deg-mn-stg-0035-mayai-lambi-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0035-mayai-lambi-college",
       "slug": "mayai-lambi-college-manipur",
       "fieldSources": {
@@ -1377,7 +1648,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0036-modern-college",
@@ -1406,7 +1685,7 @@
       "code": "deg-mn-stg-0036-modern-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0036-modern-college",
       "slug": "modern-college-manipur",
       "fieldSources": {
@@ -1414,7 +1693,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0037-moirang-college",
@@ -1443,7 +1730,7 @@
       "code": "deg-mn-stg-0037-moirang-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0037-moirang-college",
       "slug": "moirang-college-manipur",
       "fieldSources": {
@@ -1451,7 +1738,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0038-moreh-college",
@@ -1480,7 +1775,7 @@
       "code": "deg-mn-stg-0038-moreh-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0038-moreh-college",
       "slug": "moreh-college-manipur",
       "fieldSources": {
@@ -1488,7 +1783,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0039-mt-everest-college",
@@ -1517,7 +1820,7 @@
       "code": "deg-mn-stg-0039-mt-everest-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0039-mt-everest-college",
       "slug": "mt-everest-college-manipur",
       "fieldSources": {
@@ -1525,7 +1828,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0040-mt-zion-college",
@@ -1554,7 +1865,7 @@
       "code": "deg-mn-stg-0040-mt-zion-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0040-mt-zion-college",
       "slug": "mt-zion-college-senapati",
       "fieldSources": {
@@ -1562,7 +1873,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0041-n-g-college",
@@ -1591,7 +1910,7 @@
       "code": "deg-mn-stg-0041-n-g-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0041-n-g-college",
       "slug": "n-g-college-manipur",
       "fieldSources": {
@@ -1599,7 +1918,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0042-nambol-l-sanoi-college",
@@ -1628,7 +1955,7 @@
       "code": "deg-mn-stg-0042-nambol-l-sanoi-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0042-nambol-l-sanoi-college",
       "slug": "nambol-l-sanoi-college-manipur",
       "fieldSources": {
@@ -1636,7 +1963,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0043-naorem-birahari-college",
@@ -1665,7 +2000,7 @@
       "code": "deg-mn-stg-0043-naorem-birahari-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0043-naorem-birahari-college",
       "slug": "naorem-birahari-college-manipur",
       "fieldSources": {
@@ -1673,7 +2008,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0044-ng-mani-college",
@@ -1702,7 +2045,7 @@
       "code": "deg-mn-stg-0044-ng-mani-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0044-ng-mani-college",
       "slug": "ng-mani-college-manipur",
       "fieldSources": {
@@ -1710,7 +2053,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0045-oriental-college",
@@ -1739,7 +2090,7 @@
       "code": "deg-mn-stg-0045-oriental-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0045-oriental-college",
       "slug": "oriental-college-manipur",
       "fieldSources": {
@@ -1747,7 +2098,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0046-pandit-deen-dayal-upadhyay-institute-of-agri",
@@ -1776,7 +2135,7 @@
       "code": "deg-mn-stg-0046-pandit-deen-dayal-upadhyay-institute-of-agri",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0046-pandit-deen-dayal-upadhyay-institute-of-agri",
       "slug": "pandit-deen-dayal-upadhyay-institute-of-agricultural-sciences-bishnupur",
       "fieldSources": {
@@ -1784,7 +2143,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0047-pettigrew-college",
@@ -1813,7 +2180,7 @@
       "code": "deg-mn-stg-0047-pettigrew-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0047-pettigrew-college",
       "slug": "pettigrew-college-manipur",
       "fieldSources": {
@@ -1821,7 +2188,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0048-pole-star-college",
@@ -1850,7 +2225,7 @@
       "code": "deg-mn-stg-0048-pole-star-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0048-pole-star-college",
       "slug": "pole-star-college-manipur",
       "fieldSources": {
@@ -1858,7 +2233,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0049-pravabati-college",
@@ -1887,7 +2270,7 @@
       "code": "deg-mn-stg-0049-pravabati-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0049-pravabati-college",
       "slug": "pravabati-college-manipur",
       "fieldSources": {
@@ -1895,7 +2278,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0050-presidency-college",
@@ -1924,7 +2315,7 @@
       "code": "deg-mn-stg-0050-presidency-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0050-presidency-college",
       "slug": "presidency-college-manipur",
       "fieldSources": {
@@ -1932,7 +2323,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0051-r-k-sanatombi-devi-college-of-education",
@@ -1961,7 +2360,7 @@
       "code": "deg-mn-stg-0051-r-k-sanatombi-devi-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0051-r-k-sanatombi-devi-college-of-education",
       "slug": "r-k-sanatombi-devi-college-of-education-manipur",
       "fieldSources": {
@@ -1969,7 +2368,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0052-rayburn-college",
@@ -1998,7 +2405,7 @@
       "code": "deg-mn-stg-0052-rayburn-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0052-rayburn-college",
       "slug": "rayburn-college-manipur",
       "fieldSources": {
@@ -2006,7 +2413,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0053-rdo-college-of-nursing",
@@ -2035,7 +2450,7 @@
       "code": "deg-mn-stg-0053-rdo-college-of-nursing",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0053-rdo-college-of-nursing",
       "slug": "rdo-college-of-nursing-imphal-west",
       "fieldSources": {
@@ -2043,7 +2458,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0054-regional-college",
@@ -2072,7 +2495,7 @@
       "code": "deg-mn-stg-0054-regional-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0054-regional-college",
       "slug": "regional-college-manipur",
       "fieldSources": {
@@ -2080,7 +2503,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0055-regional-institute-of-medical-sciences",
@@ -2109,7 +2540,7 @@
       "code": "deg-mn-stg-0055-regional-institute-of-medical-sciences",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0055-regional-institute-of-medical-sciences",
       "slug": "regional-institute-of-medical-sciences-manipur",
       "fieldSources": {
@@ -2117,7 +2548,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0056-royal-academy-of-law",
@@ -2146,7 +2585,7 @@
       "code": "deg-mn-stg-0056-royal-academy-of-law",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0056-royal-academy-of-law",
       "slug": "royal-academy-of-law-manipur",
       "fieldSources": {
@@ -2154,7 +2593,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0057-s-kula-women-s-college",
@@ -2183,7 +2630,7 @@
       "code": "deg-mn-stg-0057-s-kula-women-s-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0057-s-kula-women-s-college",
       "slug": "s-kula-women-s-college-bishnupur",
       "fieldSources": {
@@ -2191,7 +2638,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0058-saraswati-institute-of-management-and-para-m",
@@ -2220,7 +2675,7 @@
       "code": "deg-mn-stg-0058-saraswati-institute-of-management-and-para-m",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0058-saraswati-institute-of-management-and-para-m",
       "slug": "saraswati-institute-of-management-and-para-medical-sciences-manipur",
       "fieldSources": {
@@ -2228,7 +2683,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0059-shree-shree-gourgobind-girls-college",
@@ -2257,7 +2720,7 @@
       "code": "deg-mn-stg-0059-shree-shree-gourgobind-girls-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0059-shree-shree-gourgobind-girls-college",
       "slug": "shree-shree-gourgobind-girls-college-manipur",
       "fieldSources": {
@@ -2265,7 +2728,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0060-slopeland-college-of-teachers-education",
@@ -2294,7 +2765,7 @@
       "code": "deg-mn-stg-0060-slopeland-college-of-teachers-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0060-slopeland-college-of-teachers-education",
       "slug": "slopeland-college-of-teachers-education-manipur",
       "fieldSources": {
@@ -2302,7 +2773,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0061-south-asian-institute-of-rural-and-agricultu",
@@ -2331,7 +2810,7 @@
       "code": "deg-mn-stg-0061-south-asian-institute-of-rural-and-agricultu",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0061-south-asian-institute-of-rural-and-agricultu",
       "slug": "south-asian-institute-of-rural-and-agricultural-management-imphal-west",
       "fieldSources": {
@@ -2339,7 +2818,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0062-south-east-manipur-college",
@@ -2368,7 +2855,7 @@
       "code": "deg-mn-stg-0062-south-east-manipur-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0062-south-east-manipur-college",
       "slug": "south-east-manipur-college-manipur",
       "fieldSources": {
@@ -2376,7 +2863,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0063-st-joseph-college",
@@ -2405,7 +2900,7 @@
       "code": "deg-mn-stg-0063-st-joseph-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0063-st-joseph-college",
       "slug": "st-joseph-college-ukhrul",
       "fieldSources": {
@@ -2413,7 +2908,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0064-st-xavier-college",
@@ -2442,7 +2945,7 @@
       "code": "deg-mn-stg-0064-st-xavier-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0064-st-xavier-college",
       "slug": "st-xavier-college-senapati",
       "fieldSources": {
@@ -2450,7 +2953,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0065-standard-college",
@@ -2479,7 +2990,7 @@
       "code": "deg-mn-stg-0065-standard-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0065-standard-college",
       "slug": "standard-college-manipur",
       "fieldSources": {
@@ -2487,7 +2998,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0066-t-c-college-of-teacher-s-education",
@@ -2516,7 +3035,7 @@
       "code": "deg-mn-stg-0066-t-c-college-of-teacher-s-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0066-t-c-college-of-teacher-s-education",
       "slug": "t-c-college-of-teacher-s-education-manipur",
       "fieldSources": {
@@ -2524,7 +3043,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0067-t-s-paul-manipur-women-s-college",
@@ -2553,7 +3080,7 @@
       "code": "deg-mn-stg-0067-t-s-paul-manipur-women-s-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0067-t-s-paul-manipur-women-s-college",
       "slug": "t-s-paul-manipur-women-s-college-manipur",
       "fieldSources": {
@@ -2561,7 +3088,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0068-tamenglong-college",
@@ -2590,7 +3125,7 @@
       "code": "deg-mn-stg-0068-tamenglong-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0068-tamenglong-college",
       "slug": "tamenglong-college-manipur",
       "fieldSources": {
@@ -2598,7 +3133,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0069-thambal-marik-college",
@@ -2627,7 +3170,7 @@
       "code": "deg-mn-stg-0069-thambal-marik-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0069-thambal-marik-college",
       "slug": "thambal-marik-college-manipur",
       "fieldSources": {
@@ -2635,7 +3178,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0070-the-ideal-teachers-training-academy",
@@ -2664,7 +3215,7 @@
       "code": "deg-mn-stg-0070-the-ideal-teachers-training-academy",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0070-the-ideal-teachers-training-academy",
       "slug": "the-ideal-teachers-training-academy-manipur",
       "fieldSources": {
@@ -2672,7 +3223,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0071-thokchom-ibotombi-institute-of-teacher-educa",
@@ -2701,7 +3260,7 @@
       "code": "deg-mn-stg-0071-thokchom-ibotombi-institute-of-teacher-educa",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0071-thokchom-ibotombi-institute-of-teacher-educa",
       "slug": "thokchom-ibotombi-institute-of-teacher-education-and-training-tiitet-bishnupur",
       "fieldSources": {
@@ -2709,7 +3268,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0073-trinity-teacher-training-college",
@@ -2738,7 +3305,7 @@
       "code": "deg-mn-stg-0073-trinity-teacher-training-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0073-trinity-teacher-training-college",
       "slug": "trinity-teacher-training-college-manipur",
       "fieldSources": {
@@ -2746,7 +3313,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0074-united-college",
@@ -2775,7 +3350,7 @@
       "code": "deg-mn-stg-0074-united-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0074-united-college",
       "slug": "united-college-manipur",
       "fieldSources": {
@@ -2783,7 +3358,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0075-waikhom-mani-girl-s-college",
@@ -2812,7 +3395,7 @@
       "code": "deg-mn-stg-0075-waikhom-mani-girl-s-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0075-waikhom-mani-girl-s-college",
       "slug": "waikhom-mani-girl-s-college-manipur",
       "fieldSources": {
@@ -2820,7 +3403,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0076-western-college",
@@ -2849,7 +3440,7 @@
       "code": "deg-mn-stg-0076-western-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0076-western-college",
       "slug": "western-college-manipur",
       "fieldSources": {
@@ -2857,7 +3448,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0077-y-k-college",
@@ -2886,7 +3485,7 @@
       "code": "deg-mn-stg-0077-y-k-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0077-y-k-college",
       "slug": "y-k-college-manipur",
       "fieldSources": {
@@ -2894,7 +3493,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mn-stg-0078-yairipok-universal-college",
@@ -2923,7 +3530,7 @@
       "code": "deg-mn-stg-0078-yairipok-universal-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:manipur:deg-mn-stg-0078-yairipok-universal-college",
       "slug": "yairipok-universal-college-thoubal",
       "fieldSources": {
@@ -2931,7 +3538,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

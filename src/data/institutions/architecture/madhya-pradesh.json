@@ -27,9 +27,9 @@
       "category": "architecture",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://www.spabhopal.ac.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0626.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "http://spabhopal.ac.in",
@@ -37,8 +37,8 @@
       "phone": "9986515478",
       "pincode": "462030",
       "establishedYear": 2012,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0626.pdf",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "affiliation": "School of Planning & Architecture, Bhopal",
       "seatCountVerified": true,
@@ -49,7 +49,12 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfRank2025": 11
     },
     {
       "id": "arch-mp-02-manit-bhopal",
@@ -70,12 +75,12 @@
       "category": "architecture",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://www.manit.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0284.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 17,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0284.pdf": {
@@ -84,9 +89,12 @@
         }
       },
       "source": "NIRF 2025 official ranking",
-      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0284.pdf",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0284.pdf",
       "lastVerified": "2026-12-02T20:20:24.630994+00:00",
-      "fetchedAt": "2026-12-02T20:20:24.630994+00:00"
+      "fetchedAt": "2026-12-02T20:20:24.630994+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-mp-03-mits-gwalior",
@@ -107,12 +115,12 @@
       "category": "architecture",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://mitsgwalior.in",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "source_url": "https://ecoa.in/",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "website": "http://www.mitsgwalior.in",
       "email": "mp02@rediffmail.com",
       "phone": "9617818909",
@@ -125,10 +133,13 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "arch-mp-04-ips-academy-indore",
@@ -152,9 +163,11 @@
       "source_url": "https://soa.ipsacademy.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "soa.ipsacademy.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "arch-mp-stg-0203-faculty-of-architecture",
@@ -176,8 +189,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mp-stg-0203-faculty-of-architecture",
@@ -188,9 +201,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:madhya-pradesh:arch-mp-stg-0203-faculty-of-architecture",
-      "slug": "faculty-of-architecture-bhopal"
+      "slug": "faculty-of-architecture-bhopal",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mp-stg-0205-i-p-s-academys-school-of-architecture-rajend",
@@ -227,7 +248,7 @@
         "Bachelor of Architecture",
         "Master of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:madhya-pradesh:arch-mp-stg-0205-i-p-s-academys-school-of-architecture-rajend",
       "slug": "i-p-s-academys-school-of-architecture-rajendra-nagar-indore",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -237,7 +258,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mp-stg-0206-hitkarni-college-of-architecture-and-town-hi",
@@ -271,9 +300,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:madhya-pradesh:arch-mp-stg-0206-hitkarni-college-of-architecture-and-town-hi",
-      "slug": "hitkarni-college-of-architecture-and-town-hitkarini-hills-jabalpur"
+      "slug": "hitkarni-college-of-architecture-and-town-hitkarini-hills-jabalpur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mp-stg-0207-amity-school-of-architecture-and-planningami",
@@ -295,8 +332,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mp-stg-0207-amity-school-of-architecture-and-planningami",
@@ -309,7 +346,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:madhya-pradesh:arch-mp-stg-0207-amity-school-of-architecture-and-planningami",
       "slug": "amity-school-of-architecture-and-planningamity-university-gwalior",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -319,7 +356,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mp-stg-0209-faculty-of-architecturerkdf-university-gandh",
@@ -353,9 +398,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:madhya-pradesh:arch-mp-stg-0209-faculty-of-architecturerkdf-university-gandh",
-      "slug": "faculty-of-architecturerkdf-university-gandhi-nagarairport-road-bhopal"
+      "slug": "faculty-of-architecturerkdf-university-gandhi-nagarairport-road-bhopal",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mp-stg-0210-shri-vaishnav-institute-of-architecture-shri",
@@ -389,9 +442,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:madhya-pradesh:arch-mp-stg-0210-shri-vaishnav-institute-of-architecture-shri",
-      "slug": "shri-vaishnav-institute-of-architecture-shri-vaishnav-vidyapeeth-vishwavidyala-village-baroli-sanwer-road-indore"
+      "slug": "shri-vaishnav-institute-of-architecture-shri-vaishnav-vidyapeeth-vishwavidyala-village-baroli-sanwer-road-indore",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mp-stg-0212-school-of-design",
@@ -413,8 +474,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mp-stg-0212-school-of-design",
@@ -425,9 +486,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:madhya-pradesh:arch-mp-stg-0212-school-of-design",
-      "slug": "school-of-design-sehore"
+      "slug": "school-of-design-sehore",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mp-stg-0214-jagran-school-of-architecture-jlu-campusmuga",
@@ -461,9 +530,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:madhya-pradesh:arch-mp-stg-0214-jagran-school-of-architecture-jlu-campusmuga",
-      "slug": "jagran-school-of-architecture-jlu-campusmugaliyachapnear-ratibadbhopal-bhopal"
+      "slug": "jagran-school-of-architecture-jlu-campusmugaliyachapnear-ratibadbhopal-bhopal",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

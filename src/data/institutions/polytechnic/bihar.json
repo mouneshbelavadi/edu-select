@@ -35,7 +35,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ngpp.ac.in",
+      "sourceName": "ngpp.ac.in",
+      "sourceUrl": "https://www.ngpp.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-br-002-gp-gulzarbagh-patna7",
@@ -64,7 +69,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dst.bihar.gov.in",
+      "sourceName": "dst.bihar.gov.in",
+      "sourceUrl": "https://dst.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-br-003-gwp-patna",
@@ -92,7 +102,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bceceboard.bihar.gov.in",
+      "sourceName": "bceceboard.bihar.gov.in",
+      "sourceUrl": "https://bceceboard.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-br-004-gp-muzaffarpur",
@@ -121,7 +136,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dst.bihar.gov.in",
+      "sourceName": "dst.bihar.gov.in",
+      "sourceUrl": "https://dst.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-br-005-gwp-muzaffarpur",
@@ -148,7 +168,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bceceboard.bihar.gov.in",
+      "sourceName": "bceceboard.bihar.gov.in",
+      "sourceUrl": "https://bceceboard.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-br-006-gp-gaya",
@@ -174,9 +199,11 @@
       "source_url": "https://gpgaya.org/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gpgaya.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-br-stg-0001-indian-institute-of-technology-patna",
@@ -198,16 +225,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q3440945",
+      "source": "iitp.ac.in",
+      "sourceUrl": "https://www.iitp.ac.in",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-br-stg-0001-indian-institute-of-technology-patna",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:bihar:poly-br-stg-0001-indian-institute-of-technology-patna",
-      "slug": "polytechnic-br-indian-institute-of-technology-patna-patna"
+      "slug": "polytechnic-br-indian-institute-of-technology-patna-patna",
+      "sourceName": "iitp.ac.in",
+      "source_url": "https://www.iitp.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "poly-br-stg-0002-national-institute-of-technology-patna",
@@ -230,15 +265,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q6973717",
+      "sourceUrl": "https://www.wikidata.org/entity/Q6973717",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-br-stg-0002-national-institute-of-technology-patna",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:bihar:poly-br-stg-0002-national-institute-of-technology-patna",
-      "slug": "polytechnic-br-national-institute-of-technology-patna-patna"
+      "slug": "polytechnic-br-national-institute-of-technology-patna-patna",
+      "source_url": "https://www.wikidata.org/entity/Q6973717",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

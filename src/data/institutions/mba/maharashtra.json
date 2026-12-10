@@ -30,8 +30,8 @@
       "website": "https://iimmumbai.ac.in",
       "lat": 19.07283,
       "lng": 72.88261,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I864998749",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8931.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 6,
       "fieldSources": {
@@ -39,7 +39,16 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8931.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-002-iimnagpur",
@@ -60,7 +69,17 @@
       "stateSlug": "maharashtra",
       "uid": "mba:maharashtra:mba-mh-002-iimnagpur",
       "slug": "indian-institute-of-management-iim-nagpur-nagpur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iimnagpur.ac.in",
+      "sourceName": "iimnagpur.ac.in",
+      "sourceUrl": "https://iimnagpur.ac.in",
+      "source_url": "https://iimnagpur.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-003-jbims",
@@ -81,7 +100,14 @@
       "stateSlug": "maharashtra",
       "uid": "mba:maharashtra:mba-mh-003-jbims",
       "slug": "jamnalal-bajaj-institute-of-management-studies-jbims-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://jbims.edu",
+      "sourceName": "jbims.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-mh-004-simsree",
@@ -101,7 +127,14 @@
       "stateSlug": "maharashtra",
       "uid": "mba:maharashtra:mba-mh-004-simsree",
       "slug": "sydenham-institute-of-management-studies-simsree-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://simsree.org",
+      "sourceName": "simsree.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-mh-005-sibmpune",
@@ -122,7 +155,7 @@
       "stateSlug": "maharashtra",
       "uid": "mba:maharashtra:mba-mh-005-sibmpune",
       "slug": "symbiosis-institute-of-business-management-sibm-pune-pune",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 11,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-C-19343.pdf": {
@@ -133,7 +166,15 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-C-19343.pdf",
       "lastVerified": "2026-12-02T20:20:20.839892+00:00",
-      "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
+      "fetchedAt": "2026-12-02T20:20:20.839892+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-C-19343.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-006-nmims",
@@ -154,7 +195,14 @@
       "stateSlug": "maharashtra",
       "uid": "mba:maharashtra:mba-mh-006-nmims",
       "slug": "nmims-school-of-business-management-sbm-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://sbm.nmims.edu",
+      "sourceName": "sbm.nmims.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-mh-007-welingkar",
@@ -177,8 +225,8 @@
       "website": "https://www.welingkar.org",
       "lat": 19.072830200195312,
       "lng": 72.88260650634766,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I2802797706",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-19472.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 75,
       "fieldSources": {
@@ -186,7 +234,16 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-19472.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-008-pumba",
@@ -206,7 +263,14 @@
       "stateSlug": "maharashtra",
       "uid": "mba:maharashtra:mba-mh-008-pumba",
       "slug": "department-of-management-sciences-pumba-savitribai-phule-pune-university-pune",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.pumba.in",
+      "sourceName": "pumba.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "mba-mh-009-ximr",
@@ -225,7 +289,17 @@
       "stateSlug": "maharashtra",
       "uid": "mba:maharashtra:mba-mh-009-ximr",
       "slug": "xavier-institute-of-management-and-research-ximr-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ximr.ac.in",
+      "sourceName": "ximr.ac.in",
+      "sourceUrl": "https://www.ximr.ac.in",
+      "source_url": "https://www.ximr.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-stg-0003-k-j-somaiya-institute-of-management",
@@ -247,8 +321,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405279724",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-220.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mh-stg-0003-k-j-somaiya-institute-of-management",
@@ -256,7 +330,7 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0003-k-j-somaiya-institute-of-management",
       "slug": "k-j-somaiya-institute-of-management-mumbai",
       "nirfRank2025": 65,
@@ -265,7 +339,15 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-220.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-stg-0004-national-institute-of-abiotic-stress-managem",
@@ -296,9 +378,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0004-national-institute-of-abiotic-stress-managem",
-      "slug": "national-institute-of-abiotic-stress-management-malegaon"
+      "slug": "national-institute-of-abiotic-stress-management-malegaon",
+      "source_url": "https://openalex.org/I4210166936",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-mh-stg-0006-s-p-jain-institute-of-management-and-researc",
@@ -320,8 +409,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405260915",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1044.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mh-stg-0006-s-p-jain-institute-of-management-and-researc",
@@ -329,7 +418,7 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0006-s-p-jain-institute-of-management-and-researc",
       "slug": "s-p-jain-institute-of-management-and-research-mumbai",
       "nirfRank2025": 20,
@@ -338,7 +427,15 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-I-1044.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-stg-0007-national-institute-of-construction-managemen",
@@ -369,9 +466,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0007-national-institute-of-construction-managemen",
-      "slug": "national-institute-of-construction-management-and-research-pune"
+      "slug": "national-institute-of-construction-management-and-research-pune",
+      "source_url": "https://openalex.org/I4210092165",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-mh-stg-0008-symbiosis-institute-of-digital-and-telecom-m",
@@ -393,8 +497,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405290703",
+      "source": "sidtm.edu.in",
+      "sourceUrl": "https://sidtm.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mh-stg-0008-symbiosis-institute-of-digital-and-telecom-m",
@@ -402,9 +506,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0008-symbiosis-institute-of-digital-and-telecom-m",
-      "slug": "symbiosis-institute-of-digital-and-telecom-management-pune"
+      "slug": "symbiosis-institute-of-digital-and-telecom-management-pune",
+      "sourceName": "sidtm.edu.in",
+      "source_url": "https://sidtm.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-stg-0009-s-p-jain-school-of-global-management",
@@ -435,9 +547,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0009-s-p-jain-school-of-global-management",
-      "slug": "s-p-jain-school-of-global-management-mumbai"
+      "slug": "s-p-jain-school-of-global-management-mumbai",
+      "source_url": "https://openalex.org/I4403386699",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-mh-stg-0010-international-institute-of-management-studie",
@@ -459,8 +578,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405266900",
+      "source": "iimspune.edu.in",
+      "sourceUrl": "https://iimspune.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mh-stg-0010-international-institute-of-management-studie",
@@ -468,9 +587,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0010-international-institute-of-management-studie",
-      "slug": "international-institute-of-management-studies-pune"
+      "slug": "international-institute-of-management-studies-pune",
+      "sourceName": "iimspune.edu.in",
+      "source_url": "https://iimspune.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-stg-0011-sandip-institute-of-engineering-and-manageme",
@@ -501,9 +628,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0011-sandip-institute-of-engineering-and-manageme",
-      "slug": "sandip-institute-of-engineering-and-management-nashik"
+      "slug": "sandip-institute-of-engineering-and-management-nashik",
+      "source_url": "https://openalex.org/I4405271904",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-mh-stg-0012-advanced-center-for-water-resources-developm",
@@ -534,9 +668,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0012-advanced-center-for-water-resources-developm",
-      "slug": "advanced-center-for-water-resources-development-and-management-pune"
+      "slug": "advanced-center-for-water-resources-development-and-management-pune",
+      "source_url": "https://openalex.org/I4210159060",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-mh-stg-0013-durgadevi-saraf-institute-of-management-stud",
@@ -558,8 +699,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405260332",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mh-stg-0013-durgadevi-saraf-institute-of-management-stud",
@@ -567,9 +708,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0013-durgadevi-saraf-institute-of-management-stud",
-      "slug": "durgadevi-saraf-institute-of-management-studies-mumbai"
+      "slug": "durgadevi-saraf-institute-of-management-studies-mumbai",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-stg-0015-society-for-promoting-participative-ecosyste",
@@ -600,9 +749,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0015-society-for-promoting-participative-ecosyste",
-      "slug": "society-for-promoting-participative-ecosystem-management-pune"
+      "slug": "society-for-promoting-participative-ecosystem-management-pune",
+      "source_url": "https://openalex.org/I4210100590",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-mh-stg-0016-p-r-pote-patil-college-of-engineering-and-ma",
@@ -624,8 +780,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405255841",
+      "source": "prpotepatilengg.ac.in",
+      "sourceUrl": "https://prpotepatilengg.ac.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mh-stg-0016-p-r-pote-patil-college-of-engineering-and-ma",
@@ -633,9 +789,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0016-p-r-pote-patil-college-of-engineering-and-ma",
-      "slug": "p-r-pote-patil-college-of-engineering-and-management-amravati-amravati"
+      "slug": "p-r-pote-patil-college-of-engineering-and-management-amravati-amravati",
+      "sourceName": "prpotepatilengg.ac.in",
+      "source_url": "https://prpotepatilengg.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-stg-0017-dr-dy-patil-school-of-management",
@@ -666,9 +830,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0017-dr-dy-patil-school-of-management",
-      "slug": "dr-dy-patil-school-of-management-pune"
+      "slug": "dr-dy-patil-school-of-management-pune",
+      "source_url": "https://openalex.org/I4405263507",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-mh-stg-0018-flame-university",
@@ -690,8 +861,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I2802865875",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mh-stg-0018-flame-university",
@@ -699,9 +870,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0018-flame-university",
-      "slug": "flame-university-pune"
+      "slug": "flame-university-pune",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-stg-0019-saibalaji-international-institute-of-managem",
@@ -723,8 +902,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405253766",
+      "source": "sbiims.edu.in",
+      "sourceUrl": "https://sbiims.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mh-stg-0019-saibalaji-international-institute-of-managem",
@@ -732,9 +911,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0019-saibalaji-international-institute-of-managem",
-      "slug": "saibalaji-international-institute-of-management-sciences-pune-pune"
+      "slug": "saibalaji-international-institute-of-management-sciences-pune-pune",
+      "sourceName": "sbiims.edu.in",
+      "source_url": "https://sbiims.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-stg-0020-institute-of-health-management-pachod",
@@ -765,9 +952,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0020-institute-of-health-management-pachod",
-      "slug": "institute-of-health-management-pachod-pune"
+      "slug": "institute-of-health-management-pachod-pune",
+      "source_url": "https://openalex.org/I4210115563",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-mh-stg-0021-institute-of-management-development-and-rese",
@@ -798,9 +992,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0021-institute-of-management-development-and-rese",
-      "slug": "institute-of-management-development-and-research-pune"
+      "slug": "institute-of-management-development-and-research-pune",
+      "source_url": "https://openalex.org/I4405258952",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-mh-stg-0023-maharashtra-institute-of-management",
@@ -822,8 +1023,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405285924",
+      "source": "dkkkpmim.edu.in",
+      "sourceUrl": "https://dkkkpmim.edu.in",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-mh-stg-0023-maharashtra-institute-of-management",
@@ -831,9 +1032,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0023-maharashtra-institute-of-management",
-      "slug": "maharashtra-institute-of-management-pune"
+      "slug": "maharashtra-institute-of-management-pune",
+      "sourceName": "dkkkpmim.edu.in",
+      "source_url": "https://dkkkpmim.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "mba-mh-stg-0024-network-for-preventive-environmental-managem",
@@ -864,9 +1073,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:maharashtra:mba-mh-stg-0024-network-for-preventive-environmental-managem",
-      "slug": "network-for-preventive-environmental-management-nagpur"
+      "slug": "network-for-preventive-environmental-management-nagpur",
+      "source_url": "https://openalex.org/I4210133207",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

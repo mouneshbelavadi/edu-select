@@ -32,9 +32,11 @@
       "stateSlug": "meghalaya",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "shillongpolytechnic.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-ml-02-tura-polytechnic",
@@ -60,7 +62,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "megeducation.gov.in",
+      "sourceName": "megeducation.gov.in",
+      "sourceUrl": "https://megeducation.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-ml-03-jowai-polytechnic",
@@ -86,7 +93,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "megeducation.gov.in",
+      "sourceName": "megeducation.gov.in",
+      "sourceUrl": "https://megeducation.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-ml-stg-0001-national-institute-of-technology-meghalaya",
@@ -109,15 +121,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q6973737",
+      "sourceUrl": "https://www.wikidata.org/entity/Q6973737",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-ml-stg-0001-national-institute-of-technology-meghalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:meghalaya:poly-ml-stg-0001-national-institute-of-technology-meghalaya",
-      "slug": "national-institute-of-technology-meghalaya-shillong"
+      "slug": "national-institute-of-technology-meghalaya-shillong",
+      "source_url": "https://www.wikidata.org/entity/Q6973737",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

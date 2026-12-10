@@ -32,13 +32,13 @@
       "stateSlug": "mizoram",
       "uid": "arts-science-commerce:mizoram:deg-mz-1-puc-aizawl",
       "slug": "deg-mz-pachhunga-university-college-puc-aizawl",
-      "source_url": "https://pucollege.edu.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-8308.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
-      "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-8308.pdf",
       "lastVerified": "2026-12-02T15:49:43Z",
       "pincode": "796001",
       "establishedYear": 1958,
@@ -47,7 +47,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-2-govt-aizawl-college",
@@ -76,7 +80,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://governmentaizawlcollege.edu.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "pincode": "796001",
       "establishedYear": 1975,
@@ -85,7 +89,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-3-govt-hrangbana",
@@ -115,7 +123,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://ghbc.edu.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1980,
       "fieldSources": {
@@ -123,7 +131,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-4-govt-zirtiri",
@@ -152,7 +164,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gzrsc.edu.in",
+      "sourceName": "gzrsc.edu.in",
+      "sourceUrl": "https://gzrsc.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-5-govt-aizawl-west",
@@ -180,7 +197,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://mzu.edu.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "pincode": "796001",
       "establishedYear": 1990,
@@ -189,7 +206,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-6-govt-aizawl-north",
@@ -216,7 +237,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mzu.edu.in",
+      "sourceName": "mzu.edu.in",
+      "sourceUrl": "https://mzu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-7-govt-johnson",
@@ -243,7 +269,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mzu.edu.in",
+      "sourceName": "mzu.edu.in",
+      "sourceUrl": "https://mzu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-8-govt-t-romana",
@@ -272,7 +303,7 @@
       "status": "verified",
       "pincode": "796001",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://mzu.edu.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1992,
       "fieldSources": {
@@ -280,7 +311,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-9-lunglei-govt-college",
@@ -309,7 +344,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://mzu.edu.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "pincode": "796701",
       "establishedYear": 1964,
@@ -318,7 +353,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-10-govt-champhai",
@@ -346,7 +385,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mzu.edu.in",
+      "sourceName": "mzu.edu.in",
+      "sourceUrl": "https://mzu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-11-govt-serchhip",
@@ -374,7 +418,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mzu.edu.in",
+      "sourceName": "mzu.edu.in",
+      "sourceUrl": "https://mzu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-12-govt-kolasib",
@@ -402,7 +451,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kolasib.nic.in",
+      "sourceName": "kolasib.nic.in",
+      "sourceUrl": "https://kolasib.nic.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-13-govt-lawngtlai",
@@ -429,7 +483,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mzu.edu.in",
+      "sourceName": "mzu.edu.in",
+      "sourceUrl": "https://mzu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-14-govt-saiha",
@@ -458,7 +517,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://mzu.edu.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1980,
       "fieldSources": {
@@ -466,7 +525,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-15-govt-mamit",
@@ -493,7 +556,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mzu.edu.in",
+      "sourceName": "mzu.edu.in",
+      "sourceUrl": "https://mzu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0003-champhai-college",
@@ -522,7 +590,7 @@
       "code": "deg-mz-stg-0003-champhai-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0003-champhai-college",
       "slug": "champhai-college-mizoram",
       "fieldSources": {
@@ -530,7 +598,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0004-government-kamalanagar-college",
@@ -559,7 +635,7 @@
       "code": "deg-mz-stg-0004-government-kamalanagar-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0004-government-kamalanagar-college",
       "slug": "government-kamalanagar-college-mizoram",
       "fieldSources": {
@@ -567,7 +643,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0007-government-zawlnuam-college",
@@ -596,7 +680,7 @@
       "code": "deg-mz-stg-0007-government-zawlnuam-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0007-government-zawlnuam-college",
       "slug": "government-zawlnuam-college-mizoram",
       "fieldSources": {
@@ -604,7 +688,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0011-higher-and-technical-institute-mizoram",
@@ -633,7 +725,7 @@
       "code": "deg-mz-stg-0011-higher-and-technical-institute-mizoram",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0011-higher-and-technical-institute-mizoram",
       "slug": "higher-and-technical-institute-mizoram-lunglei",
       "fieldSources": {
@@ -641,7 +733,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0012-hnahthial-college",
@@ -670,7 +770,7 @@
       "code": "deg-mz-stg-0012-hnahthial-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0012-hnahthial-college",
       "slug": "hnahthial-college-mizoram",
       "fieldSources": {
@@ -678,7 +778,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0013-institute-of-advanced-study-in-education",
@@ -707,7 +815,7 @@
       "code": "deg-mz-stg-0013-institute-of-advanced-study-in-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0013-institute-of-advanced-study-in-education",
       "slug": "institute-of-advanced-study-in-education-mizoram",
       "fieldSources": {
@@ -715,7 +823,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0014-j-buana-college",
@@ -744,7 +860,7 @@
       "code": "deg-mz-stg-0014-j-buana-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0014-j-buana-college",
       "slug": "j-buana-college-lunglei",
       "fieldSources": {
@@ -752,7 +868,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0015-j-thankima-college",
@@ -781,7 +905,7 @@
       "code": "deg-mz-stg-0015-j-thankima-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0015-j-thankima-college",
       "slug": "j-thankima-college-aizawl",
       "fieldSources": {
@@ -789,7 +913,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0016-johnson-college",
@@ -818,7 +950,7 @@
       "code": "deg-mz-stg-0016-johnson-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0016-johnson-college",
       "slug": "johnson-college-mizoram",
       "fieldSources": {
@@ -826,7 +958,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0017-kolasib-college",
@@ -855,7 +995,7 @@
       "code": "deg-mz-stg-0017-kolasib-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0017-kolasib-college",
       "slug": "kolasib-college-mizoram",
       "fieldSources": {
@@ -863,7 +1003,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0018-lawngtlai-college",
@@ -892,7 +1040,7 @@
       "code": "deg-mz-stg-0018-lawngtlai-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0018-lawngtlai-college",
       "slug": "lawngtlai-college-mizoram",
       "fieldSources": {
@@ -900,7 +1048,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0020-mamit-college",
@@ -929,7 +1085,7 @@
       "code": "deg-mz-stg-0020-mamit-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0020-mamit-college",
       "slug": "mamit-college-mizoram",
       "fieldSources": {
@@ -937,7 +1093,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0021-mizoram-law-college",
@@ -966,7 +1130,7 @@
       "code": "deg-mz-stg-0021-mizoram-law-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0021-mizoram-law-college",
       "slug": "mizoram-law-college-mizoram",
       "fieldSources": {
@@ -974,7 +1138,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0022-mizoram-college-of-nursing",
@@ -1003,7 +1175,7 @@
       "code": "deg-mz-stg-0022-mizoram-college-of-nursing",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0022-mizoram-college-of-nursing",
       "slug": "mizoram-college-of-nursing-aizawl",
       "fieldSources": {
@@ -1011,7 +1183,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0023-mizoram-institute-of-education",
@@ -1040,7 +1220,7 @@
       "code": "deg-mz-stg-0023-mizoram-institute-of-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0023-mizoram-institute-of-education",
       "slug": "mizoram-institute-of-education-mizoram",
       "fieldSources": {
@@ -1048,7 +1228,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0025-regional-institute-of-paramedical-and-nursin",
@@ -1077,7 +1265,7 @@
       "code": "deg-mz-stg-0025-regional-institute-of-paramedical-and-nursin",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0025-regional-institute-of-paramedical-and-nursin",
       "slug": "regional-institute-of-paramedical-and-nursing-sciences-ripans-mizoram",
       "fieldSources": {
@@ -1085,7 +1273,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0026-saitual-college",
@@ -1114,7 +1310,7 @@
       "code": "deg-mz-stg-0026-saitual-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0026-saitual-college",
       "slug": "saitual-college-mizoram",
       "fieldSources": {
@@ -1122,7 +1318,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0027-serchip-college",
@@ -1151,7 +1355,7 @@
       "code": "deg-mz-stg-0027-serchip-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0027-serchip-college",
       "slug": "serchip-college-mizoram",
       "fieldSources": {
@@ -1159,7 +1363,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0028-umshyrpi-college",
@@ -1188,7 +1400,7 @@
       "code": "deg-mz-stg-0028-umshyrpi-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0028-umshyrpi-college",
       "slug": "umshyrpi-college-mizoram",
       "fieldSources": {
@@ -1196,7 +1408,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-mz-stg-0029-zirtri-government-women-s-college",
@@ -1225,7 +1445,7 @@
       "code": "deg-mz-stg-0029-zirtri-government-women-s-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:mizoram:deg-mz-stg-0029-zirtri-government-women-s-college",
       "slug": "zirtri-government-women-s-college-mizoram",
       "fieldSources": {
@@ -1233,7 +1453,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

@@ -31,9 +31,18 @@
       "slug": "goa-medical-college-gmc-bambolim-bambolim",
       "establishedYear": 1842,
       "affiliation": "Goa University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "gmcgoa.edu.in",
+      "sourceUrl": "https://gmcgoa.edu.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "gmcgoa.edu.in",
+      "source_url": "https://gmcgoa.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ga-002-gdc",
@@ -55,7 +64,17 @@
       "stateSlug": "goa",
       "uid": "medical:goa:med-ga-002-gdc",
       "slug": "goa-dental-college-and-hospital-bambolim-bambolim",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ga-003-gcp",
@@ -78,7 +97,17 @@
       "stateSlug": "goa",
       "uid": "medical:goa:med-ga-003-gcp",
       "slug": "goa-college-of-pharmacy-panaji-panaji",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcp.goa.gov.in",
+      "sourceName": "gcp.goa.gov.in",
+      "sourceUrl": "https://gcp.goa.gov.in",
+      "source_url": "https://gcp.goa.gov.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ga-004-pespharma",
@@ -100,7 +129,17 @@
       "stateSlug": "goa",
       "uid": "medical:goa:med-ga-004-pespharma",
       "slug": "p-e-s-s-rajaram-and-tarabai-bandekar-college-of-pharmacy-farmagudi-ponda",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pespharma.edu.in",
+      "sourceName": "pespharma.edu.in",
+      "sourceUrl": "https://pespharma.edu.in",
+      "source_url": "https://pespharma.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ga-005-ine",
@@ -124,7 +163,14 @@
       "stateSlug": "goa",
       "uid": "medical:goa:med-ga-005-ine",
       "slug": "institute-of-nursing-education-ine-bambolim-bambolim",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://nursinginstitutegoa.org",
+      "sourceName": "nursinginstitutegoa.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "med-ga-006-gamrc",
@@ -146,7 +192,14 @@
       "stateSlug": "goa",
       "uid": "medical:goa:med-ga-006-gamrc",
       "slug": "gomantak-ayurveda-mahavidyalaya-and-research-centre-shiroda-shiroda",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://gamrc.org",
+      "sourceName": "gamrc.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "med-ga-007-kamaxidevi",
@@ -167,7 +220,14 @@
       "stateSlug": "goa",
       "uid": "medical:goa:med-ga-007-kamaxidevi",
       "slug": "shri-kamaxidevi-homeopathic-medical-college-and-hospital-shiroda-shiroda",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://homoeopathycollegegoa.in",
+      "sourceName": "homoeopathycollegegoa.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "medical-official-7c88cc0b731de3a21d",
@@ -197,7 +257,7 @@
       "stateSlug": "goa",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:40.261167+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "GA/001/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -211,7 +271,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
       "seatAcademicYear": "2026-27",
       "uid": "medical:goa:medical-official-7c88cc0b731de3a21d",
-      "slug": "goa-medical-college-panaji-ga"
+      "slug": "goa-medical-college-panaji-ga",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=2",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-22b77722ae82d10527",
@@ -231,7 +299,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0023",
       "sourcePage": 1,
@@ -241,7 +309,7 @@
       "stateSlug": "goa",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-22b77722ae82d10527",
       "managementType": "Private",
       "course": "BAMS",
@@ -261,7 +329,15 @@
           "source": "NCISM-AYURVEDA official permission list",
           "fetchedAt": "2026-12-02T18:10:39.646768+00:00"
         }
-      }
+      },
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-ade7353b6caa9735ee",
@@ -291,7 +367,7 @@
       "stateSlug": "goa",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-ade7353b6caa9735ee",
       "managementType": "Aided",
       "course": "BHMS",
@@ -305,7 +381,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:goa:medical-official-ade7353b6caa9735ee",
-      "slug": "kamaxi-devi-homoeopathic-medical-college-hill-top-shiroda-goa-403103-ga"
+      "slug": "kamaxi-devi-homoeopathic-medical-college-hill-top-shiroda-goa-403103-ga",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-bd29a88b38308b9ecf",
@@ -335,7 +419,7 @@
       "stateSlug": "goa",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-bd29a88b38308b9ecf",
       "managementType": "Government",
       "course": "BAMS",
@@ -349,7 +433,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:goa:medical-official-bd29a88b38308b9ecf",
-      "slug": "all-india-institute-of-ayurveda-mrpp-qw9-dargalim-goa-403519-north-goa"
+      "slug": "all-india-institute-of-ayurveda-mrpp-qw9-dargalim-goa-403519-north-goa",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

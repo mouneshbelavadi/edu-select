@@ -82,11 +82,86 @@ function slugify(text) {
     .replace(/(^-|-$)+/g, '');
 }
 
+function isSecondarySourceValue(raw) {
+  if (!raw) return false;
+  const lower = String(raw).toLowerCase();
+  return lower.includes('wikipedia') || lower.includes('openalex') || lower.includes('wikidata');
+}
+
+function isOfficialUrl(raw) {
+  if (!raw || typeof raw !== 'string') return false;
+  const lower = raw.toLowerCase();
+  if (!lower.startsWith('https://') && !lower.startsWith('http://')) return false;
+  if (isSecondarySourceValue(lower)) return false;
+  return (
+    lower.includes('.gov.in') ||
+    lower.includes('.nic.in') ||
+    lower.includes('nirfindia.org') ||
+    lower.includes('ugc.gov.in') ||
+    lower.includes('ecoa.in') ||
+    lower.includes('coa.gov.in') ||
+    lower.includes('nmc.org.in') ||
+    lower.includes('dciindia.gov.in') ||
+    lower.includes('ncismindia.org') ||
+    lower.includes('nch.org.in') ||
+    lower.includes('aicte-india.org') ||
+    lower.includes('barcouncilofindia.org') ||
+    lower.includes('s3waas.gov.in')
+  );
+}
+
+function hasExistingOfficialEvidence(target) {
+  if (!target || typeof target !== 'object') return false;
+  if (target.nirfRank2025 || target.nirfBand2025) return true;
+  if (isOfficialUrl(target.source_url) || isOfficialUrl(target.sourceUrl)) return true;
+  if (Array.isArray(target.sourceUrls) && target.sourceUrls.some((u) => isOfficialUrl(u))) return true;
+  const ds = String(target.dataSource || target.source || '').toLowerCase();
+  if (!isSecondarySourceValue(ds) && /\b(nirf|ugc|nmc|dci|ncism|nch|vci|coa|ecoa|hscap|aicte|josaa|csab)\b/.test(ds)) {
+    return true;
+  }
+  return false;
+}
+
+function formatDateYmd(raw) {
+  if (typeof raw !== 'string') return null;
+  const m = raw.trim().match(/^(\d{4}-\d{2}-\d{2})/);
+  return m ? m[1] : null;
+}
+
+function inferDataYear(cand) {
+  const hay = `${cand?.source || ''} ${cand?.seatAcademicYear || ''} ${cand?.sourceUrl || ''}`;
+  const yrMatch = hay.match(/\b(202[4-9])\b/);
+  if (yrMatch) return Number(yrMatch[1]);
+  const dateYmd = formatDateYmd(cand?.fetchedAt);
+  if (dateYmd) return Number(dateYmd.slice(0, 4));
+  return 2025;
+}
+
 export function shapeForLiveCategory(cat, stateSlug, cand) {
+  const isOfficial =
+    cand.officialEvidence === true &&
+    typeof cand.sourceUrl === 'string' &&
+    cand.sourceUrl.startsWith('https://') &&
+    !isSecondarySourceValue(cand.source) &&
+    !isSecondarySourceValue(cand.sourceUrl);
+  const verifiedAt = formatDateYmd(cand.fetchedAt);
   const base = {
     ...Object.fromEntries(['id','name','state','city','district','pincode','website','email','phone','affiliation','establishedYear','lat','lng','aicteId','nmcId','aisheCode','source','sourceUrl','fetchedAt','officialRecordId','sourcePage','address','permissionStatus'].map(k => [k, cand[k] ?? null])),
     category: cat, stateSlug, officialWebsite: cand.website ?? null,
-    lastVerified: cand.fetchedAt ?? null, verificationStatus: 'pending_verification',
+    lastVerified: cand.fetchedAt ?? null,
+    verificationStatus: isOfficial && verifiedAt ? 'verified' : 'pending_verification',
+    ...(isOfficial && verifiedAt
+      ? {
+          status: 'verified',
+          confidence: 'official',
+          sourceName: cand.source ?? null,
+          source_url: cand.sourceUrl,
+          data_year: inferDataYear(cand),
+          last_verified_at: verifiedAt,
+          needsReview: false,
+          officialEvidence: true,
+        }
+      : {}),
   };
   const seatsVerified = cand.seatCountVerified === true && Number.isInteger(cand.totalApprovedSeats) && cand.totalApprovedSeats > 0 && Boolean(cand.seatSourceUrl);
   const common = { ...base, code: cand.nmcId || cand.id,
@@ -228,15 +303,55 @@ function main() {
             for (const f of ['totalApprovedSeats','seatCountVerified','seatSourceUrl','seatAcademicYear']) target[f] = cand[f] ?? null;
             itemChanged = true;
           }
-          if (itemChanged) {
-            target.fieldSources = { ...(target.fieldSources || {}), [cand.sourceUrl]: { source: cand.source, fetchedAt: cand.fetchedAt } };
+          const candIsSecondary = isSecondarySourceValue(cand.source) || isSecondarySourceValue(cand.sourceUrl);
+          if (candIsSecondary && hasExistingOfficialEvidence(target)) {
+            continue;
           }
-          if (!target.source && cand.source) {
-            target.source = cand.source;
-            target.sourceUrl = cand.sourceUrl;
-            target.lastVerified = cand.fetchedAt;
-            target.fetchedAt = cand.fetchedAt;
+          const candIsOfficial =
+            cand.officialEvidence === true &&
+            typeof cand.sourceUrl === 'string' &&
+            cand.sourceUrl.startsWith('https://') &&
+            !candIsSecondary;
+
+          if (candIsOfficial) {
+            target.fieldSources = { ...(target.fieldSources || {}), [cand.sourceUrl]: { source: cand.source, fetchedAt: cand.fetchedAt } };
+            const shouldPromotePrimary =
+              !target.source ||
+              isSecondarySourceValue(target.source) ||
+              isSecondarySourceValue(target.sourceUrl) ||
+              isSecondarySourceValue(target.source_url);
+            if (shouldPromotePrimary) {
+              target.source = cand.source;
+              target.sourceName = cand.source;
+              target.sourceUrl = cand.sourceUrl;
+              target.source_url = cand.sourceUrl;
+              target.lastVerified = cand.fetchedAt;
+              target.fetchedAt = cand.fetchedAt;
+            } else if (!target.source_url && typeof target.sourceUrl === 'string' && target.sourceUrl.startsWith('https://')) {
+              target.source_url = target.sourceUrl;
+            } else if (!target.source_url) {
+              target.source_url = cand.sourceUrl;
+            }
+            const verifiedYmd = formatDateYmd(cand.fetchedAt);
+            target.status = 'verified';
+            target.verificationStatus = 'verified';
+            target.confidence = 'official';
+            target.data_year = target.data_year || inferDataYear(cand);
+            if (verifiedYmd) target.last_verified_at = verifiedYmd;
+            target.needsReview = false;
+            target.officialEvidence = true;
             itemChanged = true;
+          } else {
+            if (itemChanged) {
+              target.fieldSources = { ...(target.fieldSources || {}), [cand.sourceUrl]: { source: cand.source, fetchedAt: cand.fetchedAt } };
+            }
+            if (!target.source && cand.source && !candIsSecondary) {
+              target.source = cand.source;
+              target.sourceUrl = cand.sourceUrl;
+              target.lastVerified = cand.fetchedAt;
+              target.fetchedAt = cand.fetchedAt;
+              itemChanged = true;
+            }
           }
           if (itemChanged) {
             enrichedCount++;

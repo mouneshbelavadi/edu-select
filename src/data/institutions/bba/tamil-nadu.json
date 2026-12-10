@@ -25,7 +25,13 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-tn-002-mcc-chennai",
@@ -44,7 +50,13 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-tn-003-psg-cas-coimbatore",
@@ -65,7 +77,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-41124.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-41124.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-004-st-josephs-trichy",
@@ -84,7 +106,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-35860.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-35860.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-005-presidency-chennai",
@@ -104,7 +136,13 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-tn-006-govt-arts-coimbatore",
@@ -123,7 +161,13 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-tn-007-stella-maris-chennai",
@@ -142,7 +186,13 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-tn-008-ethiraj-chennai",
@@ -161,7 +211,13 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-tn-009-mop-vaishnav-chennai",
@@ -180,7 +236,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mopvc.edu.in",
+      "sourceName": "mopvc.edu.in",
+      "sourceUrl": "https://mopvc.edu.in",
+      "source_url": "https://mopvc.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-010-dg-vaishnav-chennai",
@@ -199,7 +265,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dgvaishnavcollege.edu.in",
+      "sourceName": "dgvaishnavcollege.edu.in",
+      "sourceUrl": "https://www.dgvaishnavcollege.edu.in",
+      "source_url": "https://www.dgvaishnavcollege.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-011-guru-nanak-chennai",
@@ -218,7 +294,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gurunanakcollege.edu.in",
+      "sourceName": "gurunanakcollege.edu.in",
+      "sourceUrl": "https://gurunanakcollege.edu.in",
+      "source_url": "https://gurunanakcollege.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-012-pachaiyappas-chennai",
@@ -237,7 +323,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "pachaiyappascollege.edu.in",
+      "sourceName": "pachaiyappascollege.edu.in",
+      "sourceUrl": "https://pachaiyappascollege.edu.in",
+      "source_url": "https://pachaiyappascollege.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-013-wcc-chennai",
@@ -256,7 +352,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "wcc.edu.in",
+      "sourceName": "wcc.edu.in",
+      "sourceUrl": "https://wcc.edu.in",
+      "source_url": "https://wcc.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-014-queen-marys-chennai",
@@ -275,7 +381,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-N-6.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-N-6.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-015-grd-cas-coimbatore",
@@ -294,7 +410,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-016-kongunadu-coimbatore",
@@ -314,7 +440,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kongunaducollege.ac.in",
+      "sourceName": "kongunaducollege.ac.in",
+      "sourceUrl": "https://kongunaducollege.ac.in",
+      "source_url": "https://kongunaducollege.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-017-skasc-coimbatore",
@@ -334,7 +470,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-41126.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-41126.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-018-psgr-krishnammal-coimbatore",
@@ -355,7 +501,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-41046.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-41046.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-019-avinashilingam-coimbatore",
@@ -376,7 +532,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0444.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0444.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-020-thiagarajar-madurai",
@@ -395,7 +561,14 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://tcarts.in",
+      "sourceName": "tcarts.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-tn-021-american-college-madurai",
@@ -414,7 +587,13 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-tn-022-fatima-college-madurai",
@@ -433,7 +612,14 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://fatimacollegemdu.org",
+      "sourceName": "fatimacollegemdu.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-tn-023-bishop-heber-trichy",
@@ -453,7 +639,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bhc.edu.in",
+      "sourceName": "bhc.edu.in",
+      "sourceUrl": "https://bhc.edu.in",
+      "source_url": "https://bhc.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-024-holy-cross-trichy",
@@ -472,7 +668,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-35787.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-35787.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-025-jamal-mohamed-trichy",
@@ -492,7 +698,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-35832.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-35832.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-026-sacred-heart-tirupattur",
@@ -511,7 +727,14 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://shctpt.edu",
+      "sourceName": "shctpt.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-tn-027-vit-vellore-bba",
@@ -531,7 +754,17 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vit.ac.in",
+      "sourceName": "vit.ac.in",
+      "sourceUrl": "https://vit.ac.in",
+      "source_url": "https://vit.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-028-srmist-kattankulathur-bba",
@@ -550,7 +783,18 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0473.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0473.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 14
     },
     {
       "id": "bba-tn-029-sastra-thanjavur-bba",
@@ -569,7 +813,14 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://sastra.edu",
+      "sourceName": "sastra.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-tn-030-hindustan-hits-bba",
@@ -589,7 +840,18 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfBand2025": "101-150"
     },
     {
       "id": "bba-tn-031-karunya-coimbatore-bba",
@@ -608,7 +870,18 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking150.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfBand2025": "101-150"
     },
     {
       "id": "bba-tn-032-sathyabama-chennai-bba",
@@ -627,7 +900,18 @@
       "category": "bba",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0474.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0474.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 67
     },
     {
       "id": "bba-tn-stg-0046-gnanamani-institute-of-management-studies",
@@ -656,9 +940,17 @@
       "code": "bba-tn-stg-0046-gnanamani-institute-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:tamil-nadu:bba-tn-stg-0046-gnanamani-institute-of-management-studies",
-      "slug": "gnanamani-institute-of-management-studies-tamil-nadu"
+      "slug": "gnanamani-institute-of-management-studies-tamil-nadu",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-stg-0056-guruvayurappan-institute-of-management",
@@ -687,9 +979,17 @@
       "code": "bba-tn-stg-0056-guruvayurappan-institute-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:tamil-nadu:bba-tn-stg-0056-guruvayurappan-institute-of-management",
-      "slug": "guruvayurappan-institute-of-management-coimbatore"
+      "slug": "guruvayurappan-institute-of-management-coimbatore",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-stg-0094-kv-institute-of-management-and-information-s",
@@ -718,9 +1018,17 @@
       "code": "bba-tn-stg-0094-kv-institute-of-management-and-information-s",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:tamil-nadu:bba-tn-stg-0094-kv-institute-of-management-and-information-s",
-      "slug": "kv-institute-of-management-and-information-studies-coimbatore"
+      "slug": "kv-institute-of-management-and-information-studies-coimbatore",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-stg-0152-rvs-institute-of-management-studies",
@@ -749,9 +1057,17 @@
       "code": "bba-tn-stg-0152-rvs-institute-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:tamil-nadu:bba-tn-stg-0152-rvs-institute-of-management-studies",
-      "slug": "rvs-institute-of-management-studies-coimbatore"
+      "slug": "rvs-institute-of-management-studies-coimbatore",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-stg-0156-sakthi-institute-of-information-and-manageme",
@@ -780,9 +1096,17 @@
       "code": "bba-tn-stg-0156-sakthi-institute-of-information-and-manageme",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:tamil-nadu:bba-tn-stg-0156-sakthi-institute-of-information-and-manageme",
-      "slug": "sakthi-institute-of-information-and-management-studies-coimbatore"
+      "slug": "sakthi-institute-of-information-and-management-studies-coimbatore",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-stg-0178-sri-kaliswari-institute-of-management-and-te",
@@ -811,9 +1135,17 @@
       "code": "bba-tn-stg-0178-sri-kaliswari-institute-of-management-and-te",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:tamil-nadu:bba-tn-stg-0178-sri-kaliswari-institute-of-management-and-te",
-      "slug": "sri-kaliswari-institute-of-management-and-technology-tamil-nadu"
+      "slug": "sri-kaliswari-institute-of-management-and-technology-tamil-nadu",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-stg-0216-thiagarajar-school-of-management",
@@ -835,16 +1167,25 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "UGC Colleges Directory",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-C-36557.pdf",
       "lastVerified": "2026-12-02T15:50:02.027178+00:00",
       "fetchedAt": "2026-12-02T15:50:02.027178+00:00",
       "code": "bba-tn-stg-0216-thiagarajar-school-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:tamil-nadu:bba-tn-stg-0216-thiagarajar-school-of-management",
-      "slug": "thiagarajar-school-of-management-madurai"
+      "slug": "thiagarajar-school-of-management-madurai",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-C-36557.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 80
     },
     {
       "id": "bba-tn-stg-0229-vivekananda-institute-of-management-studies",
@@ -873,9 +1214,17 @@
       "code": "bba-tn-stg-0229-vivekananda-institute-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:tamil-nadu:bba-tn-stg-0229-vivekananda-institute-of-management-studies",
-      "slug": "vivekananda-institute-of-management-studies-coimbatore"
+      "slug": "vivekananda-institute-of-management-studies-coimbatore",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-tn-stg-0232-vivekanandha-institute-of-information-and-ma",
@@ -904,9 +1253,17 @@
       "code": "bba-tn-stg-0232-vivekanandha-institute-of-information-and-ma",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:tamil-nadu:bba-tn-stg-0232-vivekanandha-institute-of-information-and-ma",
-      "slug": "vivekanandha-institute-of-information-and-management-studies-namakkal"
+      "slug": "vivekanandha-institute-of-information-and-management-studies-namakkal",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

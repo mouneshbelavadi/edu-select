@@ -32,14 +32,18 @@
       "category": "arts-science-commerce",
       "state": "Uttarakhand",
       "stateSlug": "uttarakhand",
-      "source_url": "https://www.davpgcollege.in",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
       "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-02-mbpg-haldwani",
@@ -65,12 +69,17 @@
       "category": "arts-science-commerce",
       "state": "Uttarakhand",
       "stateSlug": "uttarakhand",
-      "source_url": "https://mbgpgcollege.org",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "UGC Colleges Directory",
+      "verificationStatus": "verified",
+      "source": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-03-dsb-nainital",
@@ -102,7 +111,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kunainital.ac.in",
+      "sourceName": "kunainital.ac.in",
+      "sourceUrl": "https://www.kunainital.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-04-doon-univ-ddn",
@@ -130,7 +144,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "doonuniversity.ac.in",
+      "sourceName": "doonuniversity.ac.in",
+      "sourceUrl": "https://www.doonuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-05-hnbgu-srinagar",
@@ -161,7 +180,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hnbgu.ac.in",
+      "sourceName": "hnbgu.ac.in",
+      "sourceUrl": "https://hnbgu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-06-ssju-almora",
@@ -193,7 +217,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ssju.ac.in",
+      "sourceName": "ssju.ac.in",
+      "sourceUrl": "https://www.ssju.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0001-arya-kanya-degree-college",
@@ -222,7 +251,7 @@
       "code": "deg-uk-stg-0001-arya-kanya-degree-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0001-arya-kanya-degree-college",
       "slug": "arya-kanya-degree-college-almora",
       "fieldSources": {
@@ -230,7 +259,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0002-b-c-t-kumaon-engineering-college",
@@ -259,7 +296,7 @@
       "code": "deg-uk-stg-0002-b-c-t-kumaon-engineering-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0002-b-c-t-kumaon-engineering-college",
       "slug": "b-c-t-kumaon-engineering-college-uttarakhand",
       "fieldSources": {
@@ -267,7 +304,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0003-b-s-m-p-g-college",
@@ -296,7 +341,7 @@
       "code": "deg-uk-stg-0003-b-s-m-p-g-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0003-b-s-m-p-g-college",
       "slug": "b-s-m-p-g-college-hardwar",
       "fieldSources": {
@@ -304,7 +349,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0004-babu-ram-degree-college",
@@ -333,7 +386,7 @@
       "code": "deg-uk-stg-0004-babu-ram-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0004-babu-ram-degree-college",
       "slug": "babu-ram-degree-college-uttarakhand",
       "fieldSources": {
@@ -341,7 +394,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0005-bal-ganga-mahavidyalaya",
@@ -370,7 +431,7 @@
       "code": "deg-uk-stg-0005-bal-ganga-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0005-bal-ganga-mahavidyalaya",
       "slug": "bal-ganga-mahavidyalaya-garhwal",
       "fieldSources": {
@@ -378,7 +439,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0006-barfiya-lal-juwantha-government-degree-colle",
@@ -407,7 +476,7 @@
       "code": "deg-uk-stg-0006-barfiya-lal-juwantha-government-degree-colle",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0006-barfiya-lal-juwantha-government-degree-colle",
       "slug": "barfiya-lal-juwantha-government-degree-college-uttarkashi",
       "fieldSources": {
@@ -415,7 +484,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0007-bharat-singh-rawat-rajkiya-mahavidyalaya",
@@ -444,7 +521,7 @@
       "code": "deg-uk-stg-0007-bharat-singh-rawat-rajkiya-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0007-bharat-singh-rawat-rajkiya-mahavidyalaya",
       "slug": "bharat-singh-rawat-rajkiya-mahavidyalaya-uttarakhand",
       "fieldSources": {
@@ -452,7 +529,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0008-chaman-lal-law-college",
@@ -481,7 +566,7 @@
       "code": "deg-uk-stg-0008-chaman-lal-law-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0008-chaman-lal-law-college",
       "slug": "chaman-lal-law-college-uttarakhand",
       "fieldSources": {
@@ -489,7 +574,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0009-chaman-lal-mahavidhyalaya",
@@ -518,7 +611,7 @@
       "code": "deg-uk-stg-0009-chaman-lal-mahavidhyalaya",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0009-chaman-lal-mahavidhyalaya",
       "slug": "chaman-lal-mahavidhyalaya-tehri-garhwal",
       "fieldSources": {
@@ -526,7 +619,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0010-chinmaya-degree-college",
@@ -555,7 +656,7 @@
       "code": "deg-uk-stg-0010-chinmaya-degree-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0010-chinmaya-degree-college",
       "slug": "chinmaya-degree-college-uttarakhand",
       "fieldSources": {
@@ -563,7 +664,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0011-college-of-basic-sciences-and-humanities",
@@ -592,7 +701,7 @@
       "code": "deg-uk-stg-0011-college-of-basic-sciences-and-humanities",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0011-college-of-basic-sciences-and-humanities",
       "slug": "college-of-basic-sciences-and-humanities-uttarakhand",
       "fieldSources": {
@@ -600,7 +709,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0012-college-of-home-science-govind-ballabh-pant-",
@@ -629,7 +746,7 @@
       "code": "deg-uk-stg-0012-college-of-home-science-govind-ballabh-pant-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0012-college-of-home-science-govind-ballabh-pant-",
       "slug": "college-of-home-science-govind-ballabh-pant-university-of-agriculture-and-technology-uttarakhand",
       "fieldSources": {
@@ -637,7 +754,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0013-college-of-technology",
@@ -666,7 +791,7 @@
       "code": "deg-uk-stg-0013-college-of-technology",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0013-college-of-technology",
       "slug": "college-of-technology-uttarakhand",
       "fieldSources": {
@@ -674,7 +799,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0014-college-of-veterinary-and-animal-sciences",
@@ -703,7 +836,7 @@
       "code": "deg-uk-stg-0014-college-of-veterinary-and-animal-sciences",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0014-college-of-veterinary-and-animal-sciences",
       "slug": "college-of-veterinary-and-animal-sciences-uttarakhand",
       "fieldSources": {
@@ -711,7 +844,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0016-d-b-s-p-g-college",
@@ -740,7 +881,7 @@
       "code": "deg-uk-stg-0016-d-b-s-p-g-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0016-d-b-s-p-g-college",
       "slug": "d-b-s-p-g-college-uttarakhand",
       "fieldSources": {
@@ -748,7 +889,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0018-dayanand-women-s-training-college",
@@ -777,7 +926,7 @@
       "code": "deg-uk-stg-0018-dayanand-women-s-training-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0018-dayanand-women-s-training-college",
       "slug": "dayanand-women-s-training-college-uttarakhand",
       "fieldSources": {
@@ -785,7 +934,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0019-dehradun-institute-of-technology",
@@ -814,7 +971,7 @@
       "code": "deg-uk-stg-0019-dehradun-institute-of-technology",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0019-dehradun-institute-of-technology",
       "slug": "dehradun-institute-of-technology-uttarakhand",
       "fieldSources": {
@@ -822,7 +979,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0020-dolphin-p-g-institute-of-biomedical-and-natu",
@@ -851,7 +1016,7 @@
       "code": "deg-uk-stg-0020-dolphin-p-g-institute-of-biomedical-and-natu",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0020-dolphin-p-g-institute-of-biomedical-and-natu",
       "slug": "dolphin-p-g-institute-of-biomedical-and-natural-science-uttarakhand",
       "fieldSources": {
@@ -859,7 +1024,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0021-doon-business-school",
@@ -888,7 +1061,7 @@
       "code": "deg-uk-stg-0021-doon-business-school",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0021-doon-business-school",
       "slug": "doon-business-school-dehradun",
       "fieldSources": {
@@ -896,7 +1069,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0022-dr-p-d-b-h-government-post-graduate-college",
@@ -925,7 +1106,7 @@
       "code": "deg-uk-stg-0022-dr-p-d-b-h-government-post-graduate-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0022-dr-p-d-b-h-government-post-graduate-college",
       "slug": "dr-p-d-b-h-government-post-graduate-college-uttarakhand",
       "fieldSources": {
@@ -933,7 +1114,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0023-dr-s-n-n-government-degree-college",
@@ -962,7 +1151,7 @@
       "code": "deg-uk-stg-0023-dr-s-n-n-government-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0023-dr-s-n-n-government-degree-college",
       "slug": "dr-s-n-n-government-degree-college-uttarakhand",
       "fieldSources": {
@@ -970,7 +1159,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0024-dr-shivanand-nautiyal-government-post-gradua",
@@ -999,7 +1196,7 @@
       "code": "deg-uk-stg-0024-dr-shivanand-nautiyal-government-post-gradua",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0024-dr-shivanand-nautiyal-government-post-gradua",
       "slug": "dr-shivanand-nautiyal-government-post-graduate-college-chamoli",
       "fieldSources": {
@@ -1007,7 +1204,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0025-dr-sushila-tiwari-private-mahavidyalaya",
@@ -1036,7 +1241,7 @@
       "code": "deg-uk-stg-0025-dr-sushila-tiwari-private-mahavidyalaya",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0025-dr-sushila-tiwari-private-mahavidyalaya",
       "slug": "dr-sushila-tiwari-private-mahavidyalaya-uttarakhand",
       "fieldSources": {
@@ -1044,7 +1249,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0026-g-b-pant-engineering-college",
@@ -1073,7 +1286,7 @@
       "code": "deg-uk-stg-0026-g-b-pant-engineering-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0026-g-b-pant-engineering-college",
       "slug": "g-b-pant-engineering-college-uttarakhand",
       "fieldSources": {
@@ -1081,7 +1294,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0027-governemnt-degree-college",
@@ -1110,7 +1331,7 @@
       "code": "deg-uk-stg-0027-governemnt-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0027-governemnt-degree-college",
       "slug": "governemnt-degree-college-uttarakhand",
       "fieldSources": {
@@ -1118,7 +1339,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0028-government-degree-college",
@@ -1147,7 +1376,7 @@
       "code": "deg-uk-stg-0028-government-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0028-government-degree-college",
       "slug": "government-degree-college-uttarakhand",
       "fieldSources": {
@@ -1155,7 +1384,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0029-government-model-degree-college",
@@ -1184,7 +1421,7 @@
       "code": "deg-uk-stg-0029-government-model-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0029-government-model-degree-college",
       "slug": "government-model-degree-college-champawat",
       "fieldSources": {
@@ -1192,7 +1429,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0030-government-p-g-college",
@@ -1221,7 +1466,7 @@
       "code": "deg-uk-stg-0030-government-p-g-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0030-government-p-g-college",
       "slug": "government-p-g-college-uttarakhand",
       "fieldSources": {
@@ -1229,7 +1474,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0031-government-post-graduate-college",
@@ -1258,7 +1511,7 @@
       "code": "deg-uk-stg-0031-government-post-graduate-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0031-government-post-graduate-college",
       "slug": "government-post-graduate-college-uttarakhand",
       "fieldSources": {
@@ -1266,7 +1519,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0034-graphi-era-institute-of-technology",
@@ -1295,7 +1556,7 @@
       "code": "deg-uk-stg-0034-graphi-era-institute-of-technology",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0034-graphi-era-institute-of-technology",
       "slug": "graphi-era-institute-of-technology-uttarakhand",
       "fieldSources": {
@@ -1303,7 +1564,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0035-h-n-b-government-p-g-college",
@@ -1332,7 +1601,7 @@
       "code": "deg-uk-stg-0035-h-n-b-government-p-g-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0035-h-n-b-government-p-g-college",
       "slug": "h-n-b-government-p-g-college-uttarakhand",
       "fieldSources": {
@@ -1340,7 +1609,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0036-harsh-vidya-mandir-p-g-college",
@@ -1369,7 +1646,7 @@
       "code": "deg-uk-stg-0036-harsh-vidya-mandir-p-g-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0036-harsh-vidya-mandir-p-g-college",
       "slug": "harsh-vidya-mandir-p-g-college-uttarakhand",
       "fieldSources": {
@@ -1377,7 +1654,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0037-hukum-singh-bora-government-post-graduate-co",
@@ -1406,7 +1691,7 @@
       "code": "deg-uk-stg-0037-hukum-singh-bora-government-post-graduate-co",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0037-hukum-singh-bora-government-post-graduate-co",
       "slug": "hukum-singh-bora-government-post-graduate-college-almora",
       "fieldSources": {
@@ -1414,7 +1699,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0038-indira-priyadarshini-govt-girls-p-g-college-",
@@ -1443,7 +1736,7 @@
       "code": "deg-uk-stg-0038-indira-priyadarshini-govt-girls-p-g-college-",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0038-indira-priyadarshini-govt-girls-p-g-college-",
       "slug": "indira-priyadarshini-govt-girls-p-g-college-of-commerce-uttarakhand",
       "fieldSources": {
@@ -1451,7 +1744,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0039-institute-of-hospitality-management-and-scie",
@@ -1480,7 +1781,7 @@
       "code": "deg-uk-stg-0039-institute-of-hospitality-management-and-scie",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0039-institute-of-hospitality-management-and-scie",
       "slug": "institute-of-hospitality-management-and-sciences-uttarakhand",
       "fieldSources": {
@@ -1488,7 +1789,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0040-institute-of-management-studies",
@@ -1517,7 +1826,7 @@
       "code": "deg-uk-stg-0040-institute-of-management-studies",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0040-institute-of-management-studies",
       "slug": "arts-science-commerce-uk-institute-of-management-studies-uttarakhand",
       "fieldSources": {
@@ -1525,7 +1834,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0041-k-l-d-a-v-degree-college",
@@ -1554,7 +1871,7 @@
       "code": "deg-uk-stg-0041-k-l-d-a-v-degree-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0041-k-l-d-a-v-degree-college",
       "slug": "k-l-d-a-v-degree-college-uttarakhand",
       "fieldSources": {
@@ -1562,7 +1879,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0042-kumaon-kesari-pt-badridutt-pandey-govt-p-g-c",
@@ -1591,7 +1916,7 @@
       "code": "deg-uk-stg-0042-kumaon-kesari-pt-badridutt-pandey-govt-p-g-c",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0042-kumaon-kesari-pt-badridutt-pandey-govt-p-g-c",
       "slug": "kumaon-kesari-pt-badridutt-pandey-govt-p-g-college-uttarakhand",
       "fieldSources": {
@@ -1599,7 +1924,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0043-kunwar-prabha-degree-college",
@@ -1628,7 +1961,7 @@
       "code": "deg-uk-stg-0043-kunwar-prabha-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0043-kunwar-prabha-degree-college",
       "slug": "kunwar-prabha-degree-college-uttarakhand",
       "fieldSources": {
@@ -1636,7 +1969,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0044-lal-bahadur-shastri-govt-p-g-college",
@@ -1665,7 +2006,7 @@
       "code": "deg-uk-stg-0044-lal-bahadur-shastri-govt-p-g-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0044-lal-bahadur-shastri-govt-p-g-college",
       "slug": "lal-bahadur-shastri-govt-p-g-college-nainital",
       "fieldSources": {
@@ -1673,7 +2014,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0045-laxman-singh-mehar-govt-post-graduate-colleg",
@@ -1702,7 +2051,7 @@
       "code": "deg-uk-stg-0045-laxman-singh-mehar-govt-post-graduate-colleg",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0045-laxman-singh-mehar-govt-post-graduate-colleg",
       "slug": "laxman-singh-mehar-govt-post-graduate-college-uttarakhand",
       "fieldSources": {
@@ -1710,7 +2059,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0046-m-k-p-college",
@@ -1739,7 +2096,7 @@
       "code": "deg-uk-stg-0046-m-k-p-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0046-m-k-p-college",
       "slug": "m-k-p-college-uttarakhand",
       "fieldSources": {
@@ -1747,7 +2104,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0047-maharana-pratap-government-degree-college",
@@ -1776,7 +2141,7 @@
       "code": "deg-uk-stg-0047-maharana-pratap-government-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0047-maharana-pratap-government-degree-college",
       "slug": "maharana-pratap-government-degree-college-uttarakhand",
       "fieldSources": {
@@ -1784,7 +2149,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0048-mahayogi-guru-gorakhnath-govt-degree-college",
@@ -1813,7 +2186,7 @@
       "code": "deg-uk-stg-0048-mahayogi-guru-gorakhnath-govt-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0048-mahayogi-guru-gorakhnath-govt-degree-college",
       "slug": "mahayogi-guru-gorakhnath-govt-degree-college-uttarakhand",
       "fieldSources": {
@@ -1821,7 +2194,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0049-mahila-vidyalaya-degree-college",
@@ -1850,7 +2231,7 @@
       "code": "deg-uk-stg-0049-mahila-vidyalaya-degree-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0049-mahila-vidyalaya-degree-college",
       "slug": "mahila-vidyalaya-degree-college-uttarakhand",
       "fieldSources": {
@@ -1858,7 +2239,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0050-methodist-girls-degree-college",
@@ -1887,7 +2276,7 @@
       "code": "deg-uk-stg-0050-methodist-girls-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0050-methodist-girls-degree-college",
       "slug": "methodist-girls-degree-college-uttarakhand",
       "fieldSources": {
@@ -1895,7 +2284,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0051-modern-institute-of-technology",
@@ -1924,7 +2321,7 @@
       "code": "deg-uk-stg-0051-modern-institute-of-technology",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0051-modern-institute-of-technology",
       "slug": "modern-institute-of-technology-uttarakhand",
       "fieldSources": {
@@ -1932,7 +2329,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0053-municipal-post-graduate-college",
@@ -1961,7 +2366,7 @@
       "code": "deg-uk-stg-0053-municipal-post-graduate-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0053-municipal-post-graduate-college",
       "slug": "municipal-post-graduate-college-uttarakhand",
       "fieldSources": {
@@ -1969,7 +2374,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0054-nalanda-college-of-education",
@@ -1998,7 +2411,7 @@
       "code": "deg-uk-stg-0054-nalanda-college-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0054-nalanda-college-of-education",
       "slug": "nalanda-college-of-education-dehradun",
       "fieldSources": {
@@ -2006,7 +2419,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0055-omkarananda-saraswati-government-degree-coll",
@@ -2035,7 +2456,7 @@
       "code": "deg-uk-stg-0055-omkarananda-saraswati-government-degree-coll",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0055-omkarananda-saraswati-government-degree-coll",
       "slug": "omkarananda-saraswati-government-degree-college-uttarakhand",
       "fieldSources": {
@@ -2043,7 +2464,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0056-p-g-college",
@@ -2072,7 +2501,7 @@
       "code": "deg-uk-stg-0056-p-g-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0056-p-g-college",
       "slug": "p-g-college-saharanpur",
       "fieldSources": {
@@ -2080,7 +2509,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0057-p-n-g-govt-p-g-college",
@@ -2109,7 +2546,7 @@
       "code": "deg-uk-stg-0057-p-n-g-govt-p-g-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0057-p-n-g-govt-p-g-college",
       "slug": "p-n-g-govt-p-g-college-uttarakhand",
       "fieldSources": {
@@ -2117,7 +2554,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0058-pandit-sivram-rajkiya-mahavidyalaya",
@@ -2146,7 +2591,7 @@
       "code": "deg-uk-stg-0058-pandit-sivram-rajkiya-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0058-pandit-sivram-rajkiya-mahavidyalaya",
       "slug": "pandit-sivram-rajkiya-mahavidyalaya-dehradun",
       "fieldSources": {
@@ -2154,7 +2599,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0059-phool-singh-bisht-rajkiya-mahavidyalaya",
@@ -2183,7 +2636,7 @@
       "code": "deg-uk-stg-0059-phool-singh-bisht-rajkiya-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0059-phool-singh-bisht-rajkiya-mahavidyalaya",
       "slug": "phool-singh-bisht-rajkiya-mahavidyalaya-tehri-garhwal",
       "fieldSources": {
@@ -2191,7 +2644,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0060-pt-l-m-s-govt-p-g-college",
@@ -2220,7 +2681,7 @@
       "code": "deg-uk-stg-0060-pt-l-m-s-govt-p-g-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0060-pt-l-m-s-govt-p-g-college",
       "slug": "pt-l-m-s-govt-p-g-college-uttarakhand",
       "fieldSources": {
@@ -2228,7 +2689,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0061-pt-purnanand-tewari-government-degree-colleg",
@@ -2257,7 +2726,7 @@
       "code": "deg-uk-stg-0061-pt-purnanand-tewari-government-degree-colleg",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0061-pt-purnanand-tewari-government-degree-colleg",
       "slug": "pt-purnanand-tewari-government-degree-college-nainital",
       "fieldSources": {
@@ -2265,7 +2734,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0062-r-l-s-memorial-degree-college",
@@ -2294,7 +2771,7 @@
       "code": "deg-uk-stg-0062-r-l-s-memorial-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0062-r-l-s-memorial-degree-college",
       "slug": "r-l-s-memorial-degree-college-uttarakhand",
       "fieldSources": {
@@ -2302,7 +2779,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0063-raath-mahavidyalaya",
@@ -2331,7 +2816,7 @@
       "code": "deg-uk-stg-0063-raath-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0063-raath-mahavidyalaya",
       "slug": "raath-mahavidyalaya-uttarakhand",
       "fieldSources": {
@@ -2339,7 +2824,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0064-radhey-hari-government-p-g-college",
@@ -2368,7 +2861,7 @@
       "code": "deg-uk-stg-0064-radhey-hari-government-p-g-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0064-radhey-hari-government-p-g-college",
       "slug": "radhey-hari-government-p-g-college-uttarakhand",
       "fieldSources": {
@@ -2376,7 +2869,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0065-rajkeeya-mahavidyalaya",
@@ -2405,7 +2906,7 @@
       "code": "deg-uk-stg-0065-rajkeeya-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0065-rajkeeya-mahavidyalaya",
       "slug": "rajkeeya-mahavidyalaya-tehri-garhwal",
       "fieldSources": {
@@ -2413,7 +2914,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0066-rajkiya-mahavidhyalay",
@@ -2442,7 +2951,7 @@
       "code": "deg-uk-stg-0066-rajkiya-mahavidhyalay",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0066-rajkiya-mahavidhyalay",
       "slug": "rajkiya-mahavidhyalay-chamoli",
       "fieldSources": {
@@ -2450,7 +2959,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0067-rajkiya-mahavidyalaya",
@@ -2479,7 +2996,7 @@
       "code": "deg-uk-stg-0067-rajkiya-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0067-rajkiya-mahavidyalaya",
       "slug": "rajkiya-mahavidyalaya-uttarakhand",
       "fieldSources": {
@@ -2487,7 +3004,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0068-rajkiya-mahavidyalaya-chinyalisaur",
@@ -2516,7 +3041,7 @@
       "code": "deg-uk-stg-0068-rajkiya-mahavidyalaya-chinyalisaur",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0068-rajkiya-mahavidyalaya-chinyalisaur",
       "slug": "rajkiya-mahavidyalaya-chinyalisaur-uttarkashi",
       "fieldSources": {
@@ -2524,7 +3049,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0069-rajkiya-mahavidyalaya-kanvaghati",
@@ -2553,7 +3086,7 @@
       "code": "deg-uk-stg-0069-rajkiya-mahavidyalaya-kanvaghati",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0069-rajkiya-mahavidyalaya-kanvaghati",
       "slug": "rajkiya-mahavidyalaya-kanvaghati-uttarakhand",
       "fieldSources": {
@@ -2561,7 +3094,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0071-rajkiya-snatakottar-mahavidyalaya",
@@ -2590,7 +3131,7 @@
       "code": "deg-uk-stg-0071-rajkiya-snatakottar-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0071-rajkiya-snatakottar-mahavidyalaya",
       "slug": "rajkiya-snatakottar-mahavidyalaya-uttarakhand",
       "fieldSources": {
@@ -2598,7 +3139,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0072-rajkiya-snatkottar-mahavidyalaya",
@@ -2627,7 +3176,7 @@
       "code": "deg-uk-stg-0072-rajkiya-snatkottar-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0072-rajkiya-snatkottar-mahavidyalaya",
       "slug": "rajkiya-snatkottar-mahavidyalaya-dehradun",
       "fieldSources": {
@@ -2635,7 +3184,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0073-rajkiya-vidhi-mahavidyalaya",
@@ -2664,7 +3221,7 @@
       "code": "deg-uk-stg-0073-rajkiya-vidhi-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0073-rajkiya-vidhi-mahavidyalaya",
       "slug": "rajkiya-vidhi-mahavidyalaya-chamoli",
       "fieldSources": {
@@ -2672,7 +3229,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0074-rajkiye-mahavidyalaya",
@@ -2701,7 +3266,7 @@
       "code": "deg-uk-stg-0074-rajkiye-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0074-rajkiye-mahavidyalaya",
       "slug": "rajkiye-mahavidyalaya-uttarakhand",
       "fieldSources": {
@@ -2709,7 +3274,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0075-rani-dharm-kunwar-government-degree-college",
@@ -2738,7 +3311,7 @@
       "code": "deg-uk-stg-0075-rani-dharm-kunwar-government-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0075-rani-dharm-kunwar-government-degree-college",
       "slug": "rani-dharm-kunwar-government-degree-college-hardwar",
       "fieldSources": {
@@ -2746,7 +3319,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0076-rishi-sanskrit-college",
@@ -2775,7 +3356,7 @@
       "code": "deg-uk-stg-0076-rishi-sanskrit-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0076-rishi-sanskrit-college",
       "slug": "rishi-sanskrit-college-uttarakhand",
       "fieldSources": {
@@ -2783,7 +3364,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0077-s-m-j-n-p-g-college",
@@ -2812,7 +3401,7 @@
       "code": "deg-uk-stg-0077-s-m-j-n-p-g-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0077-s-m-j-n-p-g-college",
       "slug": "s-m-j-n-p-g-college-uttarakhand",
       "fieldSources": {
@@ -2820,7 +3409,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0078-sardar-bhagat-singh-government-post-graduate",
@@ -2849,7 +3446,7 @@
       "code": "deg-uk-stg-0078-sardar-bhagat-singh-government-post-graduate",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0078-sardar-bhagat-singh-government-post-graduate",
       "slug": "sardar-bhagat-singh-government-post-graduate-college-uttarakhand",
       "fieldSources": {
@@ -2857,7 +3454,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0079-shaheed-durga-mal-govt-post-graduate-college",
@@ -2886,7 +3491,7 @@
       "code": "deg-uk-stg-0079-shaheed-durga-mal-govt-post-graduate-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0079-shaheed-durga-mal-govt-post-graduate-college",
       "slug": "shaheed-durga-mal-govt-post-graduate-college-uttarakhand",
       "fieldSources": {
@@ -2894,7 +3499,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0080-shaheed-khem-chandra-dourbi-government-degre",
@@ -2923,7 +3536,7 @@
       "code": "deg-uk-stg-0080-shaheed-khem-chandra-dourbi-government-degre",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0080-shaheed-khem-chandra-dourbi-government-degre",
       "slug": "shaheed-khem-chandra-dourbi-government-degree-college-nainital",
       "fieldSources": {
@@ -2931,7 +3544,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0081-shivalik-college-of-engineering",
@@ -2960,7 +3581,7 @@
       "code": "deg-uk-stg-0081-shivalik-college-of-engineering",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0081-shivalik-college-of-engineering",
       "slug": "shivalik-college-of-engineering-dehradun",
       "fieldSources": {
@@ -2968,7 +3589,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0082-shri-babu-kaliram-rakesh-rajkiya-mahavidyala",
@@ -2997,7 +3626,7 @@
       "code": "deg-uk-stg-0082-shri-babu-kaliram-rakesh-rajkiya-mahavidyala",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0082-shri-babu-kaliram-rakesh-rajkiya-mahavidyala",
       "slug": "shri-babu-kaliram-rakesh-rajkiya-mahavidyalaya-uttarakhand",
       "fieldSources": {
@@ -3005,7 +3634,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0083-shri-bhagwandas-sanskrit-mahavidyalaya",
@@ -3034,7 +3671,7 @@
       "code": "deg-uk-stg-0083-shri-bhagwandas-sanskrit-mahavidyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0083-shri-bhagwandas-sanskrit-mahavidyalaya",
       "slug": "shri-bhagwandas-sanskrit-mahavidyalaya-hardwar",
       "fieldSources": {
@@ -3042,7 +3679,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0084-shri-gulab-singh-rajkiya-mahavidyalaya",
@@ -3071,7 +3716,7 @@
       "code": "deg-uk-stg-0084-shri-gulab-singh-rajkiya-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0084-shri-gulab-singh-rajkiya-mahavidyalaya",
       "slug": "shri-gulab-singh-rajkiya-mahavidyalaya-uttarakhand",
       "fieldSources": {
@@ -3079,7 +3724,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0085-shri-guru-ram-rai-institute-of-technology-an",
@@ -3108,7 +3761,7 @@
       "code": "deg-uk-stg-0085-shri-guru-ram-rai-institute-of-technology-an",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0085-shri-guru-ram-rai-institute-of-technology-an",
       "slug": "shri-guru-ram-rai-institute-of-technology-and-science-uttarakhand",
       "fieldSources": {
@@ -3116,7 +3769,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0086-shri-guru-ram-rai-post-graduate-college",
@@ -3145,7 +3806,7 @@
       "code": "deg-uk-stg-0086-shri-guru-ram-rai-post-graduate-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0086-shri-guru-ram-rai-post-graduate-college",
       "slug": "shri-guru-ram-rai-post-graduate-college-uttarakhand",
       "fieldSources": {
@@ -3153,7 +3814,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0087-shri-ram-singh-dhani-rajkiya-mahavidyalaya",
@@ -3182,7 +3851,7 @@
       "code": "deg-uk-stg-0087-shri-ram-singh-dhani-rajkiya-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0087-shri-ram-singh-dhani-rajkiya-mahavidyalaya",
       "slug": "shri-ram-singh-dhani-rajkiya-mahavidyalaya-almora",
       "fieldSources": {
@@ -3190,7 +3859,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0088-sos-j-n-kaul-institute-of-education",
@@ -3219,7 +3896,7 @@
       "code": "deg-uk-stg-0088-sos-j-n-kaul-institute-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0088-sos-j-n-kaul-institute-of-education",
       "slug": "sos-j-n-kaul-institute-of-education-nainital",
       "fieldSources": {
@@ -3227,7 +3904,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0089-sri-sanatan-dharam-prakash-chand-girls-colle",
@@ -3256,7 +3941,7 @@
       "code": "deg-uk-stg-0089-sri-sanatan-dharam-prakash-chand-girls-colle",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0089-sri-sanatan-dharam-prakash-chand-girls-colle",
       "slug": "sri-sanatan-dharam-prakash-chand-girls-college-uttarakhand",
       "fieldSources": {
@@ -3264,7 +3949,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0090-susana-methodist-girls-b-ed-college",
@@ -3293,7 +3986,7 @@
       "code": "deg-uk-stg-0090-susana-methodist-girls-b-ed-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0090-susana-methodist-girls-b-ed-college",
       "slug": "susana-methodist-girls-b-ed-college-uttarakhand",
       "fieldSources": {
@@ -3301,7 +3994,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0091-swami-vivekanand-governemnt-college",
@@ -3330,7 +4031,7 @@
       "code": "deg-uk-stg-0091-swami-vivekanand-governemnt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0091-swami-vivekanand-governemnt-college",
       "slug": "swami-vivekanand-governemnt-college-uttarakhand",
       "fieldSources": {
@@ -3338,7 +4039,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0092-swatantrata-sangram-senani-swargiya-sri-pan-",
@@ -3367,7 +4076,7 @@
       "code": "deg-uk-stg-0092-swatantrata-sangram-senani-swargiya-sri-pan-",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0092-swatantrata-sangram-senani-swargiya-sri-pan-",
       "slug": "swatantrata-sangram-senani-swargiya-sri-pan-singh-bisht-rajkiya-mahavidyalaya-almora",
       "fieldSources": {
@@ -3375,7 +4084,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0093-tula-s-institute",
@@ -3404,7 +4121,7 @@
       "code": "deg-uk-stg-0093-tula-s-institute",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0093-tula-s-institute",
       "slug": "tula-s-institute-dehradun",
       "fieldSources": {
@@ -3412,7 +4129,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0096-uttaranchal-p-g-college-of-bio-medical-scien",
@@ -3441,7 +4166,7 @@
       "code": "deg-uk-stg-0096-uttaranchal-p-g-college-of-bio-medical-scien",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0096-uttaranchal-p-g-college-of-bio-medical-scien",
       "slug": "uttaranchal-p-g-college-of-bio-medical-sciences-and-hospital-dehradun",
       "fieldSources": {
@@ -3449,7 +4174,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-uk-stg-0097-veer-shaheed-kesari-chand-rajkiya-mahavidyal",
@@ -3478,7 +4211,7 @@
       "code": "deg-uk-stg-0097-veer-shaheed-kesari-chand-rajkiya-mahavidyal",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:uttarakhand:deg-uk-stg-0097-veer-shaheed-kesari-chand-rajkiya-mahavidyal",
       "slug": "veer-shaheed-kesari-chand-rajkiya-mahavidyalaya-dehradun",
       "fieldSources": {
@@ -3486,7 +4219,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

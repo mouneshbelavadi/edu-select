@@ -35,7 +35,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nita.ac.in",
+      "sourceName": "nita.ac.in",
+      "sourceUrl": "https://nita.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

@@ -31,9 +31,11 @@
       "source_url": "https://cgschool.in/saems/SAEMSIndex.aspx",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "cgschool.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-cg-02-jr-dani-kalibadi-raipur",
@@ -60,7 +62,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "eduportal.cg.nic.in",
+      "sourceName": "eduportal.cg.nic.in",
+      "sourceUrl": "https://eduportal.cg.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-cg-03-sages-lingiyadih-bilaspur",
@@ -85,9 +92,11 @@
       "source_url": "https://cgschool.in/saems/SAEMSIndex.aspx",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "cgschool.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-cg-04-sages-jamgaon-durg",
@@ -112,9 +121,11 @@
       "source_url": "https://cgschool.in/saems/SAEMSIndex.aspx",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "cgschool.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-cg-05-sages-pump-house-korba",
@@ -139,9 +150,11 @@
       "source_url": "https://www.sagespumphousekorba.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "sagespumphousekorba.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-cg-06-sages-lalbagh-jagdalpur",
@@ -166,9 +179,11 @@
       "source_url": "https://cgschool.in/saems/SAEMSIndex.aspx",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "cgschool.in",
+      "verificationStatus": "verified"
     }
   ]
 }

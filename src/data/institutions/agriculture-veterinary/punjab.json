@@ -34,9 +34,11 @@
       "source_url": "https://www.pau.edu",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "pau.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "agri-pb-02-gadvasu-ludhiana",
@@ -60,14 +62,14 @@
       "category": "agriculture-veterinary",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://www.gadvasu.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0375.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "https://gadvasu.in",
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I223471776",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0375.pdf",
       "lastVerified": "2026-12-02T15:51:26.423580+00:00",
       "nirfRank2025": 30,
       "fieldSources": {
@@ -75,7 +77,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agri-pb-03-khalsa-amritsar-agri",
@@ -102,7 +108,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "khalsacollege.edu.in",
+      "sourceName": "khalsacollege.edu.in",
+      "sourceUrl": "https://www.khalsacollege.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-pb-04-lpu-agri",
@@ -128,9 +139,11 @@
       "source_url": "https://www.lpu.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "lpu.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "agri-pb-stg-0001-punjab-veterinary-sciences-university",
@@ -164,9 +177,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "agriculture-veterinary:punjab:agri-pb-stg-0001-punjab-veterinary-sciences-university",
-      "slug": "punjab-veterinary-sciences-university-punjab"
+      "slug": "punjab-veterinary-sciences-university-punjab",
+      "source_url": "https://en.wikipedia.org/wiki/Punjab_Veterinary_Sciences_University",
+      "sourceName": "Wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "agriculture-veterinary-official-4409a39623480f1944",
@@ -196,7 +216,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-4409a39623480f1944",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -210,7 +230,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:punjab:agriculture-veterinary-official-4409a39623480f1944",
-      "slug": "college-of-veterinary-science-ludhiana-pb"
+      "slug": "college-of-veterinary-science-ludhiana-pb",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-f5a1baf47651f657c6",
@@ -240,7 +268,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-f5a1baf47651f657c6",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -254,7 +282,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:punjab:agriculture-veterinary-official-f5a1baf47651f657c6",
-      "slug": "khalsa-college-of-veterinary-and-animal-sciences-amritsar-the-college-is-under-the-pvt-sector-pb"
+      "slug": "khalsa-college-of-veterinary-and-animal-sciences-amritsar-the-college-is-under-the-pvt-sector-pb",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-6a5a5c04f284d5a77c",
@@ -284,7 +320,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-6a5a5c04f284d5a77c",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -298,7 +334,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:punjab:agriculture-veterinary-official-6a5a5c04f284d5a77c",
-      "slug": "college-of-veterinary-science-rampura-phul-bathinda-ix-pb"
+      "slug": "college-of-veterinary-science-rampura-phul-bathinda-ix-pb",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

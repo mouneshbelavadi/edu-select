@@ -35,7 +35,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "coatripura.ac.in",
+      "sourceName": "coatripura.ac.in",
+      "sourceUrl": "https://coatripura.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-tr-2-cvsc-rknagar",
@@ -60,12 +65,17 @@
       "stateSlug": "tripura",
       "uid": "agriculture-veterinary:tripura:agri-tr-2-cvsc-rknagar",
       "slug": "agri-tr-college-of-veterinary-science-and-animal-husbandry-r-k-nagar-agartala",
-      "source_url": "https://tripurauniv.ac.in/",
-      "data_year": 2025,
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "VCI recognized colleges",
+      "sourceName": "VCI recognized colleges",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-tr-3-cof-lembucherra",
@@ -96,7 +106,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cau.ac.in",
+      "sourceName": "cau.ac.in",
+      "sourceUrl": "https://cau.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

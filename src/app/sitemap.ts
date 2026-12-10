@@ -8,7 +8,7 @@ import degrees from '@/data/careers/graduateCareers.json';
 import jobs from '@/data/careers/govtJobs.json';
 import exams from '@/data/careers/exams.json';
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = ['/', '/states', '/colleges', '/careers', '/exams', '/calendar', '/documents', '/cost-calculator', '/scholarships', '/predictors', '/kcet-2026-predictor', '/about-data', '/privacy', '/disclaimer'];
+  const paths = ['/', '/states', '/institutions', '/colleges', '/careers', '/exams', '/calendar', '/scholarships', '/predictors', '/kcet-2026-predictor', '/about-data', '/disclaimer'];
   STATE_PROFILES.forEach(p => paths.push(`/states/${p.slug}`));
   getInstitutionsByScope('engineering').forEach(c => paths.push(`/colleges/${encodeURIComponent(c.slug)}`));
   for (const [kind, data] of [['pathway', pathways], ['branch', branches], ['degree', degrees], ['govtJob', jobs]] as const) data.items.forEach(item => paths.push(`/careers/${kind}/${encodeURIComponent(item.id)}`));

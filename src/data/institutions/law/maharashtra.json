@@ -30,9 +30,18 @@
       "website": "http://nlumumbai.edu.in/",
       "lat": 19.07283,
       "lng": 72.88261,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I2801938406",
-      "lastVerified": "2026-12-02T15:48:44.936312+00:00"
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "lastVerified": "2026-12-02T15:48:44.936312+00:00",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "law-mh-002-mnlunagpur",
@@ -53,7 +62,7 @@
       "stateSlug": "maharashtra",
       "uid": "law:maharashtra:law-mh-002-mnlunagpur",
       "slug": "maharashtra-national-law-university-mnlu-nagpur-nagpur",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 28,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0880.pdf": {
@@ -64,7 +73,15 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0880.pdf",
       "lastVerified": "2026-12-02T20:20:23.523787+00:00",
-      "fetchedAt": "2026-12-02T20:20:23.523787+00:00"
+      "fetchedAt": "2026-12-02T20:20:23.523787+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0880.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "law-mh-003-glcmumbai",
@@ -84,7 +101,14 @@
       "stateSlug": "maharashtra",
       "uid": "law:maharashtra:law-mh-003-glcmumbai",
       "slug": "government-law-college-glc-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.glcmumbai.com",
+      "sourceName": "glcmumbai.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-mh-004-ilspune",
@@ -105,7 +129,14 @@
       "stateSlug": "maharashtra",
       "uid": "law:maharashtra:law-mh-004-ilspune",
       "slug": "ils-law-college-pune-pune",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://ilslaw.edu",
+      "sourceName": "ilslaw.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-mh-005-slspune",
@@ -127,7 +158,7 @@
       "stateSlug": "maharashtra",
       "uid": "law:maharashtra:law-mh-005-slspune",
       "slug": "symbiosis-law-school-sls-pune-pune",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 7,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-C-19328.pdf": {
@@ -138,7 +169,15 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-C-19328.pdf",
       "lastVerified": "2026-12-02T20:20:23.523787+00:00",
-      "fetchedAt": "2026-12-02T20:20:23.523787+00:00"
+      "fetchedAt": "2026-12-02T20:20:23.523787+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-C-19328.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "law-mh-006-slsnagpur",
@@ -159,7 +198,17 @@
       "stateSlug": "maharashtra",
       "uid": "law:maharashtra:law-mh-006-slsnagpur",
       "slug": "symbiosis-law-school-sls-nagpur-nagpur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "slsnagpur.edu.in",
+      "sourceName": "slsnagpur.edu.in",
+      "sourceUrl": "https://www.slsnagpur.edu.in",
+      "source_url": "https://www.slsnagpur.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-mh-007-bvnlcpune",
@@ -181,7 +230,17 @@
       "stateSlug": "maharashtra",
       "uid": "law:maharashtra:law-mh-007-bvnlcpune",
       "slug": "bharati-vidyapeeth-new-law-college-pune-pune",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "law-mh-stg-0002-modern-law-college",
@@ -203,8 +262,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405277546",
+      "source": "modernlawcollege.ac.in",
+      "sourceUrl": "https://modernlawcollege.ac.in",
       "lastVerified": "2026-12-02T15:48:44.936312+00:00",
       "fetchedAt": "2026-12-02T15:48:44.936312+00:00",
       "code": "law-mh-stg-0002-modern-law-college",
@@ -213,9 +272,17 @@
         "LLB",
         "LLM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "law:maharashtra:law-mh-stg-0002-modern-law-college",
-      "slug": "modern-law-college-pune"
+      "slug": "modern-law-college-pune",
+      "sourceName": "modernlawcollege.ac.in",
+      "source_url": "https://modernlawcollege.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

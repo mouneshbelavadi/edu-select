@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chseodisha.nic.in",
+      "sourceName": "chseodisha.nic.in",
+      "sourceUrl": "https://chseodisha.nic.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-od-002-bjb-junior-bhubaneswar",
@@ -58,9 +63,11 @@
       "source_url": "https://bjbcollege.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "bjbcollege.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-od-003-ramadevi-junior-bbsr",
@@ -87,7 +94,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chseodisha.nic.in",
+      "sourceName": "chseodisha.nic.in",
+      "sourceUrl": "https://chseodisha.nic.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-od-004-gm-junior-sambalpur",
@@ -114,7 +126,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chseodisha.nic.in",
+      "sourceName": "chseodisha.nic.in",
+      "sourceUrl": "https://chseodisha.nic.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-od-005-khallikote-junior-bam",
@@ -141,7 +158,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chseodisha.nic.in",
+      "sourceName": "chseodisha.nic.in",
+      "sourceUrl": "https://chseodisha.nic.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-od-006-scs-junior-puri",
@@ -168,7 +190,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chseodisha.nic.in",
+      "sourceName": "chseodisha.nic.in",
+      "sourceUrl": "https://chseodisha.nic.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-od-007-fm-junior-balasore",
@@ -195,7 +222,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chseodisha.nic.in",
+      "sourceName": "chseodisha.nic.in",
+      "sourceUrl": "https://chseodisha.nic.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-od-008-kks-womens-balasore",
@@ -221,7 +253,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chseodisha.nic.in",
+      "sourceName": "chseodisha.nic.in",
+      "sourceUrl": "https://chseodisha.nic.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-od-stg-0001-st-mary-s-higher-secondary-school-jharsuguda",
@@ -251,9 +288,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:odisha:puc-od-stg-0001-st-mary-s-higher-secondary-school-jharsuguda",
-      "slug": "st-mary-s-higher-secondary-school-jharsuguda-odisha"
+      "slug": "st-mary-s-higher-secondary-school-jharsuguda-odisha",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Odisha",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

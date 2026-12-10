@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rggp.ac.in",
+      "sourceName": "rggp.ac.in",
+      "sourceUrl": "https://rggp.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-ar-02-govt-poly-namsai",
@@ -59,7 +64,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apdhte.nic.in",
+      "sourceName": "apdhte.nic.in",
+      "sourceUrl": "https://apdhte.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-ar-03-govt-poly-dirang",
@@ -83,7 +93,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apdhte.nic.in",
+      "sourceName": "apdhte.nic.in",
+      "sourceUrl": "https://apdhte.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-ar-04-govt-poly-laying",
@@ -107,7 +122,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apdhte.nic.in",
+      "sourceName": "apdhte.nic.in",
+      "sourceUrl": "https://apdhte.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-ar-05-govt-poly-pasighat",
@@ -134,7 +154,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apdhte.nic.in",
+      "sourceName": "apdhte.nic.in",
+      "sourceUrl": "https://apdhte.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-ar-06-govt-poly-roing",
@@ -161,7 +186,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apdhte.nic.in",
+      "sourceName": "apdhte.nic.in",
+      "sourceUrl": "https://apdhte.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-ar-07-nerist-diploma-nirjuli",
@@ -190,7 +220,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nerist.ac.in",
+      "sourceName": "nerist.ac.in",
+      "sourceUrl": "https://nerist.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-ar-stg-0001-national-institute-of-technology-arunachal-p",
@@ -213,15 +248,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q10983460",
+      "sourceUrl": "https://www.wikidata.org/entity/Q10983460",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-ar-stg-0001-national-institute-of-technology-arunachal-p",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:arunachal-pradesh:poly-ar-stg-0001-national-institute-of-technology-arunachal-p",
-      "slug": "national-institute-of-technology-arunachal-pradesh-papum-pare-district"
+      "slug": "national-institute-of-technology-arunachal-pradesh-papum-pare-district",
+      "source_url": "https://www.wikidata.org/entity/Q10983460",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

@@ -35,7 +35,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bckv.edu.in",
+      "sourceName": "bckv.edu.in",
+      "sourceUrl": "https://www.bckv.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-wb-002-wbuafs-kolkata",
@@ -59,13 +64,13 @@
       "category": "agriculture-veterinary",
       "state": "West Bengal",
       "stateSlug": "west-bengal",
-      "source_url": "https://wbuafscl.ac.in/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0591.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "source": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/West_Bengal_University_of_Animal_and_Fishery_Sciences",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0591.pdf",
       "lastVerified": "2026-12-02T15:51:26.423580+00:00",
       "nirfRank2025": 39,
       "fieldSources": {
@@ -73,7 +78,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agri-wb-003-visva-bharati-psb",
@@ -101,7 +110,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "visvabharati.ac.in",
+      "sourceName": "visvabharati.ac.in",
+      "sourceUrl": "https://www.visvabharati.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-78043f89841beb5426",
@@ -131,7 +145,7 @@
       "stateSlug": "west-bengal",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.413Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-78043f89841beb5426",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -145,7 +159,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:west-bengal:agriculture-veterinary-official-78043f89841beb5426",
-      "slug": "ji-s-college-of-veterinary-and-animal-sciences-mogra-hooghly-west-bengal-wb"
+      "slug": "ji-s-college-of-veterinary-and-animal-sciences-mogra-hooghly-west-bengal-wb",
+      "sourceName": "VCI provisionally recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-7d832a7188ff339f8a",
@@ -175,7 +197,7 @@
       "stateSlug": "west-bengal",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-7d832a7188ff339f8a",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -189,7 +211,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:west-bengal:agriculture-veterinary-official-7d832a7188ff339f8a",
-      "slug": "faculty-of-veterinary-and-animal-sciences-mohanpur-nadia-wb"
+      "slug": "faculty-of-veterinary-and-animal-sciences-mohanpur-nadia-wb",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

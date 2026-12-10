@@ -32,7 +32,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hpuniv.ac.in",
+      "sourceName": "hpuniv.ac.in",
+      "sourceUrl": "https://hpuniv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-hp-02-shoolini-solan",
@@ -58,9 +63,11 @@
       "source_url": "https://shooliniuniversity.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "shooliniuniversity.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-hp-03-chitkara-hp",
@@ -86,7 +93,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chitkarauniversity.edu.in",
+      "sourceName": "chitkarauniversity.edu.in",
+      "sourceUrl": "https://www.chitkarauniversity.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-hp-04-bahra-shimla",
@@ -110,9 +122,11 @@
       "source_url": "https://bushimla.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "bushimla.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-hp-05-stbedes-shimla",
@@ -133,12 +147,17 @@
       "category": "bba",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "source_url": "https://www.stbedescollege.in",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-hp-stg-0005-himalayan-institute-of-management",
@@ -167,9 +186,17 @@
       "code": "bba-hp-stg-0005-himalayan-institute-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:himachal-pradesh:bba-hp-stg-0005-himalayan-institute-of-management",
-      "slug": "himalayan-institute-of-management-sirmaur"
+      "slug": "himalayan-institute-of-management-sirmaur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

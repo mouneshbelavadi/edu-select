@@ -30,16 +30,16 @@
       "category": "mba",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://www.iimamritsar.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-16881.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "https://iimamritsar.ac.in",
       "lat": 31.62234,
       "lng": 74.87534,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210123047",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-16881.pdf",
       "lastVerified": "2026-12-02T15:48:19Z",
       "nirfRank2025": 64,
       "fieldSources": {
@@ -47,7 +47,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:20.839892+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "mba-pb-02-gndu-ubs-asr",
@@ -75,7 +79,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gndu.ac.in",
+      "sourceName": "gndu.ac.in",
+      "sourceUrl": "https://www.gndu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-pb-03-pup-sms-patiala",
@@ -102,7 +111,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "punjabiuniversity.ac.in",
+      "sourceName": "punjabiuniversity.ac.in",
+      "sourceUrl": "https://www.punjabiuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-pb-04-cu-mohali",
@@ -128,9 +142,11 @@
       "source_url": "https://www.cuchd.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "cuchd.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "mba-pb-05-lpu-phagwara",
@@ -156,9 +172,11 @@
       "source_url": "https://www.lpu.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "lpu.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "mba-pb-06-chitkara-rajpura",
@@ -186,7 +204,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chitkara.edu.in",
+      "sourceName": "chitkara.edu.in",
+      "sourceUrl": "https://www.chitkara.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-pb-stg-0002-college-of-engineering-and-management-kapurt",
@@ -217,9 +240,16 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:punjab:mba-pb-stg-0002-college-of-engineering-and-management-kapurt",
-      "slug": "college-of-engineering-and-management-kapurthala-kapurthala-town"
+      "slug": "college-of-engineering-and-management-kapurthala-kapurthala-town",
+      "source_url": "https://openalex.org/I4405278012",
+      "sourceName": "openalex",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "mba-pb-stg-0003-rimt-university",
@@ -241,8 +271,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4405281987",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:19Z",
       "fetchedAt": "2026-12-02T15:48:19Z",
       "code": "mba-pb-stg-0003-rimt-university",
@@ -250,9 +280,17 @@
       "coursesOffered": [
         "MBA/PGDM"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "mba:punjab:mba-pb-stg-0003-rimt-university",
-      "slug": "rimt-university-gobindgarh"
+      "slug": "rimt-university-gobindgarh",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     }
   ]
 }

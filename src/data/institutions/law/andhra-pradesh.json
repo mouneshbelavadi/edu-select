@@ -29,9 +29,18 @@
       "website": "https://dsnlu.ac.in/",
       "lat": 17.68009,
       "lng": 83.20161,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I2802767510",
-      "lastVerified": "2026-12-02T15:48:44.936312+00:00"
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "lastVerified": "2026-12-02T15:48:44.936312+00:00",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "law-ap-002-au-dr-br-ambedkar",
@@ -52,7 +61,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "andhrauniversity.edu.in",
+      "sourceName": "andhrauniversity.edu.in",
+      "sourceUrl": "https://andhrauniversity.edu.in",
+      "source_url": "https://andhrauniversity.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-003-svu-college-of-law",
@@ -73,7 +92,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "svuniversity.edu.in",
+      "sourceName": "svuniversity.edu.in",
+      "sourceUrl": "https://www.svuniversity.edu.in",
+      "source_url": "https://www.svuniversity.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-004-anu-college-legal-studies",
@@ -94,7 +123,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagarjunauniversity.ac.in",
+      "sourceName": "nagarjunauniversity.ac.in",
+      "sourceUrl": "https://www.nagarjunauniversity.ac.in",
+      "source_url": "https://www.nagarjunauniversity.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-005-spmvv-law",
@@ -115,7 +154,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "spmvv.ac.in",
+      "sourceName": "spmvv.ac.in",
+      "sourceUrl": "https://www.spmvv.ac.in",
+      "source_url": "https://www.spmvv.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-006-gitam-school-of-law",
@@ -136,7 +185,14 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.gitam.edu",
+      "sourceName": "gitam.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-ap-007-sku-anantapur",
@@ -157,7 +213,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "skuniversity.ac.in",
+      "sourceName": "skuniversity.ac.in",
+      "sourceUrl": "https://skuniversity.ac.in",
+      "source_url": "https://skuniversity.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-008-yvu-kadapa",
@@ -176,7 +242,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "yvu.edu.in",
+      "sourceName": "yvu.edu.in",
+      "sourceUrl": "https://www.yvu.edu.in",
+      "source_url": "https://www.yvu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-009-aknu-rajamahendravaram",
@@ -197,7 +273,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aknu.edu.in",
+      "sourceName": "aknu.edu.in",
+      "sourceUrl": "https://www.aknu.edu.in",
+      "source_url": "https://www.aknu.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-010-brau-srikakulam",
@@ -217,7 +303,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "brau.edu.in",
+      "sourceName": "brau.edu.in",
+      "sourceUrl": "https://www.brau.edu.in",
+      "source_url": "https://www.brau.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-011-rayalaseema-kurnool",
@@ -236,7 +332,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ruk.ac.in",
+      "sourceName": "ruk.ac.in",
+      "sourceUrl": "https://www.ruk.ac.in",
+      "source_url": "https://www.ruk.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-012-kl-college-of-law",
@@ -257,7 +363,14 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.kluniversity.in",
+      "sourceName": "kluniversity.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-ap-013-vit-ap-law",
@@ -277,7 +390,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vitap.ac.in",
+      "sourceName": "vitap.ac.in",
+      "sourceUrl": "https://vitap.ac.in",
+      "source_url": "https://vitap.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-014-nbm-law-vizag",
@@ -298,7 +421,13 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ap-015-nvp-law-vizag",
@@ -318,7 +447,13 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ap-016-all-saints-vizag",
@@ -338,7 +473,13 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ap-017-rgil-kakinada",
@@ -358,7 +499,14 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://rgil.in",
+      "sourceName": "rgil.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-ap-018-sri-vijayanagar-anantapur",
@@ -380,7 +528,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vijayanagarlaw.edu.in",
+      "sourceName": "vijayanagarlaw.edu.in",
+      "sourceUrl": "https://vijayanagarlaw.edu.in",
+      "source_url": "https://vijayanagarlaw.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-019-indira-priyadarshini-ongole",
@@ -401,7 +559,14 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://iplcongole.in",
+      "sourceName": "iplcongole.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "law-ap-020-jc-college-of-law-guntur",
@@ -421,7 +586,13 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ap-021-ac-college-of-law-guntur",
@@ -442,7 +613,13 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ap-022-vds-law-vijayawada",
@@ -463,7 +640,17 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "law-ap-023-vr-law-nellore",
@@ -483,7 +670,13 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ap-024-veeravalli-rajahmundry",
@@ -503,7 +696,13 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ap-025-dnr-law-bhimavaram",
@@ -523,7 +722,13 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ap-026-basi-reddy-kadapa",
@@ -543,7 +748,13 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "law-ap-027-sv-college-of-law-tirupati",
@@ -563,7 +774,18 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "law-ap-028-ambedkar-global-tirupati",
@@ -583,7 +805,13 @@
       "category": "law",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     }
   ]
 }

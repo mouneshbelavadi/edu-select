@@ -27,7 +27,7 @@
       "stateSlug": "maharashtra",
       "uid": "architecture:maharashtra:arch-mh-001-sirjj",
       "slug": "sir-j-j-college-of-architecture-mumbai-mumbai",
-      "needsReview": true,
+      "needsReview": false,
       "email": "ar.mishrarajiv@gmail.com",
       "phone": "9869212690",
       "pincode": "400001",
@@ -42,10 +42,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-002-vnit",
@@ -66,7 +74,7 @@
       "stateSlug": "maharashtra",
       "uid": "architecture:maharashtra:arch-mh-002-vnit",
       "slug": "visvesvaraya-national-institute-of-technology-vnit-nagpur-dept-of-architecture-nagpur",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 10,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0334.pdf": {
@@ -77,7 +85,15 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0334.pdf",
       "lastVerified": "2026-12-02T20:20:24.630994+00:00",
-      "fetchedAt": "2026-12-02T20:20:24.630994+00:00"
+      "fetchedAt": "2026-12-02T20:20:24.630994+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Architecture/IR-A-U-0334.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-003-coep",
@@ -98,7 +114,17 @@
       "stateSlug": "maharashtra",
       "uid": "architecture:maharashtra:arch-mh-003-coep",
       "slug": "coep-technological-university-pune-architecture-and-planning-pune",
-      "needsReview": true
+      "needsReview": false,
+      "source": "coeptech.ac.in",
+      "sourceName": "coeptech.ac.in",
+      "sourceUrl": "https://www.coeptech.ac.in",
+      "source_url": "https://www.coeptech.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-004-rachana",
@@ -119,7 +145,17 @@
       "stateSlug": "maharashtra",
       "uid": "architecture:maharashtra:arch-mh-004-rachana",
       "slug": "rachana-sansad-s-academy-of-architecture-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rachanasansad.edu.in",
+      "sourceName": "rachanasansad.edu.in",
+      "sourceUrl": "https://rachanasansad.edu.in",
+      "source_url": "https://rachanasansad.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-005-bkps",
@@ -140,7 +176,14 @@
       "stateSlug": "maharashtra",
       "uid": "architecture:maharashtra:arch-mh-005-bkps",
       "slug": "bharatiya-kala-prasarini-sabha-s-bkps-college-of-architecture-pune-pune",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "http://www.bkps.edu",
+      "sourceName": "bkps.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-mh-006-rizvi",
@@ -161,7 +204,17 @@
       "stateSlug": "maharashtra",
       "uid": "architecture:maharashtra:arch-mh-006-rizvi",
       "slug": "rizvi-college-of-architecture-bandra-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rizviarchitecture.edu.in",
+      "sourceName": "rizviarchitecture.edu.in",
+      "sourceUrl": "https://rizviarchitecture.edu.in",
+      "source_url": "https://rizviarchitecture.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-007-krvia",
@@ -199,7 +252,16 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-008-mitadt",
@@ -220,7 +282,17 @@
       "stateSlug": "maharashtra",
       "uid": "architecture:maharashtra:arch-mh-008-mitadt",
       "slug": "mit-adt-university-school-of-architecture-pune-pune",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mituniversity.edu.in",
+      "sourceName": "mituniversity.edu.in",
+      "sourceUrl": "https://www.mituniversity.edu.in",
+      "source_url": "https://www.mituniversity.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0129-l-s-raheja-school-of-architecturemumbai-rahe",
@@ -254,9 +326,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0129-l-s-raheja-school-of-architecturemumbai-rahe",
-      "slug": "l-s-raheja-school-of-architecturemumbai-raheja-education-complexopp-colgate-palmolive-groundkher-nagar-mumbai"
+      "slug": "l-s-raheja-school-of-architecturemumbai-raheja-education-complexopp-colgate-palmolive-groundkher-nagar-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0130-incharge-academy-of-architecture-278",
@@ -290,9 +370,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0130-incharge-academy-of-architecture-278",
-      "slug": "incharge-academy-of-architecture-278-mumbai"
+      "slug": "incharge-academy-of-architecture-278-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0131-faculty-of-architecturevisvesvaraya-national",
@@ -314,8 +402,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0131-faculty-of-architecturevisvesvaraya-national",
@@ -328,7 +416,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0131-faculty-of-architecturevisvesvaraya-national",
       "slug": "faculty-of-architecturevisvesvaraya-national-institute-of-technologydeemed-to-be-university-nagpur",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -338,7 +426,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0132-incharge-bkps-college-of-architecture-2043",
@@ -372,9 +468,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0132-incharge-bkps-college-of-architecture-2043",
-      "slug": "incharge-bkps-college-of-architecture-2043-pune"
+      "slug": "incharge-bkps-college-of-architecture-2043-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0133-school-of-architecture",
@@ -396,8 +500,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0133-school-of-architecture",
@@ -408,9 +512,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0133-school-of-architecture",
-      "slug": "school-of-architecture-akola"
+      "slug": "school-of-architecture-akola",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0134-school-of-architectured-y-patil-college-of-e",
@@ -432,8 +544,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0134-school-of-architectured-y-patil-college-of-e",
@@ -446,7 +558,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0134-school-of-architectured-y-patil-college-of-e",
       "slug": "school-of-architectured-y-patil-college-of-engineering-and-technology-kolhapur",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -456,7 +568,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0135-department-of-architecture",
@@ -478,8 +598,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0135-department-of-architecture",
@@ -490,9 +610,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0135-department-of-architecture",
-      "slug": "department-of-architecture-aurangabad"
+      "slug": "department-of-architecture-aurangabad",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0136-shri-prince-shivaji-maratha-boarding-house-s",
@@ -514,8 +642,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0136-shri-prince-shivaji-maratha-boarding-house-s",
@@ -529,7 +657,7 @@
         "Bachelor of Architecture",
         "Master of Architecture (Architectural & Construction Project Management)"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0136-shri-prince-shivaji-maratha-boarding-house-s",
       "slug": "shri-prince-shivaji-maratha-boarding-house-s-college-of-architecture-kolhapur",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -539,7 +667,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0137-incharge-marathwada-mitra-mandals-college-of",
@@ -573,9 +709,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0137-incharge-marathwada-mitra-mandals-college-of",
-      "slug": "incharge-marathwada-mitra-mandals-college-of-architecture-302-a-pune"
+      "slug": "incharge-marathwada-mitra-mandals-college-of-architecture-302-a-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0138-department-of-architecturejawahar-lal-nehru-",
@@ -613,7 +757,7 @@
         "Master of Architecture (Interior Design)",
         "Master of Architecture (Environmental Architecture)"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0138-department-of-architecturejawahar-lal-nehru-",
       "slug": "department-of-architecturejawahar-lal-nehru-engineering-college-n-6-aurangabad",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -623,7 +767,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0139-mvp-samajs-college-of-architecture-udoji-mar",
@@ -657,9 +809,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0139-mvp-samajs-college-of-architecture-udoji-mar",
-      "slug": "mvp-samajs-college-of-architecture-udoji-maratha-boarding-house-campusgangapur-road-nashik"
+      "slug": "mvp-samajs-college-of-architecture-udoji-maratha-boarding-house-campusgangapur-road-nashik",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0140-incharge-bharati-vidyapeeths-college-of-arch",
@@ -693,9 +853,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0140-incharge-bharati-vidyapeeths-college-of-arch",
-      "slug": "incharge-bharati-vidyapeeths-college-of-architecturenavi-mumbai-sector-7-navi-mumbai"
+      "slug": "incharge-bharati-vidyapeeths-college-of-architecturenavi-mumbai-sector-7-navi-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0142-d-y-patil-school-of-architecture-dr-d-y-pati",
@@ -729,9 +897,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0142-d-y-patil-school-of-architecture-dr-d-y-pati",
-      "slug": "d-y-patil-school-of-architecture-dr-d-y-patil-university-campusvidya-nagar-navi-mumbai"
+      "slug": "d-y-patil-school-of-architecture-dr-d-y-patil-university-campusvidya-nagar-navi-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0143-pillai-university-school-of-architecture-and",
@@ -765,9 +941,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0143-pillai-university-school-of-architecture-and",
-      "slug": "pillai-university-school-of-architecture-and-design-dr-k-m-vasudevan-pillai-campus-10-new-panvel"
+      "slug": "pillai-university-school-of-architecture-and-design-dr-k-m-vasudevan-pillai-campus-10-new-panvel",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0144-rizvi-college-of-architecture-rizvi-educatio",
@@ -801,9 +985,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0144-rizvi-college-of-architecture-rizvi-educatio",
-      "slug": "rizvi-college-of-architecture-rizvi-educational-complex-mumbai"
+      "slug": "rizvi-college-of-architecture-rizvi-educational-complex-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0145-bharati-vidyapeeth-university-college-of-arc",
@@ -837,9 +1029,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0145-bharati-vidyapeeth-university-college-of-arc",
-      "slug": "bharati-vidyapeeth-university-college-of-architecture-katraj-dhankawadi-pune"
+      "slug": "bharati-vidyapeeth-university-college-of-architecture-katraj-dhankawadi-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0146-smt-manoramabai-mundle",
@@ -861,8 +1061,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0146-smt-manoramabai-mundle",
@@ -873,9 +1073,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0146-smt-manoramabai-mundle",
-      "slug": "smt-manoramabai-mundle-nagpur"
+      "slug": "smt-manoramabai-mundle-nagpur",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0147-maharshi-karve-stree-shikshan-samstha-s-dr-b",
@@ -914,7 +1122,7 @@
         "Master of Architecture (Landscape Architecture)",
         "Master of Architecture (Digital Architecture)"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0147-maharshi-karve-stree-shikshan-samstha-s-dr-b",
       "slug": "maharshi-karve-stree-shikshan-samstha-s-dr-bhanuben-nanavati-college-of-architecture-for-womenpune-cummins-college-of-engineering-campuskarve-nagar-pune",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -924,7 +1132,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0148-shri-siddeshwar-shikshan-mandal-s-college-of",
@@ -958,9 +1174,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0148-shri-siddeshwar-shikshan-mandal-s-college-of",
-      "slug": "shri-siddeshwar-shikshan-mandal-s-college-of-architecturesolapur-sr-no-63-1a-solapur"
+      "slug": "shri-siddeshwar-shikshan-mandal-s-college-of-architecturesolapur-sr-no-63-1a-solapur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0149-shri-v-b-patil-trust-sappasaheb-birnale-coll",
@@ -996,7 +1220,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0149-shri-v-b-patil-trust-sappasaheb-birnale-coll",
       "slug": "shri-v-b-patil-trust-sappasaheb-birnale-college-of-architecturesangli-south-shivaji-nagar-sangli",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1006,7 +1230,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0150-school-of-architecturekavikulguru-institute-",
@@ -1028,8 +1260,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0150-school-of-architecturekavikulguru-institute-",
@@ -1042,7 +1274,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0150-school-of-architecturekavikulguru-institute-",
       "slug": "school-of-architecturekavikulguru-institute-of-technology-and-sciencedist-nagpur-k-k-nagar-nagpur",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1052,7 +1284,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0151-priyadarshini-institute-of-architecture-and-",
@@ -1086,9 +1326,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0151-priyadarshini-institute-of-architecture-and-",
-      "slug": "priyadarshini-institute-of-architecture-and-design-studies-nagpur-priyadarshini-campus-digdoh-hills-hingna-road-nagpur"
+      "slug": "priyadarshini-institute-of-architecture-and-design-studies-nagpur-priyadarshini-campus-digdoh-hills-hingna-road-nagpur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0152-indian-education-society-s-college-of-archit",
@@ -1122,9 +1370,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0152-indian-education-society-s-college-of-archit",
-      "slug": "indian-education-society-s-college-of-architecturemumbai-vishwakarma-m-d-lotlikar-vidya-sankulopp-lilavati-hospital-mumbai"
+      "slug": "indian-education-society-s-college-of-architecturemumbai-vishwakarma-m-d-lotlikar-vidya-sankulopp-lilavati-hospital-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0153-dr-baliram-hiray-college-of-architecture-sr-",
@@ -1158,9 +1414,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0153-dr-baliram-hiray-college-of-architecture-sr-",
-      "slug": "dr-baliram-hiray-college-of-architecture-sr-no-341-mumbai"
+      "slug": "dr-baliram-hiray-college-of-architecture-sr-no-341-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0154-vivekanand-institute-of-technologys-padmabhu",
@@ -1182,8 +1446,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0154-vivekanand-institute-of-technologys-padmabhu",
@@ -1198,7 +1462,7 @@
         "Master of Architecture (Construction Management)",
         "Master of Architecture (Urban Design)"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0154-vivekanand-institute-of-technologys-padmabhu",
       "slug": "vivekanand-institute-of-technologys-padmabhushan-dr-vasantdada-patil-college-of-architecture-274-2-pune",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1208,7 +1472,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0155-m-c-e-society-s-allana-college-of-architectu",
@@ -1230,8 +1502,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0155-m-c-e-society-s-allana-college-of-architectu",
@@ -1245,7 +1517,7 @@
         "Bachelor of Architecture",
         "Master of Architecture (Project Management & Entrepreneurship)"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0155-m-c-e-society-s-allana-college-of-architectu",
       "slug": "m-c-e-society-s-allana-college-of-architecturepune-2390-b-pune",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1255,7 +1527,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0156-padmashree-dr-d-y-patil-college-of-architect",
@@ -1289,9 +1569,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0156-padmashree-dr-d-y-patil-college-of-architect",
-      "slug": "padmashree-dr-d-y-patil-college-of-architecture-sector-no-29-pune"
+      "slug": "padmashree-dr-d-y-patil-college-of-architecture-sector-no-29-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0157-sinhgad-college-of-architecture-stes-campus",
@@ -1329,7 +1617,7 @@
         "Master of Architecture (Architectural Conservation)",
         "Master of Architecture (Computer Application)"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0157-sinhgad-college-of-architecture-stes-campus",
       "slug": "sinhgad-college-of-architecture-stes-campus-pune",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1339,7 +1627,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0158-balwant-sheth-school-of-architecturesvkms-nm",
@@ -1373,9 +1669,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0158-balwant-sheth-school-of-architecturesvkms-nm",
-      "slug": "balwant-sheth-school-of-architecturesvkms-nmims-v-l-mehta-road-mumbai"
+      "slug": "balwant-sheth-school-of-architecturesvkms-nmims-v-l-mehta-road-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0159-ideas-institute-of-design-education-and-arch",
@@ -1409,9 +1713,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0159-ideas-institute-of-design-education-and-arch",
-      "slug": "ideas-institute-of-design-education-and-architectural-studies-gat-no-124-3-nagpur"
+      "slug": "ideas-institute-of-design-education-and-architectural-studies-gat-no-124-3-nagpur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0160-vidya-pratishthans-school-of-architecture-vi",
@@ -1433,8 +1745,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0160-vidya-pratishthans-school-of-architecture-vi",
@@ -1447,7 +1759,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0160-vidya-pratishthans-school-of-architecture-vi",
       "slug": "vidya-pratishthans-school-of-architecture-vidyanagari-pune",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1457,7 +1769,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0161-p-r-patil-college-of-architecture-p-r-patil-",
@@ -1491,9 +1811,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0161-p-r-patil-college-of-architecture-p-r-patil-",
-      "slug": "p-r-patil-college-of-architecture-p-r-patil-education-premiseskathora-road-amravati"
+      "slug": "p-r-patil-college-of-architecture-p-r-patil-education-premiseskathora-road-amravati",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0162-incharge-viva-school-of-architecture-new-bui",
@@ -1527,9 +1855,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0162-incharge-viva-school-of-architecture-new-bui",
-      "slug": "incharge-viva-school-of-architecture-new-building-palghar"
+      "slug": "incharge-viva-school-of-architecture-new-building-palghar",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0163-mahatma-education-societys-pillais-hoc-colle",
@@ -1551,8 +1887,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0163-mahatma-education-societys-pillais-hoc-colle",
@@ -1565,7 +1901,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0163-mahatma-education-societys-pillais-hoc-colle",
       "slug": "mahatma-education-societys-pillais-hoc-college-of-architecture-pillais-hocl-education-campus-raigad",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1575,7 +1911,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0164-school-of-architectureanjuman-i-islams-kalse",
@@ -1609,9 +1953,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0164-school-of-architectureanjuman-i-islams-kalse",
-      "slug": "school-of-architectureanjuman-i-islams-kalsekar-technical-campus-plot-no-2-and-3-navi-mumbai"
+      "slug": "school-of-architectureanjuman-i-islams-kalsekar-technical-campus-plot-no-2-and-3-navi-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0165-dr-dy-patil-school-of-architecture-d-y-patil",
@@ -1645,9 +1997,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0165-dr-dy-patil-school-of-architecture-d-y-patil",
-      "slug": "dr-dy-patil-school-of-architecture-d-y-patil-academic-education-excellence-federation-pune"
+      "slug": "dr-dy-patil-school-of-architecture-d-y-patil-academic-education-excellence-federation-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0166-lokmanya-tilak-institute-of-architecture-and",
@@ -1681,9 +2041,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0166-lokmanya-tilak-institute-of-architecture-and",
-      "slug": "lokmanya-tilak-institute-of-architecture-and-design-opp-lokmanya-tilak-college-of-engineering-navi-mumbai"
+      "slug": "lokmanya-tilak-institute-of-architecture-and-design-opp-lokmanya-tilak-college-of-engineering-navi-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0168-satish-misal-educational-foundation-brick-sc",
@@ -1717,9 +2085,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0168-satish-misal-educational-foundation-brick-sc",
-      "slug": "satish-misal-educational-foundation-brick-school-of-architecture-survey-no-50-3-2-2-pune"
+      "slug": "satish-misal-educational-foundation-brick-school-of-architecture-survey-no-50-3-2-2-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0169-incharge-aditya-college-of-art",
@@ -1753,9 +2129,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0169-incharge-aditya-college-of-art",
-      "slug": "incharge-aditya-college-of-art-mumbai-suburban"
+      "slug": "incharge-aditya-college-of-art-mumbai-suburban",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0170-akhil-bharatiya-maratha-shikshan-parishads-a",
@@ -1791,7 +2175,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0170-akhil-bharatiya-maratha-shikshan-parishads-a",
       "slug": "akhil-bharatiya-maratha-shikshan-parishads-anantrao-pawar-college-of-architecture-sr-no-103-pune",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1801,7 +2185,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0171-thakur-school-of-architecture-and-planning-b",
@@ -1835,9 +2227,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0171-thakur-school-of-architecture-and-planning-b",
-      "slug": "thakur-school-of-architecture-and-planning-b-block-mumbai"
+      "slug": "thakur-school-of-architecture-and-planning-b-block-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0172-pimpri-chinchwad-education-trust-s-b-patil-c",
@@ -1873,7 +2273,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0172-pimpri-chinchwad-education-trust-s-b-patil-c",
       "slug": "pimpri-chinchwad-education-trust-s-b-patil-college-of-architecture-and-design-sector-no-26-pune",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1883,7 +2283,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0173-d-y-patil-school-of-architecture-sr-no-124-1",
@@ -1917,9 +2325,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0173-d-y-patil-school-of-architecture-sr-no-124-1",
-      "slug": "d-y-patil-school-of-architecture-sr-no-124-126-pune"
+      "slug": "d-y-patil-school-of-architecture-sr-no-124-126-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0174-school-of-environment-and-architecture-eksar",
@@ -1953,9 +2369,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0174-school-of-environment-and-architecture-eksar",
-      "slug": "school-of-environment-and-architecture-eksar-road-mumbai"
+      "slug": "school-of-environment-and-architecture-eksar-road-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0175-c-t-e-s-college-of-architecture-c-o-n-g-acha",
@@ -1989,9 +2413,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0175-c-t-e-s-college-of-architecture-c-o-n-g-acha",
-      "slug": "c-t-e-s-college-of-architecture-c-o-n-g-acharya-and-d-k-marathe-collegen-g-acharya-marg-mumbai"
+      "slug": "c-t-e-s-college-of-architecture-c-o-n-g-acharya-and-d-k-marathe-collegen-g-acharya-marg-mumbai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0176-kj-s-educational-institute",
@@ -2013,8 +2445,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0176-kj-s-educational-institute",
@@ -2025,9 +2457,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0176-kj-s-educational-institute",
-      "slug": "kj-s-educational-institute-pune"
+      "slug": "kj-s-educational-institute-pune",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0177-yashoda-college-of-architecture-satara-s-no-",
@@ -2061,9 +2501,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0177-yashoda-college-of-architecture-satara-s-no-",
-      "slug": "yashoda-college-of-architecture-satara-s-no-242-2-satara"
+      "slug": "yashoda-college-of-architecture-satara-s-no-242-2-satara",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0178-amity-school-of-architecture-and-planning",
@@ -2085,8 +2533,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0178-amity-school-of-architecture-and-planning",
@@ -2099,7 +2547,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0178-amity-school-of-architecture-and-planning",
       "slug": "amity-school-of-architecture-and-planning-raigarh",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -2109,7 +2557,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0179-smt-kashibai-navale-college-of-architecture-",
@@ -2143,9 +2599,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0179-smt-kashibai-navale-college-of-architecture-",
-      "slug": "smt-kashibai-navale-college-of-architecture-s-no-10-part-pune"
+      "slug": "smt-kashibai-navale-college-of-architecture-s-no-10-part-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0180-mets-school-of-architecture-and-interior-des",
@@ -2179,9 +2643,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0180-mets-school-of-architecture-and-interior-des",
-      "slug": "mets-school-of-architecture-and-interior-design-at-govardhan-taluka-nashik"
+      "slug": "mets-school-of-architecture-and-interior-design-at-govardhan-taluka-nashik",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0181-vishwaniketan-college-of-architecture",
@@ -2203,8 +2675,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0181-vishwaniketan-college-of-architecture",
@@ -2215,9 +2687,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0181-vishwaniketan-college-of-architecture",
-      "slug": "vishwaniketan-college-of-architecture-raigad"
+      "slug": "vishwaniketan-college-of-architecture-raigad",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0182-shri-shivaji-maratha-societys-college-of-arc",
@@ -2239,8 +2719,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0182-shri-shivaji-maratha-societys-college-of-arc",
@@ -2253,7 +2733,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0182-shri-shivaji-maratha-societys-college-of-arc",
       "slug": "shri-shivaji-maratha-societys-college-of-architecture-pune",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -2263,7 +2743,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0183-walwa-taluka-education-societys-shri-s-d-pat",
@@ -2285,8 +2773,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0183-walwa-taluka-education-societys-shri-s-d-pat",
@@ -2299,7 +2787,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0183-walwa-taluka-education-societys-shri-s-d-pat",
       "slug": "walwa-taluka-education-societys-shri-s-d-patil-college-of-architecture-islampur",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -2309,7 +2797,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0184-incharge-smt-k-l-tiwari-college-of-architect",
@@ -2343,9 +2839,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0184-incharge-smt-k-l-tiwari-college-of-architect",
-      "slug": "incharge-smt-k-l-tiwari-college-of-architecture-survey-no-268-1-and-268-2-thane"
+      "slug": "incharge-smt-k-l-tiwari-college-of-architecture-survey-no-268-1-and-268-2-thane",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0185-mit-adt-university-s-school-of-architecture-",
@@ -2379,9 +2883,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0185-mit-adt-university-s-school-of-architecture-",
-      "slug": "mit-adt-university-s-school-of-architecture-and-planning-gat-no-140-pune"
+      "slug": "mit-adt-university-s-school-of-architecture-and-planning-gat-no-140-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0186-pune-district-education-associations-college",
@@ -2417,7 +2929,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0186-pune-district-education-associations-college",
       "slug": "pune-district-education-associations-college-of-architecture-sector-28-pune",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -2427,7 +2939,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0187-ramesh-phirodia-college-of-architecture-walu",
@@ -2449,8 +2969,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0187-ramesh-phirodia-college-of-architecture-walu",
@@ -2463,7 +2983,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0187-ramesh-phirodia-college-of-architecture-walu",
       "slug": "ramesh-phirodia-college-of-architecture-walunj-ahmednagar",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -2473,7 +2993,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0189-vivekanand-education-society-college-of-arch",
@@ -2507,9 +3035,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0189-vivekanand-education-society-college-of-arch",
-      "slug": "vivekanand-education-society-college-of-architecture-hashu-advani-memorial-complex-mumbai-suburban"
+      "slug": "vivekanand-education-society-college-of-architecture-hashu-advani-memorial-complex-mumbai-suburban",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0190-incharge-d-y-patil-college-of-architecture-a",
@@ -2543,9 +3079,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0190-incharge-d-y-patil-college-of-architecture-a",
-      "slug": "incharge-d-y-patil-college-of-architecture-at-gat-no-199-kolhapur"
+      "slug": "incharge-d-y-patil-college-of-architecture-at-gat-no-199-kolhapur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0191-vasantdada-patil-pratishthans-manohar-phalke",
@@ -2581,7 +3125,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0191-vasantdada-patil-pratishthans-manohar-phalke",
       "slug": "vasantdada-patil-pratishthans-manohar-phalke-college-of-architecture-vasantdada-patil-educational-complex-mumbai",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -2591,7 +3135,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0192-solapur-education-societys-college-of-archit",
@@ -2625,9 +3177,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0192-solapur-education-societys-college-of-archit",
-      "slug": "solapur-education-societys-college-of-architecture-solapur-solapur-eduaction-society-solapur"
+      "slug": "solapur-education-societys-college-of-architecture-solapur-solapur-eduaction-society-solapur",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0193-dayanand-college-of-architecture-dayanand-ed",
@@ -2649,8 +3209,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0193-dayanand-college-of-architecture-dayanand-ed",
@@ -2661,9 +3221,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0193-dayanand-college-of-architecture-dayanand-ed",
-      "slug": "dayanand-college-of-architecture-dayanand-education-society-latur"
+      "slug": "dayanand-college-of-architecture-dayanand-education-society-latur",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0194-incharge-tatyasaheb-kore-college-of-architec",
@@ -2685,8 +3253,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0194-incharge-tatyasaheb-kore-college-of-architec",
@@ -2697,9 +3265,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0194-incharge-tatyasaheb-kore-college-of-architec",
-      "slug": "incharge-tatyasaheb-kore-college-of-architecture-kolhapur"
+      "slug": "incharge-tatyasaheb-kore-college-of-architecture-kolhapur",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0195-sipna-school-of-planning-and-architecture-co",
@@ -2733,9 +3309,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0195-sipna-school-of-planning-and-architecture-co",
-      "slug": "sipna-school-of-planning-and-architecture-college-of-engineering-and-technology-amravati"
+      "slug": "sipna-school-of-planning-and-architecture-college-of-engineering-and-technology-amravati",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0196-school-of-architecture-and-planning-vishwaka",
@@ -2769,9 +3353,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0196-school-of-architecture-and-planning-vishwaka",
-      "slug": "school-of-architecture-and-planning-vishwakarma-university-pune"
+      "slug": "school-of-architecture-and-planning-vishwakarma-university-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0198-adsul-architecture-college-at-chas",
@@ -2807,7 +3399,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0198-adsul-architecture-college-at-chas",
       "slug": "adsul-architecture-college-at-chas-ahmednagar",
       "fieldSources": {
@@ -2815,7 +3407,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0199-school-of-architecture-and-planning",
@@ -2837,8 +3437,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-mh-stg-0199-school-of-architecture-and-planning",
@@ -2849,9 +3449,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0199-school-of-architecture-and-planning",
-      "slug": "school-of-architecture-and-planning-mumbai-suburban"
+      "slug": "school-of-architecture-and-planning-mumbai-suburban",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-mh-stg-0200-hafeez-contractor-school-of-architecture-dr-",
@@ -2885,9 +3493,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:maharashtra:arch-mh-stg-0200-hafeez-contractor-school-of-architecture-dr-",
-      "slug": "hafeez-contractor-school-of-architecture-dr-vishwanath-karad-mit-world-peace-university-pune"
+      "slug": "hafeez-contractor-school-of-architecture-dr-vishwanath-karad-mit-world-peace-university-pune",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

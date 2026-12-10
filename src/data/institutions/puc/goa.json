@@ -26,7 +26,13 @@
       "stateSlug": "goa",
       "uid": "puc:goa:puc-ga-001-mushtifund",
       "slug": "mushtifund-higher-secondary-school-panaji-panaji",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-ga-002-peoples",
@@ -47,7 +53,13 @@
       "stateSlug": "goa",
       "uid": "puc:goa:puc-ga-002-peoples",
       "slug": "people-s-higher-secondary-school-panaji-panaji",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-ga-003-dempopace",
@@ -66,7 +78,13 @@
       "stateSlug": "goa",
       "uid": "puc:goa:puc-ga-003-dempopace",
       "slug": "dempo-pace-higher-secondary-school-panaji-panaji",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-ga-004-stxaviers",
@@ -87,7 +105,13 @@
       "stateSlug": "goa",
       "uid": "puc:goa:puc-ga-004-stxaviers",
       "slug": "st-xavier-s-higher-secondary-school-mapusa-mapusa",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-ga-005-walawalkar",
@@ -108,7 +132,13 @@
       "stateSlug": "goa",
       "uid": "puc:goa:puc-ga-005-walawalkar",
       "slug": "purushottam-walawalkar-higher-secondary-school-mapusa-mapusa",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-ga-006-damodar",
@@ -128,7 +158,13 @@
       "stateSlug": "goa",
       "uid": "puc:goa:puc-ga-006-damodar",
       "slug": "shree-damodar-higher-secondary-school-of-science-margao-margao",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-ga-007-chowgule",
@@ -149,7 +185,13 @@
       "stateSlug": "goa",
       "uid": "puc:goa:puc-ga-007-chowgule",
       "slug": "parvatibai-chowgule-higher-secondary-school-margao-margao",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-ga-008-rosary",
@@ -170,7 +212,13 @@
       "stateSlug": "goa",
       "uid": "puc:goa:puc-ga-008-rosary",
       "slug": "rosary-higher-secondary-school-navelim-navelim",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-ga-stg-0001-mount-mary-s-higher-secondary-school",
@@ -200,9 +248,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:goa:puc-ga-stg-0001-mount-mary-s-higher-secondary-school",
-      "slug": "mount-mary-s-higher-secondary-school-goa"
+      "slug": "mount-mary-s-higher-secondary-school-goa",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Goa",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

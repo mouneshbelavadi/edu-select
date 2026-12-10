@@ -30,7 +30,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nerist.ac.in",
+      "sourceName": "nerist.ac.in",
+      "sourceUrl": "https://nerist.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-ar-02-rgu-management-doimukh",
@@ -54,7 +59,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rgu.ac.in",
+      "sourceName": "rgu.ac.in",
+      "sourceUrl": "https://rgu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-ar-03-apex-prof-univ-mba",
@@ -78,7 +88,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apexuniversity.edu.in",
+      "sourceName": "apexuniversity.edu.in",
+      "sourceUrl": "https://apexuniversity.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-ar-04-himalayan-univ-mba",
@@ -102,7 +117,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apdhte.nic.in",
+      "sourceName": "apdhte.nic.in",
+      "sourceUrl": "https://apdhte.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "mba-ar-05-arunachal-univ-studies-mba",
@@ -126,7 +146,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apdhte.nic.in",
+      "sourceName": "apdhte.nic.in",
+      "sourceUrl": "https://apdhte.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

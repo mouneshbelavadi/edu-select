@@ -27,7 +27,17 @@
       "stateSlug": "goa",
       "uid": "law:goa:law-ga-001-vmscl",
       "slug": "v-m-salgaocar-college-of-law-miramar-panaji-panaji",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vmslaw.edu.in",
+      "sourceName": "vmslaw.edu.in",
+      "sourceUrl": "https://vmslaw.edu.in",
+      "source_url": "https://vmslaw.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "law-ga-002-grkare",
@@ -47,7 +57,17 @@
       "stateSlug": "goa",
       "uid": "law:goa:law-ga-002-grkare",
       "slug": "govind-ramnath-kare-college-of-law-margao-margao",
-      "needsReview": true
+      "needsReview": false,
+      "source": "grkarelaw.ac.in",
+      "sourceName": "grkarelaw.ac.in",
+      "sourceUrl": "https://grkarelaw.ac.in",
+      "source_url": "https://grkarelaw.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     }
   ]
 }

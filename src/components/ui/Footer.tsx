@@ -9,20 +9,18 @@ import { T } from '@/components/providers/LanguageProvider';
 const FEATURE_LINKS = [
   { href: '/search', label: 'Search' },
   { href: '/institutions', label: 'All Institutions' },
-  { href: '/colleges', label: 'Colleges' },
   { href: '/states', label: 'State Guides' },
   { href: '/predictors', label: 'Predictors' },
   { href: '/exams', label: 'Exams' },
   { href: '/calendar', label: 'Calendar' },
   { href: '/scholarships', label: 'Scholarships' },
-  { href: '/cost-calculator', label: 'Cost Calculator' },
 ];
 
 const TRUST_LINKS = [
-  { href: '/about-data', label: 'About' },
+  { href: '/about-data', label: 'Data Sources, Trust & Privacy' },
   { href: '/about-data#sources', label: 'Data Sources' },
-  { href: '/privacy#requests', label: 'Contact' },
-  { href: '/privacy', label: 'Privacy Policy' },
+  { href: '/about-data#privacy', label: 'Privacy Policy' },
+  { href: '/about-data#requests', label: 'Contact & Deletion' },
   { href: '/disclaimer', label: 'Disclaimer' },
 ];
 

@@ -32,9 +32,18 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2018,
       "affiliation": "Autonomous",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-002-andhra-medical",
@@ -59,8 +68,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 1923,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/003/G/1",
       "fieldSources": {
@@ -68,7 +77,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-003-guntur-medical",
@@ -93,8 +111,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 1946,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/020/G/1",
       "fieldSources": {
@@ -102,7 +120,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-004-kurnool-medical",
@@ -127,8 +154,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 1957,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/023/G/1",
       "fieldSources": {
@@ -136,7 +163,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-005-sv-medical",
@@ -161,9 +197,19 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 1960,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "med-ap-006-rangaraya-medical",
@@ -188,8 +234,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 1958,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/033/G/1",
       "fieldSources": {
@@ -197,7 +243,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-007-siddhartha-medical",
@@ -220,7 +275,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-008-acsr-nellore",
@@ -243,7 +308,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-009-svims-spmcw",
@@ -268,9 +343,18 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2014,
       "affiliation": "Sri Venkateswara Institute of Medical Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "svimstpt.ap.nic.in",
+      "sourceUrl": "https://svimstpt.ap.nic.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "svimstpt.ap.nic.in",
+      "source_url": "https://svimstpt.ap.nic.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-010-gdc-vijayawada",
@@ -294,7 +378,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-011-gdc-kadapa",
@@ -317,7 +411,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-012-au-pharmacy",
@@ -342,7 +446,18 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Pharmacy/IR-P-I-1450.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Pharmacy/IR-P-I-1450.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 31
     },
     {
       "id": "med-ap-013-gcn-visakhapatnam",
@@ -366,7 +481,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-ext-015-katuri-medical-college",
@@ -391,8 +512,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2002,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/021/P/3",
       "fieldSources": {
@@ -400,7 +521,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-ext-016-nri-academy-of-medical-sciences",
@@ -423,7 +553,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nrias.ac.in",
+      "sourceName": "nrias.ac.in",
+      "sourceUrl": "https://www.nrias.ac.in",
+      "source_url": "https://www.nrias.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-ext-017-p-e-s-institute-of-medical-sciences-and-research",
@@ -448,8 +588,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2001,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/029/P/1",
       "fieldSources": {
@@ -457,7 +597,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-ext-020-dr-ntr-university-of-health-sciences",
@@ -482,7 +631,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "sourceName": "UGC Recognized Universities Directory",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-021-gmc-kadapa",
@@ -507,8 +666,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2024,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/030/G/1",
       "fieldSources": {
@@ -516,7 +675,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-022-gmc-srikakulam",
@@ -539,7 +707,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-023-gmc-ongole",
@@ -562,7 +736,7 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "AP/031/G/1",
       "establishedYear": 2011,
       "affiliation": "Dr. N.T.R University of Health Sciences",
@@ -575,7 +749,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
+      "fetchedAt": "2026-12-02T17:52:39.336245+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-024-gmc-anantapur",
@@ -598,7 +780,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-025-gmc-vizianagaram",
@@ -621,7 +809,7 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "AP/016/G/1",
       "establishedYear": 2023,
       "affiliation": "Dr. N.T.R University of Health Sciences",
@@ -634,7 +822,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
+      "fetchedAt": "2026-12-02T17:52:39.336245+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-026-gmc-rajamahendravaram",
@@ -657,7 +853,7 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "AP/015/G/1",
       "establishedYear": 2023,
       "affiliation": "Dr. N.T.R University of Health Sciences",
@@ -670,7 +866,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
+      "fetchedAt": "2026-12-02T17:52:39.336245+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-027-gmc-eluru",
@@ -693,7 +897,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-028-gmc-machilipatnam",
@@ -716,7 +926,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-029-gmc-nandyal",
@@ -739,7 +955,7 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "AP/013/G/1",
       "establishedYear": 2023,
       "affiliation": "Dr. N.T.R University of Health Sciences",
@@ -752,7 +968,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
+      "fetchedAt": "2026-12-02T17:52:39.336245+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-030-gmc-paderu",
@@ -775,7 +999,7 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "AP/014/G/1",
       "establishedYear": 2024,
       "affiliation": "Dr. N.T.R University of Health Sciences",
@@ -788,7 +1012,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
+      "fetchedAt": "2026-12-02T17:52:39.336245+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-031-gmc-piduguralla",
@@ -811,7 +1043,7 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "AP/039/G/1",
       "establishedYear": 2026,
       "affiliation": "Dr. N.T.R University of Health Sciences",
@@ -824,7 +1056,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
+      "fetchedAt": "2026-12-02T17:52:39.336245+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-032-gmc-madanapalle",
@@ -847,7 +1087,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-033-gmc-markapur",
@@ -870,7 +1116,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-034-gmc-pulivendula",
@@ -893,7 +1145,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-035-asram-eluru",
@@ -918,9 +1176,18 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2000,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-036-narayana-medical-nellore",
@@ -945,8 +1212,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2000,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/025/P/4",
       "fieldSources": {
@@ -954,7 +1221,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-037-gsl-medical-rajahmundry",
@@ -979,8 +1255,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2002,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/019/P/4",
       "fieldSources": {
@@ -988,7 +1264,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-038-pinnamaneni-siddhartha",
@@ -1011,7 +1296,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "drpinnamanenisimsrf.edu.in",
+      "sourceName": "drpinnamanenisimsrf.edu.in",
+      "sourceUrl": "https://drpinnamanenisimsrf.edu.in",
+      "source_url": "https://drpinnamanenisimsrf.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-039-kims-amalapuram",
@@ -1036,9 +1331,18 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2005,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-040-mims-vizianagaram",
@@ -1063,9 +1367,18 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2002,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-041-gems-srikakulam",
@@ -1090,8 +1403,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2010,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/018/P/4",
       "fieldSources": {
@@ -1099,7 +1412,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-042-apollo-chittoor",
@@ -1124,8 +1446,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2016,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/005/P/4",
       "fieldSources": {
@@ -1133,7 +1455,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-043-gvp-medical-vizag",
@@ -1158,9 +1489,18 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2016,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-044-gimsr-gitam-vizag",
@@ -1185,8 +1525,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2015,
       "affiliation": "Gandhi Institute of Technology and Management",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/009/P/4",
       "fieldSources": {
@@ -1194,7 +1534,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-045-nriims-visakhapatnam",
@@ -1219,8 +1568,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2012,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/027/P/4",
       "fieldSources": {
@@ -1228,7 +1577,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-046-santhiram-nandyal",
@@ -1253,8 +1611,8 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2005,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "AP/035/P/4",
       "fieldSources": {
@@ -1262,7 +1620,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-047-viswabharathi-kurnool",
@@ -1289,7 +1656,15 @@
       "affiliation": "Dr. NTR University of Health Sciences",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false
     },
     {
       "id": "med-ap-048-nimra-vijayawada",
@@ -1316,7 +1691,15 @@
       "affiliation": "Dr. NTR University of Health Sciences",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false
     },
     {
       "id": "med-ap-049-fathima-kadapa",
@@ -1341,9 +1724,18 @@
       "stateSlug": "andhra-pradesh",
       "establishedYear": 2010,
       "affiliation": "Dr. NTR University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ap-050-sibar-dental-guntur",
@@ -1367,7 +1759,7 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2001,
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
@@ -1380,7 +1772,15 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-051-vishnu-dental-bhimavaram",
@@ -1404,7 +1804,7 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2002,
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
@@ -1417,7 +1817,15 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-052-narayana-dental-nellore",
@@ -1441,7 +1849,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-053-gitam-dental-vizag",
@@ -1465,7 +1883,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-054-siddhartha-dental-gannavaram",
@@ -1489,7 +1917,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-055-anids-vizag",
@@ -1513,7 +1951,7 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2013,
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
@@ -1526,7 +1964,15 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-056-gsl-dental-rajahmundry",
@@ -1550,7 +1996,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-057-kims-dental-amalapuram",
@@ -1574,7 +2030,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-058-gpr-dental-kurnool",
@@ -1598,7 +2064,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-059-cks-teja-dental-tirupati",
@@ -1622,7 +2098,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-060-st-joseph-dental-eluru",
@@ -1646,7 +2132,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-061-jntuk-pharmacy-kakinada",
@@ -1670,7 +2166,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jntuk.edu.in",
+      "sourceName": "jntuk.edu.in",
+      "sourceUrl": "https://www.jntuk.edu.in",
+      "source_url": "https://www.jntuk.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-062-svu-pharmacy-tirupati",
@@ -1694,7 +2200,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "svuniversity.edu.in",
+      "sourceName": "svuniversity.edu.in",
+      "sourceUrl": "https://svuniversity.edu.in",
+      "source_url": "https://svuniversity.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-063-riper-anantapur",
@@ -1719,7 +2235,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-064-chips-guntur",
@@ -1744,7 +2270,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-065-aditya-pharmacy-surampalem",
@@ -1769,7 +2305,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-066-bapatla-pharmacy",
@@ -1793,7 +2335,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-067-svcp-tirupati",
@@ -1818,7 +2366,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-068-gcn-guntur",
@@ -1842,7 +2396,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-069-gcn-kurnool",
@@ -1866,7 +2426,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-070-gcn-vijayawada",
@@ -1889,7 +2455,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-071-gcn-kakinada",
@@ -1912,7 +2484,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-072-gcn-kadapa",
@@ -1935,7 +2513,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-073-gcn-anantapur",
@@ -1958,7 +2542,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-074-gcn-nellore",
@@ -1981,7 +2571,13 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ap-075-svims-nursing-tirupati",
@@ -2005,7 +2601,17 @@
       "category": "medical",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "svimstpt.ap.nic.in",
+      "sourceName": "svimstpt.ap.nic.in",
+      "sourceUrl": "https://svimstpt.ap.nic.in",
+      "source_url": "https://svimstpt.ap.nic.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-stg-0001-a-c-subba-reddy-government-medical-college",
@@ -2039,9 +2645,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:andhra-pradesh:med-ap-stg-0001-a-c-subba-reddy-government-medical-college",
-      "slug": "a-c-subba-reddy-government-medical-college-nellore"
+      "slug": "a-c-subba-reddy-government-medical-college-nellore",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-ap-stg-0005-anna-gowri-medical-college-and-hospital",
@@ -2063,8 +2676,8 @@
       "aicteId": null,
       "nmcId": "AP/004/P/3",
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-ap-stg-0005-anna-gowri-medical-college-and-hospital",
@@ -2077,7 +2690,7 @@
       "coursesOffered": [
         "MBBS"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:andhra-pradesh:med-ap-stg-0005-anna-gowri-medical-college-and-hospital",
       "slug": "anna-gowri-medical-college-and-hospital-puttur",
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
@@ -2087,7 +2700,15 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:39.336245+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ap-stg-0022-nri-academy-of-medical-sciences",
@@ -2121,9 +2742,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:andhra-pradesh:med-ap-stg-0022-nri-academy-of-medical-sciences",
-      "slug": "nri-academy-of-medical-sciences-mangalagiri"
+      "slug": "nri-academy-of-medical-sciences-mangalagiri",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-ap-stg-0029-sri-balaji-medical-college-and-hospital",
@@ -2157,9 +2785,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:andhra-pradesh:med-ap-stg-0029-sri-balaji-medical-college-and-hospital",
-      "slug": "sri-balaji-medical-college-and-hospital-renigunta"
+      "slug": "sri-balaji-medical-college-and-hospital-renigunta",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-ap-stg-0030-sri-sathya-sai-institute-of-higher-medical-s",
@@ -2193,9 +2828,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:andhra-pradesh:med-ap-stg-0030-sri-sathya-sai-institute-of-higher-medical-s",
-      "slug": "sri-sathya-sai-institute-of-higher-medical-sciences-puttaparthi"
+      "slug": "sri-sathya-sai-institute-of-higher-medical-sciences-puttaparthi",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "med-ap-stg-0031-sri-venkateswara-institute-of-medical-scienc",
@@ -2217,8 +2859,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-ap-stg-0031-sri-venkateswara-institute-of-medical-scienc",
@@ -2229,9 +2871,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:andhra-pradesh:med-ap-stg-0031-sri-venkateswara-institute-of-medical-scienc",
-      "slug": "sri-venkateswara-institute-of-medical-sciences-tirupati"
+      "slug": "sri-venkateswara-institute-of-medical-sciences-tirupati",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "medical-official-3f28610a300d937b18",
@@ -2261,7 +2911,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "AP/040/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -2275,7 +2925,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-3f28610a300d937b18",
-      "slug": "rvs-institute-of-medical-sciences-ap"
+      "slug": "rvs-institute-of-medical-sciences-ap",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-1add17c71a31e7c301",
@@ -2305,7 +2963,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "AP/006/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -2319,7 +2977,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-1add17c71a31e7c301",
-      "slug": "dr-p-s-i-medical-college-chinoutpalli-ap"
+      "slug": "dr-p-s-i-medical-college-chinoutpalli-ap",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-8765fa517769bfd820",
@@ -2349,7 +3015,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "AP/034/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -2363,7 +3029,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-8765fa517769bfd820",
-      "slug": "s-v-medical-college-tirupati-ap"
+      "slug": "s-v-medical-college-tirupati-ap",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-14efa291cabaa95a5d",
@@ -2393,7 +3067,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "AP/036/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2407,7 +3081,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-14efa291cabaa95a5d",
-      "slug": "sri-balaji-medical-college-hospital-and-research-instiutute-chittoor-ap"
+      "slug": "sri-balaji-medical-college-hospital-and-research-instiutute-chittoor-ap",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-711033028a6857c5c6",
@@ -2437,7 +3119,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "AP/032/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -2451,7 +3133,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-711033028a6857c5c6",
-      "slug": "rajiv-gandhi-institute-of-medical-sciences-srikakulam-ap"
+      "slug": "rajiv-gandhi-institute-of-medical-sciences-srikakulam-ap",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-f5dfb92e6156f24f63",
@@ -2481,7 +3171,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:39.336245+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "AP/026/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -2495,7 +3185,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-f5dfb92e6156f24f63",
-      "slug": "nimra-institute-of-medical-sciences-krishna-dist-ap"
+      "slug": "nimra-institute-of-medical-sciences-krishna-dist-ap",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=1",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-c4e89a84359e49dc5a",
@@ -2525,7 +3223,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-c4e89a84359e49dc5a",
       "managementType": "Private",
       "course": "BHMS",
@@ -2539,7 +3237,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-c4e89a84359e49dc5a",
-      "slug": "a-s-r-homoeopathic-medical-college-y-junction-prathipadu-tadepalligudem-west-godavari-534146-ap"
+      "slug": "a-s-r-homoeopathic-medical-college-y-junction-prathipadu-tadepalligudem-west-godavari-534146-ap",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-af5c50c1c8eb3fbd0b",
@@ -2569,7 +3275,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-af5c50c1c8eb3fbd0b",
       "managementType": "Government",
       "course": "BHMS",
@@ -2583,7 +3289,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-af5c50c1c8eb3fbd0b",
-      "slug": "dr-allu-ramalingaiah-govt-homoeopathic-medical-college-26-1-11-y-junction-rajamahendravaram-east-godavari-533106-ap"
+      "slug": "dr-allu-ramalingaiah-govt-homoeopathic-medical-college-26-1-11-y-junction-rajamahendravaram-east-godavari-533106-ap",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-7a4c72665eea81c617",
@@ -2613,7 +3327,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-7a4c72665eea81c617",
       "managementType": "Government",
       "course": "BHMS",
@@ -2627,7 +3341,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-7a4c72665eea81c617",
-      "slug": "dr-gururaju-govt-homoeopathic-medical-college-gudivada-krishna-distt-521301-ap"
+      "slug": "dr-gururaju-govt-homoeopathic-medical-college-gudivada-krishna-distt-521301-ap",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-8109ea7efb31aa9991",
@@ -2657,7 +3379,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-8109ea7efb31aa9991",
       "managementType": "Government",
       "course": "BHMS",
@@ -2671,7 +3393,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-8109ea7efb31aa9991",
-      "slug": "govt-homoeopathic-medical-college-rama-raju-palli-ravindra-nagar-post-kadapa-cuddapah-andhra-pradesh-516003-ap"
+      "slug": "govt-homoeopathic-medical-college-rama-raju-palli-ravindra-nagar-post-kadapa-cuddapah-andhra-pradesh-516003-ap",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-931166e8c3e4706adc",
@@ -2701,7 +3431,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-931166e8c3e4706adc",
       "managementType": "Private",
       "course": "BHMS",
@@ -2715,7 +3445,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-931166e8c3e4706adc",
-      "slug": "kkc-homoeopathic-medical-college-1-52-kkc-nagar-parameswara-mangalam-chittoor-517584-ap"
+      "slug": "kkc-homoeopathic-medical-college-1-52-kkc-nagar-parameswara-mangalam-chittoor-517584-ap",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-d1bab7ac8aa9a3e229",
@@ -2745,7 +3483,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-d1bab7ac8aa9a3e229",
       "managementType": "Private",
       "course": "BHMS",
@@ -2759,7 +3497,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-d1bab7ac8aa9a3e229",
-      "slug": "maharajaha-institute-of-homoeopathy-sciences-and-hospital-d-no-31-15-nellimarla-near-mdo-office-nellimarla-vizianagaram-535217-ap"
+      "slug": "maharajaha-institute-of-homoeopathy-sciences-and-hospital-d-no-31-15-nellimarla-near-mdo-office-nellimarla-vizianagaram-535217-ap",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-04f7a255cd96e52a11",
@@ -2789,7 +3535,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-04f7a255cd96e52a11",
       "managementType": "Private",
       "course": "BHMS",
@@ -2803,7 +3549,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-04f7a255cd96e52a11",
-      "slug": "sri-adi-shiva-satguru-ali-saheb-shivaaryula-homoeopathic-medical-college-thimmapuram-nh-63-near-anjineyaswamy-temple-guntakal-anantapur-515801-ap"
+      "slug": "sri-adi-shiva-satguru-ali-saheb-shivaaryula-homoeopathic-medical-college-thimmapuram-nh-63-near-anjineyaswamy-temple-guntakal-anantapur-515801-ap",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-0fd950ac28dba6cc6b",
@@ -2833,7 +3587,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-0fd950ac28dba6cc6b",
       "managementType": "Private",
       "course": "BHMS",
@@ -2847,7 +3601,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-0fd950ac28dba6cc6b",
-      "slug": "sri-venkateswara-homoeopathy-college-and-hospital-r-v-s-nagar-murukambattu-tirupati-road-andhra-pradesh-email-id-ap"
+      "slug": "sri-venkateswara-homoeopathy-college-and-hospital-r-v-s-nagar-murukambattu-tirupati-road-andhra-pradesh-email-id-ap",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-2be7fdf718579d5998",
@@ -2877,7 +3639,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:58:14.657Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-2be7fdf718579d5998",
       "managementType": "Aided",
       "course": "BUMS",
@@ -2891,7 +3653,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/List of Permitted Unani Colleges for the A.Y. 2025-26 as on 29.08.2025.pdf",
       "seatAcademicYear": "2025-26",
       "uid": "medical:andhra-pradesh:medical-official-2be7fdf718579d5998",
-      "slug": "dr-abdul-haq-unani-medical-college-and-hospital-40-23-park-road-kurnool-518001-andhra-pradesh-ap"
+      "slug": "dr-abdul-haq-unani-medical-college-and-hospital-40-23-park-road-kurnool-518001-andhra-pradesh-ap",
+      "sourceName": "NCISM-UNANI official permission list",
+      "source_url": "https://www.ncismindia.org/List of Permitted Unani Colleges for the A.Y. 2025-26 as on 29.08.2025.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-8a7d8390e640b7898a",
@@ -2921,7 +3691,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-8a7d8390e640b7898a",
       "managementType": "Private",
       "course": "BDS",
@@ -2936,7 +3706,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:andhra-pradesh:medical-official-8a7d8390e640b7898a",
-      "slug": "care-dental-college-guntur-ap"
+      "slug": "care-dental-college-guntur-ap",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-ac18c76d698bae9f49",
@@ -2966,7 +3744,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-ac18c76d698bae9f49",
       "managementType": "Private",
       "course": "BDS",
@@ -2982,7 +3760,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:andhra-pradesh:medical-official-ac18c76d698bae9f49",
-      "slug": "lenora-institute-of-dental-sciences-rajahmundry-ap"
+      "slug": "lenora-institute-of-dental-sciences-rajahmundry-ap",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-b47c6340ad54149d22",
@@ -3012,7 +3798,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-b47c6340ad54149d22",
       "managementType": "Private",
       "course": "BDS",
@@ -3026,7 +3812,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:andhra-pradesh:medical-official-b47c6340ad54149d22",
-      "slug": "nimra-institute-of-dental-sciences-ap"
+      "slug": "nimra-institute-of-dental-sciences-ap",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-6c7fd96b179ee76154",
@@ -3056,7 +3850,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-6c7fd96b179ee76154",
       "managementType": "Private",
       "course": "BDS",
@@ -3071,7 +3865,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:andhra-pradesh:medical-official-6c7fd96b179ee76154",
-      "slug": "sree-sai-dental-college-and-research-institute-srikakulam-ap"
+      "slug": "sree-sai-dental-college-and-research-institute-srikakulam-ap",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-7f0f1b52cdf1c8ca2e",
@@ -3101,7 +3903,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-7f0f1b52cdf1c8ca2e",
       "managementType": "Government",
       "course": "BAMS",
@@ -3115,7 +3917,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-7f0f1b52cdf1c8ca2e",
-      "slug": "dr-nr-shastry-govt-ayurvedic-college-m-g-road-vijayawada-520002-urban-mandal-krishna-district-andhra-pradesh-vijayawada"
+      "slug": "dr-nr-shastry-govt-ayurvedic-college-m-g-road-vijayawada-520002-urban-mandal-krishna-district-andhra-pradesh-vijayawada",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-77f99a19e090faf6d5",
@@ -3145,7 +3955,7 @@
       "stateSlug": "andhra-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-77f99a19e090faf6d5",
       "managementType": "Private",
       "course": "BAMS",
@@ -3159,7 +3969,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:andhra-pradesh:medical-official-77f99a19e090faf6d5",
-      "slug": "sri-venkateshwara-ayurvedic-college-svims-campus-t-t-devasthanam-tirupati-north-517507-andhra-pradesh-tirupati"
+      "slug": "sri-venkateshwara-ayurvedic-college-svims-campus-t-t-devasthanam-tirupati-north-517507-andhra-pradesh-tirupati",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

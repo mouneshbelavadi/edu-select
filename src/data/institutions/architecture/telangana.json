@@ -29,7 +29,17 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jnafau.ac.in",
+      "sourceName": "jnafau.ac.in",
+      "sourceUrl": "https://jnafau.ac.in",
+      "source_url": "https://jnafau.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-002-csiit-secunderabad",
@@ -51,7 +61,13 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-ts-003-svca-hyderabad",
@@ -78,8 +94,8 @@
       "phone": "9985815830",
       "pincode": "500008",
       "establishedYear": 1996,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "affiliation": "J.N.A.&.F.A.University, Hyderabad",
       "fieldSources": {
@@ -87,7 +103,16 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-004-vaishnavi-arch",
@@ -109,7 +134,7 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "website": "http://www.vaishnavi.ac.in",
       "email": "vaishnaviarchitecture@gmail.com",
       "phone": "9848059791",
@@ -122,10 +147,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-005-deccan-spa",
@@ -147,7 +180,7 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "website": "https://deccanschoolofarchitecture.ac.in",
       "email": "principaldspa@deccancollege.ac.in",
       "phone": "9848310047",
@@ -160,10 +193,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-006-jbr-arch",
@@ -185,7 +226,17 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-007-ashoka-spa",
@@ -214,7 +265,16 @@
       "establishedYear": 2015,
       "source": "coa-ecoa-2026-barch",
       "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
-      "lastVerified": "2026-12-02T15:54:26.209392+00:00"
+      "lastVerified": "2026-12-02T15:54:26.209392+00:00",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-008-aurora-design-academy",
@@ -236,7 +296,17 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-009-aurora-design-institute",
@@ -258,7 +328,17 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "adi.edu.in",
+      "sourceName": "adi.edu.in",
+      "sourceUrl": "https://adi.edu.in",
+      "source_url": "https://adi.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-010-woxsen-arch",
@@ -280,7 +360,17 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-011-gitam-arch-hyderabad",
@@ -302,7 +392,17 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-012-icfai-arch-hyderabad",
@@ -338,7 +438,16 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-013-jnias-spa",
@@ -360,7 +469,13 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-ts-014-maestro-spa",
@@ -382,7 +497,13 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-ts-015-kasturba-gandhi-arch",
@@ -404,7 +525,13 @@
       "category": "architecture",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-ts-stg-0297-school-of-planning-and-architecture-jawaharl",
@@ -438,9 +565,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:telangana:arch-ts-stg-0297-school-of-planning-and-architecture-jawaharl",
-      "slug": "school-of-planning-and-architecture-jawaharlal-nehru-technological-university-jntu-hyderabad"
+      "slug": "school-of-planning-and-architecture-jawaharlal-nehru-technological-university-jntu-hyderabad",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-stg-0298-school-of-architecturecsi-institute-of-techn",
@@ -474,9 +609,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:telangana:arch-ts-stg-0298-school-of-architecturecsi-institute-of-techn",
-      "slug": "school-of-architecturecsi-institute-of-technology-wesley-boys-degree-campusopp-anand-theatre-secunderabad"
+      "slug": "school-of-architecturecsi-institute-of-technology-wesley-boys-degree-campusopp-anand-theatre-secunderabad",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-stg-0302-school-of-planning-and-architecture-jawaharl",
@@ -510,9 +653,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:telangana:arch-ts-stg-0302-school-of-planning-and-architecture-jawaharl",
-      "slug": "school-of-planning-and-architecture-jawaharlal-nehru-institute-of-advanced-studies-d-no-8-2-686-k-17-secunderabad"
+      "slug": "school-of-planning-and-architecture-jawaharlal-nehru-institute-of-advanced-studies-d-no-8-2-686-k-17-secunderabad",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-stg-0304-aurora-s-design-academy-survey-no-103-15",
@@ -546,9 +697,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:telangana:arch-ts-stg-0304-aurora-s-design-academy-survey-no-103-15",
-      "slug": "aurora-s-design-academy-survey-no-103-15-hyderabad"
+      "slug": "aurora-s-design-academy-survey-no-103-15-hyderabad",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-stg-0309-incharge-centre-for-architecture",
@@ -582,9 +741,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:telangana:arch-ts-stg-0309-incharge-centre-for-architecture",
-      "slug": "incharge-centre-for-architecture-hyderabad"
+      "slug": "incharge-centre-for-architecture-hyderabad",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-ts-stg-0310-amity-school-of-architecture-and-planning-ae",
@@ -606,8 +773,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-ts-stg-0310-amity-school-of-architecture-and-planning-ae",
@@ -620,7 +787,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:telangana:arch-ts-stg-0310-amity-school-of-architecture-and-planning-ae",
       "slug": "amity-school-of-architecture-and-planning-aerocity-rangareddy",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -630,7 +797,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     }
   ]
 }

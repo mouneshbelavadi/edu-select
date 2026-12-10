@@ -26,7 +26,17 @@
       "stateSlug": "goa",
       "uid": "bba:goa:bba-ga-001-donbosco",
       "slug": "don-bosco-college-panaji-panaji",
-      "needsReview": true
+      "needsReview": false,
+      "source": "donboscogoa.ac.in",
+      "sourceName": "donboscogoa.ac.in",
+      "sourceUrl": "https://donboscogoa.ac.in",
+      "source_url": "https://donboscogoa.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ga-002-dempo",
@@ -46,7 +56,17 @@
       "stateSlug": "goa",
       "uid": "bba:goa:bba-ga-002-dempo",
       "slug": "srinivassa-sinai-dempo-college-of-commerce-and-economics-cujira-panaji",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dempocollege.edu.in",
+      "sourceName": "dempocollege.edu.in",
+      "sourceUrl": "https://dempocollege.edu.in",
+      "source_url": "https://dempocollege.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ga-003-damodar",
@@ -66,7 +86,17 @@
       "stateSlug": "goa",
       "uid": "bba:goa:bba-ga-003-damodar",
       "slug": "vidya-vikas-mandal-s-shree-damodar-college-of-commerce-and-economics-margao-margao",
-      "needsReview": true
+      "needsReview": false,
+      "source": "damodarcollege.edu.in",
+      "sourceName": "damodarcollege.edu.in",
+      "sourceUrl": "https://www.damodarcollege.edu.in",
+      "source_url": "https://www.damodarcollege.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ga-004-stxaviers",
@@ -86,7 +116,17 @@
       "stateSlug": "goa",
       "uid": "bba:goa:bba-ga-004-stxaviers",
       "slug": "st-xavier-s-college-mapusa-mapusa",
-      "needsReview": true
+      "needsReview": false,
+      "source": "xavierscollegegoa.ac.in",
+      "sourceName": "xavierscollegegoa.ac.in",
+      "sourceUrl": "https://xavierscollegegoa.ac.in",
+      "source_url": "https://xavierscollegegoa.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ga-005-rosary",
@@ -106,7 +146,17 @@
       "stateSlug": "goa",
       "uid": "bba:goa:bba-ga-005-rosary",
       "slug": "rosary-college-of-commerce-and-arts-navelim-navelim",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rosarycollege.ac.in",
+      "sourceName": "rosarycollege.ac.in",
+      "sourceUrl": "https://rosarycollege.ac.in",
+      "source_url": "https://rosarycollege.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ga-006-mes",
@@ -126,7 +176,17 @@
       "stateSlug": "goa",
       "uid": "bba:goa:bba-ga-006-mes",
       "slug": "m-e-s-vasant-joshi-college-of-arts-and-commerce-zuarinagar-vasco-da-gama",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mescollege.edu.in",
+      "sourceName": "mescollege.edu.in",
+      "sourceUrl": "https://mescollege.edu.in",
+      "source_url": "https://mescollege.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ga-stg-0017-saraswat-vidayala-ssridara-cawlo-college-of-",
@@ -155,9 +215,17 @@
       "code": "bba-ga-stg-0017-saraswat-vidayala-ssridara-cawlo-college-of-",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:goa:bba-ga-stg-0017-saraswat-vidayala-ssridara-cawlo-college-of-",
-      "slug": "saraswat-vidayala-ssridara-cawlo-college-of-commerce-and-management-studies-goa"
+      "slug": "saraswat-vidayala-ssridara-cawlo-college-of-commerce-and-management-studies-goa",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

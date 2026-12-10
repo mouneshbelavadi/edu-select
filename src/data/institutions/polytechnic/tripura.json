@@ -40,7 +40,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "titagartala.ac.in",
+      "sourceName": "titagartala.ac.in",
+      "sourceUrl": "https://titagartala.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-tr-2-wp-hapania",
@@ -71,7 +76,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "highereducation.tripura.gov.in",
+      "sourceName": "highereducation.tripura.gov.in",
+      "sourceUrl": "https://highereducation.tripura.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-tr-3-ttaadc-poly",
@@ -98,7 +108,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "westtripura.nic.in",
+      "sourceName": "westtripura.nic.in",
+      "sourceUrl": "https://westtripura.nic.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-tr-4-gomati-poly",
@@ -127,7 +142,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "highereducation.tripura.gov.in",
+      "sourceName": "highereducation.tripura.gov.in",
+      "sourceUrl": "https://highereducation.tripura.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-tr-5-north-tripura-poly",
@@ -156,7 +176,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "highereducation.tripura.gov.in",
+      "sourceName": "highereducation.tripura.gov.in",
+      "sourceUrl": "https://highereducation.tripura.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-tr-6-dhalai-poly",
@@ -183,7 +208,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "highereducation.tripura.gov.in",
+      "sourceName": "highereducation.tripura.gov.in",
+      "sourceUrl": "https://highereducation.tripura.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-tr-stg-0001-national-institute-of-technology-agartala",
@@ -205,16 +235,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q6973730",
+      "source": "nita.ac.in",
+      "sourceUrl": "https://www.nita.ac.in",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-tr-stg-0001-national-institute-of-technology-agartala",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:tripura:poly-tr-stg-0001-national-institute-of-technology-agartala",
-      "slug": "national-institute-of-technology-agartala-west-tripura-district"
+      "slug": "national-institute-of-technology-agartala-west-tripura-district",
+      "sourceName": "nita.ac.in",
+      "source_url": "https://www.nita.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

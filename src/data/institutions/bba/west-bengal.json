@@ -28,12 +28,17 @@
       "category": "bba",
       "state": "West Bengal",
       "stateSlug": "west-bengal",
-      "source_url": "https://sxccal.edu/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-11881.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-11881.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-wb-002-bhawanipur-kolkata-bba",
@@ -59,7 +64,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "thebges.edu.in",
+      "sourceName": "thebges.edu.in",
+      "sourceUrl": "https://www.thebges.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-wb-003-jd-birla-kolkata-bba",
@@ -79,12 +89,17 @@
       "category": "bba",
       "state": "West Bengal",
       "stateSlug": "west-bengal",
-      "source_url": "https://jadavpuruniversity.in/",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-wb-004-iem-kolkata-bba",
@@ -110,7 +125,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iem.edu.in",
+      "sourceName": "iem.edu.in",
+      "sourceUrl": "https://iem.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-wb-005-techno-india-bba",
@@ -136,7 +156,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "technoindiauniversity.ac.in",
+      "sourceName": "technoindiauniversity.ac.in",
+      "sourceUrl": "https://www.technoindiauniversity.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-wb-006-amity-kolkata-bba",
@@ -160,9 +185,11 @@
       "source_url": "https://www.amity.edu/kolkata",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "amity.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-wb-stg-0004-b-p-poddar-institute-of-management-and-techn",
@@ -191,9 +218,17 @@
       "code": "bba-wb-stg-0004-b-p-poddar-institute-of-management-and-techn",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:west-bengal:bba-wb-stg-0004-b-p-poddar-institute-of-management-and-techn",
-      "slug": "b-p-poddar-institute-of-management-and-technology-kolkata"
+      "slug": "b-p-poddar-institute-of-management-and-technology-kolkata",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-wb-stg-0017-haldia-institute-of-management",
@@ -222,9 +257,17 @@
       "code": "bba-wb-stg-0017-haldia-institute-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:west-bengal:bba-wb-stg-0017-haldia-institute-of-management",
-      "slug": "haldia-institute-of-management-purba-medinipur"
+      "slug": "haldia-institute-of-management-purba-medinipur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-wb-stg-0018-indian-institute-of-social-welfare-and-busin",
@@ -253,9 +296,17 @@
       "code": "bba-wb-stg-0018-indian-institute-of-social-welfare-and-busin",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:west-bengal:bba-wb-stg-0018-indian-institute-of-social-welfare-and-busin",
-      "slug": "indian-institute-of-social-welfare-and-business-management-kolkata"
+      "slug": "indian-institute-of-social-welfare-and-business-management-kolkata",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-wb-stg-0020-institute-of-management-study",
@@ -284,9 +335,17 @@
       "code": "bba-wb-stg-0020-institute-of-management-study",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:west-bengal:bba-wb-stg-0020-institute-of-management-study",
-      "slug": "institute-of-management-study-west-bengal"
+      "slug": "institute-of-management-study-west-bengal",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-wb-stg-0026-sbihm-school-of-management",
@@ -315,9 +374,17 @@
       "code": "bba-wb-stg-0026-sbihm-school-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:west-bengal:bba-wb-stg-0026-sbihm-school-of-management",
-      "slug": "sbihm-school-of-management-kolkata"
+      "slug": "sbihm-school-of-management-kolkata",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-wb-stg-0034-indian-institute-of-management-calcutta",
@@ -339,16 +406,25 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I71495548",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8972.pdf",
       "lastVerified": "2026-12-02T15:50:02.027178+00:00",
       "fetchedAt": "2026-12-02T15:50:02.027178+00:00",
       "code": "bba-wb-stg-0034-indian-institute-of-management-calcutta",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:west-bengal:bba-wb-stg-0034-indian-institute-of-management-calcutta",
-      "slug": "indian-institute-of-management-calcutta-kolkata"
+      "slug": "indian-institute-of-management-calcutta-kolkata",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8972.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 7
     }
   ]
 }

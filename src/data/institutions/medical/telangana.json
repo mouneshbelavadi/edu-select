@@ -33,9 +33,18 @@
       "stateSlug": "telangana",
       "establishedYear": 2019,
       "affiliation": "Autonomous",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-002-osmania-medical",
@@ -61,8 +70,8 @@
       "stateSlug": "telangana",
       "establishedYear": 1846,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "TS/057/G/1",
       "fieldSources": {
@@ -70,7 +79,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-003-gandhi-medical",
@@ -94,7 +112,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/013/G/1",
       "establishedYear": 1954,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -107,7 +125,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-004-kakatiya-medical",
@@ -133,8 +159,8 @@
       "stateSlug": "telangana",
       "establishedYear": 1959,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "TS/044/G/1",
       "fieldSources": {
@@ -142,7 +168,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-005-esic-sanathnagar",
@@ -170,7 +205,15 @@
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false
     },
     {
       "id": "med-ts-006-gmc-nizamabad",
@@ -193,7 +236,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/036/G/1",
       "establishedYear": 2013,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -206,7 +249,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-007-gmc-siddipet",
@@ -229,7 +280,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/041/G/1",
       "establishedYear": 2018,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -242,7 +293,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-008-gdch-hyderabad",
@@ -266,7 +325,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-009-niper-hyderabad",
@@ -291,7 +360,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 5,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Pharmacy/IR-P-I-1077.pdf": {
@@ -302,7 +371,15 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Pharmacy/IR-P-I-1077.pdf",
       "lastVerified": "2026-12-02T20:20:28.885214+00:00",
-      "fetchedAt": "2026-12-02T20:20:28.885214+00:00"
+      "fetchedAt": "2026-12-02T20:20:28.885214+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Pharmacy/IR-P-I-1077.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-010-ouct-pharmacy",
@@ -326,7 +403,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ouct.ac.in",
+      "sourceName": "ouct.ac.in",
+      "sourceUrl": "https://ouct.ac.in",
+      "source_url": "https://ouct.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-011-gcn-somajiguda",
@@ -351,7 +438,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-012-gcn-warangal",
@@ -374,7 +467,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-ext-013-ayaan-institute-of-medical-sciences",
@@ -406,7 +505,10 @@
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "wikipedia",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "med-ts-ext-014-deccan-college-of-medical-sciences",
@@ -427,18 +529,18 @@
         "MD / MS"
       ],
       "officialWebsite": null,
-      "source_url": "https://en.wikipedia.org/wiki/Deccan_College_of_Medical_Sciences",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
       "establishedYear": 1984,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "TS/008/P/3",
       "fieldSources": {
@@ -446,7 +548,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-ext-016-government-nizamia-tibbi-college",
@@ -475,7 +581,9 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "en.wikipedia.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "med-ts-ext-018-kamineni-institute-of-medical-sciences",
@@ -496,18 +604,18 @@
         "MD / MS"
       ],
       "officialWebsite": null,
-      "source_url": "https://en.wikipedia.org/wiki/Kamineni_Institute_of_Medical_Sciences",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
       "establishedYear": 1999,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "TS/046/P/4",
       "fieldSources": {
@@ -515,7 +623,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-ext-019-malla-reddy-institute-of-medical-sciences",
@@ -536,19 +648,23 @@
         "MD / MS"
       ],
       "officialWebsite": null,
-      "source_url": "https://en.wikipedia.org/wiki/Malla_Reddy_Institute_of_Medical_Sciences",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
       "establishedYear": 2012,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-ext-020-mamata-medical-college",
@@ -569,18 +685,18 @@
         "MD / MS"
       ],
       "officialWebsite": null,
-      "source_url": "https://en.wikipedia.org/wiki/Mamata_Medical_College",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
       "establishedYear": 1998,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "TS/052/P/4",
       "fieldSources": {
@@ -588,7 +704,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-ext-021-mediciti-institute-of-medical-sciences",
@@ -609,18 +729,18 @@
         "MD / MS"
       ],
       "officialWebsite": null,
-      "source_url": "https://en.wikipedia.org/wiki/MediCiti_Institute_of_Medical_Sciences",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
       "establishedYear": 2002,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "TS/053/P/5",
       "fieldSources": {
@@ -628,7 +748,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-ext-022-rajiv-gandhi-institute-of-medical-sciences",
@@ -648,18 +772,18 @@
         "MBBS"
       ],
       "officialWebsite": null,
-      "source_url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_Institute_of_Medical_Sciences%2C_Adilabad",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
-      "confidence": "secondary",
+      "confidence": "official",
       "status": "verified",
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
       "establishedYear": 2008,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "TS/061/G/1",
       "fieldSources": {
@@ -667,7 +791,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-023-nims-punjagutta",
@@ -696,9 +824,18 @@
       "stateSlug": "telangana",
       "establishedYear": 1961,
       "affiliation": "Autonomous",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "nims.edu.in",
+      "sourceUrl": "https://www.nims.edu.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "nims.edu.in",
+      "source_url": "https://www.nims.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-024-gmc-mahabubnagar",
@@ -721,7 +858,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/027/G/1",
       "establishedYear": 2016,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -734,7 +871,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-025-gmc-nalgonda",
@@ -757,7 +902,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/032/G/1",
       "establishedYear": 2019,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -770,7 +915,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-026-gmc-suryapet",
@@ -793,7 +946,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/042/G/1",
       "establishedYear": 2019,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -806,7 +959,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-027-gmc-khammam",
@@ -829,7 +990,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/015/G/1",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -842,7 +1003,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-028-gmc-sangareddy",
@@ -865,7 +1034,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/040/G/1",
       "establishedYear": 2022,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -878,7 +1047,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-029-gmc-jagtial",
@@ -901,7 +1078,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/020/G/1",
       "establishedYear": 2022,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -914,7 +1091,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-030-gmc-nagarkurnool",
@@ -937,7 +1122,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/031/G/1",
       "establishedYear": 2022,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -950,7 +1135,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-031-gmc-wanaparthy",
@@ -973,7 +1166,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/043/G/1",
       "establishedYear": 2022,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -986,7 +1179,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-032-gmc-kothagudem",
@@ -1009,7 +1210,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/019/G/1",
       "establishedYear": 2022,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1022,7 +1223,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-033-gmc-mancherial",
@@ -1045,7 +1254,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/029/G/1",
       "establishedYear": 2022,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1058,7 +1267,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-034-gmc-ramagundam",
@@ -1081,7 +1298,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/039/G/1",
       "establishedYear": 2022,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1094,7 +1311,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-035-gmc-mahabubabad",
@@ -1117,7 +1342,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/026/G/1",
       "establishedYear": 2022,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1130,7 +1355,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-036-gmc-karimnagar",
@@ -1153,7 +1386,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/024/G/1",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1166,7 +1399,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-037-gmc-bhupalpally",
@@ -1189,7 +1430,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/021/G/1",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1202,7 +1443,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-038-gmc-jangaon",
@@ -1225,7 +1474,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/014/G/1",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1238,7 +1487,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-039-gmc-kamareddy",
@@ -1261,7 +1518,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/023/G/1",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1274,7 +1531,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-040-gmc-asifabad",
@@ -1299,9 +1564,18 @@
       "stateSlug": "telangana",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-041-gmc-nirmal",
@@ -1324,7 +1598,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/035/G/1",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1337,7 +1611,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-042-gmc-vikarabad",
@@ -1360,7 +1642,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/018/G/1",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1373,7 +1655,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-043-gmc-sircilla",
@@ -1396,7 +1686,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/038/G/1",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1409,7 +1699,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-044-gmc-medak",
@@ -1432,7 +1730,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/017/G/1",
       "establishedYear": 2024,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1445,7 +1743,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-045-gmc-maheshwaram",
@@ -1468,7 +1774,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/028/G/1",
       "establishedYear": 2024,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1481,7 +1787,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-046-gmc-yadadri",
@@ -1504,7 +1818,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-047-gmc-mulugu",
@@ -1527,7 +1851,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/030/G/1",
       "establishedYear": 2024,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1540,7 +1864,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-048-gmc-narayanpet",
@@ -1563,7 +1895,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/033/G/1",
       "establishedYear": 2024,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1576,7 +1908,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-049-gmc-gadwal",
@@ -1599,7 +1939,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-050-gmc-quthbullapur",
@@ -1622,7 +1972,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/037/G/1",
       "establishedYear": 2024,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1635,7 +1985,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-051-gmc-narsampet",
@@ -1658,7 +2016,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/034/G/1",
       "establishedYear": 2024,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1671,7 +2029,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-052-apollo-medical-hyd",
@@ -1695,7 +2061,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-053-kamsrc-hyderabad",
@@ -1719,7 +2091,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-054-mamata-bachupally",
@@ -1744,9 +2122,18 @@
       "stateSlug": "telangana",
       "establishedYear": 2019,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-055-malla-reddy-women",
@@ -1773,7 +2160,15 @@
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false
     },
     {
       "id": "med-ts-056-caims-karimnagar",
@@ -1799,9 +2194,18 @@
       "stateSlug": "telangana",
       "establishedYear": 2003,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-057-prathima-karimnagar",
@@ -1827,8 +2231,8 @@
       "stateSlug": "telangana",
       "establishedYear": 2001,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "TS/058/P/4",
       "fieldSources": {
@@ -1836,7 +2240,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-058-prathima-relief-warangal",
@@ -1859,7 +2272,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/059/P/3",
       "establishedYear": 2022,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -1872,7 +2285,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-059-shadan-medical-hyd",
@@ -1900,7 +2321,15 @@
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false
     },
     {
       "id": "med-ts-060-bhaskar-medical-moinabad",
@@ -1924,7 +2353,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-061-svs-medical-mahabubnagar",
@@ -1952,7 +2387,15 @@
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false
     },
     {
       "id": "med-ts-062-mnr-medical-sangareddy",
@@ -1976,7 +2419,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-063-surabhi-medical-siddipet",
@@ -1999,7 +2452,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-064-trr-medical-patancheru",
@@ -2022,7 +2485,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "TS/065/P/4",
       "establishedYear": 2020,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences, Warangal",
@@ -2035,7 +2498,15 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
+      "fetchedAt": "2026-12-02T17:52:48.672605+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-065-maheshwara-medical-chitkul",
@@ -2060,9 +2531,18 @@
       "stateSlug": "telangana",
       "establishedYear": 2016,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-066-arundathi-medical-dundigal",
@@ -2087,9 +2567,18 @@
       "stateSlug": "telangana",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-067-father-colombo-warangal",
@@ -2114,8 +2603,8 @@
       "stateSlug": "telangana",
       "establishedYear": 2023,
       "affiliation": "Kaloji Narayana Rao University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "TS/012/P/3",
       "fieldSources": {
@@ -2123,7 +2612,16 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:48.672605+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-068-cmr-medical-kandlakoya",
@@ -2146,7 +2644,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-069-neelima-medical-ghatkesar",
@@ -2171,9 +2675,18 @@
       "stateSlug": "telangana",
       "establishedYear": 2023,
       "affiliation": "Anurag University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-ts-070-nova-medical-jafferguda",
@@ -2196,7 +2709,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-071-acds-secunderabad",
@@ -2220,7 +2743,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2001,
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
@@ -2233,7 +2756,15 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-072-panineeya-dental-hyd",
@@ -2257,7 +2788,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-073-sri-sai-dental-vikarabad",
@@ -2281,7 +2822,7 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2000,
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
@@ -2294,7 +2835,15 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-074-mamata-dental-khammam",
@@ -2318,7 +2867,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-075-kamineni-dental-narketpally",
@@ -2342,7 +2897,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-076-mrids-hyderabad",
@@ -2366,7 +2931,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-077-mnr-dental-sangareddy",
@@ -2390,7 +2965,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NMC public college search",
+      "sourceName": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-078-jntuh-ucps-hyderabad",
@@ -2414,7 +2999,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-079-ku-ucps-warangal",
@@ -2439,7 +3030,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-080-grcp-bachupally",
@@ -2463,7 +3060,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "grcp.ac.in",
+      "sourceName": "grcp.ac.in",
+      "sourceUrl": "https://grcp.ac.in",
+      "source_url": "https://grcp.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-081-su-pharmacy-banjara-hills",
@@ -2488,7 +3095,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-082-cmr-pharmacy-kandlakoya",
@@ -2513,7 +3126,17 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cmrcp.ac.in",
+      "sourceName": "cmrcp.ac.in",
+      "sourceUrl": "https://cmrcp.ac.in",
+      "source_url": "https://cmrcp.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "med-ts-083-viper-narsapur",
@@ -2537,7 +3160,18 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": false,
+      "source": "viper.ac.in",
+      "sourceName": "viper.ac.in",
+      "sourceUrl": "https://viper.ac.in",
+      "source_url": "https://viper.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true,
+      "nirfBand2025": "101-125"
     },
     {
       "id": "med-ts-084-st-peters-pharmacy-warangal",
@@ -2562,7 +3196,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-085-vaagdevi-pharmacy-warangal",
@@ -2587,7 +3227,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-086-gcn-gandhi-secunderabad",
@@ -2610,7 +3256,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-087-gcn-adilabad",
@@ -2633,7 +3285,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-088-apollo-nursing-hyderabad",
@@ -2658,7 +3316,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-089-yashoda-nursing-hyderabad",
@@ -2683,7 +3347,13 @@
       "category": "medical",
       "state": "Telangana",
       "stateSlug": "telangana",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "med-ts-stg-0007-dr-vrk-women-s-medical-college",
@@ -2717,9 +3387,16 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:telangana:med-ts-stg-0007-dr-vrk-women-s-medical-college",
-      "slug": "dr-vrk-women-s-medical-college-hyderabad"
+      "slug": "dr-vrk-women-s-medical-college-hyderabad",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "sourceName": "wikipedia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "medical-official-9798e13500e21493e4",
@@ -2749,7 +3426,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "TS/066/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -2763,7 +3440,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-9798e13500e21493e4",
-      "slug": "raja-rajeshwari-institute-of-medical-sciences-girls-ts"
+      "slug": "raja-rajeshwari-institute-of-medical-sciences-girls-ts",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-df8decf31e578de54a",
@@ -2793,7 +3478,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "TS/063/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -2807,7 +3492,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-df8decf31e578de54a",
-      "slug": "shadan-institute-of-medical-sciences-research-centre-and-teaching-hospital-peerancheru-ts"
+      "slug": "shadan-institute-of-medical-sciences-research-centre-and-teaching-hospital-peerancheru-ts",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-46bb48ee5ebd597c44",
@@ -2837,7 +3530,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "TS/060/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2851,7 +3544,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-46bb48ee5ebd597c44",
-      "slug": "r-v-m-institute-of-medical-sciences-and-research-centre-siddipet-ts"
+      "slug": "r-v-m-institute-of-medical-sciences-and-research-centre-siddipet-ts",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-d30fde72eca0103213",
@@ -2881,7 +3582,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "TS/047/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2895,7 +3596,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-d30fde72eca0103213",
-      "slug": "mahavir-institute-of-medical-sciences-vikarabad-telengana-ts"
+      "slug": "mahavir-institute-of-medical-sciences-vikarabad-telengana-ts",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-68fdd294edafeb1a1f",
@@ -2925,7 +3634,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "TS/010/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -2939,7 +3648,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-68fdd294edafeb1a1f",
-      "slug": "dr-vrk-womens-medical-college-aziznagar-ts"
+      "slug": "dr-vrk-womens-medical-college-aziznagar-ts",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-a6df307c8c0fb61a2a",
@@ -2969,7 +3686,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "TS/011/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -2983,7 +3700,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-a6df307c8c0fb61a2a",
-      "slug": "employees-state-insurance-coporation-medical-college-sanath-nagar-hyderabad-ts"
+      "slug": "employees-state-insurance-coporation-medical-college-sanath-nagar-hyderabad-ts",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-1d567f5230faf20785",
@@ -3013,7 +3738,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "TS/062/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -3027,7 +3752,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-1d567f5230faf20785",
-      "slug": "s-v-s-medical-college-mehboobnagar-ts"
+      "slug": "s-v-s-medical-college-mehboobnagar-ts",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-a2192ed62ac8cd0049",
@@ -3057,7 +3790,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "TS/004/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -3071,7 +3804,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-a2192ed62ac8cd0049",
-      "slug": "ayaan-institute-of-medical-sciences-teaching-hospital-and-research-centre-kanaka-mamidi-r-r-dist-ts"
+      "slug": "ayaan-institute-of-medical-sciences-teaching-hospital-and-research-centre-kanaka-mamidi-r-r-dist-ts",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-9e96b87074da7925a4",
@@ -3101,7 +3842,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "TS/007/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -3115,7 +3856,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-9e96b87074da7925a4",
-      "slug": "cmr-institute-of-medical-science-ts"
+      "slug": "cmr-institute-of-medical-science-ts",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-059f72519c56d51021",
@@ -3145,7 +3894,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:48.672605+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "TS/009/P/4",
       "managementType": "Private",
       "course": "MBBS",
@@ -3159,7 +3908,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-059f72519c56d51021",
-      "slug": "dr-patnam-mahender-reddy-institute-of-medical-sciences-chevella-rangareddy-ts"
+      "slug": "dr-patnam-mahender-reddy-institute-of-medical-sciences-chevella-rangareddy-ts",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=7",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-acfc4bcc2761dd0ffa",
@@ -3179,7 +3936,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0001",
       "sourcePage": 1,
@@ -3189,7 +3946,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-acfc4bcc2761dd0ffa",
       "managementType": "Government",
       "course": "BAMS",
@@ -3203,7 +3960,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-acfc4bcc2761dd0ffa",
-      "slug": "dr-brkr-govt-ayurvedic-college-opp-e-s-i-hospital-erragadda-hyderabad-500038-telangana-hyderabad"
+      "slug": "dr-brkr-govt-ayurvedic-college-opp-e-s-i-hospital-erragadda-hyderabad-500038-telangana-hyderabad",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-0404e7ddf75d2070f5",
@@ -3223,7 +3988,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0004",
       "sourcePage": 1,
@@ -3233,7 +3998,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-0404e7ddf75d2070f5",
       "managementType": "Government",
       "course": "BAMS",
@@ -3247,7 +4012,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-0404e7ddf75d2070f5",
-      "slug": "anantha-laxmi-govt-ayurvedic-college-post-laxmipura-labour-colony-tq-and-distt-warangal-506013-telangana-warangal"
+      "slug": "anantha-laxmi-govt-ayurvedic-college-post-laxmipura-labour-colony-tq-and-distt-warangal-506013-telangana-warangal",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-dd9b692fdc885c40a7",
@@ -3277,7 +4050,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-dd9b692fdc885c40a7",
       "managementType": "Government",
       "course": "BHMS",
@@ -3291,7 +4064,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-dd9b692fdc885c40a7",
-      "slug": "j-s-p-s-govt-homoeopathic-medical-college-ramanathapur-hyderabad-500-013-ts"
+      "slug": "j-s-p-s-govt-homoeopathic-medical-college-ramanathapur-hyderabad-500-013-ts",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-dd2ba1a9736214f423",
@@ -3321,7 +4102,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-dd2ba1a9736214f423",
       "managementType": "Private",
       "course": "BHMS",
@@ -3335,7 +4116,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-dd2ba1a9736214f423",
-      "slug": "jims-homoeopathic-medical-college-and-hospital-sriramnagar-muchintal-village-palamakula-p-o-shamshabad-mandal-ranga-reddy-district-509325-ts"
+      "slug": "jims-homoeopathic-medical-college-and-hospital-sriramnagar-muchintal-village-palamakula-p-o-shamshabad-mandal-ranga-reddy-district-509325-ts",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-e0099a415d1b3ffc17",
@@ -3365,7 +4154,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-e0099a415d1b3ffc17",
       "managementType": "Private",
       "course": "BHMS",
@@ -3379,7 +4168,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-e0099a415d1b3ffc17",
-      "slug": "mnr-homoeopathic-medical-college-and-hospital-2-23b-350-bhagyanagar-phase-iii-near-hmt-hills-colony-opp-jntu-kukatpally-hyderabad-500085-ts"
+      "slug": "mnr-homoeopathic-medical-college-and-hospital-2-23b-350-bhagyanagar-phase-iii-near-hmt-hills-colony-opp-jntu-kukatpally-hyderabad-500085-ts",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-1a392c9f8f92a77a79",
@@ -3409,7 +4206,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-1a392c9f8f92a77a79",
       "managementType": "Private",
       "course": "BHMS",
@@ -3423,7 +4220,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-1a392c9f8f92a77a79",
-      "slug": "shreyaan-ishaan-educational-society-hamsa-homoeopathy-medical-college-hospital-and-research-centre-kasheersagar-village-mulugu-mandal-medak-distt-502279-ts"
+      "slug": "shreyaan-ishaan-educational-society-hamsa-homoeopathy-medical-college-hospital-and-research-centre-kasheersagar-village-mulugu-mandal-medak-distt-502279-ts",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-8d566b3c44fe88984a",
@@ -3453,7 +4258,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-8d566b3c44fe88984a",
       "managementType": "Private",
       "course": "BHMS",
@@ -3467,7 +4272,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:telangana:medical-official-8d566b3c44fe88984a",
-      "slug": "guru-nanak-homoeopathic-medical-college-and-hospital-ibrahimpatnam-ranareddy-district-hyderabad-501506-ts"
+      "slug": "guru-nanak-homoeopathic-medical-college-and-hospital-ibrahimpatnam-ranareddy-district-hyderabad-501506-ts",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-4f23c1085a826aade7",
@@ -3497,7 +4310,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:58:14.657Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-4f23c1085a826aade7",
       "managementType": "Government",
       "course": "BUMS",
@@ -3511,7 +4324,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/List of Permitted Unani Colleges for the A.Y. 2025-26 as on 29.08.2025.pdf",
       "seatAcademicYear": "2025-26",
       "uid": "medical:telangana:medical-official-4f23c1085a826aade7",
-      "slug": "govt-nizamia-tibbia-college-charminar-hyderabad-500002-telangana-ts"
+      "slug": "govt-nizamia-tibbia-college-charminar-hyderabad-500002-telangana-ts",
+      "sourceName": "NCISM-UNANI official permission list",
+      "source_url": "https://www.ncismindia.org/List of Permitted Unani Colleges for the A.Y. 2025-26 as on 29.08.2025.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-b6177fef9e0cd66905",
@@ -3541,7 +4362,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:58:14.657Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-b6177fef9e0cd66905",
       "managementType": "Government",
       "course": null,
@@ -3553,7 +4374,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "medical:telangana:medical-official-b6177fef9e0cd66905",
-      "slug": "central-research-institute-for-unani-medicine-crium-national-research-institute-of-unani-medicine-for-skin-disorders-opp-esi-metro-station-ag-colony-road-near-erragadda-hyderabad-telangana-500038-ts"
+      "slug": "central-research-institute-for-unani-medicine-crium-national-research-institute-of-unani-medicine-for-skin-disorders-opp-esi-metro-station-ag-colony-road-near-erragadda-hyderabad-telangana-500038-ts",
+      "sourceName": "NCISM-UNANI official permission list",
+      "source_url": "https://www.ncismindia.org/List of Permitted Unani Colleges for the A.Y. 2025-26 as on 29.08.2025.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-79264ea4f4a5f4bca2",
@@ -3583,7 +4412,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-79264ea4f4a5f4bca2",
       "managementType": "Private",
       "course": "BDS",
@@ -3597,7 +4426,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:telangana:medical-official-79264ea4f4a5f4bca2",
-      "slug": "mamata-institute-of-dental-sciences-ts"
+      "slug": "mamata-institute-of-dental-sciences-ts",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-dd07a7af05f4b1e285",
@@ -3627,7 +4464,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-dd07a7af05f4b1e285",
       "managementType": "Private",
       "course": "BDS",
@@ -3642,7 +4479,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:telangana:medical-official-dd07a7af05f4b1e285",
-      "slug": "meghna-institute-of-dental-sciences-nizamabad-ts"
+      "slug": "meghna-institute-of-dental-sciences-nizamabad-ts",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-fd37e6ba3007b6beaf",
@@ -3672,7 +4517,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-fd37e6ba3007b6beaf",
       "managementType": "Private",
       "course": "BDS",
@@ -3687,7 +4532,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:telangana:medical-official-fd37e6ba3007b6beaf",
-      "slug": "sri-balaji-dental-college-hyderabad-ts"
+      "slug": "sri-balaji-dental-college-hyderabad-ts",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-e49d75e722684e7ea4",
@@ -3717,7 +4570,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-e49d75e722684e7ea4",
       "managementType": "Private",
       "course": "BDS",
@@ -3732,7 +4585,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:telangana:medical-official-e49d75e722684e7ea4",
-      "slug": "sri-venkata-sai-institute-of-dental-sciences-hyderabad-ts"
+      "slug": "sri-venkata-sai-institute-of-dental-sciences-hyderabad-ts",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-68c9d853bd5a6c2b87",
@@ -3762,7 +4623,7 @@
       "stateSlug": "telangana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-68c9d853bd5a6c2b87",
       "managementType": "Private",
       "course": "BDS",
@@ -3776,7 +4637,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:telangana:medical-official-68c9d853bd5a6c2b87",
-      "slug": "tirumala-institute-of-dental-sciences-and-research-centre-ts"
+      "slug": "tirumala-institute-of-dental-sciences-and-research-centre-ts",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

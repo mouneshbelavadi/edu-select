@@ -32,9 +32,11 @@
       "source_url": "https://www.jnkvv.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "jnkvv.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "agri-mp-02-coa-rewa-jnkvv",
@@ -58,9 +60,11 @@
       "source_url": "https://www.jnkvv.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "jnkvv.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "agri-mp-03-rvskvv-gwalior",
@@ -87,7 +91,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rvskvv.mponline.gov.in",
+      "sourceName": "rvskvv.mponline.gov.in",
+      "sourceUrl": "https://rvskvv.mponline.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-mp-04-ndvsu-jabalpur",
@@ -112,12 +121,15 @@
       "source_url": "https://www.ndvsu.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
       "website": "http://www.mppcvv.org/",
       "source": "OpenAlex",
       "sourceUrl": "https://openalex.org/I4210156499",
-      "lastVerified": "2026-12-02T15:51:26.423580+00:00"
+      "lastVerified": "2026-12-02T15:51:26.423580+00:00",
+      "sourceName": "OpenAlex",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "agri-mp-05-covs-mhow-ndvsu",
@@ -138,12 +150,12 @@
       "category": "agriculture-veterinary",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://www.ndvsu.org",
-      "data_year": 2025,
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "affiliation": "Nanaji Deshmukh Veterinary Science University, Jabalpur",
       "fieldSources": {
         "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf": {
@@ -154,7 +166,10 @@
       "source": "VCI recognized colleges",
       "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "fetchedAt": "2026-12-02T17:56:54.837Z"
+      "fetchedAt": "2026-12-02T17:56:54.837Z",
+      "sourceName": "VCI recognized colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-mp-06-covs-rewa-ndvsu",
@@ -175,12 +190,12 @@
       "category": "agriculture-veterinary",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://www.ndvsu.org",
-      "data_year": 2025,
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "affiliation": "Nanaji Deshmukh Veterinary Science University, Jabalpur",
       "fieldSources": {
         "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf": {
@@ -191,7 +206,10 @@
       "source": "VCI recognized colleges",
       "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "fetchedAt": "2026-12-02T17:56:54.837Z"
+      "fetchedAt": "2026-12-02T17:56:54.837Z",
+      "sourceName": "VCI recognized colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-3cd167dc7cfaef2e14",
@@ -221,7 +239,7 @@
       "stateSlug": "madhya-pradesh",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.413Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-3cd167dc7cfaef2e14",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -235,7 +253,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:madhya-pradesh:agriculture-veterinary-official-3cd167dc7cfaef2e14",
-      "slug": "college-of-veterinary-and-animal-sciences-datia-madhya-pradesh-mp"
+      "slug": "college-of-veterinary-and-animal-sciences-datia-madhya-pradesh-mp",
+      "sourceName": "VCI provisionally recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

@@ -29,12 +29,12 @@
       "category": "law",
       "state": "West Bengal",
       "stateSlug": "west-bengal",
-      "source_url": "https://www.nujs.edu/",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0585.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 4,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0585.pdf": {
@@ -45,7 +45,10 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0585.pdf",
       "lastVerified": "2026-12-02T20:20:23.523787+00:00",
-      "fetchedAt": "2026-12-02T20:20:23.523787+00:00"
+      "fetchedAt": "2026-12-02T20:20:23.523787+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-wb-002-cu-hazra-law",
@@ -72,7 +75,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "caluniv.ac.in",
+      "sourceName": "caluniv.ac.in",
+      "sourceUrl": "https://www.caluniv.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-wb-003-jogesh-chandra-law",
@@ -97,7 +105,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jcclawcollege.ac.in",
+      "sourceName": "jcclawcollege.ac.in",
+      "sourceUrl": "https://www.jcclawcollege.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-wb-004-surendranath-law",
@@ -123,7 +136,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "snlawcollege.ac.in",
+      "sourceName": "snlawcollege.ac.in",
+      "sourceUrl": "https://snlawcollege.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-wb-005-hooghly-mohsin-law",
@@ -148,7 +166,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hooghlymohsincollege.ac.in",
+      "sourceName": "hooghlymohsincollege.ac.in",
+      "sourceUrl": "https://hooghlymohsincollege.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-wb-006-iit-kgp-rgsoipl",
@@ -175,7 +198,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iitkgp.ac.in",
+      "sourceName": "iitkgp.ac.in",
+      "sourceUrl": "https://www.iitkgp.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

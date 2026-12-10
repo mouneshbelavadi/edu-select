@@ -30,7 +30,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iimidr.ac.in",
+      "sourceName": "iimidr.ac.in",
+      "sourceUrl": "https://www.iimidr.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-mp-02-davv-indore",
@@ -54,7 +59,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dauniv.ac.in",
+      "sourceName": "dauniv.ac.in",
+      "sourceUrl": "https://www.dauniv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-mp-03-iips-davv-indore",
@@ -78,7 +88,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iips.edu.in",
+      "sourceName": "iips.edu.in",
+      "sourceUrl": "https://iips.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-mp-04-pimr-indore",
@@ -106,8 +121,12 @@
       "establishedYear": 1994,
       "affiliation": "Devi Ahilya Vishwavidyalaya, Indore",
       "source": "UGC Colleges Directory",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:50:02.027178+00:00"
+      "sourceUrl": "https://pimrindore.ac.in",
+      "lastVerified": "2026-12-02T15:50:02.027178+00:00",
+      "sourceName": "UGC Colleges Directory",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "bba-mp-05-pimg-gwalior",
@@ -126,12 +145,17 @@
       "category": "bba",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://www.prestigegwl.org",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-mp-06-amity-gwalior",
@@ -150,12 +174,18 @@
       "category": "bba",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://www.amity.edu/gwalior",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "bba-mp-stg-0002-adarsh-institute-of-management-and-science",
@@ -184,9 +214,17 @@
       "code": "bba-mp-stg-0002-adarsh-institute-of-management-and-science",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:madhya-pradesh:bba-mp-stg-0002-adarsh-institute-of-management-and-science",
-      "slug": "adarsh-institute-of-management-and-science-dhar"
+      "slug": "adarsh-institute-of-management-and-science-dhar",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mp-stg-0043-idyllic-institute-of-management",
@@ -215,9 +253,17 @@
       "code": "bba-mp-stg-0043-idyllic-institute-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:madhya-pradesh:bba-mp-stg-0043-idyllic-institute-of-management",
-      "slug": "idyllic-institute-of-management-indore"
+      "slug": "idyllic-institute-of-management-indore",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mp-stg-0044-ips-academy-institute-of-business-management",
@@ -246,9 +292,17 @@
       "code": "bba-mp-stg-0044-ips-academy-institute-of-business-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:madhya-pradesh:bba-mp-stg-0044-ips-academy-institute-of-business-management",
-      "slug": "ips-academy-institute-of-business-management-and-research-indore"
+      "slug": "ips-academy-institute-of-business-management-and-research-indore",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mp-stg-0075-shri-vaishnav-institute-of-management-and-sc",
@@ -277,9 +331,17 @@
       "code": "bba-mp-stg-0075-shri-vaishnav-institute-of-management-and-sc",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:madhya-pradesh:bba-mp-stg-0075-shri-vaishnav-institute-of-management-and-sc",
-      "slug": "shri-vaishnav-institute-of-management-and-science-indore"
+      "slug": "shri-vaishnav-institute-of-management-and-science-indore",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mp-stg-0077-shyam-sunder-narayan-mushran-institute-of-ma",
@@ -308,9 +370,17 @@
       "code": "bba-mp-stg-0077-shyam-sunder-narayan-mushran-institute-of-ma",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:madhya-pradesh:bba-mp-stg-0077-shyam-sunder-narayan-mushran-institute-of-ma",
-      "slug": "shyam-sunder-narayan-mushran-institute-of-management-and-technology-madhya-pradesh"
+      "slug": "shyam-sunder-narayan-mushran-institute-of-management-and-technology-madhya-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mp-stg-0083-vns-institute-of-management",
@@ -339,9 +409,17 @@
       "code": "bba-mp-stg-0083-vns-institute-of-management",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:madhya-pradesh:bba-mp-stg-0083-vns-institute-of-management",
-      "slug": "vns-institute-of-management-madhya-pradesh"
+      "slug": "vns-institute-of-management-madhya-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

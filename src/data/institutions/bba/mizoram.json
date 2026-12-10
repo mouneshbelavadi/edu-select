@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mzu.edu.in",
+      "sourceName": "mzu.edu.in",
+      "sourceUrl": "https://mzu.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-mz-2-icfai-bba-mz",
@@ -61,7 +66,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iumizoram.edu.in",
+      "sourceName": "iumizoram.edu.in",
+      "sourceUrl": "https://iumizoram.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

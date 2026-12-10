@@ -249,7 +249,10 @@ export default function PathwaysDashboardPage() {
 
                       {dip.lateralEntryRoute && (
                         <div className="mt-2 bg-slate-50 p-3 rounded-xl border border-slate-100 text-xs flex flex-col gap-1">
-                          <span className="font-bold text-blue-700">🚀 {dip.lateralEntryRoute.exam}</span>
+                          <span className="font-bold text-blue-700 inline-flex items-center gap-1">
+                            <ArrowRightIcon className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                            <span>{dip.lateralEntryRoute.exam}</span>
+                          </span>
                           <span className="text-slate-600 text-[11px] leading-relaxed">
                             {dip.lateralEntryRoute.progression}
                           </span>

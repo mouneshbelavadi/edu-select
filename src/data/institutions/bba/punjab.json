@@ -33,9 +33,11 @@
       "source_url": "https://www.cuchd.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "cuchd.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-pb-02-lpu-phagwara",
@@ -62,9 +64,11 @@
       "source_url": "https://www.lpu.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "lpu.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-pb-03-chitkara-rajpura",
@@ -92,7 +96,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "chitkara.edu.in",
+      "sourceName": "chitkara.edu.in",
+      "sourceUrl": "https://www.chitkara.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-pb-04-gndu-amritsar",
@@ -118,7 +127,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gndu.ac.in",
+      "sourceName": "gndu.ac.in",
+      "sourceUrl": "https://www.gndu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-pb-05-punjabi-univ-pta",
@@ -144,7 +158,13 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "punjabiuniversity.ac.in",
+      "sourceName": "punjabiuniversity.ac.in",
+      "sourceUrl": "https://www.punjabiuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "151-200"
     },
     {
       "id": "bba-pb-06-khalsa-amritsar",
@@ -170,7 +190,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "khalsacollege.edu.in",
+      "sourceName": "khalsacollege.edu.in",
+      "sourceUrl": "https://www.khalsacollege.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-pb-07-dav-jalandhar",
@@ -194,9 +219,11 @@
       "source_url": "https://www.davjalandhar.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "davjalandhar.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-pb-stg-0003-apeejay-institute-of-management-and-engineer",
@@ -225,9 +252,17 @@
       "code": "bba-pb-stg-0003-apeejay-institute-of-management-and-engineer",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:punjab:bba-pb-stg-0003-apeejay-institute-of-management-and-engineer",
-      "slug": "apeejay-institute-of-management-and-engineering-technical-campus-jalandhar"
+      "slug": "apeejay-institute-of-management-and-engineering-technical-campus-jalandhar",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-pb-stg-0009-punjab-institute-of-management-and-technolog",
@@ -256,9 +291,17 @@
       "code": "bba-pb-stg-0009-punjab-institute-of-management-and-technolog",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:punjab:bba-pb-stg-0009-punjab-institute-of-management-and-technolog",
-      "slug": "punjab-institute-of-management-and-technology-ludhiana"
+      "slug": "punjab-institute-of-management-and-technology-ludhiana",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

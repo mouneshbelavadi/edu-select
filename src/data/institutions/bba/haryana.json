@@ -32,7 +32,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iimrohtak.ac.in",
+      "sourceName": "iimrohtak.ac.in",
+      "sourceUrl": "https://www.iimrohtak.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-hr-02-jgu-sonipat",
@@ -59,7 +64,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jgu.edu.in",
+      "sourceName": "jgu.edu.in",
+      "sourceUrl": "https://jgu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-hr-03-bmu-gurugram",
@@ -86,7 +96,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bmu.edu.in",
+      "sourceName": "bmu.edu.in",
+      "sourceUrl": "https://www.bmu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-hr-04-amity-gurugram",
@@ -112,9 +127,11 @@
       "source_url": "https://www.amity.edu/gurugram",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "amity.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-hr-05-manav-rachna-fbd",
@@ -137,12 +154,17 @@
       "category": "bba",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://www.manavrachna.edu.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0169.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/University/IR-O-U-0169.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-hr-06-gdgoenka-ggn",
@@ -167,9 +189,11 @@
       "source_url": "https://www.gdgoenkauniversity.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gdgoenkauniversity.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-hr-07-krmangalam-ggn",
@@ -196,7 +220,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "krmangalam.edu.in",
+      "sourceName": "krmangalam.edu.in",
+      "sourceUrl": "https://www.krmangalam.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-hr-08-mdu-rohtak",
@@ -223,7 +252,13 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mdu.ac.in",
+      "sourceName": "mdu.ac.in",
+      "sourceUrl": "https://mdu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "bba-hr-stg-0004-jan-nayak-ch-devi-lal-institute-of-business-",
@@ -252,9 +287,17 @@
       "code": "bba-hr-stg-0004-jan-nayak-ch-devi-lal-institute-of-business-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:haryana:bba-hr-stg-0004-jan-nayak-ch-devi-lal-institute-of-business-",
-      "slug": "jan-nayak-ch-devi-lal-institute-of-business-management-sirsa"
+      "slug": "jan-nayak-ch-devi-lal-institute-of-business-management-sirsa",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-hr-stg-0005-mohta-centre-for-management-studies",
@@ -283,9 +326,17 @@
       "code": "bba-hr-stg-0005-mohta-centre-for-management-studies",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:haryana:bba-hr-stg-0005-mohta-centre-for-management-studies",
-      "slug": "mohta-centre-for-management-studies-haryana"
+      "slug": "mohta-centre-for-management-studies-haryana",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-hr-stg-0007-prannath-parnami-institute-of-management-and",
@@ -314,9 +365,17 @@
       "code": "bba-hr-stg-0007-prannath-parnami-institute-of-management-and",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:haryana:bba-hr-stg-0007-prannath-parnami-institute-of-management-and",
-      "slug": "prannath-parnami-institute-of-management-and-technology-hisar"
+      "slug": "prannath-parnami-institute-of-management-and-technology-hisar",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

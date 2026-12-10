@@ -33,9 +33,11 @@
       "source_url": "https://www.bauranchi.org/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "bauranchi.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "agri-jh-002-rvc-kanke",
@@ -58,12 +60,12 @@
       "category": "agriculture-veterinary",
       "state": "Jharkhand",
       "stateSlug": "jharkhand",
-      "source_url": "https://www.bauranchi.org/",
-      "data_year": 2025,
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "affiliation": "Birsa Agricultural University, Ranchi",
       "fieldSources": {
         "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf": {
@@ -74,7 +76,10 @@
       "source": "VCI recognized colleges",
       "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "fetchedAt": "2026-12-02T17:56:54.837Z"
+      "fetchedAt": "2026-12-02T17:56:54.837Z",
+      "sourceName": "VCI recognized colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

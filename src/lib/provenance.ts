@@ -147,6 +147,7 @@ export function normalizeProvenance(
     data.sourceUrl,
     ...(Array.isArray(data.sourceUrls) ? data.sourceUrls : []),
     data.officialWebsite,
+    (data as { officialUrl?: unknown }).officialUrl,
     data.website,
   ];
   let resolvedUrl: string | null = null;

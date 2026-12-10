@@ -31,7 +31,7 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-001-kau",
       "slug": "kerala-agricultural-university-kau-thrissur-thrissur",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 12,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0257.pdf": {
@@ -42,7 +42,15 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0257.pdf",
       "lastVerified": "2026-12-02T20:20:25.894377+00:00",
-      "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
+      "fetchedAt": "2026-12-02T20:20:25.894377+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0257.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "agri-kl-002-vellayani",
@@ -65,7 +73,14 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-002-vellayani",
       "slug": "college-of-agriculture-vellayani-kau-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "http://coavellayani.kau.in",
+      "sourceName": "coavellayani.kau.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "agri-kl-003-padannakkad",
@@ -88,7 +103,14 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-003-padannakkad",
       "slug": "college-of-agriculture-padannakkad-kau-kasaragod",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "http://coapadannakkad.kau.in",
+      "sourceName": "coapadannakkad.kau.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "agri-kl-004-ambalavayal",
@@ -110,7 +132,14 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-004-ambalavayal",
       "slug": "college-of-agriculture-ambalavayal-kau-wayanad",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "http://coawayanad.kau.in",
+      "sourceName": "coawayanad.kau.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "agri-kl-005-mannuthy",
@@ -134,7 +163,17 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-005-mannuthy",
       "slug": "college-of-veterinary-and-animal-sciences-mannuthy-kvasu-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "VCI recognized colleges",
+      "sourceName": "VCI recognized colleges",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "agri-kl-006-pookode",
@@ -157,7 +196,17 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-006-pookode",
       "slug": "college-of-veterinary-and-animal-sciences-pookode-kvasu-wayanad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "VCI recognized colleges",
+      "sourceName": "VCI recognized colleges",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "agri-kl-ext-007-kelappaji-college-of-agricultural-engineering-an",
@@ -184,7 +233,11 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-ext-007-kelappaji-college-of-agricultural-engineering-an",
       "slug": "agriculture-veterinary-kl-kelappaji-college-of-agricultural-engineering-and-technology-kcaet-tavanur-tavanur",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.kau.in",
+      "sourceName": "kau.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "agri-kl-ext-008-regional-agricultural-research-station",
@@ -210,7 +263,11 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-ext-008-regional-agricultural-research-station",
       "slug": "regional-agricultural-research-station-rars-pattambi-pattambi",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.kau.in",
+      "sourceName": "kau.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "agri-kl-ext-009-kerala-university-of-fisheries-and-ocean-studies",
@@ -231,7 +288,7 @@
       ],
       "officialWebsite": "https://kufos.ac.in",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "status": "verified",
       "category": "agriculture-veterinary",
       "state": "Kerala",
@@ -239,8 +296,8 @@
       "uid": "agriculture-veterinary:kerala:agri-kl-ext-009-kerala-university-of-fisheries-and-ocean-studies",
       "slug": "kerala-university-of-fisheries-and-ocean-studies-kufos-panangad-kochi",
       "website": "http://kufos.ac.in",
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I221342038",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0259.pdf",
       "lastVerified": "2026-12-02T15:51:26.423580+00:00",
       "nirfRank2025": 31,
       "fieldSources": {
@@ -248,7 +305,13 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0259.pdf",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agri-kl-ext-010-kerala-veterinary-and-animal-sciences-university",
@@ -268,17 +331,23 @@
         "M.V.Sc."
       ],
       "officialWebsite": "https://www.kvasu.ac.in",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "status": "verified",
       "category": "agriculture-veterinary",
       "state": "Kerala",
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-ext-010-kerala-veterinary-and-animal-sciences-university",
       "slug": "kerala-veterinary-and-animal-sciences-university-kvasu-pookode-kalpetta",
-      "source": "Wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Kerala_Veterinary_and_Animal_Sciences_University",
-      "lastVerified": "2026-12-02T15:51:26.423580+00:00"
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "lastVerified": "2026-12-02T15:51:26.423580+00:00",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agri-kl-011-vellanikkara",
@@ -308,7 +377,12 @@
       "website": "https://cohvka.kau.in",
       "source": "OpenAlex",
       "sourceUrl": "https://openalex.org/I4405285803",
-      "lastVerified": "2026-12-02T15:51:26.423580+00:00"
+      "lastVerified": "2026-12-02T15:51:26.423580+00:00",
+      "source_url": "https://openalex.org/I4405285803",
+      "sourceName": "OpenAlex",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "needsReview": false
     },
     {
       "id": "agri-kl-012-forestry-vellanikkara",
@@ -335,7 +409,11 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-012-forestry-vellanikkara",
       "slug": "college-of-forestry-vellanikkara-kau-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://forestry.kau.in",
+      "sourceName": "forestry.kau.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "agri-kl-013-ccbm-vellanikkara",
@@ -361,7 +439,11 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-013-ccbm-vellanikkara",
       "slug": "college-of-co-operation-banking-and-management-vellanikkara-kau-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://kau.in",
+      "sourceName": "kau.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "agri-kl-014-ccces-vellanikkara",
@@ -386,7 +468,11 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-014-ccces-vellanikkara",
       "slug": "college-of-climate-change-and-environmental-science-vellanikkara-kau-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "http://ccces.kau.in",
+      "sourceName": "ccces.kau.in",
+      "verificationStatus": "verified",
+      "confidence": "secondary"
     },
     {
       "id": "agri-kl-015-vkidft-mannuthy",
@@ -413,7 +499,14 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-015-vkidft-mannuthy",
       "slug": "verghese-kurien-institute-of-dairy-and-food-technology-vkidft-mannuthy-kvasu-thrissur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kvasu.ac.in",
+      "sourceName": "kvasu.ac.in",
+      "sourceUrl": "https://www.kvasu.ac.in",
+      "source_url": "https://www.kvasu.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "agri-kl-016-cdst-pookode",
@@ -438,7 +531,14 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-016-cdst-pookode",
       "slug": "college-of-dairy-science-and-technology-pookode-kvasu-wayanad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kvasu.ac.in",
+      "sourceName": "kvasu.ac.in",
+      "sourceUrl": "https://www.kvasu.ac.in",
+      "source_url": "https://www.kvasu.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "agri-kl-017-cdst-kolahalamedu",
@@ -463,7 +563,14 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-017-cdst-kolahalamedu",
       "slug": "college-of-dairy-science-and-technology-kolahalamedu-kvasu-kolahalamedu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kvasu.ac.in",
+      "sourceName": "kvasu.ac.in",
+      "sourceUrl": "https://www.kvasu.ac.in",
+      "source_url": "https://www.kvasu.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "agri-kl-018-cdst-kaimanam",
@@ -488,7 +595,14 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-018-cdst-kaimanam",
       "slug": "college-of-dairy-science-and-technology-kaimanam-kvasu-thiruvananthapuram",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kvasu.ac.in",
+      "sourceName": "kvasu.ac.in",
+      "sourceUrl": "https://www.kvasu.ac.in",
+      "source_url": "https://www.kvasu.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "agri-kl-019-casm-thiruvazhamkunnu",
@@ -513,7 +627,14 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-019-casm-thiruvazhamkunnu",
       "slug": "college-of-avian-sciences-and-management-thiruvazhamkunnu-kvasu-thiruvazhamkunnu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kvasu.ac.in",
+      "sourceName": "kvasu.ac.in",
+      "sourceUrl": "https://www.kvasu.ac.in",
+      "source_url": "https://www.kvasu.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     },
     {
       "id": "agri-kl-020-fisheries-payyanur",
@@ -538,7 +659,14 @@
       "stateSlug": "kerala",
       "uid": "agriculture-veterinary:kerala:agri-kl-020-fisheries-payyanur",
       "slug": "college-of-fisheries-payyanur-kufos-payyanur",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kufos.ac.in",
+      "sourceName": "kufos.ac.in",
+      "sourceUrl": "https://kufos.ac.in",
+      "source_url": "https://kufos.ac.in",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "officialEvidence": true
     }
   ]
 }

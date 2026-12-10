@@ -37,7 +37,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpsundernagar.edu.in",
+      "sourceName": "gpsundernagar.edu.in",
+      "sourceUrl": "https://gpsundernagar.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-hp-02-gp-kangra",
@@ -68,7 +73,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpkangra.edu.in",
+      "sourceName": "gpkangra.edu.in",
+      "sourceUrl": "https://gpkangra.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-hp-03-gp-hamirpur",
@@ -99,7 +109,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hptechboard.com",
+      "sourceName": "hptechboard.com",
+      "sourceUrl": "https://www.hptechboard.com",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-hp-04-gp-ambota",
@@ -129,7 +144,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hptechboard.com",
+      "sourceName": "hptechboard.com",
+      "sourceUrl": "https://www.hptechboard.com",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-hp-05-gp-rohru",
@@ -158,7 +178,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hptechboard.com",
+      "sourceName": "hptechboard.com",
+      "sourceUrl": "https://www.hptechboard.com",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-hp-06-gp-chamba",
@@ -187,7 +212,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hptechboard.com",
+      "sourceName": "hptechboard.com",
+      "sourceUrl": "https://www.hptechboard.com",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-hp-stg-0001-national-institute-of-technology-hamirpur",
@@ -210,15 +240,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q783251",
+      "sourceUrl": "https://www.wikidata.org/entity/Q783251",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-hp-stg-0001-national-institute-of-technology-hamirpur",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:himachal-pradesh:poly-hp-stg-0001-national-institute-of-technology-hamirpur",
-      "slug": "national-institute-of-technology-hamirpur-mandi"
+      "slug": "national-institute-of-technology-hamirpur-mandi",
+      "source_url": "https://www.wikidata.org/entity/Q783251",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-hp-stg-0002-indian-institute-of-technology-mandi",
@@ -240,16 +277,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q3532713",
+      "source": "iitmandi.ac.in",
+      "sourceUrl": "https://www.iitmandi.ac.in",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-hp-stg-0002-indian-institute-of-technology-mandi",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:himachal-pradesh:poly-hp-stg-0002-indian-institute-of-technology-mandi",
-      "slug": "indian-institute-of-technology-mandi-mandi-district"
+      "slug": "indian-institute-of-technology-mandi-mandi-district",
+      "sourceName": "iitmandi.ac.in",
+      "source_url": "https://www.iitmandi.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

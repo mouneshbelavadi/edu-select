@@ -32,15 +32,19 @@
       "category": "agriculture-veterinary",
       "state": "Odisha",
       "stateSlug": "odisha",
-      "source_url": "https://www.ouat.ac.in/",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
       "website": "https://ouat.ac.in/",
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I13567498",
-      "lastVerified": "2026-12-02T15:51:26.423580+00:00"
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "lastVerified": "2026-12-02T15:51:26.423580+00:00",
+      "sourceName": "UGC Recognized Universities Directory",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agri-od-002-soa-ias-bhubaneswar",
@@ -67,7 +71,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "soa.ac.in",
+      "sourceName": "soa.ac.in",
+      "sourceUrl": "https://www.soa.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-od-003-cutm-paralakhemundi",
@@ -95,7 +104,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cutm.ac.in",
+      "sourceName": "cutm.ac.in",
+      "sourceUrl": "https://cutm.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-2e69f9bdbc37559f70",
@@ -125,7 +139,7 @@
       "stateSlug": "odisha",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-2e69f9bdbc37559f70",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -139,7 +153,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:odisha:agriculture-veterinary-official-2e69f9bdbc37559f70",
-      "slug": "college-of-veterinary-science-and-animal-husbandry-bhubaneswar-od"
+      "slug": "college-of-veterinary-science-and-animal-husbandry-bhubaneswar-od",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-01b09ca6cfa350a601",
@@ -169,7 +191,7 @@
       "stateSlug": "odisha",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-01b09ca6cfa350a601",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -183,7 +205,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:odisha:agriculture-veterinary-official-01b09ca6cfa350a601",
-      "slug": "institute-of-veterinary-science-and-animal-husbandry-campus-iv-iii-the-college-is-under-the-pvt-sector-od"
+      "slug": "institute-of-veterinary-science-and-animal-husbandry-campus-iv-iii-the-college-is-under-the-pvt-sector-od",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-e19f04fef8bbcc4fbc",
@@ -213,7 +243,7 @@
       "stateSlug": "odisha",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-e19f04fef8bbcc4fbc",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -227,7 +257,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:odisha:agriculture-veterinary-official-e19f04fef8bbcc4fbc",
-      "slug": "school-of-veterinary-and-animal-sciences-gajapati-odisha-xv-the-college-is-under-the-pvt-sector-od"
+      "slug": "school-of-veterinary-and-animal-sciences-gajapati-odisha-xv-the-college-is-under-the-pvt-sector-od",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

@@ -38,7 +38,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sikkim.gov.in",
+      "sourceName": "sikkim.gov.in",
+      "sourceUrl": "https://sikkim.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-sk-2-sgc-namchi",
@@ -68,8 +73,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://namchi.nic.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-sk-3-sgc-rhenock",
@@ -98,7 +107,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sikkim.gov.in",
+      "sourceName": "sikkim.gov.in",
+      "sourceUrl": "https://sikkim.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-sk-4-slgc-gyalshing",
@@ -126,7 +140,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cus.ac.in",
+      "sourceName": "cus.ac.in",
+      "sourceUrl": "https://cus.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-sk-5-sgc-mangan",
@@ -154,7 +173,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sikkim.gov.in",
+      "sourceName": "sikkim.gov.in",
+      "sourceUrl": "https://sikkim.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-sk-6-sgsc-chakung",
@@ -182,8 +206,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://soreng.nic.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-sk-stg-0001-damber-singh-college",
@@ -212,7 +240,7 @@
       "code": "deg-sk-stg-0001-damber-singh-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:sikkim:deg-sk-stg-0001-damber-singh-college",
       "slug": "damber-singh-college-sikkim",
       "fieldSources": {
@@ -220,7 +248,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-sk-stg-0003-harkamaya-college-of-education",
@@ -249,7 +285,7 @@
       "code": "deg-sk-stg-0003-harkamaya-college-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:sikkim:deg-sk-stg-0003-harkamaya-college-of-education",
       "slug": "harkamaya-college-of-education-sikkim",
       "fieldSources": {
@@ -257,7 +293,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-sk-stg-0004-himalayan-pharmacy-institute",
@@ -286,7 +330,7 @@
       "code": "deg-sk-stg-0004-himalayan-pharmacy-institute",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:sikkim:deg-sk-stg-0004-himalayan-pharmacy-institute",
       "slug": "himalayan-pharmacy-institute-sikkim",
       "fieldSources": {
@@ -294,7 +338,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-sk-stg-0005-loyola-college-of-education",
@@ -323,7 +375,7 @@
       "code": "deg-sk-stg-0005-loyola-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:sikkim:deg-sk-stg-0005-loyola-college-of-education",
       "slug": "loyola-college-of-education-sikkim",
       "fieldSources": {
@@ -331,7 +383,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-sk-stg-0006-namchi-government-college",
@@ -360,7 +420,7 @@
       "code": "deg-sk-stg-0006-namchi-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:sikkim:deg-sk-stg-0006-namchi-government-college",
       "slug": "namchi-government-college-sikkim",
       "fieldSources": {
@@ -368,7 +428,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

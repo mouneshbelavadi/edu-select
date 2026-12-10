@@ -25,7 +25,17 @@
       "stateSlug": "gujarat",
       "uid": "bba:gujarat:bba-gj-001-nirma",
       "slug": "institute-of-management-nirma-university-integrated-bba-mba-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "imnu.ac.in",
+      "sourceName": "imnu.ac.in",
+      "sourceUrl": "https://imnu.ac.in",
+      "source_url": "https://imnu.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-gj-002-msubaroda",
@@ -44,7 +54,18 @@
       "stateSlug": "gujarat",
       "uid": "bba:gujarat:bba-gj-002-msubaroda",
       "slug": "the-maharaja-sayajirao-university-of-baroda-bba-programme-vadodara",
-      "needsReview": true
+      "needsReview": false,
+      "source": "msubaroda.ac.in",
+      "sourceName": "msubaroda.ac.in",
+      "sourceUrl": "https://www.msubaroda.ac.in",
+      "source_url": "https://www.msubaroda.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "bba-gj-003-pdeu",
@@ -63,7 +84,18 @@
       "stateSlug": "gujarat",
       "uid": "bba:gujarat:bba-gj-003-pdeu",
       "slug": "pandit-deendayal-energy-university-pdeu-school-of-liberal-studies-gandhinagar",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0147.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0147.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 98
     },
     {
       "id": "bba-gj-004-ksschool",
@@ -82,7 +114,14 @@
       "stateSlug": "gujarat",
       "uid": "bba:gujarat:bba-gj-004-ksschool",
       "slug": "k-s-school-of-business-management-gujarat-university-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://ksschool.org.in",
+      "sourceName": "ksschool.org.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-gj-005-glsuniv",
@@ -102,7 +141,17 @@
       "stateSlug": "gujarat",
       "uid": "bba:gujarat:bba-gj-005-glsuniv",
       "slug": "gls-university-faculty-of-business-administration-ahmedabad-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source": "glsuniversity.ac.in",
+      "sourceName": "glsuniversity.ac.in",
+      "sourceUrl": "https://glsuniversity.ac.in",
+      "source_url": "https://glsuniversity.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-gj-006-somlalit",
@@ -121,7 +170,14 @@
       "stateSlug": "gujarat",
       "uid": "bba:gujarat:bba-gj-006-somlalit",
       "slug": "som-lalit-institute-of-business-administration-sliba-ahmedabad-ahmedabad",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://somlalitcollege.org",
+      "sourceName": "somlalitcollege.org",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-gj-007-christrajkot",
@@ -141,7 +197,17 @@
       "stateSlug": "gujarat",
       "uid": "bba:gujarat:bba-gj-007-christrajkot",
       "slug": "christ-college-rajkot-rajkot",
-      "needsReview": true
+      "needsReview": false,
+      "source": "christcollegerajkot.edu.in",
+      "sourceName": "christcollegerajkot.edu.in",
+      "sourceUrl": "https://christcollegerajkot.edu.in",
+      "source_url": "https://christcollegerajkot.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-gj-stg-0008-ambaba-commerce-college-maniba-institute-of-",
@@ -170,9 +236,17 @@
       "code": "bba-gj-stg-0008-ambaba-commerce-college-maniba-institute-of-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:gujarat:bba-gj-stg-0008-ambaba-commerce-college-maniba-institute-of-",
-      "slug": "ambaba-commerce-college-maniba-institute-of-business-management-and-deviba-institute-of-computer-application-surat"
+      "slug": "ambaba-commerce-college-maniba-institute-of-business-management-and-deviba-institute-of-computer-application-surat",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-gj-stg-0073-l-j-institute-of-management-studies",
@@ -201,9 +275,17 @@
       "code": "bba-gj-stg-0073-l-j-institute-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:gujarat:bba-gj-stg-0073-l-j-institute-of-management-studies",
-      "slug": "l-j-institute-of-management-studies-ahmadabad"
+      "slug": "l-j-institute-of-management-studies-ahmadabad",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-gj-stg-0110-prof-v-b-shah-institute-of-management-r-v-pa",
@@ -232,9 +314,17 @@
       "code": "bba-gj-stg-0110-prof-v-b-shah-institute-of-management-r-v-pa",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:gujarat:bba-gj-stg-0110-prof-v-b-shah-institute-of-management-r-v-pa",
-      "slug": "prof-v-b-shah-institute-of-management-r-v-patel-college-of-commerce-gujarat"
+      "slug": "prof-v-b-shah-institute-of-management-r-v-patel-college-of-commerce-gujarat",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-gj-stg-0235-indian-institute-of-management-ahmedabad",
@@ -256,16 +346,25 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I150870154",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8890.pdf",
       "lastVerified": "2026-12-02T15:50:02.027178+00:00",
       "fetchedAt": "2026-12-02T15:50:02.027178+00:00",
       "code": "bba-gj-stg-0235-indian-institute-of-management-ahmedabad",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:gujarat:bba-gj-stg-0235-indian-institute-of-management-ahmedabad",
-      "slug": "indian-institute-of-management-ahmedabad-ahmedabad"
+      "slug": "indian-institute-of-management-ahmedabad-ahmedabad",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8890.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 1
     }
   ]
 }

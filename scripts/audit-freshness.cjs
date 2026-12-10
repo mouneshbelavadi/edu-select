@@ -194,11 +194,15 @@ function auditCutoffsAndExams() {
   const examsRaw = fs.existsSync(examsPath) ? JSON.parse(fs.readFileSync(examsPath, 'utf8')) : { items: [], meta: {} };
   const exams = examsRaw.items || [];
   const examsMissingUrl = exams.filter((e) => !e.officialSite).length;
+  const examsVerifiedOfficial = exams.filter(
+    (e) => e.provenance?.status === 'verified' && e.provenance?.confidence === 'official'
+  ).length;
 
   return {
     kcetHistoricalRows: kcetRows.length,
     kcetVerificationStatus: 'unverified_historical_reference',
     examsTotal: exams.length,
+    examsVerifiedOfficial,
     examsCompiledOn: examsRaw.meta?.compiledOn || null,
     examsMissingUrl,
   };
@@ -230,7 +234,7 @@ if (require.main === module) {
     console.log(`State Profiles: ${sp.states} states | sectionsVerified=${sp.verifiedSections}/${sp.totalSections} | staleSections=${sp.staleSections} | docsVerified=${sp.verifiedDocs}, docsPending=${sp.pendingDocs}`);
     console.log(`Calendar (national): verified=${report.calendar.verified}/${report.calendar.total} | stale=${report.calendar.stale} | pastDates=${report.calendar.pastDates}`);
     console.log(`Scholarships: verified=${report.scholarships.verified}/${report.scholarships.total} | missingAmount=${report.scholarships.missingAmount} | stale=${report.scholarships.stale}`);
-    console.log(`Historical Cutoffs/Exams: KCET rows=${report.historicalDatasets.kcetHistoricalRows} (${report.historicalDatasets.kcetVerificationStatus}) | Exams=${report.historicalDatasets.examsTotal} (compiledOn=${report.historicalDatasets.examsCompiledOn}, missingSite=${report.historicalDatasets.examsMissingUrl})`);
+    console.log(`Historical Cutoffs/Exams: KCET rows=${report.historicalDatasets.kcetHistoricalRows} (${report.historicalDatasets.kcetVerificationStatus}) | Exams=${report.historicalDatasets.examsTotal} (verifiedOfficial=${report.historicalDatasets.examsVerifiedOfficial}, compiledOn=${report.historicalDatasets.examsCompiledOn}, missingSite=${report.historicalDatasets.examsMissingUrl})`);
     if (checkMode) {
       console.log('\n✅ Freshness audit completed (non-destructive policy check).');
     }

@@ -27,7 +27,13 @@
       "stateSlug": "maharashtra",
       "uid": "puc:maharashtra:puc-mh-001-xaviers",
       "slug": "st-xavier-s-college-junior-college-section-mumbai",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-mh-002-nm",
@@ -46,7 +52,13 @@
       "stateSlug": "maharashtra",
       "uid": "puc:maharashtra:puc-mh-002-nm",
       "slug": "narsee-monjee-college-of-commerce-and-economics-junior-college-mumbai",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-mh-003-mithibai",
@@ -67,7 +79,13 @@
       "stateSlug": "maharashtra",
       "uid": "puc:maharashtra:puc-mh-003-mithibai",
       "slug": "mithibai-college-of-arts-science-and-commerce-junior-college-mumbai",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-mh-004-jaihind",
@@ -88,7 +106,13 @@
       "stateSlug": "maharashtra",
       "uid": "puc:maharashtra:puc-mh-004-jaihind",
       "slug": "jai-hind-college-junior-college-mumbai",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-mh-005-fergusson",
@@ -108,7 +132,13 @@
       "stateSlug": "maharashtra",
       "uid": "puc:maharashtra:puc-mh-005-fergusson",
       "slug": "fergusson-college-junior-college-pune",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-mh-006-sp",
@@ -129,7 +159,13 @@
       "stateSlug": "maharashtra",
       "uid": "puc:maharashtra:puc-mh-006-sp",
       "slug": "sir-parashurambhau-s-p-college-junior-college-pune",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-mh-007-garware",
@@ -149,7 +185,13 @@
       "stateSlug": "maharashtra",
       "uid": "puc:maharashtra:puc-mh-007-garware",
       "slug": "abasaheb-garware-college-junior-college-pune",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-mh-008-hislop",
@@ -170,7 +212,13 @@
       "stateSlug": "maharashtra",
       "uid": "puc:maharashtra:puc-mh-008-hislop",
       "slug": "hislop-college-junior-college-nagpur",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-mh-009-dharampeth",
@@ -189,7 +237,13 @@
       "stateSlug": "maharashtra",
       "uid": "puc:maharashtra:puc-mh-009-dharampeth",
       "slug": "dharampeth-science-college-junior-college-nagpur",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "puc-mh-stg-0001-dr-pillai-global-academy-new-panvel",
@@ -219,9 +273,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:maharashtra:puc-mh-stg-0001-dr-pillai-global-academy-new-panvel",
-      "slug": "dr-pillai-global-academy-new-panvel-maharashtra"
+      "slug": "dr-pillai-global-academy-new-panvel-maharashtra",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AJunior_colleges_in_Maharashtra",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-mh-stg-0002-dr-antonio-da-silva-high-school-and-junior-c",
@@ -251,9 +312,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:maharashtra:puc-mh-stg-0002-dr-antonio-da-silva-high-school-and-junior-c",
-      "slug": "dr-antonio-da-silva-high-school-and-junior-college-of-commerce-maharashtra"
+      "slug": "dr-antonio-da-silva-high-school-and-junior-college-of-commerce-maharashtra",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AJunior_colleges_in_Maharashtra",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-mh-stg-0003-fr-agnel-multipurpose-school-and-junior-coll",
@@ -283,9 +351,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:maharashtra:puc-mh-stg-0003-fr-agnel-multipurpose-school-and-junior-coll",
-      "slug": "fr-agnel-multipurpose-school-and-junior-college-maharashtra"
+      "slug": "fr-agnel-multipurpose-school-and-junior-college-maharashtra",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AJunior_colleges_in_Maharashtra",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "puc-mh-stg-0004-shubham-raje-junior-college",
@@ -315,9 +390,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:maharashtra:puc-mh-stg-0004-shubham-raje-junior-college",
-      "slug": "shubham-raje-junior-college-maharashtra"
+      "slug": "shubham-raje-junior-college-maharashtra",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AJunior_colleges_in_Maharashtra",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

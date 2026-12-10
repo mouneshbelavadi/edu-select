@@ -33,9 +33,18 @@
       "lat": 15.485,
       "lng": 73.823888888,
       "establishedYear": 1963,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q28153712",
-      "lastVerified": "2026-12-02T15:48:32.533004+00:00"
+      "source": "gpp.goa.gov.in",
+      "sourceUrl": "https://www.gpp.goa.gov.in",
+      "lastVerified": "2026-12-02T15:48:32.533004+00:00",
+      "sourceName": "gpp.goa.gov.in",
+      "source_url": "https://www.gpp.goa.gov.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "poly-ga-002-bicholim",
@@ -58,7 +67,17 @@
       "stateSlug": "goa",
       "uid": "polytechnic:goa:poly-ga-002-bicholim",
       "slug": "government-polytechnic-bicholim-bicholim",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpb.goa.gov.in",
+      "sourceName": "gpb.goa.gov.in",
+      "sourceUrl": "https://gpb.goa.gov.in",
+      "source_url": "https://gpb.goa.gov.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ga-003-curchorem",
@@ -79,7 +98,17 @@
       "stateSlug": "goa",
       "uid": "polytechnic:goa:poly-ga-003-curchorem",
       "slug": "government-polytechnic-curchorem-curchorem",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpc.nic.in",
+      "sourceName": "gpc.nic.in",
+      "sourceUrl": "https://gpc.nic.in",
+      "source_url": "https://gpc.nic.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ga-004-agnel",
@@ -101,7 +130,17 @@
       "stateSlug": "goa",
       "uid": "polytechnic:goa:poly-ga-004-agnel",
       "slug": "agnel-polytechnic-verna-verna",
-      "needsReview": true
+      "needsReview": false,
+      "source": "agnelpolytechnic.ac.in",
+      "sourceName": "agnelpolytechnic.ac.in",
+      "sourceUrl": "https://agnelpolytechnic.ac.in",
+      "source_url": "https://agnelpolytechnic.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ga-005-isbt",
@@ -122,7 +161,17 @@
       "stateSlug": "goa",
       "uid": "polytechnic:goa:poly-ga-005-isbt",
       "slug": "institute-of-shipbuilding-technology-isbt-vasco-da-gama-vasco-da-gama",
-      "needsReview": true
+      "needsReview": false,
+      "source": "isbt.ac.in",
+      "sourceName": "isbt.ac.in",
+      "sourceUrl": "https://www.isbt.ac.in",
+      "source_url": "https://www.isbt.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "poly-ga-stg-0001-national-institute-of-technology-goa",
@@ -144,16 +193,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q6973732",
+      "source": "nitgoa.ac.in",
+      "sourceUrl": "https://www.nitgoa.ac.in",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-ga-stg-0001-national-institute-of-technology-goa",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:goa:poly-ga-stg-0001-national-institute-of-technology-goa",
-      "slug": "polytechnic-ga-national-institute-of-technology-goa-goa"
+      "slug": "polytechnic-ga-national-institute-of-technology-goa-goa",
+      "sourceName": "nitgoa.ac.in",
+      "source_url": "https://www.nitgoa.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "poly-ga-stg-0002-indian-institute-of-technology-goa",
@@ -176,15 +233,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q24884248",
+      "sourceUrl": "https://www.wikidata.org/entity/Q24884248",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-ga-stg-0002-indian-institute-of-technology-goa",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:goa:poly-ga-stg-0002-indian-institute-of-technology-goa",
-      "slug": "indian-institute-of-technology-goa-goa"
+      "slug": "indian-institute-of-technology-goa-goa",
+      "source_url": "https://www.wikidata.org/entity/Q24884248",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

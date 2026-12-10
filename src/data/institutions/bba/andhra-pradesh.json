@@ -25,7 +25,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "andhraloyolacollege.ac.in",
+      "sourceName": "andhraloyolacollege.ac.in",
+      "sourceUrl": "https://www.andhraloyolacollege.ac.in",
+      "source_url": "https://www.andhraloyolacollege.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-002-pb-siddhartha",
@@ -45,7 +55,13 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-ap-003-govt-college-rajahmundry",
@@ -64,7 +80,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcrjy.ac.in",
+      "sourceName": "gcrjy.ac.in",
+      "sourceUrl": "https://gcrjy.ac.in",
+      "source_url": "https://gcrjy.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-004-gitam-business-vizag",
@@ -84,7 +110,14 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.gitam.edu",
+      "sourceName": "gitam.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-ap-005-klu-business",
@@ -104,7 +137,14 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.kluniversity.in",
+      "sourceName": "kluniversity.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-ap-006-srr-cvr-vijayawada",
@@ -123,7 +163,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srrcvr.ac.in",
+      "sourceName": "srrcvr.ac.in",
+      "sourceUrl": "https://srrcvr.ac.in",
+      "source_url": "https://srrcvr.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-007-vit-ap-business",
@@ -144,7 +194,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vitap.ac.in",
+      "sourceName": "vitap.ac.in",
+      "sourceUrl": "https://vitap.ac.in",
+      "source_url": "https://vitap.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-008-srm-ap-paari",
@@ -164,7 +224,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "srmap.edu.in",
+      "sourceName": "srmap.edu.in",
+      "sourceUrl": "https://srmap.edu.in",
+      "source_url": "https://srmap.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-009-krea-ifmr-sri-city",
@@ -185,7 +255,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "krea.edu.in",
+      "sourceName": "krea.edu.in",
+      "sourceUrl": "https://krea.edu.in",
+      "source_url": "https://krea.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-010-vignans-vfstr-vadlamudi",
@@ -204,7 +284,18 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0043.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0043.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 80
     },
     {
       "id": "bba-ap-011-maris-stella-vijayawada",
@@ -223,7 +314,13 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-ap-012-dr-l-bullayya-vizag",
@@ -242,7 +339,13 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-ap-013-gvp-degree-vizag",
@@ -261,7 +364,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gvpcdpgc.edu.in",
+      "sourceName": "gvpcdpgc.edu.in",
+      "sourceUrl": "https://www.gvpcdpgc.edu.in",
+      "source_url": "https://www.gvpcdpgc.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-014-aditya-degree-kakinada",
@@ -281,7 +394,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aditya.ac.in",
+      "sourceName": "aditya.ac.in",
+      "sourceUrl": "https://www.aditya.ac.in",
+      "source_url": "https://www.aditya.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-015-aditya-degree-vizag",
@@ -300,7 +423,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aditya.ac.in",
+      "sourceName": "aditya.ac.in",
+      "sourceUrl": "https://www.aditya.ac.in",
+      "source_url": "https://www.aditya.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-016-aditya-degree-rajahmundry",
@@ -319,7 +452,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "aditya.ac.in",
+      "sourceName": "aditya.ac.in",
+      "sourceUrl": "https://www.aditya.ac.in",
+      "source_url": "https://www.aditya.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-017-sv-arts-tirupati",
@@ -338,7 +481,18 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking300.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfBand2025": "201-300"
     },
     {
       "id": "bba-ap-018-kbn-college-vijayawada",
@@ -358,7 +512,13 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-ap-019-sdmsm-vijayawada",
@@ -377,7 +537,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-020-st-anns-vizag",
@@ -396,7 +566,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-021-iiam-vizag",
@@ -415,7 +595,14 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://iiamvizag.com",
+      "sourceName": "iiamvizag.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-ap-022-st-josephs-kurnool",
@@ -434,7 +621,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sjcknl.edu.in",
+      "sourceName": "sjcknl.edu.in",
+      "sourceUrl": "https://sjcknl.edu.in",
+      "source_url": "https://sjcknl.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-023-kvr-gdc-kurnool",
@@ -453,7 +650,13 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-ap-024-dkw-gdc-nellore",
@@ -472,7 +675,13 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-ap-025-hindu-college-guntur",
@@ -491,7 +700,13 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-ap-026-jkc-college-guntur",
@@ -510,7 +725,13 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "bba-ap-027-sgs-arts-tirupati",
@@ -529,7 +750,17 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Autonomous Colleges Directory",
+      "sourceName": "UGC Autonomous Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "source_url": "https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-028-mbu-bba-tirupati",
@@ -549,7 +780,14 @@
       "category": "bba",
       "state": "Andhra Pradesh",
       "stateSlug": "andhra-pradesh",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.mbu.asia",
+      "sourceName": "mbu.asia",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-ap-stg-0016-college-of-management-studies",
@@ -578,9 +816,17 @@
       "code": "bba-ap-stg-0016-college-of-management-studies",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:andhra-pradesh:bba-ap-stg-0016-college-of-management-studies",
-      "slug": "college-of-management-studies-visakhapatnam"
+      "slug": "college-of-management-studies-visakhapatnam",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-stg-0053-lingayas-institute-of-management-and-technol",
@@ -609,9 +855,17 @@
       "code": "bba-ap-stg-0053-lingayas-institute-of-management-and-technol",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:andhra-pradesh:bba-ap-stg-0053-lingayas-institute-of-management-and-technol",
-      "slug": "lingayas-institute-of-management-and-technology-andhra-pradesh"
+      "slug": "lingayas-institute-of-management-and-technology-andhra-pradesh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-stg-0103-sree-vidyanikethan-institute-of-management-a",
@@ -640,9 +894,17 @@
       "code": "bba-ap-stg-0103-sree-vidyanikethan-institute-of-management-a",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:andhra-pradesh:bba-ap-stg-0103-sree-vidyanikethan-institute-of-management-a",
-      "slug": "sree-vidyanikethan-institute-of-management-andhra-pradesh-chittoor"
+      "slug": "sree-vidyanikethan-institute-of-management-andhra-pradesh-chittoor",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-stg-0104-sreenivasa-institute-of-technology-and-manag",
@@ -671,9 +933,17 @@
       "code": "bba-ap-stg-0104-sreenivasa-institute-of-technology-and-manag",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:andhra-pradesh:bba-ap-stg-0104-sreenivasa-institute-of-technology-and-manag",
-      "slug": "sreenivasa-institute-of-technology-and-management-studies-sitams-chittoor"
+      "slug": "sreenivasa-institute-of-technology-and-management-studies-sitams-chittoor",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-ap-stg-0148-vignan-s-institute-of-management-and-technol",
@@ -702,9 +972,17 @@
       "code": "bba-ap-stg-0148-vignan-s-institute-of-management-and-technol",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:andhra-pradesh:bba-ap-stg-0148-vignan-s-institute-of-management-and-technol",
-      "slug": "vignan-s-institute-of-management-and-technology-for-women-anantapur"
+      "slug": "vignan-s-institute-of-management-and-technology-for-women-anantapur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

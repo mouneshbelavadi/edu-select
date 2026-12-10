@@ -32,7 +32,7 @@
       "category": "arts-science-commerce",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://www.nrsgcrohtak.com",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
@@ -47,7 +47,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-02-gc-hisar",
@@ -79,7 +83,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gchisar.edu.in",
+      "sourceName": "gchisar.edu.in",
+      "sourceUrl": "https://www.gchisar.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-03-gc-panchkula",
@@ -108,9 +117,11 @@
       "source_url": "https://www.gcpanchkula.co.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gcpanchkula.co.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "deg-hr-04-dgc-gurugram",
@@ -142,8 +153,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://www.gurugramuniversity.ac.in",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-05-hindu-sonipat",
@@ -173,8 +188,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://hcsnp.edu.in",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-06-rksd-kaithal",
@@ -206,8 +225,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://rksdcollege.ac.in",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-07-ashoka-sonipat",
@@ -234,7 +257,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ashoka.edu.in",
+      "sourceName": "ashoka.edu.in",
+      "sourceUrl": "https://www.ashoka.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0001-a-i-jat-heroe-s-memorial-college",
@@ -263,7 +291,7 @@
       "code": "deg-hr-stg-0001-a-i-jat-heroe-s-memorial-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0001-a-i-jat-heroe-s-memorial-college",
       "slug": "a-i-jat-heroe-s-memorial-college-rohtak",
       "fieldSources": {
@@ -271,7 +299,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0002-adarsh-mahila-mahaviyalaya",
@@ -300,7 +336,7 @@
       "code": "deg-hr-stg-0002-adarsh-mahila-mahaviyalaya",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0002-adarsh-mahila-mahaviyalaya",
       "slug": "adarsh-mahila-mahaviyalaya-bhiwani",
       "fieldSources": {
@@ -308,7 +344,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0003-aggarwal-college",
@@ -337,7 +381,7 @@
       "code": "deg-hr-stg-0003-aggarwal-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0003-aggarwal-college",
       "slug": "aggarwal-college-faridabad",
       "fieldSources": {
@@ -345,7 +389,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0004-ahir-college",
@@ -374,7 +426,7 @@
       "code": "deg-hr-stg-0004-ahir-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0004-ahir-college",
       "slug": "ahir-college-haryana",
       "fieldSources": {
@@ -382,7 +434,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0005-apeejay-sareswati-college-for-girls",
@@ -411,7 +471,7 @@
       "code": "deg-hr-stg-0005-apeejay-sareswati-college-for-girls",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0005-apeejay-sareswati-college-for-girls",
       "slug": "apeejay-sareswati-college-for-girls-bhiwani",
       "fieldSources": {
@@ -419,7 +479,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0006-arya-college",
@@ -448,7 +516,7 @@
       "code": "deg-hr-stg-0006-arya-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0006-arya-college",
       "slug": "arya-college-panipat",
       "fieldSources": {
@@ -456,7 +524,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0007-arya-girls-college",
@@ -485,7 +561,7 @@
       "code": "deg-hr-stg-0007-arya-girls-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0007-arya-girls-college",
       "slug": "arya-girls-college-ambala",
       "fieldSources": {
@@ -493,7 +569,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0008-arya-kanya-mahavidyalya",
@@ -522,7 +606,7 @@
       "code": "deg-hr-stg-0008-arya-kanya-mahavidyalya",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0008-arya-kanya-mahavidyalya",
       "slug": "arya-kanya-mahavidyalya-kurukshetra",
       "fieldSources": {
@@ -530,7 +614,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0009-b-l-jindal-sui-wala-college",
@@ -559,7 +651,7 @@
       "code": "deg-hr-stg-0009-b-l-jindal-sui-wala-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0009-b-l-jindal-sui-wala-college",
       "slug": "b-l-jindal-sui-wala-college-haryana",
       "fieldSources": {
@@ -567,7 +659,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0010-b-p-s-college-of-education",
@@ -596,7 +696,7 @@
       "code": "deg-hr-stg-0010-b-p-s-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0010-b-p-s-college-of-education",
       "slug": "b-p-s-college-of-education-ahmadnagar",
       "fieldSources": {
@@ -604,7 +704,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0011-b-p-s-govt-medical-college-for-women",
@@ -633,7 +741,7 @@
       "code": "deg-hr-stg-0011-b-p-s-govt-medical-college-for-women",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0011-b-p-s-govt-medical-college-for-women",
       "slug": "b-p-s-govt-medical-college-for-women-haryana",
       "fieldSources": {
@@ -641,7 +749,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0012-babu-anant-ram-janta-college",
@@ -670,7 +786,7 @@
       "code": "deg-hr-stg-0012-babu-anant-ram-janta-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0012-babu-anant-ram-janta-college",
       "slug": "babu-anant-ram-janta-college-kaithal",
       "fieldSources": {
@@ -678,7 +794,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0013-baijnath-chaudhary-government-college-for-wo",
@@ -707,7 +831,7 @@
       "code": "deg-hr-stg-0013-baijnath-chaudhary-government-college-for-wo",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0013-baijnath-chaudhary-government-college-for-wo",
       "slug": "baijnath-chaudhary-government-college-for-women-haryana",
       "fieldSources": {
@@ -715,7 +839,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0014-bhagat-phool-singh-memorial-girls-college",
@@ -744,7 +876,7 @@
       "code": "deg-hr-stg-0014-bhagat-phool-singh-memorial-girls-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0014-bhagat-phool-singh-memorial-girls-college",
       "slug": "bhagat-phool-singh-memorial-girls-college-haryana",
       "fieldSources": {
@@ -752,7 +884,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0015-bhagwan-parshu-ram-college",
@@ -781,7 +921,7 @@
       "code": "deg-hr-stg-0015-bhagwan-parshu-ram-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0015-bhagwan-parshu-ram-college",
       "slug": "bhagwan-parshu-ram-college-kurukshetra",
       "fieldSources": {
@@ -789,7 +929,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0016-bhagwan-sri-krishna-college-of-education-for",
@@ -818,7 +966,7 @@
       "code": "deg-hr-stg-0016-bhagwan-sri-krishna-college-of-education-for",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0016-bhagwan-sri-krishna-college-of-education-for",
       "slug": "bhagwan-sri-krishna-college-of-education-for-women-haryana",
       "fieldSources": {
@@ -826,7 +974,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0017-brcm-college-of-engineering-and-technology",
@@ -855,7 +1011,7 @@
       "code": "deg-hr-stg-0017-brcm-college-of-engineering-and-technology",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0017-brcm-college-of-engineering-and-technology",
       "slug": "brcm-college-of-engineering-and-technology-bhiwani",
       "fieldSources": {
@@ -863,7 +1019,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0018-c-m-k-national-girls-college",
@@ -892,7 +1056,7 @@
       "code": "deg-hr-stg-0018-c-m-k-national-girls-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0018-c-m-k-national-girls-college",
       "slug": "c-m-k-national-girls-college-haryana",
       "fieldSources": {
@@ -900,7 +1064,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0019-c-r-arya-college",
@@ -929,7 +1101,7 @@
       "code": "deg-hr-stg-0019-c-r-arya-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0019-c-r-arya-college",
       "slug": "c-r-arya-college-haryana",
       "fieldSources": {
@@ -937,7 +1109,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0020-c-r-kisan-college",
@@ -966,7 +1146,7 @@
       "code": "deg-hr-stg-0020-c-r-kisan-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0020-c-r-kisan-college",
       "slug": "c-r-kisan-college-haryana",
       "fieldSources": {
@@ -974,7 +1154,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0021-ch-bansi-lal-government-college-for-women",
@@ -1003,7 +1191,7 @@
       "code": "deg-hr-stg-0021-ch-bansi-lal-government-college-for-women",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0021-ch-bansi-lal-government-college-for-women",
       "slug": "ch-bansi-lal-government-college-for-women-bhiwani",
       "fieldSources": {
@@ -1011,7 +1199,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0022-ch-bansi-lal-govt-college",
@@ -1040,7 +1236,7 @@
       "code": "deg-hr-stg-0022-ch-bansi-lal-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0022-ch-bansi-lal-govt-college",
       "slug": "ch-bansi-lal-govt-college-haryana",
       "fieldSources": {
@@ -1048,7 +1244,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0023-ch-devi-lal-memorial-engg-college",
@@ -1077,7 +1281,7 @@
       "code": "deg-hr-stg-0023-ch-devi-lal-memorial-engg-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0023-ch-devi-lal-memorial-engg-college",
       "slug": "ch-devi-lal-memorial-engg-college-haryana",
       "fieldSources": {
@@ -1085,7 +1289,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0024-ch-devi-lal-memorial-girls-college",
@@ -1114,7 +1326,7 @@
       "code": "deg-hr-stg-0024-ch-devi-lal-memorial-girls-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0024-ch-devi-lal-memorial-girls-college",
       "slug": "ch-devi-lal-memorial-girls-college-panipat",
       "fieldSources": {
@@ -1122,7 +1334,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0025-ch-ishwar-singh-kanya-mahavidyalaya",
@@ -1151,7 +1371,7 @@
       "code": "deg-hr-stg-0025-ch-ishwar-singh-kanya-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0025-ch-ishwar-singh-kanya-mahavidyalaya",
       "slug": "ch-ishwar-singh-kanya-mahavidyalaya-haryana",
       "fieldSources": {
@@ -1159,7 +1379,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0026-chajju-ram-college-of-education",
@@ -1188,7 +1416,7 @@
       "code": "deg-hr-stg-0026-chajju-ram-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0026-chajju-ram-college-of-education",
       "slug": "chajju-ram-college-of-education-haryana",
       "fieldSources": {
@@ -1196,7 +1424,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0027-chhaju-ram-memorial-jat-college",
@@ -1225,7 +1461,7 @@
       "code": "deg-hr-stg-0027-chhaju-ram-memorial-jat-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0027-chhaju-ram-memorial-jat-college",
       "slug": "chhaju-ram-memorial-jat-college-haryana",
       "fieldSources": {
@@ -1233,7 +1469,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0028-chotu-ram-college-of-education",
@@ -1262,7 +1506,7 @@
       "code": "deg-hr-stg-0028-chotu-ram-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0028-chotu-ram-college-of-education",
       "slug": "chotu-ram-college-of-education-haryana",
       "fieldSources": {
@@ -1270,7 +1514,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0029-college-of-basic-sciences-and-humanities",
@@ -1299,7 +1551,7 @@
       "code": "deg-hr-stg-0029-college-of-basic-sciences-and-humanities",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0029-college-of-basic-sciences-and-humanities",
       "slug": "college-of-basic-sciences-and-humanities-hisar",
       "fieldSources": {
@@ -1307,7 +1559,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0030-d-a-v-centenary-college",
@@ -1336,7 +1596,7 @@
       "code": "deg-hr-stg-0030-d-a-v-centenary-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0030-d-a-v-centenary-college",
       "slug": "d-a-v-centenary-college-haryana",
       "fieldSources": {
@@ -1344,7 +1604,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0031-d-a-v-college",
@@ -1373,7 +1641,7 @@
       "code": "deg-hr-stg-0031-d-a-v-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0031-d-a-v-college",
       "slug": "d-a-v-college-haryana",
       "fieldSources": {
@@ -1381,7 +1649,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0032-d-a-v-college-for-girls",
@@ -1410,7 +1686,7 @@
       "code": "deg-hr-stg-0032-d-a-v-college-for-girls",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0032-d-a-v-college-for-girls",
       "slug": "d-a-v-college-for-girls-haryana",
       "fieldSources": {
@@ -1418,7 +1694,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0033-d-a-v-girls-college",
@@ -1447,7 +1731,7 @@
       "code": "deg-hr-stg-0033-d-a-v-girls-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0033-d-a-v-girls-college",
       "slug": "d-a-v-girls-college-haryana",
       "fieldSources": {
@@ -1455,7 +1739,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0034-d-p-g-degree-college",
@@ -1484,7 +1776,7 @@
       "code": "deg-hr-stg-0034-d-p-g-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0034-d-p-g-degree-college",
       "slug": "d-p-g-degree-college-haryana",
       "fieldSources": {
@@ -1492,7 +1784,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0035-daya-nand-college",
@@ -1521,7 +1821,7 @@
       "code": "deg-hr-stg-0035-daya-nand-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0035-daya-nand-college",
       "slug": "daya-nand-college-haryana",
       "fieldSources": {
@@ -1529,7 +1829,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0036-dayanand-mahila-mahavidyalaya",
@@ -1558,7 +1866,7 @@
       "code": "deg-hr-stg-0036-dayanand-mahila-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0036-dayanand-mahila-mahavidyalaya",
       "slug": "dayanand-mahila-mahavidyalaya-haryana",
       "fieldSources": {
@@ -1566,7 +1874,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0037-desh-bandhu-gupta-government-college",
@@ -1595,7 +1911,7 @@
       "code": "deg-hr-stg-0037-desh-bandhu-gupta-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0037-desh-bandhu-gupta-government-college",
       "slug": "desh-bandhu-gupta-government-college-panipat",
       "fieldSources": {
@@ -1603,7 +1919,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0038-dev-samaj-college-for-girls",
@@ -1632,7 +1956,7 @@
       "code": "deg-hr-stg-0038-dev-samaj-college-for-girls",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0038-dev-samaj-college-for-girls",
       "slug": "dev-samaj-college-for-girls-haryana",
       "fieldSources": {
@@ -1640,7 +1964,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0039-dr-b-r-ambedkar-government-college",
@@ -1669,7 +2001,7 @@
       "code": "deg-hr-stg-0039-dr-b-r-ambedkar-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0039-dr-b-r-ambedkar-government-college",
       "slug": "dr-b-r-ambedkar-government-college-kaithal",
       "fieldSources": {
@@ -1677,7 +2009,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0040-dr-ganesh-dass-d-a-v-college-of-education-fo",
@@ -1706,7 +2046,7 @@
       "code": "deg-hr-stg-0040-dr-ganesh-dass-d-a-v-college-of-education-fo",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0040-dr-ganesh-dass-d-a-v-college-of-education-fo",
       "slug": "dr-ganesh-dass-d-a-v-college-of-education-for-women-haryana",
       "fieldSources": {
@@ -1714,7 +2054,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0041-dronacharya-college-of-engineering",
@@ -1743,7 +2091,7 @@
       "code": "deg-hr-stg-0041-dronacharya-college-of-engineering",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0041-dronacharya-college-of-engineering",
       "slug": "dronacharya-college-of-engineering-haryana",
       "fieldSources": {
@@ -1751,7 +2099,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0043-dyal-singh-college",
@@ -1780,7 +2136,7 @@
       "code": "deg-hr-stg-0043-dyal-singh-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0043-dyal-singh-college",
       "slug": "dyal-singh-college-karnal",
       "fieldSources": {
@@ -1788,7 +2144,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0044-fateh-chand-college-for-women",
@@ -1817,7 +2181,7 @@
       "code": "deg-hr-stg-0044-fateh-chand-college-for-women",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0044-fateh-chand-college-for-women",
       "slug": "fateh-chand-college-for-women-haryana",
       "fieldSources": {
@@ -1825,7 +2189,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0045-feroze-gandhi-memorial-govt-college",
@@ -1854,7 +2226,7 @@
       "code": "deg-hr-stg-0045-feroze-gandhi-memorial-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0045-feroze-gandhi-memorial-govt-college",
       "slug": "feroze-gandhi-memorial-govt-college-haryana",
       "fieldSources": {
@@ -1862,7 +2234,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0046-first-lady-teacher-mata-savitri-bai-phoole-g",
@@ -1891,7 +2271,7 @@
       "code": "deg-hr-stg-0046-first-lady-teacher-mata-savitri-bai-phoole-g",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0046-first-lady-teacher-mata-savitri-bai-phoole-g",
       "slug": "first-lady-teacher-mata-savitri-bai-phoole-government-girls-college-rewari",
       "fieldSources": {
@@ -1899,7 +2279,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0047-g-d-c-memorial-college",
@@ -1928,7 +2316,7 @@
       "code": "deg-hr-stg-0047-g-d-c-memorial-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0047-g-d-c-memorial-college",
       "slug": "g-d-c-memorial-college-bhiwani",
       "fieldSources": {
@@ -1936,7 +2324,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0048-g-g-d-s-d-college",
@@ -1965,7 +2361,7 @@
       "code": "deg-hr-stg-0048-g-g-d-s-d-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0048-g-g-d-s-d-college",
       "slug": "g-g-d-s-d-college-haryana",
       "fieldSources": {
@@ -1973,7 +2369,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0049-gandhi-adarsh-college",
@@ -2002,7 +2406,7 @@
       "code": "deg-hr-stg-0049-gandhi-adarsh-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0049-gandhi-adarsh-college",
       "slug": "gandhi-adarsh-college-haryana",
       "fieldSources": {
@@ -2010,7 +2414,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0050-gandhi-memorial-national-college",
@@ -2039,7 +2451,7 @@
       "code": "deg-hr-stg-0050-gandhi-memorial-national-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0050-gandhi-memorial-national-college",
       "slug": "gandhi-memorial-national-college-haryana",
       "fieldSources": {
@@ -2047,7 +2459,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0051-ganga-institute-of-architecture-and-town-pla",
@@ -2076,7 +2496,7 @@
       "code": "deg-hr-stg-0051-ganga-institute-of-architecture-and-town-pla",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0051-ganga-institute-of-architecture-and-town-pla",
       "slug": "ganga-institute-of-architecture-and-town-planning-jhajjar",
       "fieldSources": {
@@ -2084,7 +2504,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0052-ganga-institute-of-education",
@@ -2113,7 +2541,7 @@
       "code": "deg-hr-stg-0052-ganga-institute-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0052-ganga-institute-of-education",
       "slug": "ganga-institute-of-education-jhajjar",
       "fieldSources": {
@@ -2121,7 +2549,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0053-ganga-institute-of-technology-and-management",
@@ -2150,7 +2586,7 @@
       "code": "deg-hr-stg-0053-ganga-institute-of-technology-and-management",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0053-ganga-institute-of-technology-and-management",
       "slug": "ganga-institute-of-technology-and-management-jhajjar",
       "fieldSources": {
@@ -2158,7 +2594,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0054-gaur-brahman-college-of-education",
@@ -2187,7 +2631,7 @@
       "code": "deg-hr-stg-0054-gaur-brahman-college-of-education",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0054-gaur-brahman-college-of-education",
       "slug": "gaur-brahman-college-of-education-haryana",
       "fieldSources": {
@@ -2195,7 +2639,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0055-gaur-brahman-degree-college",
@@ -2224,7 +2676,7 @@
       "code": "deg-hr-stg-0055-gaur-brahman-degree-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0055-gaur-brahman-degree-college",
       "slug": "gaur-brahman-degree-college-haryana",
       "fieldSources": {
@@ -2232,7 +2684,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0056-gita-vidya-mandir-girls-college",
@@ -2261,7 +2721,7 @@
       "code": "deg-hr-stg-0056-gita-vidya-mandir-girls-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0056-gita-vidya-mandir-girls-college",
       "slug": "gita-vidya-mandir-girls-college-haryana",
       "fieldSources": {
@@ -2269,7 +2729,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0058-government-college-for-girls",
@@ -2298,7 +2766,7 @@
       "code": "deg-hr-stg-0058-government-college-for-girls",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0058-government-college-for-girls",
       "slug": "government-college-for-girls-haryana",
       "fieldSources": {
@@ -2306,7 +2774,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0059-government-college-for-women",
@@ -2335,7 +2811,7 @@
       "code": "deg-hr-stg-0059-government-college-for-women",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0059-government-college-for-women",
       "slug": "government-college-for-women-rewari",
       "fieldSources": {
@@ -2343,7 +2819,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0061-government-post-graduate-college-for-women",
@@ -2372,7 +2856,7 @@
       "code": "deg-hr-stg-0061-government-post-graduate-college-for-women",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0061-government-post-graduate-college-for-women",
       "slug": "government-post-graduate-college-for-women-haryana",
       "fieldSources": {
@@ -2380,7 +2864,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0062-government-postgraduate-college",
@@ -2409,7 +2901,7 @@
       "code": "deg-hr-stg-0062-government-postgraduate-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0062-government-postgraduate-college",
       "slug": "government-postgraduate-college-haryana",
       "fieldSources": {
@@ -2417,7 +2909,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0066-govt-college-of-education",
@@ -2446,7 +2946,7 @@
       "code": "deg-hr-stg-0066-govt-college-of-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0066-govt-college-of-education",
       "slug": "govt-college-of-education-haryana",
       "fieldSources": {
@@ -2454,7 +2954,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0068-govt-national-college",
@@ -2483,7 +2991,7 @@
       "code": "deg-hr-stg-0068-govt-national-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0068-govt-national-college",
       "slug": "govt-national-college-haryana",
       "fieldSources": {
@@ -2491,7 +2999,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0069-guru-gobind-singh-college-of-pharmacy",
@@ -2520,7 +3036,7 @@
       "code": "deg-hr-stg-0069-guru-gobind-singh-college-of-pharmacy",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0069-guru-gobind-singh-college-of-pharmacy",
       "slug": "guru-gobind-singh-college-of-pharmacy-haryana",
       "fieldSources": {
@@ -2528,7 +3044,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0070-guru-nanak-girls-college",
@@ -2557,7 +3081,7 @@
       "code": "deg-hr-stg-0070-guru-nanak-girls-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0070-guru-nanak-girls-college",
       "slug": "guru-nanak-girls-college-haryana",
       "fieldSources": {
@@ -2565,7 +3089,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0071-guru-nanak-khalsa-college",
@@ -2594,7 +3126,7 @@
       "code": "deg-hr-stg-0071-guru-nanak-khalsa-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0071-guru-nanak-khalsa-college",
       "slug": "guru-nanak-khalsa-college-haryana",
       "fieldSources": {
@@ -2602,7 +3134,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0072-gurugram-global-college-of-pharmacy",
@@ -2631,7 +3171,7 @@
       "code": "deg-hr-stg-0072-gurugram-global-college-of-pharmacy",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0072-gurugram-global-college-of-pharmacy",
       "slug": "gurugram-global-college-of-pharmacy-hisar",
       "fieldSources": {
@@ -2639,7 +3179,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0073-h-l-g-govt-college",
@@ -2668,7 +3216,7 @@
       "code": "deg-hr-stg-0073-h-l-g-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0073-h-l-g-govt-college",
       "slug": "h-l-g-govt-college-haryana",
       "fieldSources": {
@@ -2676,7 +3224,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0075-hindu-college-of-education",
@@ -2705,7 +3261,7 @@
       "code": "deg-hr-stg-0075-hindu-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0075-hindu-college-of-education",
       "slug": "hindu-college-of-education-haryana",
       "fieldSources": {
@@ -2713,7 +3269,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0078-hindu-kanya-mahavidyalaya",
@@ -2742,7 +3306,7 @@
       "code": "deg-hr-stg-0078-hindu-kanya-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0078-hindu-kanya-mahavidyalaya",
       "slug": "hindu-kanya-mahavidyalaya-haryana",
       "fieldSources": {
@@ -2750,7 +3314,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0079-i-b-college",
@@ -2779,7 +3351,7 @@
       "code": "deg-hr-stg-0079-i-b-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0079-i-b-college",
       "slug": "i-b-college-haryana",
       "fieldSources": {
@@ -2787,7 +3359,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0081-i-g-mahila-mahavidyalaya",
@@ -2816,7 +3396,7 @@
       "code": "deg-hr-stg-0081-i-g-mahila-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0081-i-g-mahila-mahavidyalaya",
       "slug": "i-g-mahila-mahavidyalaya-haryana",
       "fieldSources": {
@@ -2824,7 +3404,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0082-i-g-national-college",
@@ -2853,7 +3441,7 @@
       "code": "deg-hr-stg-0082-i-g-national-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0082-i-g-national-college",
       "slug": "i-g-national-college-haryana",
       "fieldSources": {
@@ -2861,7 +3449,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0083-indian-school-of-hospitality",
@@ -2890,7 +3486,7 @@
       "code": "deg-hr-stg-0083-indian-school-of-hospitality",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0083-indian-school-of-hospitality",
       "slug": "indian-school-of-hospitality-haryana",
       "fieldSources": {
@@ -2898,7 +3494,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0084-jan-nayak-ch-devi-lal-college-of-education",
@@ -2927,7 +3531,7 @@
       "code": "deg-hr-stg-0084-jan-nayak-ch-devi-lal-college-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0084-jan-nayak-ch-devi-lal-college-of-education",
       "slug": "jan-nayak-ch-devi-lal-college-of-education-sirsa",
       "fieldSources": {
@@ -2935,7 +3539,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0085-jan-nayak-ch-devi-lal-dental-college",
@@ -2964,7 +3576,7 @@
       "code": "deg-hr-stg-0085-jan-nayak-ch-devi-lal-dental-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0085-jan-nayak-ch-devi-lal-dental-college",
       "slug": "jan-nayak-ch-devi-lal-dental-college-sirsa",
       "fieldSources": {
@@ -2972,7 +3584,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0086-jan-nayak-ch-devi-lal-institute-of-business-",
@@ -3001,7 +3621,7 @@
       "code": "deg-hr-stg-0086-jan-nayak-ch-devi-lal-institute-of-business-",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0086-jan-nayak-ch-devi-lal-institute-of-business-",
       "slug": "arts-science-commerce-hr-jan-nayak-ch-devi-lal-institute-of-business-management-sirsa",
       "fieldSources": {
@@ -3009,7 +3629,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0087-jan-nayak-ch-devi-lal-memorial-college",
@@ -3038,7 +3666,7 @@
       "code": "deg-hr-stg-0087-jan-nayak-ch-devi-lal-memorial-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0087-jan-nayak-ch-devi-lal-memorial-college",
       "slug": "jan-nayak-ch-devi-lal-memorial-college-sirsa",
       "fieldSources": {
@@ -3046,7 +3674,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0088-jan-nayak-ch-devi-lal-memorial-college-of-en",
@@ -3075,7 +3711,7 @@
       "code": "deg-hr-stg-0088-jan-nayak-ch-devi-lal-memorial-college-of-en",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0088-jan-nayak-ch-devi-lal-memorial-college-of-en",
       "slug": "jan-nayak-ch-devi-lal-memorial-college-of-engineering-sirsa",
       "fieldSources": {
@@ -3083,7 +3719,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0089-jan-nayak-ch-devi-lal-memorial-college-of-ph",
@@ -3112,7 +3756,7 @@
       "code": "deg-hr-stg-0089-jan-nayak-ch-devi-lal-memorial-college-of-ph",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0089-jan-nayak-ch-devi-lal-memorial-college-of-ph",
       "slug": "jan-nayak-ch-devi-lal-memorial-college-of-pharmacy-sirsa",
       "fieldSources": {
@@ -3120,7 +3764,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0090-janta-vidya-mandir-ganpat-rai-rasiwasia-coll",
@@ -3149,7 +3801,7 @@
       "code": "deg-hr-stg-0090-janta-vidya-mandir-ganpat-rai-rasiwasia-coll",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0090-janta-vidya-mandir-ganpat-rai-rasiwasia-coll",
       "slug": "janta-vidya-mandir-ganpat-rai-rasiwasia-college-bhiwani",
       "fieldSources": {
@@ -3157,7 +3809,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0091-k-l-mehta-dayanand-college-for-women",
@@ -3186,7 +3846,7 @@
       "code": "deg-hr-stg-0091-k-l-mehta-dayanand-college-for-women",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0091-k-l-mehta-dayanand-college-for-women",
       "slug": "k-l-mehta-dayanand-college-for-women-haryana",
       "fieldSources": {
@@ -3194,7 +3854,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0092-k-m-college-of-education",
@@ -3223,7 +3891,7 @@
       "code": "deg-hr-stg-0092-k-m-college-of-education",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0092-k-m-college-of-education",
       "slug": "k-m-college-of-education-bhiwani",
       "fieldSources": {
@@ -3231,7 +3899,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0093-k-m-govt-college",
@@ -3260,7 +3936,7 @@
       "code": "deg-hr-stg-0093-k-m-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0093-k-m-govt-college",
       "slug": "k-m-govt-college-haryana",
       "fieldSources": {
@@ -3268,7 +3944,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0094-kanya-mahavidyalaya",
@@ -3297,7 +3981,7 @@
       "code": "deg-hr-stg-0094-kanya-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0094-kanya-mahavidyalaya",
       "slug": "kanya-mahavidyalaya-haryana",
       "fieldSources": {
@@ -3305,7 +3989,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0095-kiit-college-of-engineering",
@@ -3334,7 +4026,7 @@
       "code": "deg-hr-stg-0095-kiit-college-of-engineering",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0095-kiit-college-of-engineering",
       "slug": "kiit-college-of-engineering-haryana",
       "fieldSources": {
@@ -3342,7 +4034,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0096-kirorimal-college-of-education",
@@ -3371,7 +4071,7 @@
       "code": "deg-hr-stg-0096-kirorimal-college-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0096-kirorimal-college-of-education",
       "slug": "kirorimal-college-of-education-sonipat",
       "fieldSources": {
@@ -3379,7 +4079,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0097-kishanlal-public-college",
@@ -3408,7 +4116,7 @@
       "code": "deg-hr-stg-0097-kishanlal-public-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0097-kishanlal-public-college",
       "slug": "kishanlal-public-college-haryana",
       "fieldSources": {
@@ -3416,7 +4124,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0098-kumari-vidyavati-anand-dav-college-for-women",
@@ -3445,7 +4161,7 @@
       "code": "deg-hr-stg-0098-kumari-vidyavati-anand-dav-college-for-women",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0098-kumari-vidyavati-anand-dav-college-for-women",
       "slug": "kumari-vidyavati-anand-dav-college-for-women-karnal",
       "fieldSources": {
@@ -3453,7 +4169,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0099-m-d-s-d-girls-college",
@@ -3482,7 +4206,7 @@
       "code": "deg-hr-stg-0099-m-d-s-d-girls-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0099-m-d-s-d-girls-college",
       "slug": "m-d-s-d-girls-college-haryana",
       "fieldSources": {
@@ -3490,7 +4214,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0100-m-l-r-s-college-of-education",
@@ -3519,7 +4251,7 @@
       "code": "deg-hr-stg-0100-m-l-r-s-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0100-m-l-r-s-college-of-education",
       "slug": "m-l-r-s-college-of-education-haryana",
       "fieldSources": {
@@ -3527,7 +4259,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0101-maharahi-kishori-memorial-kanya-mahavidyalay",
@@ -3556,7 +4296,7 @@
       "code": "deg-hr-stg-0101-maharahi-kishori-memorial-kanya-mahavidyalay",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0101-maharahi-kishori-memorial-kanya-mahavidyalay",
       "slug": "maharahi-kishori-memorial-kanya-mahavidyalaya-haryana",
       "fieldSources": {
@@ -3564,7 +4304,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0102-maharaja-agarsen-mahavidyalaya",
@@ -3593,7 +4341,7 @@
       "code": "deg-hr-stg-0102-maharaja-agarsen-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0102-maharaja-agarsen-mahavidyalaya",
       "slug": "maharaja-agarsen-mahavidyalaya-haryana",
       "fieldSources": {
@@ -3601,7 +4349,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0103-maharaja-agrasen-college-for-women",
@@ -3630,7 +4386,7 @@
       "code": "deg-hr-stg-0103-maharaja-agrasen-college-for-women",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0103-maharaja-agrasen-college-for-women",
       "slug": "maharaja-agrasen-college-for-women-haryana",
       "fieldSources": {
@@ -3638,7 +4394,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0104-maharaja-neempal-singh-government-college",
@@ -3667,7 +4431,7 @@
       "code": "deg-hr-stg-0104-maharaja-neempal-singh-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0104-maharaja-neempal-singh-government-college",
       "slug": "maharaja-neempal-singh-government-college-bhiwani",
       "fieldSources": {
@@ -3675,7 +4439,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0105-maharana-pratap-college-for-girls",
@@ -3704,7 +4476,7 @@
       "code": "deg-hr-stg-0105-maharana-pratap-college-for-girls",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0105-maharana-pratap-college-for-girls",
       "slug": "maharana-pratap-college-for-girls-haryana",
       "fieldSources": {
@@ -3712,7 +4484,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0106-maharana-pratap-national-college",
@@ -3741,7 +4521,7 @@
       "code": "deg-hr-stg-0106-maharana-pratap-national-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0106-maharana-pratap-national-college",
       "slug": "maharana-pratap-national-college-haryana",
       "fieldSources": {
@@ -3749,7 +4529,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0107-maharani-kishori-jat-kanya-college",
@@ -3778,7 +4566,7 @@
       "code": "deg-hr-stg-0107-maharani-kishori-jat-kanya-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0107-maharani-kishori-jat-kanya-college",
       "slug": "maharani-kishori-jat-kanya-college-haryana",
       "fieldSources": {
@@ -3786,7 +4574,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0108-manav-institute-of-pharmacy",
@@ -3815,7 +4611,7 @@
       "code": "deg-hr-stg-0108-manav-institute-of-pharmacy",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0108-manav-institute-of-pharmacy",
       "slug": "manav-institute-of-pharmacy-hisar",
       "fieldSources": {
@@ -3823,7 +4619,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0109-manohar-memorial-college",
@@ -3852,7 +4656,7 @@
       "code": "deg-hr-stg-0109-manohar-memorial-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0109-manohar-memorial-college",
       "slug": "manohar-memorial-college-haryana",
       "fieldSources": {
@@ -3860,7 +4664,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0110-markanda-national-college",
@@ -3889,7 +4701,7 @@
       "code": "deg-hr-stg-0110-markanda-national-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0110-markanda-national-college",
       "slug": "markanda-national-college-haryana",
       "fieldSources": {
@@ -3897,7 +4709,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0111-mata-harki-devi-college-for-women",
@@ -3926,7 +4746,7 @@
       "code": "deg-hr-stg-0111-mata-harki-devi-college-for-women",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0111-mata-harki-devi-college-for-women",
       "slug": "mata-harki-devi-college-for-women-haryana",
       "fieldSources": {
@@ -3934,7 +4754,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0112-mata-sundri-khalsa-girls-college",
@@ -3963,7 +4791,7 @@
       "code": "deg-hr-stg-0112-mata-sundri-khalsa-girls-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0112-mata-sundri-khalsa-girls-college",
       "slug": "mata-sundri-khalsa-girls-college-karnal",
       "fieldSources": {
@@ -3971,7 +4799,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0113-mohta-centre-for-management-studies",
@@ -4000,7 +4836,7 @@
       "code": "deg-hr-stg-0113-mohta-centre-for-management-studies",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0113-mohta-centre-for-management-studies",
       "slug": "arts-science-commerce-hr-mohta-centre-for-management-studies-haryana",
       "fieldSources": {
@@ -4008,7 +4844,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0114-mukand-lal-national-college",
@@ -4037,7 +4881,7 @@
       "code": "deg-hr-stg-0114-mukand-lal-national-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0114-mukand-lal-national-college",
       "slug": "mukand-lal-national-college-yamunanagar",
       "fieldSources": {
@@ -4045,7 +4889,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0115-mukandlal-national-college",
@@ -4074,7 +4926,7 @@
       "code": "deg-hr-stg-0115-mukandlal-national-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0115-mukandlal-national-college",
       "slug": "mukandlal-national-college-haryana",
       "fieldSources": {
@@ -4082,7 +4934,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0116-mukhtiar-singh-memorial-degree-college",
@@ -4111,7 +4971,7 @@
       "code": "deg-hr-stg-0116-mukhtiar-singh-memorial-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0116-mukhtiar-singh-memorial-degree-college",
       "slug": "mukhtiar-singh-memorial-degree-college-fatehabad",
       "fieldSources": {
@@ -4119,7 +4979,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0117-n-b-g-s-m-college",
@@ -4148,7 +5016,7 @@
       "code": "deg-hr-stg-0117-n-b-g-s-m-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0117-n-b-g-s-m-college",
       "slug": "n-b-g-s-m-college-haryana",
       "fieldSources": {
@@ -4156,7 +5024,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0118-n-c-college-of-engineering",
@@ -4185,7 +5061,7 @@
       "code": "deg-hr-stg-0118-n-c-college-of-engineering",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0118-n-c-college-of-engineering",
       "slug": "n-c-college-of-engineering-haryana",
       "fieldSources": {
@@ -4193,7 +5069,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0119-national-college-of-education",
@@ -4222,7 +5106,7 @@
       "code": "deg-hr-stg-0119-national-college-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0119-national-college-of-education",
       "slug": "national-college-of-education-sirsa",
       "fieldSources": {
@@ -4230,7 +5114,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0120-p-d-memorial-college-of-engineering",
@@ -4259,7 +5151,7 @@
       "code": "deg-hr-stg-0120-p-d-memorial-college-of-engineering",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0120-p-d-memorial-college-of-engineering",
       "slug": "p-d-memorial-college-of-engineering-haryana",
       "fieldSources": {
@@ -4267,7 +5159,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0121-pandit-bhagwat-dayal-sharma-p-g-institute-of",
@@ -4296,7 +5196,7 @@
       "code": "deg-hr-stg-0121-pandit-bhagwat-dayal-sharma-p-g-institute-of",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0121-pandit-bhagwat-dayal-sharma-p-g-institute-of",
       "slug": "pandit-bhagwat-dayal-sharma-p-g-institute-of-medical-sciences-haryana",
       "fieldSources": {
@@ -4304,7 +5204,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0123-panipat-institute-of-engineering-and-technol",
@@ -4333,7 +5241,7 @@
       "code": "deg-hr-stg-0123-panipat-institute-of-engineering-and-technol",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0123-panipat-institute-of-engineering-and-technol",
       "slug": "panipat-institute-of-engineering-and-technology-panipat",
       "fieldSources": {
@@ -4341,7 +5249,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0125-post-graduate-institute-of-dental-sciences",
@@ -4370,7 +5286,7 @@
       "code": "deg-hr-stg-0125-post-graduate-institute-of-dental-sciences",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0125-post-graduate-institute-of-dental-sciences",
       "slug": "post-graduate-institute-of-dental-sciences-rohtak",
       "fieldSources": {
@@ -4378,7 +5294,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0126-prannath-parnami-institute-of-management-and",
@@ -4407,7 +5331,7 @@
       "code": "deg-hr-stg-0126-prannath-parnami-institute-of-management-and",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0126-prannath-parnami-institute-of-management-and",
       "slug": "arts-science-commerce-hr-prannath-parnami-institute-of-management-and-technology-hisar",
       "fieldSources": {
@@ -4415,7 +5339,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0127-priyadarshini-indira-gandhi-govt-college-for",
@@ -4444,7 +5376,7 @@
       "code": "deg-hr-stg-0127-priyadarshini-indira-gandhi-govt-college-for",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0127-priyadarshini-indira-gandhi-govt-college-for",
       "slug": "priyadarshini-indira-gandhi-govt-college-for-women-haryana",
       "fieldSources": {
@@ -4452,7 +5384,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0128-pt-chiranji-lal-sharma-govt-college",
@@ -4481,7 +5421,7 @@
       "code": "deg-hr-stg-0128-pt-chiranji-lal-sharma-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0128-pt-chiranji-lal-sharma-govt-college",
       "slug": "pt-chiranji-lal-sharma-govt-college-haryana",
       "fieldSources": {
@@ -4489,7 +5429,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0129-puran-murti-campus",
@@ -4518,7 +5466,7 @@
       "code": "deg-hr-stg-0129-puran-murti-campus",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0129-puran-murti-campus",
       "slug": "puran-murti-campus-sonipat",
       "fieldSources": {
@@ -4526,7 +5474,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0130-r-d-s-public-girls-college",
@@ -4555,7 +5511,7 @@
       "code": "deg-hr-stg-0130-r-d-s-public-girls-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0130-r-d-s-public-girls-college",
       "slug": "r-d-s-public-girls-college-haryana",
       "fieldSources": {
@@ -4563,7 +5519,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0132-rajiv-gandhi-government-college",
@@ -4592,7 +5556,7 @@
       "code": "deg-hr-stg-0132-rajiv-gandhi-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0132-rajiv-gandhi-government-college",
       "slug": "rajiv-gandhi-government-college-ambala",
       "fieldSources": {
@@ -4600,7 +5564,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0133-rajiv-gandhi-government-college-for-women",
@@ -4629,7 +5601,7 @@
       "code": "deg-hr-stg-0133-rajiv-gandhi-government-college-for-women",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0133-rajiv-gandhi-government-college-for-women",
       "slug": "rajiv-gandhi-government-college-for-women-bhiwani",
       "fieldSources": {
@@ -4637,7 +5609,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0134-rao-abhay-singh-college-of-education",
@@ -4666,7 +5646,7 @@
       "code": "deg-hr-stg-0134-rao-abhay-singh-college-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0134-rao-abhay-singh-college-of-education",
       "slug": "rao-abhay-singh-college-of-education-haryana",
       "fieldSources": {
@@ -4674,7 +5654,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0135-rao-birender-singh-college-of-education",
@@ -4703,7 +5691,7 @@
       "code": "deg-hr-stg-0135-rao-birender-singh-college-of-education",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0135-rao-birender-singh-college-of-education",
       "slug": "rao-birender-singh-college-of-education-haryana",
       "fieldSources": {
@@ -4711,7 +5699,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0136-rao-lal-singh-college-of-education",
@@ -4740,7 +5736,7 @@
       "code": "deg-hr-stg-0136-rao-lal-singh-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0136-rao-lal-singh-college-of-education",
       "slug": "rao-lal-singh-college-of-education-haryana",
       "fieldSources": {
@@ -4748,7 +5744,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0137-rao-pahlad-singh-degree-college",
@@ -4777,7 +5781,7 @@
       "code": "deg-hr-stg-0137-rao-pahlad-singh-degree-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0137-rao-pahlad-singh-degree-college",
       "slug": "rao-pahlad-singh-degree-college-haryana",
       "fieldSources": {
@@ -4785,7 +5789,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0138-rattan-institute-of-technology-and-managemen",
@@ -4814,7 +5826,7 @@
       "code": "deg-hr-stg-0138-rattan-institute-of-technology-and-managemen",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0138-rattan-institute-of-technology-and-managemen",
       "slug": "rattan-institute-of-technology-and-management-haryana",
       "fieldSources": {
@@ -4822,7 +5834,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0139-rural-college-of-education",
@@ -4851,7 +5871,7 @@
       "code": "deg-hr-stg-0139-rural-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0139-rural-college-of-education",
       "slug": "rural-college-of-education-haryana",
       "fieldSources": {
@@ -4859,7 +5879,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0140-s-a-jain-college",
@@ -4888,7 +5916,7 @@
       "code": "deg-hr-stg-0140-s-a-jain-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0140-s-a-jain-college",
       "slug": "s-a-jain-college-haryana",
       "fieldSources": {
@@ -4896,7 +5924,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0142-s-d-mahila-mahavidyalaya",
@@ -4925,7 +5961,7 @@
       "code": "deg-hr-stg-0142-s-d-mahila-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0142-s-d-mahila-mahavidyalaya",
       "slug": "s-d-mahila-mahavidyalaya-haryana",
       "fieldSources": {
@@ -4933,7 +5969,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0143-s-k-govt-college",
@@ -4962,7 +6006,7 @@
       "code": "deg-hr-stg-0143-s-k-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0143-s-k-govt-college",
       "slug": "s-k-govt-college-haryana",
       "fieldSources": {
@@ -4970,7 +6014,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0144-s-m-r-j-government-college",
@@ -4999,7 +6051,7 @@
       "code": "deg-hr-stg-0144-s-m-r-j-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0144-s-m-r-j-government-college",
       "slug": "s-m-r-j-government-college-bhiwani",
       "fieldSources": {
@@ -5007,7 +6059,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0145-s-p-s-janta-college",
@@ -5036,7 +6096,7 @@
       "code": "deg-hr-stg-0145-s-p-s-janta-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0145-s-p-s-janta-college",
       "slug": "s-p-s-janta-college-yamunanagar",
       "fieldSources": {
@@ -5044,7 +6104,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0146-sakshi-malik-government-college-for-girls",
@@ -5073,7 +6141,7 @@
       "code": "deg-hr-stg-0146-sakshi-malik-government-college-for-girls",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0146-sakshi-malik-government-college-for-girls",
       "slug": "sakshi-malik-government-college-for-girls-rohtak",
       "fieldSources": {
@@ -5081,7 +6149,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0147-sanatan-dharma-college",
@@ -5110,7 +6186,7 @@
       "code": "deg-hr-stg-0147-sanatan-dharma-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0147-sanatan-dharma-college",
       "slug": "sanatan-dharma-college-haryana",
       "fieldSources": {
@@ -5118,7 +6194,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0148-sant-mohan-singh-klhalsa-labana-girls-colleg",
@@ -5147,7 +6231,7 @@
       "code": "deg-hr-stg-0148-sant-mohan-singh-klhalsa-labana-girls-colleg",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0148-sant-mohan-singh-klhalsa-labana-girls-colleg",
       "slug": "sant-mohan-singh-klhalsa-labana-girls-college-haryana",
       "fieldSources": {
@@ -5155,7 +6239,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0149-sant-nischal-singh-college-of-education-for-",
@@ -5184,7 +6276,7 @@
       "code": "deg-hr-stg-0149-sant-nischal-singh-college-of-education-for-",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0149-sant-nischal-singh-college-of-education-for-",
       "slug": "sant-nischal-singh-college-of-education-for-women-yamunanagar",
       "fieldSources": {
@@ -5192,7 +6284,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0150-saraswati-mahila-mahavidyalaya",
@@ -5221,7 +6321,7 @@
       "code": "deg-hr-stg-0150-saraswati-mahila-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0150-saraswati-mahila-mahavidyalaya",
       "slug": "saraswati-mahila-mahavidyalaya-haryana",
       "fieldSources": {
@@ -5229,7 +6329,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0151-sat-jinda-kalyana-college",
@@ -5258,7 +6366,7 @@
       "code": "deg-hr-stg-0151-sat-jinda-kalyana-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0151-sat-jinda-kalyana-college",
       "slug": "sat-jinda-kalyana-college-haryana",
       "fieldSources": {
@@ -5266,7 +6374,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0152-satish-public-college-of-education",
@@ -5295,7 +6411,7 @@
       "code": "deg-hr-stg-0152-satish-public-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0152-satish-public-college-of-education",
       "slug": "satish-public-college-of-education-haryana",
       "fieldSources": {
@@ -5303,7 +6419,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0153-school-of-engineering-and-technology",
@@ -5332,7 +6456,7 @@
       "code": "deg-hr-stg-0153-school-of-engineering-and-technology",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0153-school-of-engineering-and-technology",
       "slug": "school-of-engineering-and-technology-jhajjar",
       "fieldSources": {
@@ -5340,7 +6464,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0154-seth-jai-prakash-mukand-lal-institute-of-eng",
@@ -5369,7 +6501,7 @@
       "code": "deg-hr-stg-0154-seth-jai-prakash-mukand-lal-institute-of-eng",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0154-seth-jai-prakash-mukand-lal-institute-of-eng",
       "slug": "seth-jai-prakash-mukand-lal-institute-of-engineering-and-technology-yamunanagar",
       "fieldSources": {
@@ -5377,7 +6509,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0155-seth-navrang-rai-lohia-jairam-girls-college",
@@ -5406,7 +6546,7 @@
       "code": "deg-hr-stg-0155-seth-navrang-rai-lohia-jairam-girls-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0155-seth-navrang-rai-lohia-jairam-girls-college",
       "slug": "seth-navrang-rai-lohia-jairam-girls-college-haryana",
       "fieldSources": {
@@ -5414,7 +6554,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0156-shah-satnam-ji-boys-college",
@@ -5443,7 +6591,7 @@
       "code": "deg-hr-stg-0156-shah-satnam-ji-boys-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0156-shah-satnam-ji-boys-college",
       "slug": "shah-satnam-ji-boys-college-sirsa",
       "fieldSources": {
@@ -5451,7 +6599,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0157-shah-satnam-ji-college-of-education",
@@ -5480,7 +6636,7 @@
       "code": "deg-hr-stg-0157-shah-satnam-ji-college-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0157-shah-satnam-ji-college-of-education",
       "slug": "shah-satnam-ji-college-of-education-sirsa",
       "fieldSources": {
@@ -5488,7 +6644,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0158-shah-satnam-ji-girls-college",
@@ -5517,7 +6681,7 @@
       "code": "deg-hr-stg-0158-shah-satnam-ji-girls-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0158-shah-satnam-ji-girls-college",
       "slug": "shah-satnam-ji-girls-college-sirsa",
       "fieldSources": {
@@ -5525,7 +6689,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0159-shaheed-dalbir-singh-govt-college",
@@ -5554,7 +6726,7 @@
       "code": "deg-hr-stg-0159-shaheed-dalbir-singh-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0159-shaheed-dalbir-singh-govt-college",
       "slug": "shaheed-dalbir-singh-govt-college-sonipat",
       "fieldSources": {
@@ -5562,7 +6734,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0160-shaheed-lance-naik-krishan-lal-government-co",
@@ -5591,7 +6771,7 @@
       "code": "deg-hr-stg-0160-shaheed-lance-naik-krishan-lal-government-co",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0160-shaheed-lance-naik-krishan-lal-government-co",
       "slug": "shaheed-lance-naik-krishan-lal-government-college-for-girls-haryana",
       "fieldSources": {
@@ -5599,7 +6779,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0161-shaheed-major-satish-dahiya-government-colle",
@@ -5628,7 +6816,7 @@
       "code": "deg-hr-stg-0161-shaheed-major-satish-dahiya-government-colle",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0161-shaheed-major-satish-dahiya-government-colle",
       "slug": "shaheed-major-satish-dahiya-government-college-haryana",
       "fieldSources": {
@@ -5636,7 +6824,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0162-shaheed-udham-singh-government-college",
@@ -5665,7 +6861,7 @@
       "code": "deg-hr-stg-0162-shaheed-udham-singh-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0162-shaheed-udham-singh-government-college",
       "slug": "shaheed-udham-singh-government-college-haryana",
       "fieldSources": {
@@ -5673,7 +6869,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0163-shanti-niketan-college-of-education-franshi",
@@ -5702,7 +6906,7 @@
       "code": "deg-hr-stg-0163-shanti-niketan-college-of-education-franshi",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0163-shanti-niketan-college-of-education-franshi",
       "slug": "shanti-niketan-college-of-education-franshi-hisar",
       "fieldSources": {
@@ -5710,7 +6914,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0164-shiv-college-of-education",
@@ -5739,7 +6951,7 @@
       "code": "deg-hr-stg-0164-shiv-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0164-shiv-college-of-education",
       "slug": "shiv-college-of-education-haryana",
       "fieldSources": {
@@ -5747,7 +6959,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0165-shri-guru-ravidas-sanskrit-snatkottar-mahavi",
@@ -5776,7 +6996,7 @@
       "code": "deg-hr-stg-0165-shri-guru-ravidas-sanskrit-snatkottar-mahavi",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0165-shri-guru-ravidas-sanskrit-snatkottar-mahavi",
       "slug": "shri-guru-ravidas-sanskrit-snatkottar-mahavidyalaya-haryana",
       "fieldSources": {
@@ -5784,7 +7004,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0166-sir-chhotu-ram-govt-college-for-women",
@@ -5813,7 +7041,7 @@
       "code": "deg-hr-stg-0166-sir-chhotu-ram-govt-college-for-women",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0166-sir-chhotu-ram-govt-college-for-women",
       "slug": "sir-chhotu-ram-govt-college-for-women-haryana",
       "fieldSources": {
@@ -5821,7 +7049,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0167-smt-aruna-asaf-ali-govt-post-graduate-colleg",
@@ -5850,7 +7086,7 @@
       "code": "deg-hr-stg-0167-smt-aruna-asaf-ali-govt-post-graduate-colleg",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0167-smt-aruna-asaf-ali-govt-post-graduate-colleg",
       "slug": "smt-aruna-asaf-ali-govt-post-graduate-college-haryana",
       "fieldSources": {
@@ -5858,7 +7094,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0168-smt-sushma-swaraj-govt-college-for-girls",
@@ -5887,7 +7131,7 @@
       "code": "deg-hr-stg-0168-smt-sushma-swaraj-govt-college-for-girls",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0168-smt-sushma-swaraj-govt-college-for-girls",
       "slug": "smt-sushma-swaraj-govt-college-for-girls-haryana",
       "fieldSources": {
@@ -5895,7 +7139,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0169-sohanlal-d-a-v-college-of-education",
@@ -5924,7 +7176,7 @@
       "code": "deg-hr-stg-0169-sohanlal-d-a-v-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0169-sohanlal-d-a-v-college-of-education",
       "slug": "sohanlal-d-a-v-college-of-education-haryana",
       "fieldSources": {
@@ -5932,7 +7184,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0170-sri-guru-hari-singh-college",
@@ -5961,7 +7221,7 @@
       "code": "deg-hr-stg-0170-sri-guru-hari-singh-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0170-sri-guru-hari-singh-college",
       "slug": "sri-guru-hari-singh-college-haryana",
       "fieldSources": {
@@ -5969,7 +7229,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0171-sri-guru-harkrishan-sahib-khalsa-college",
@@ -5998,7 +7266,7 @@
       "code": "deg-hr-stg-0171-sri-guru-harkrishan-sahib-khalsa-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0171-sri-guru-harkrishan-sahib-khalsa-college",
       "slug": "sri-guru-harkrishan-sahib-khalsa-college-ambala",
       "fieldSources": {
@@ -6006,7 +7274,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0172-sri-l-n-hindu-college",
@@ -6035,7 +7311,7 @@
       "code": "deg-hr-stg-0172-sri-l-n-hindu-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0172-sri-l-n-hindu-college",
       "slug": "sri-l-n-hindu-college-haryana",
       "fieldSources": {
@@ -6043,7 +7319,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0173-sudha-rustagi-college-of-dental-sciences-and",
@@ -6072,7 +7356,7 @@
       "code": "deg-hr-stg-0173-sudha-rustagi-college-of-dental-sciences-and",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0173-sudha-rustagi-college-of-dental-sciences-and",
       "slug": "sudha-rustagi-college-of-dental-sciences-and-research-faridabad",
       "fieldSources": {
@@ -6080,7 +7364,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0174-t-r-girls-college",
@@ -6109,7 +7401,7 @@
       "code": "deg-hr-stg-0174-t-r-girls-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0174-t-r-girls-college",
       "slug": "t-r-girls-college-haryana",
       "fieldSources": {
@@ -6117,7 +7409,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0175-tau-devi-lal-government-college-for-women",
@@ -6146,7 +7446,7 @@
       "code": "deg-hr-stg-0175-tau-devi-lal-government-college-for-women",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0175-tau-devi-lal-government-college-for-women",
       "slug": "tau-devi-lal-government-college-for-women-haryana",
       "fieldSources": {
@@ -6154,7 +7454,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0176-the-tehnological-institute-of-textile-and-sc",
@@ -6183,7 +7491,7 @@
       "code": "deg-hr-stg-0176-the-tehnological-institute-of-textile-and-sc",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0176-the-tehnological-institute-of-textile-and-sc",
       "slug": "the-tehnological-institute-of-textile-and-sciences-haryana",
       "fieldSources": {
@@ -6191,7 +7499,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0177-tika-ram-college-of-education",
@@ -6220,7 +7536,7 @@
       "code": "deg-hr-stg-0177-tika-ram-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0177-tika-ram-college-of-education",
       "slug": "tika-ram-college-of-education-haryana",
       "fieldSources": {
@@ -6228,7 +7544,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0178-university-college",
@@ -6257,7 +7581,7 @@
       "code": "deg-hr-stg-0178-university-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0178-university-college",
       "slug": "university-college-haryana",
       "fieldSources": {
@@ -6265,7 +7589,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0179-university-college-of-education",
@@ -6294,7 +7626,7 @@
       "code": "deg-hr-stg-0179-university-college-of-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0179-university-college-of-education",
       "slug": "university-college-of-education-haryana",
       "fieldSources": {
@@ -6302,7 +7634,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0180-university-institute-of-engineering-and-tech",
@@ -6331,7 +7671,7 @@
       "code": "deg-hr-stg-0180-university-institute-of-engineering-and-tech",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0180-university-institute-of-engineering-and-tech",
       "slug": "university-institute-of-engineering-and-technology-uiet-haryana",
       "fieldSources": {
@@ -6339,7 +7679,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0181-vaish-arya-kanya-mahavidyalaya",
@@ -6368,7 +7716,7 @@
       "code": "deg-hr-stg-0181-vaish-arya-kanya-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0181-vaish-arya-kanya-mahavidyalaya",
       "slug": "vaish-arya-kanya-mahavidyalaya-haryana",
       "fieldSources": {
@@ -6376,7 +7724,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0182-vaish-arya-shikshan-mahila-mahavidyalaya",
@@ -6405,7 +7761,7 @@
       "code": "deg-hr-stg-0182-vaish-arya-shikshan-mahila-mahavidyalaya",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0182-vaish-arya-shikshan-mahila-mahavidyalaya",
       "slug": "vaish-arya-shikshan-mahila-mahavidyalaya-jhajjar",
       "fieldSources": {
@@ -6413,7 +7769,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0183-vaish-college",
@@ -6442,7 +7806,7 @@
       "code": "deg-hr-stg-0183-vaish-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0183-vaish-college",
       "slug": "vaish-college-haryana",
       "fieldSources": {
@@ -6450,7 +7814,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0184-vaish-college-of-education",
@@ -6479,7 +7851,7 @@
       "code": "deg-hr-stg-0184-vaish-college-of-education",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0184-vaish-college-of-education",
       "slug": "vaish-college-of-education-haryana",
       "fieldSources": {
@@ -6487,7 +7859,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0185-vaish-girls-college",
@@ -6516,7 +7896,7 @@
       "code": "deg-hr-stg-0185-vaish-girls-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0185-vaish-girls-college",
       "slug": "vaish-girls-college-haryana",
       "fieldSources": {
@@ -6524,7 +7904,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0186-vaish-mahila-mahavidyalaya",
@@ -6553,7 +7941,7 @@
       "code": "deg-hr-stg-0186-vaish-mahila-mahavidyalaya",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0186-vaish-mahila-mahavidyalaya",
       "slug": "vaish-mahila-mahavidyalaya-haryana",
       "fieldSources": {
@@ -6561,7 +7949,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hr-stg-0187-yasin-meo-college",
@@ -6590,7 +7986,7 @@
       "code": "deg-hr-stg-0187-yasin-meo-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:haryana:deg-hr-stg-0187-yasin-meo-college",
       "slug": "yasin-meo-college-haryana",
       "fieldSources": {
@@ -6598,7 +7994,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

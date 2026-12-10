@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tripurauniv.ac.in",
+      "sourceName": "tripurauniv.ac.in",
+      "sourceUrl": "https://tripurauniv.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-tr-2-icfai-law-tripura",
@@ -63,7 +68,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iutripura.edu.in",
+      "sourceName": "iutripura.edu.in",
+      "sourceUrl": "https://iutripura.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

@@ -1,0 +1,2 @@
+# Keep frozen Karnataka JSON datasets byte-identical (LF) across Windows & Linux checkouts
+src/data/institutions/*/karnataka.json text eol=lf

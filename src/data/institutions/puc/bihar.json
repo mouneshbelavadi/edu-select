@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "biharboardonline.bihar.gov.in",
+      "sourceName": "biharboardonline.bihar.gov.in",
+      "sourceUrl": "https://biharboardonline.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-br-002-patna-science-inter",
@@ -58,7 +63,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "patnasciencecollege.ac.in",
+      "sourceName": "patnasciencecollege.ac.in",
+      "sourceUrl": "https://patnasciencecollege.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-br-003-zila-school-gaya",
@@ -85,7 +95,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "biharboardonline.bihar.gov.in",
+      "sourceName": "biharboardonline.bihar.gov.in",
+      "sourceUrl": "https://biharboardonline.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-br-004-bb-collegiate-muz",
@@ -112,7 +127,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "biharboardonline.bihar.gov.in",
+      "sourceName": "biharboardonline.bihar.gov.in",
+      "sourceUrl": "https://biharboardonline.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-br-005-zila-school-muz",
@@ -139,7 +159,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "biharboardonline.bihar.gov.in",
+      "sourceName": "biharboardonline.bihar.gov.in",
+      "sourceUrl": "https://biharboardonline.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-br-006-chapman-girls-muz",
@@ -165,7 +190,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "biharboardonline.bihar.gov.in",
+      "sourceName": "biharboardonline.bihar.gov.in",
+      "sourceUrl": "https://biharboardonline.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-br-007-an-college-inter",
@@ -192,7 +222,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "biharboardonline.bihar.gov.in",
+      "sourceName": "biharboardonline.bihar.gov.in",
+      "sourceUrl": "https://biharboardonline.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-br-008-cm-science-inter",
@@ -217,7 +252,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "biharboardonline.bihar.gov.in",
+      "sourceName": "biharboardonline.bihar.gov.in",
+      "sourceUrl": "https://biharboardonline.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-br-009-tnb-inter-bhagalpur",
@@ -243,7 +283,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "biharboardonline.bihar.gov.in",
+      "sourceName": "biharboardonline.bihar.gov.in",
+      "sourceUrl": "https://biharboardonline.bihar.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-br-stg-0001-st-xavier-s-higher-secondary-school-bettiah",
@@ -273,9 +318,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:bihar:puc-br-stg-0001-st-xavier-s-higher-secondary-school-bettiah",
-      "slug": "st-xavier-s-higher-secondary-school-bettiah-bihar"
+      "slug": "st-xavier-s-higher-secondary-school-bettiah-bihar",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Bihar",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

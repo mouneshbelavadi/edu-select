@@ -26,19 +26,23 @@
         "MD / MS"
       ],
       "officialWebsite": "https://aiimsbathinda.edu.in",
-      "source_url": "https://mcc.nic.in",
+      "source_url": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2019,
       "affiliation": "Autonomous",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "Ministry of Education (Institutions of National Importance)",
+      "sourceUrl": "https://www.dohe-education.gov.in/static/uploads/2026/01/9de3a363f1e3ca10e9645b323f76738e.pdf",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "Ministry of Education (Institutions of National Importance)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-pb-02-gmc-amritsar",
@@ -58,18 +62,18 @@
         "B.Sc. Nursing / Paramedical"
       ],
       "officialWebsite": "https://www.bfuhs.ac.in",
-      "source_url": "https://www.nmc.org.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 1864,
       "affiliation": "Baba Farid University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "PB/007/G/1",
       "fieldSources": {
@@ -77,7 +81,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:45.232939+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-pb-03-gmc-patiala",
@@ -96,15 +104,15 @@
         "MD / MS"
       ],
       "officialWebsite": "https://www.bfuhs.ac.in",
-      "source_url": "https://www.nmc.org.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "nmcId": "PB/008/G/1",
       "establishedYear": 1953,
       "affiliation": "Baba Farid University of Health Sciences,Faridkot",
@@ -117,7 +125,10 @@
       "source": "NMC public college search",
       "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "lastVerified": "2026-12-02T17:52:45.232939+00:00",
-      "fetchedAt": "2026-12-02T17:52:45.232939+00:00"
+      "fetchedAt": "2026-12-02T17:52:45.232939+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-pb-04-ggsmc-faridkot",
@@ -143,13 +154,16 @@
       "source_url": "https://ggsmch.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
       "establishedYear": 1973,
       "affiliation": "Baba Farid University of Health Sciences",
       "source": "wikipedia",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "wikipedia",
+      "verificationStatus": "verified",
+      "needsReview": false
     },
     {
       "id": "med-pb-05-aims-mohali",
@@ -170,16 +184,20 @@
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://www.bfuhs.ac.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2021,
       "affiliation": "Baba Farid University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-pb-06-cmc-ludhiana",
@@ -200,18 +218,18 @@
         "MD / MS"
       ],
       "officialWebsite": "https://www.bfuhs.ac.in",
-      "source_url": "https://www.nmc.org.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 1894,
       "affiliation": "Baba Farid University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "PB/002/P/4",
       "fieldSources": {
@@ -219,7 +237,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:45.232939+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-pb-07-dmc-ludhiana",
@@ -242,15 +264,15 @@
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://www.dmch.edu",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 1963,
       "affiliation": "Baba Farid University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "PB/003/P/3",
       "fieldSources": {
@@ -258,7 +280,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:45.232939+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-pb-08-sgrdimsr-amritsar",
@@ -280,16 +306,20 @@
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://sgrduhs.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 1997,
       "affiliation": "Sri Guru Ram Das University of Health Sciences",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-pb-09-aimsr-bathinda",
@@ -313,16 +343,20 @@
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://www.adeshuniversity.ac.in",
-      "data_year": 2025,
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2006,
       "affiliation": "Adesh University",
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-pb-10-gdc-patiala",
@@ -344,12 +378,17 @@
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://gdcpatiala.com",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-pb-11-gdc-amritsar",
@@ -371,12 +410,17 @@
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://www.gdcamritsar.com",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "DCI official college directory",
+      "sourceName": "DCI official college directory",
+      "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-pb-12-bjs-dental-ldh",
@@ -398,12 +442,12 @@
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://www.bjsdentalcollege.com",
-      "data_year": 2025,
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 1997,
       "fieldSources": {
         "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d": {
@@ -414,7 +458,10 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-pb-13-niper-mohali",
@@ -439,12 +486,12 @@
       "category": "medical",
       "state": "Punjab",
       "stateSlug": "punjab",
-      "source_url": "https://www.niper.gov.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Pharmacy/IR-P-U-0380.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 9,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Pharmacy/IR-P-U-0380.pdf": {
@@ -455,7 +502,10 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Pharmacy/IR-P-U-0380.pdf",
       "lastVerified": "2026-12-02T20:20:28.885214+00:00",
-      "fetchedAt": "2026-12-02T20:20:28.885214+00:00"
+      "fetchedAt": "2026-12-02T20:20:28.885214+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-pb-14-isfcp-moga",
@@ -482,9 +532,11 @@
       "source_url": "https://isfcp.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "isfcp.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "med-pb-15-pup-pharmacy",
@@ -512,7 +564,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "punjabiuniversity.ac.in",
+      "sourceName": "punjabiuniversity.ac.in",
+      "sourceUrl": "https://punjabiuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-pb-stg-0007-gian-sagar-medical-college-and-hospital",
@@ -534,8 +591,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-pb-stg-0007-gian-sagar-medical-college-and-hospital",
@@ -546,9 +603,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:punjab:med-pb-stg-0007-gian-sagar-medical-college-and-hospital",
-      "slug": "gian-sagar-medical-college-and-hospital-patiala"
+      "slug": "gian-sagar-medical-college-and-hospital-patiala",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "med-pb-stg-0010-punjab-institute-of-medical-sciences",
@@ -570,8 +635,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-pb-stg-0010-punjab-institute-of-medical-sciences",
@@ -582,9 +647,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:punjab:med-pb-stg-0010-punjab-institute-of-medical-sciences",
-      "slug": "punjab-institute-of-medical-sciences-jalandhar"
+      "slug": "punjab-institute-of-medical-sciences-jalandhar",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "medical-official-59cde0f81c44495449",
@@ -614,7 +687,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:45.232939+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "PB/011/P/3",
       "managementType": "Private",
       "course": "MBBS",
@@ -628,7 +701,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-59cde0f81c44495449",
-      "slug": "rimt-medical-college-and-hospital-pb"
+      "slug": "rimt-medical-college-and-hospital-pb",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-e7758586bf7accb1cf",
@@ -648,7 +729,7 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "NCISM-AYURVEDA official permission list",
-      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
+      "sourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "fetchedAt": "2026-12-02T17:51:51.537Z",
       "officialRecordId": "AYU0222",
       "sourcePage": 10,
@@ -658,7 +739,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:51.537Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-e7758586bf7accb1cf",
       "managementType": "Private",
       "course": "BAMS",
@@ -672,7 +753,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List of Permitted Ayurveda Colleges for the Academic Year 2026–27.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-e7758586bf7accb1cf",
-      "slug": "babe-ke-ayurvedic-medical-college-and-hospital-village-and-p-o-daudhar-tehsil-and-dist-moga-142053-punjab-moga"
+      "slug": "babe-ke-ayurvedic-medical-college-and-hospital-village-and-p-o-daudhar-tehsil-and-dist-moga-142053-punjab-moga",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-3c3260d20297f7d42a",
@@ -702,7 +791,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:51:52.458Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-3c3260d20297f7d42a",
       "managementType": "Private",
       "course": "BHMS",
@@ -716,7 +805,15 @@
       "seatSourceUrl": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-3c3260d20297f7d42a",
-      "slug": "lord-mahavira-homoeopathic-medical-college-dr-hahnemann-chowk-kitchlu-nagar-civil-lines-ludhiana-141001-pb"
+      "slug": "lord-mahavira-homoeopathic-medical-college-dr-hahnemann-chowk-kitchlu-nagar-civil-lines-ludhiana-141001-pb",
+      "sourceName": "NCH official permission list",
+      "source_url": "https://nch.org.in/upload/Permission-Status as on 16-10-2026.pdf.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-f52c485717fbdd6fb2",
@@ -746,7 +843,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-f52c485717fbdd6fb2",
       "managementType": "Private",
       "course": "BDS",
@@ -761,7 +858,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:punjab:medical-official-f52c485717fbdd6fb2",
-      "slug": "dasmesh-institute-of-research-and-dental-sciences-faridkot-pb"
+      "slug": "dasmesh-institute-of-research-and-dental-sciences-faridkot-pb",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-de321329cf90fac67d",
@@ -791,7 +896,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-de321329cf90fac67d",
       "managementType": "Private",
       "course": "BDS",
@@ -806,7 +911,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:punjab:medical-official-de321329cf90fac67d",
-      "slug": "desh-bhagat-dental-college-and-hospital-mandi-gobindgarh-pb"
+      "slug": "desh-bhagat-dental-college-and-hospital-mandi-gobindgarh-pb",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-5cf189c8c2734295f0",
@@ -836,7 +949,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-5cf189c8c2734295f0",
       "managementType": "Private",
       "course": "BDS",
@@ -851,7 +964,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:punjab:medical-official-5cf189c8c2734295f0",
-      "slug": "genesis-institute-of-dental-sciences-and-research-ferozepur-pb"
+      "slug": "genesis-institute-of-dental-sciences-and-research-ferozepur-pb",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-ebb8910bea62e403ca",
@@ -881,7 +1002,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-ebb8910bea62e403ca",
       "managementType": "Private",
       "course": "BDS",
@@ -896,7 +1017,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:punjab:medical-official-ebb8910bea62e403ca",
-      "slug": "guru-nanak-dev-dental-college-and-research-institute-sunam-pb"
+      "slug": "guru-nanak-dev-dental-college-and-research-institute-sunam-pb",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-23beca1b4983f9f79f",
@@ -926,7 +1055,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-23beca1b4983f9f79f",
       "managementType": "Private",
       "course": "BDS",
@@ -941,7 +1070,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:punjab:medical-official-23beca1b4983f9f79f",
-      "slug": "luxmi-bai-institute-of-dental-sciences-and-hospital-patiala-pb"
+      "slug": "luxmi-bai-institute-of-dental-sciences-and-hospital-patiala-pb",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-d5ee0f91c64bd01043",
@@ -971,7 +1108,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-d5ee0f91c64bd01043",
       "managementType": "Private",
       "course": "BDS",
@@ -986,7 +1123,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:punjab:medical-official-d5ee0f91c64bd01043",
-      "slug": "national-dental-college-and-hospital-gulabgarh-pb"
+      "slug": "national-dental-college-and-hospital-gulabgarh-pb",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-863577d73a1138ec1f",
@@ -1016,7 +1161,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-863577d73a1138ec1f",
       "managementType": "Private",
       "course": "BDS",
@@ -1030,7 +1175,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:punjab:medical-official-863577d73a1138ec1f",
-      "slug": "rayat-bahra-dental-college-mohali-pb"
+      "slug": "rayat-bahra-dental-college-mohali-pb",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-e0cd0b4880472b5deb",
@@ -1060,7 +1213,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-e0cd0b4880472b5deb",
       "managementType": "Private",
       "course": "BDS",
@@ -1074,7 +1227,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:punjab:medical-official-e0cd0b4880472b5deb",
-      "slug": "rimt-dental-college-mandi-gobindgarh-pb"
+      "slug": "rimt-dental-college-mandi-gobindgarh-pb",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-69bb236806123b92ac",
@@ -1104,7 +1265,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-69bb236806123b92ac",
       "managementType": "Private",
       "course": "BDS",
@@ -1118,7 +1279,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:punjab:medical-official-69bb236806123b92ac",
-      "slug": "shaheed-kartar-singh-sarabha-dental-college-and-hospital-ludhiana-pb"
+      "slug": "shaheed-kartar-singh-sarabha-dental-college-and-hospital-ludhiana-pb",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-c217df854f9adae0b2",
@@ -1148,7 +1317,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-c217df854f9adae0b2",
       "managementType": "Private",
       "course": "BDS",
@@ -1162,7 +1331,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:punjab:medical-official-c217df854f9adae0b2",
-      "slug": "sukhmani-dental-college-and-hospital-derabassi-pb"
+      "slug": "sukhmani-dental-college-and-hospital-derabassi-pb",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-8c50e746e2bcb2aaab",
@@ -1192,7 +1369,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-8c50e746e2bcb2aaab",
       "managementType": "Government",
       "course": "BAMS",
@@ -1206,7 +1383,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-8c50e746e2bcb2aaab",
-      "slug": "government-ayurved-college-near-gurudwara-moti-bagh-patiala-147001-punjab-patiala"
+      "slug": "government-ayurved-college-near-gurudwara-moti-bagh-patiala-147001-punjab-patiala",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-49c43623591cbb5c9a",
@@ -1236,7 +1421,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-49c43623591cbb5c9a",
       "managementType": "Private",
       "course": "BAMS",
@@ -1250,7 +1435,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-49c43623591cbb5c9a",
-      "slug": "mai-bhago-ayurvedic-medical-college-for-women-ferozpur-road-distt-muktsar-152026-punjab-sri-muktsar-sahib"
+      "slug": "mai-bhago-ayurvedic-medical-college-for-women-ferozpur-road-distt-muktsar-152026-punjab-sri-muktsar-sahib",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-f80aa67396631f343e",
@@ -1280,7 +1473,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-f80aa67396631f343e",
       "managementType": "Private",
       "course": "BAMS",
@@ -1294,7 +1487,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-f80aa67396631f343e",
-      "slug": "guru-nanak-ayurvedic-medical-college-and-hospitalnearajitcinema-barkandiroad-taluka-muktsar-152026-punjab-sri-muktsar-sahib"
+      "slug": "guru-nanak-ayurvedic-medical-college-and-hospitalnearajitcinema-barkandiroad-taluka-muktsar-152026-punjab-sri-muktsar-sahib",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-3f1538ed8f64da4a7b",
@@ -1324,7 +1525,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-3f1538ed8f64da4a7b",
       "managementType": "Private",
       "course": "BAMS",
@@ -1338,7 +1539,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-3f1538ed8f64da4a7b",
-      "slug": "guru-nanak-ayurvedic-medical-college-and-research-institute-malerkotla-road-gopalpur-near-dehlon-dist-ludhiana-141118-punjab-ludhiana"
+      "slug": "guru-nanak-ayurvedic-medical-college-and-research-institute-malerkotla-road-gopalpur-near-dehlon-dist-ludhiana-141118-punjab-ludhiana",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-283ec4e712a0e074d0",
@@ -1368,7 +1577,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-283ec4e712a0e074d0",
       "managementType": "Private",
       "course": "BAMS",
@@ -1382,7 +1591,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-283ec4e712a0e074d0",
-      "slug": "shri-lakshmi-narayan-ayurvedic-college-sant-tulsi-dass-marg-amritsar-143001-punjab-amritsar"
+      "slug": "shri-lakshmi-narayan-ayurvedic-college-sant-tulsi-dass-marg-amritsar-143001-punjab-amritsar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-794139ff1d26c35b71",
@@ -1412,7 +1629,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-794139ff1d26c35b71",
       "managementType": "Private",
       "course": "BAMS",
@@ -1426,7 +1643,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-794139ff1d26c35b71",
-      "slug": "dayanand-ayurvedic-college-mahatma-hans-raj-marg-g-t-road-opp-burlton-park-distt-jalandhar-144008-punjab-jalandhar"
+      "slug": "dayanand-ayurvedic-college-mahatma-hans-raj-marg-g-t-road-opp-burlton-park-distt-jalandhar-144008-punjab-jalandhar",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-16d4c3e342d29f4b3e",
@@ -1456,7 +1681,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-16d4c3e342d29f4b3e",
       "managementType": "Private",
       "course": "BAMS",
@@ -1470,7 +1695,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-16d4c3e342d29f4b3e",
-      "slug": "shaheed-kartar-singh-sarabha-ayurvedic-medical-college-and-hospital-vpo-sarabha-distt-ludhiana-141105-punjab-ludhiana"
+      "slug": "shaheed-kartar-singh-sarabha-ayurvedic-medical-college-and-hospital-vpo-sarabha-distt-ludhiana-141105-punjab-ludhiana",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-40df77e85bc275ac6a",
@@ -1500,7 +1733,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-40df77e85bc275ac6a",
       "managementType": "Private",
       "course": "BAMS",
@@ -1514,7 +1747,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-40df77e85bc275ac6a",
-      "slug": "smt-urmila-devi-ayurvedic-college-of-medicalsciences-and-hospitalunaroad-10-km-v-and-p-o-kharkan-distt-hoshiarpur-146001-punjab-hoshiarpur"
+      "slug": "smt-urmila-devi-ayurvedic-college-of-medicalsciences-and-hospitalunaroad-10-km-v-and-p-o-kharkan-distt-hoshiarpur-146001-punjab-hoshiarpur",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-221779d826107c3a7b",
@@ -1544,7 +1785,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-221779d826107c3a7b",
       "managementType": "Private",
       "course": "BAMS",
@@ -1558,7 +1799,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-221779d826107c3a7b",
-      "slug": "harmony-ayurvedic-medical-college-and-hospital-at-near-fci-godowns-kachha-zira-road-ferozepur-city-distt-ferozepur-152002-punjab-ferozepur-city"
+      "slug": "harmony-ayurvedic-medical-college-and-hospital-at-near-fci-godowns-kachha-zira-road-ferozepur-city-distt-ferozepur-152002-punjab-ferozepur-city",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-303ee5bda30b56f894",
@@ -1588,7 +1837,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-303ee5bda30b56f894",
       "managementType": "Private",
       "course": "BAMS",
@@ -1602,7 +1851,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-303ee5bda30b56f894",
-      "slug": "saraswati-ayurved-hospital-and-medical-college-vpo-gharuan-140413-tehsil-kharar-distt-s-a-s-nagar-mohali-punjab-mohali"
+      "slug": "saraswati-ayurved-hospital-and-medical-college-vpo-gharuan-140413-tehsil-kharar-distt-s-a-s-nagar-mohali-punjab-mohali",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-60b121aee02e70c73c",
@@ -1632,7 +1889,7 @@
       "stateSlug": "punjab",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T18:10:39.646768+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-60b121aee02e70c73c",
       "managementType": "Private",
       "course": "BAMS",
@@ -1646,7 +1903,15 @@
       "seatSourceUrl": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
       "seatAcademicYear": "2026-27",
       "uid": "medical:punjab:medical-official-60b121aee02e70c73c",
-      "slug": "guru-hargobind-ayurvedic-medical-college-bansal-hospital-v-p-o-tondwal-raikot-dist-ludhiana-562109-punjab-ludhiana"
+      "slug": "guru-hargobind-ayurvedic-medical-college-bansal-hospital-v-p-o-tondwal-raikot-dist-ludhiana-562109-punjab-ludhiana",
+      "sourceName": "NCISM-AYURVEDA official permission list",
+      "source_url": "https://www.ncismindia.org/assets/pdf/List%20of%20Permitted%20Ayurveda%20Colleges%20for%20the%20Academic%20Year%202026%E2%80%9327%20-%2020.11.2026.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

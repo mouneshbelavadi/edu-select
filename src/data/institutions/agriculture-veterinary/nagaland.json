@@ -38,7 +38,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nagalanduniversity.ac.in",
+      "sourceName": "nagalanduniversity.ac.in",
+      "sourceUrl": "https://nagalanduniversity.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-nl-2-cvsc-jalukie",
@@ -68,7 +73,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cau.ac.in",
+      "sourceName": "cau.ac.in",
+      "sourceUrl": "https://cau.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

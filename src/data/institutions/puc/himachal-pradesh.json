@@ -31,7 +31,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hpbose.org",
+      "sourceName": "hpbose.org",
+      "sourceUrl": "https://www.hpbose.org",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-hp-02-gsss-portmore-shimla",
@@ -58,7 +63,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hpbose.org",
+      "sourceName": "hpbose.org",
+      "sourceUrl": "https://www.hpbose.org",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-hp-03-gsss-boys-shimla",
@@ -85,7 +95,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hpbose.org",
+      "sourceName": "hpbose.org",
+      "sourceUrl": "https://www.hpbose.org",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-hp-04-gsss-solan-boys",
@@ -110,9 +125,11 @@
       "source_url": "https://ddsessolan.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "ddsessolan.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "puc-hp-05-gsss-mandi-boys",
@@ -139,7 +156,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mandi.nic.in",
+      "sourceName": "mandi.nic.in",
+      "sourceUrl": "https://mandi.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-hp-06-gsss-alampur-kangra",
@@ -166,7 +188,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "ddhekangra.edu.in",
+      "sourceName": "ddhekangra.edu.in",
+      "sourceUrl": "https://ddhekangra.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-hp-07-gsss-hamirpur",
@@ -193,7 +220,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hpbose.org",
+      "sourceName": "hpbose.org",
+      "sourceUrl": "https://www.hpbose.org",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-hp-08-gsss-una",
@@ -220,7 +252,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hpbose.org",
+      "sourceName": "hpbose.org",
+      "sourceUrl": "https://www.hpbose.org",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-hp-09-gsss-bilaspur",
@@ -247,7 +284,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hpbose.org",
+      "sourceName": "hpbose.org",
+      "sourceUrl": "https://www.hpbose.org",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-hp-10-gsss-kullu",
@@ -274,7 +316,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hpbose.org",
+      "sourceName": "hpbose.org",
+      "sourceUrl": "https://www.hpbose.org",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-hp-11-gsss-nahan",
@@ -301,7 +348,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hpbose.org",
+      "sourceName": "hpbose.org",
+      "sourceUrl": "https://www.hpbose.org",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-hp-12-gsss-chamba-girls",
@@ -328,7 +380,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "hpbose.org",
+      "sourceName": "hpbose.org",
+      "sourceUrl": "https://www.hpbose.org",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

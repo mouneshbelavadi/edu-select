@@ -29,7 +29,17 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-002-nit-trichy-arch",
@@ -51,7 +61,14 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.nitt.edu",
+      "sourceName": "nitt.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "arch-tn-003-tce-madurai-arch",
@@ -73,7 +90,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-004-measi-chennai",
@@ -95,7 +118,17 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "measiarch.edu.in",
+      "sourceName": "measiarch.edu.in",
+      "sourceUrl": "https://measiarch.edu.in",
+      "source_url": "https://measiarch.edu.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-005-vit-vsparc",
@@ -117,7 +150,17 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "vit.ac.in",
+      "sourceName": "vit.ac.in",
+      "sourceUrl": "https://vit.ac.in",
+      "source_url": "https://vit.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-006-sathyabama-arch",
@@ -139,7 +182,17 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sathyabama.ac.in",
+      "sourceName": "sathyabama.ac.in",
+      "sourceUrl": "https://sathyabama.ac.in",
+      "source_url": "https://sathyabama.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-007-srm-arch",
@@ -161,7 +214,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-008-hindustan-spade",
@@ -183,7 +242,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-009-mnm-jain-arch",
@@ -205,7 +270,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-010-mohamed-sathak-aj-arch",
@@ -227,7 +298,17 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-011-care-arch-trichy",
@@ -249,7 +330,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-012-mcgans-ooty-arch",
@@ -271,7 +358,17 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-013-adhiyamaan-arch-hosur",
@@ -293,7 +390,17 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "coa-ecoa-2026-barch",
+      "sourceName": "coa-ecoa-2026-barch",
+      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-014-karpagam-arch-cbe",
@@ -315,7 +422,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-015-nehru-arch-cbe",
@@ -337,7 +450,7 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true,
+      "needsReview": false,
       "website": "http://www.nehruarchitectureschool.com/",
       "email": "nsa@nehrucolleges.com",
       "phone": "7899022117",
@@ -352,10 +465,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-016-rvs-padmavathy-arch",
@@ -382,9 +503,18 @@
       "phone": "9840311101",
       "pincode": "601202",
       "establishedYear": 2011,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
-      "lastVerified": "2026-12-02T15:54:26.209392+00:00"
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "lastVerified": "2026-12-02T15:54:26.209392+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-017-rajalakshmi-arch",
@@ -406,7 +536,7 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true,
+      "needsReview": false,
       "website": "http://arch.rajalakshmi.org",
       "email": "admin@rajalakshmi.edu.in",
       "phone": "9884722837",
@@ -421,10 +551,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-018-marg-midas-arch",
@@ -446,7 +584,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-019-st-peters-arch",
@@ -468,7 +612,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-020-pmist-arch-thanjavur",
@@ -490,7 +640,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-021-tns-arch-cbe",
@@ -512,7 +668,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-022-rathinam-arch-cbe",
@@ -534,7 +696,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-023-crescent-arch-chennai",
@@ -556,7 +724,18 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking200.html",
+      "source_url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking200.html",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfBand2025": "151-200"
     },
     {
       "id": "arch-tn-024-excel-arch-namakkal",
@@ -578,7 +757,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-025-kalasalingam-arch",
@@ -600,7 +785,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-026-caad-chennai",
@@ -622,7 +813,17 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-027-aalim-muhammed-arch",
@@ -644,7 +845,17 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-028-meenakshi-arch-chennai",
@@ -666,7 +877,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-029-jaya-arch-chennai",
@@ -688,7 +905,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-030-psg-iap-cbe",
@@ -710,7 +933,7 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true,
+      "needsReview": false,
       "website": "http://www.psgitech.ac.in/barch.php",
       "email": "principal@psgiap.ac.in",
       "phone": "8870274316",
@@ -725,10 +948,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-031-hindusthan-arch-cbe",
@@ -750,7 +981,7 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true,
+      "needsReview": false,
       "website": "https://www.hsoa.ac.in",
       "email": "barch@hindusthan.net",
       "phone": "8098786151",
@@ -765,10 +996,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-032-sasi-creative-arch-cbe",
@@ -790,7 +1029,7 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true,
+      "needsReview": false,
       "website": "http://scsa.ac.in/",
       "email": "contact@scsa.ac.in",
       "phone": "9880329737",
@@ -805,10 +1044,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-033-mepco-arch-sivakasi",
@@ -830,7 +1077,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-034-prime-nest-arch-trichy",
@@ -852,7 +1105,17 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": false,
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-035-drmgr-arch-chennai",
@@ -874,7 +1137,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-036-rvs-arch-cbe",
@@ -896,7 +1165,13 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true
+      "needsReview": true,
+      "source_url": null,
+      "status": "pending_verification",
+      "verificationStatus": "pending_verification",
+      "confidence": "unverified",
+      "data_year": null,
+      "last_verified_at": null
     },
     {
       "id": "arch-tn-037-sigma-arch-kanyakumari",
@@ -918,7 +1193,7 @@
       "category": "architecture",
       "state": "Tamil Nadu",
       "stateSlug": "tamil-nadu",
-      "needsReview": true,
+      "needsReview": false,
       "website": "http://sicarch.com",
       "email": "principal.sigma2012@gmail.com",
       "phone": "9443358240",
@@ -933,10 +1208,18 @@
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
       },
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T20:28:44.690810+00:00",
-      "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
+      "fetchedAt": "2026-12-02T20:28:44.690810+00:00",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0247-school-of-architecture-and-planning-anna-uni",
@@ -970,9 +1253,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0247-school-of-architecture-and-planning-anna-uni",
-      "slug": "school-of-architecture-and-planning-anna-university-sardar-patel-road-chennai"
+      "slug": "school-of-architecture-and-planning-anna-university-sardar-patel-road-chennai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0248-faculty-of-architecturenational-institute-of",
@@ -994,8 +1285,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-tn-stg-0248-faculty-of-architecturenational-institute-of",
@@ -1008,7 +1299,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0248-faculty-of-architecturenational-institute-of",
       "slug": "faculty-of-architecturenational-institute-of-technology-tiruchirapalli-tiruchirappalli",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1018,7 +1309,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0250-school-of-architecture-and-interior-design",
@@ -1040,8 +1339,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-tn-stg-0250-school-of-architecture-and-interior-design",
@@ -1052,9 +1351,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0250-school-of-architecture-and-interior-design",
-      "slug": "school-of-architecture-and-interior-design-chengalpet"
+      "slug": "school-of-architecture-and-interior-design-chengalpet",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0254-school-of-building-and-environment",
@@ -1076,8 +1383,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-tn-stg-0254-school-of-building-and-environment",
@@ -1088,9 +1395,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0254-school-of-building-and-environment",
-      "slug": "school-of-building-and-environment-chennai"
+      "slug": "school-of-building-and-environment-chennai",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0256-school-of-architecture-and-planning-periyar-",
@@ -1112,8 +1427,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-tn-stg-0256-school-of-architecture-and-planning-periyar-",
@@ -1127,7 +1442,7 @@
         "Bachelor of Architecture",
         "Master of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0256-school-of-architecture-and-planning-periyar-",
       "slug": "school-of-architecture-and-planning-periyar-maniammai-university-periyar-nagar-thanjavur",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1137,7 +1452,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0257-measi-academy-of-architecturechennai-associa",
@@ -1171,9 +1494,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0257-measi-academy-of-architecturechennai-associa",
-      "slug": "measi-academy-of-architecturechennai-association-gardens-chennai"
+      "slug": "measi-academy-of-architecturechennai-association-gardens-chennai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0260-school-of-architecturemeenakshi-college-of-e",
@@ -1195,8 +1526,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-tn-stg-0260-school-of-architecturemeenakshi-college-of-e",
@@ -1210,7 +1541,7 @@
         "Bachelor of Architecture",
         "Master of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0260-school-of-architecturemeenakshi-college-of-e",
       "slug": "school-of-architecturemeenakshi-college-of-engineering-chennai",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1220,7 +1551,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0261-faculty-of-architecture",
@@ -1242,8 +1581,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-tn-stg-0261-faculty-of-architecture",
@@ -1254,9 +1593,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0261-faculty-of-architecture",
-      "slug": "faculty-of-architecture-coimbatore"
+      "slug": "faculty-of-architecture-coimbatore",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0262-department-of-architecture",
@@ -1278,8 +1625,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-tn-stg-0262-department-of-architecture",
@@ -1290,9 +1637,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0262-department-of-architecture",
-      "slug": "department-of-architecture-namakkal"
+      "slug": "department-of-architecture-namakkal",
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0263-school-of-environment-architecture-and-desig",
@@ -1326,9 +1681,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0263-school-of-environment-architecture-and-desig",
-      "slug": "school-of-environment-architecture-and-design-sead-srm-university-chennai"
+      "slug": "school-of-environment-architecture-and-design-sead-srm-university-chennai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0264-crescent-school-of-architecture-seethakathi-",
@@ -1362,9 +1725,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0264-crescent-school-of-architecture-seethakathi-",
-      "slug": "crescent-school-of-architecture-seethakathi-estate-chennai"
+      "slug": "crescent-school-of-architecture-seethakathi-estate-chennai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0265-mohamed-sathak-a-j-college-of-engineering-an",
@@ -1401,7 +1772,7 @@
         "Bachelor of Architecture",
         "Master of Architecture (Architectural Conservation)"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0265-mohamed-sathak-a-j-college-of-engineering-an",
       "slug": "mohamed-sathak-a-j-college-of-engineering-and-architecture-it-highway-chennai",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1411,7 +1782,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0266-c-a-r-e-school-of-architecturecentre-for-aca",
@@ -1433,8 +1812,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-tn-stg-0266-c-a-r-e-school-of-architecturecentre-for-aca",
@@ -1447,7 +1826,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0266-c-a-r-e-school-of-architecturecentre-for-aca",
       "slug": "c-a-r-e-school-of-architecturecentre-for-academic-research-and-education-c-a-r-e-campusno-27-tiruchirappalli",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1457,7 +1836,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0268-aalim-muhammed-salegh-academy-of-architectur",
@@ -1491,9 +1878,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0268-aalim-muhammed-salegh-academy-of-architectur",
-      "slug": "aalim-muhammed-salegh-academy-of-architecture-nizara-educational-campusmuthapudupet-chennai"
+      "slug": "aalim-muhammed-salegh-academy-of-architecture-nizara-educational-campusmuthapudupet-chennai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0270-prime-college-of-architecture-and-planning-m",
@@ -1527,9 +1922,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0270-prime-college-of-architecture-and-planning-m",
-      "slug": "prime-college-of-architecture-and-planning-main-road-nagapattinam"
+      "slug": "prime-college-of-architecture-and-planning-main-road-nagapattinam",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0271-faculty-of-architecturedr-m-g-r-educational-",
@@ -1563,9 +1966,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0271-faculty-of-architecturedr-m-g-r-educational-",
-      "slug": "faculty-of-architecturedr-m-g-r-educational-and-research-instituteuniversity-e-v-r-periyar-road-chennai"
+      "slug": "faculty-of-architecturedr-m-g-r-educational-and-research-instituteuniversity-e-v-r-periyar-road-chennai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0273-st-peters-school-of-architecture-tonakela-ca",
@@ -1599,9 +2010,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0273-st-peters-school-of-architecture-tonakela-ca",
-      "slug": "st-peters-school-of-architecture-tonakela-camp-roadavadi-chennai"
+      "slug": "st-peters-school-of-architecture-tonakela-camp-roadavadi-chennai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0274-school-of-architecture-st-peters-college-of-",
@@ -1623,8 +2042,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-tn-stg-0274-school-of-architecture-st-peters-college-of-",
@@ -1637,7 +2056,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0274-school-of-architecture-st-peters-college-of-",
       "slug": "school-of-architecture-st-peters-college-of-engineering-and-technology-college-road-chennai",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1647,7 +2066,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0275-school-of-architecturecoimbatore-institute-o",
@@ -1681,9 +2108,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0275-school-of-architecturecoimbatore-institute-o",
-      "slug": "school-of-architecturecoimbatore-institute-of-engineering-and-technology-vellimalai-pattinam-coimbatore"
+      "slug": "school-of-architecturecoimbatore-institute-of-engineering-and-technology-vellimalai-pattinam-coimbatore",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0278-misrimal-navajee-munoth-jainschool-of-archit",
@@ -1717,9 +2152,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0278-misrimal-navajee-munoth-jainschool-of-archit",
-      "slug": "misrimal-navajee-munoth-jainschool-of-architecture-guru-marudhar-kesari-building-jyothi-nagar-chennai"
+      "slug": "misrimal-navajee-munoth-jainschool-of-architecture-guru-marudhar-kesari-building-jyothi-nagar-chennai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0279-park-institute-of-architecture-avinashi-road",
@@ -1753,9 +2196,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0279-park-institute-of-architecture-avinashi-road",
-      "slug": "park-institute-of-architecture-avinashi-road-coimbatore"
+      "slug": "park-institute-of-architecture-avinashi-road-coimbatore",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0282-hindusthan-school-of-architecture-othakkalma",
@@ -1789,9 +2240,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0282-hindusthan-school-of-architecture-othakkalma",
-      "slug": "hindusthan-school-of-architecture-othakkalmandapam-p-o-coimbatore"
+      "slug": "hindusthan-school-of-architecture-othakkalmandapam-p-o-coimbatore",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0286-immanuel-arasar-college-of-architecture-edav",
@@ -1813,8 +2272,8 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "coa-ecoa-2026-barch",
-      "sourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "source": "Council of Architecture (CoA) 2026-27",
+      "sourceUrl": "https://ecoa.in/",
       "lastVerified": "2026-12-02T15:54:26.209392+00:00",
       "fetchedAt": "2026-12-02T15:54:26.209392+00:00",
       "code": "arch-tn-stg-0286-immanuel-arasar-college-of-architecture-edav",
@@ -1827,7 +2286,7 @@
       "coursesOffered": [
         "Bachelor of Architecture"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0286-immanuel-arasar-college-of-architecture-edav",
       "slug": "immanuel-arasar-college-of-architecture-edavilagam-kanyakumari",
       "seatSourceUrl": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
@@ -1837,7 +2296,15 @@
           "source": "coa-ecoa-2026-barch",
           "fetchedAt": "2026-12-02T20:28:44.690810+00:00"
         }
-      }
+      },
+      "sourceName": "Council of Architecture (CoA) 2026-27",
+      "source_url": "https://ecoa.in/",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0287-rathinam-school-of-architecture-and-design-a",
@@ -1871,9 +2338,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0287-rathinam-school-of-architecture-and-design-a",
-      "slug": "rathinam-school-of-architecture-and-design-at-tips-global-sf-361-1akaruvalur-roadss-kulam-pocoimbatore-641107tamil-nadu-coimbatore"
+      "slug": "rathinam-school-of-architecture-and-design-at-tips-global-sf-361-1akaruvalur-roadss-kulam-pocoimbatore-641107tamil-nadu-coimbatore",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0288-papni-school-of-architecture-302-1",
@@ -1907,9 +2382,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0288-papni-school-of-architecture-302-1",
-      "slug": "papni-school-of-architecture-302-1-kancheepuram"
+      "slug": "papni-school-of-architecture-302-1-kancheepuram",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0289-chettinad-school-of-architecture-chettinad-a",
@@ -1943,9 +2426,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0289-chettinad-school-of-architecture-chettinad-a",
-      "slug": "chettinad-school-of-architecture-chettinad-academy-of-research-and-education-kanchipuram"
+      "slug": "chettinad-school-of-architecture-chettinad-academy-of-research-and-education-kanchipuram",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0290-saveetha-college-of-architecture-and-design-",
@@ -1979,9 +2470,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0290-saveetha-college-of-architecture-and-design-",
-      "slug": "saveetha-college-of-architecture-and-design-saveetha-institute-of-medical-and-technical-sciences-chennai"
+      "slug": "saveetha-college-of-architecture-and-design-saveetha-institute-of-medical-and-technical-sciences-chennai",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0291-psg-institute-of-architecture-and-planning-p",
@@ -2015,9 +2514,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0291-psg-institute-of-architecture-and-planning-p",
-      "slug": "psg-institute-of-architecture-and-planning-psg-institute-of-technology-and-applied-research-campus-neelambur-coimbatore"
+      "slug": "psg-institute-of-architecture-and-planning-psg-institute-of-technology-and-applied-research-campus-neelambur-coimbatore",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0292-school-of-architecturemepco-schlenk-engineer",
@@ -2051,9 +2558,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0292-school-of-architecturemepco-schlenk-engineer",
-      "slug": "school-of-architecturemepco-schlenk-engineering-college-mepco-engineering-college-post-virudhunagar-district-sivakasi"
+      "slug": "school-of-architecturemepco-schlenk-engineering-college-mepco-engineering-college-post-virudhunagar-district-sivakasi",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0293-dhanalakshmi-srinivasan-university-school-of",
@@ -2087,9 +2602,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0293-dhanalakshmi-srinivasan-university-school-of",
-      "slug": "dhanalakshmi-srinivasan-university-school-of-architecture-nh-45-tiruchirappalli"
+      "slug": "dhanalakshmi-srinivasan-university-school-of-architecture-nh-45-tiruchirappalli",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0294-surya-school-of-architecture-g-s-t-road",
@@ -2123,9 +2646,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0294-surya-school-of-architecture-g-s-t-road",
-      "slug": "surya-school-of-architecture-g-s-t-road-villupuram"
+      "slug": "surya-school-of-architecture-g-s-t-road-villupuram",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "arch-tn-stg-0295-amrita-school-of-architecture-jp-nagar",
@@ -2159,9 +2690,17 @@
       "seatCountVerified": false,
       "entranceExam": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "architecture:tamil-nadu:arch-tn-stg-0295-amrita-school-of-architecture-jp-nagar",
-      "slug": "amrita-school-of-architecture-jp-nagar-coimbatore"
+      "slug": "amrita-school-of-architecture-jp-nagar-coimbatore",
+      "sourceName": "coa-ecoa-2026-barch",
+      "source_url": "https://ecoa.in/academic/public/Approved-Institution-UG-2026",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

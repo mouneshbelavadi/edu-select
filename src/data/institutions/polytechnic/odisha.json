@@ -36,7 +36,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "skill.samsodisha.gov.in",
+      "sourceName": "skill.samsodisha.gov.in",
+      "sourceUrl": "https://skill.samsodisha.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-od-002-gp-bhubaneswar",
@@ -66,7 +71,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "skill.samsodisha.gov.in",
+      "sourceName": "skill.samsodisha.gov.in",
+      "sourceUrl": "https://skill.samsodisha.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-od-003-ugie-rourkela",
@@ -96,7 +106,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "skill.samsodisha.gov.in",
+      "sourceName": "skill.samsodisha.gov.in",
+      "sourceUrl": "https://skill.samsodisha.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-od-004-osme-keonjhar",
@@ -123,9 +138,11 @@
       "source_url": "https://osme.co.in/",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "osme.co.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "poly-od-005-igit-sarang-diploma",
@@ -157,9 +174,13 @@
       "lat": 20.967476,
       "lng": 85.277494,
       "establishedYear": 1982,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q6024968",
-      "lastVerified": "2026-12-02T15:48:32.533004+00:00"
+      "source": "igitsarang.ac.in",
+      "sourceUrl": "https://www.igitsarang.ac.in/",
+      "lastVerified": "2026-12-02T15:48:32.533004+00:00",
+      "sourceName": "igitsarang.ac.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "poly-od-006-gp-jharsuguda",
@@ -187,7 +208,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "skill.samsodisha.gov.in",
+      "sourceName": "skill.samsodisha.gov.in",
+      "sourceUrl": "https://skill.samsodisha.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-od-stg-0001-indian-institute-of-technology-bhubaneswar",
@@ -210,15 +236,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q1814765",
+      "sourceUrl": "https://www.wikidata.org/entity/Q1814765",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-od-stg-0001-indian-institute-of-technology-bhubaneswar",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:odisha:poly-od-stg-0001-indian-institute-of-technology-bhubaneswar",
-      "slug": "polytechnic-od-indian-institute-of-technology-bhubaneswar-bhubaneswar"
+      "slug": "polytechnic-od-indian-institute-of-technology-bhubaneswar-bhubaneswar",
+      "source_url": "https://www.wikidata.org/entity/Q1814765",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-od-stg-0002-national-institute-of-technology-rourkela",
@@ -241,15 +274,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q6973743",
+      "sourceUrl": "https://www.wikidata.org/entity/Q6973743",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-od-stg-0002-national-institute-of-technology-rourkela",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:odisha:poly-od-stg-0002-national-institute-of-technology-rourkela",
-      "slug": "polytechnic-od-national-institute-of-technology-rourkela-rourkela"
+      "slug": "polytechnic-od-national-institute-of-technology-rourkela-rourkela",
+      "source_url": "https://www.wikidata.org/entity/Q6973743",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

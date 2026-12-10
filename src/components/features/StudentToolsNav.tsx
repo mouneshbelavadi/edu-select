@@ -7,8 +7,6 @@ import { T } from '@/components/providers/LanguageProvider';
 const TOOLS = [
   { label: 'State guides', href: '/states' },
   { label: 'Admissions calendar', href: '/calendar' },
-  { label: 'Document checklist', href: '/documents' },
-  { label: 'Cost calculator', href: '/cost-calculator' },
   { label: 'Scholarships', href: '/scholarships' },
 ] as const;
 

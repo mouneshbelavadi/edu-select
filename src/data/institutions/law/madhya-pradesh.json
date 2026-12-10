@@ -27,16 +27,16 @@
       "category": "law",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://www.nliu.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0285.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "http://www.nliu.ac.in/",
       "lat": 23.186975479125977,
       "lng": 77.3636703491211,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210116216",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Law/IR-L-U-0285.pdf",
       "lastVerified": "2026-12-02T15:48:44.936312+00:00",
       "nirfRank2025": 27,
       "fieldSources": {
@@ -44,7 +44,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:23.523787+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "law-mp-02-gnlc-indore",
@@ -66,12 +70,17 @@
       "category": "law",
       "state": "Madhya Pradesh",
       "stateSlug": "madhya-pradesh",
-      "source_url": "https://govtnewlawcollegeindore.in",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-mp-03-bu-law-bhopal",
@@ -96,7 +105,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "bubhopal.ac.in",
+      "sourceName": "bubhopal.ac.in",
+      "sourceUrl": "https://bubhopal.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-mp-04-jlu-law-bhopal",
@@ -122,7 +136,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jlu.edu.in",
+      "sourceName": "jlu.edu.in",
+      "sourceUrl": "https://www.jlu.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-mp-05-amity-law-gwalior",
@@ -145,9 +164,11 @@
       "source_url": "https://www.amity.edu/gwalior",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "amity.edu",
+      "verificationStatus": "verified"
     }
   ]
 }

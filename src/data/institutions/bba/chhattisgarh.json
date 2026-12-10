@@ -30,7 +30,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "prsu.ac.in",
+      "sourceName": "prsu.ac.in",
+      "sourceUrl": "https://www.prsu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-cg-02-amity-raipur",
@@ -53,9 +58,11 @@
       "source_url": "https://www.amity.edu/raipur",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "amity.edu",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-cg-03-itm-raipur",
@@ -78,9 +85,11 @@
       "source_url": "https://www.itmuniversity.org",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "itmuniversity.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-cg-04-kalinga-raipur",
@@ -104,7 +113,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kalingauniversity.ac.in",
+      "sourceName": "kalingauniversity.ac.in",
+      "sourceUrl": "https://www.kalingauniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-cg-05-icfai-raipur",
@@ -128,7 +142,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iuraipur.edu.in",
+      "sourceName": "iuraipur.edu.in",
+      "sourceUrl": "https://www.iuraipur.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-cg-06-mats-raipur",
@@ -152,7 +171,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "matsuniversity.ac.in",
+      "sourceName": "matsuniversity.ac.in",
+      "sourceUrl": "https://matsuniversity.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-cg-stg-0003-disha-college-of-management-studies",
@@ -181,9 +205,17 @@
       "code": "bba-cg-stg-0003-disha-college-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:chhattisgarh:bba-cg-stg-0003-disha-college-of-management-studies",
-      "slug": "disha-college-of-management-studies-raipur"
+      "slug": "disha-college-of-management-studies-raipur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

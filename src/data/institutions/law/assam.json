@@ -24,20 +24,24 @@
       "entranceExam": "CLAT",
       "affiliation": "National Law University and Judicial Academy, Assam",
       "approval": "Bar Council of India (BCI)",
-      "source_url": "https://nluassam.ac.in",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
       "category": "law",
       "state": "Assam",
       "stateSlug": "assam",
-      "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
       "confidence": "official",
       "status": "verified",
       "website": "http://www.nluassam.ac.in/",
       "lat": 26.172700881958008,
       "lng": 91.75540161132812,
-      "source": "openalex",
-      "sourceUrl": "https://openalex.org/I4210145317",
-      "lastVerified": "2026-12-02T15:48:44.936312+00:00"
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
+      "lastVerified": "2026-12-02T15:48:44.936312+00:00",
+      "sourceName": "UGC Recognized Universities Directory",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "law-as-02-brm-govt-law-college",
@@ -60,9 +64,11 @@
       "stateSlug": "assam",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "brmgovtlawcollegeghy.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "law-as-03-ulc-gauhati-univ",
@@ -87,7 +93,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gauhati.ac.in",
+      "sourceName": "gauhati.ac.in",
+      "sourceUrl": "https://www.gauhati.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-as-04-dibrugarh-univ-law",
@@ -112,7 +123,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "dibru.ac.in",
+      "sourceName": "dibru.ac.in",
+      "sourceUrl": "https://dibru.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-as-05-jorhat-law-college",
@@ -129,7 +145,7 @@
       "entranceExam": "Institutional / Merit",
       "affiliation": "Dibrugarh University",
       "approval": "Bar Council of India (BCI)",
-      "source_url": "https://jorhatlawcollege.org.in",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "category": "law",
       "state": "Assam",
       "stateSlug": "assam",
@@ -137,7 +153,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "UGC Colleges Directory",
+      "sourceName": "UGC Colleges Directory",
+      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-as-06-dispur-law-college",
@@ -160,9 +181,11 @@
       "stateSlug": "assam",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "dispurlawcollege.org",
+      "verificationStatus": "verified"
     },
     {
       "id": "law-as-07-tezpur-law-college",
@@ -187,7 +210,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "tezpurlawcollege.ac.in",
+      "sourceName": "tezpurlawcollege.ac.in",
+      "sourceUrl": "https://tezpurlawcollege.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "law-as-08-nowgong-law-college",
@@ -210,9 +238,11 @@
       "stateSlug": "assam",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "nowgonglawcollege.co.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "law-as-09-nerim-law-college",
@@ -238,7 +268,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "nerimindia.in",
+      "sourceName": "nerimindia.in",
+      "sourceUrl": "https://nerimindia.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

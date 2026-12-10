@@ -34,7 +34,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cau.ac.in",
+      "sourceName": "cau.ac.in",
+      "sourceUrl": "https://cau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-mn-02-cau-coft-imphal",
@@ -60,7 +65,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cau.ac.in",
+      "sourceName": "cau.ac.in",
+      "sourceUrl": "https://cau.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

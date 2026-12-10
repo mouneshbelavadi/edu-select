@@ -35,7 +35,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "upes.ac.in",
+      "sourceName": "upes.ac.in",
+      "sourceUrl": "https://www.upes.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-uk-02-geu-dehradun",
@@ -62,7 +67,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "geu.ac.in",
+      "sourceName": "geu.ac.in",
+      "sourceUrl": "https://geu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-uk-03-gehu-dehradun",
@@ -89,7 +99,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gehu.ac.in",
+      "sourceName": "gehu.ac.in",
+      "sourceUrl": "https://gehu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-uk-04-dbs-dehradun",
@@ -114,9 +129,11 @@
       "source_url": "https://doonbusinessschool.com",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "doonbusinessschool.com",
+      "verificationStatus": "verified"
     },
     {
       "id": "bba-uk-05-ims-unison-ddn",
@@ -143,7 +160,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iuu.ac.in",
+      "sourceName": "iuu.ac.in",
+      "sourceUrl": "https://www.iuu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-uk-06-kumaun-nainital",
@@ -169,7 +191,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "kunainital.ac.in",
+      "sourceName": "kunainital.ac.in",
+      "sourceUrl": "https://www.kunainital.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-uk-stg-0013-institute-of-management-studies",
@@ -198,9 +225,17 @@
       "code": "bba-uk-stg-0013-institute-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:uttarakhand:bba-uk-stg-0013-institute-of-management-studies",
-      "slug": "institute-of-management-studies-uttarakhand"
+      "slug": "institute-of-management-studies-uttarakhand",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

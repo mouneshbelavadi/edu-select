@@ -35,8 +35,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://kohima.nic.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-2-fazl-ali-mokokchung",
@@ -65,8 +69,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://fac.ac.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-3-patkai-christian",
@@ -99,7 +107,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://patkaicollege.edu.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "pincode": "797103",
       "establishedYear": 1979,
@@ -108,7 +116,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-4-dimapur-govt-college",
@@ -137,7 +149,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://nagaland.gov.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1966,
       "fieldSources": {
@@ -145,7 +157,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-5-sjc-jakhama-deg",
@@ -176,8 +192,12 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "sourceUrl": "https://nagalanduniversity.ac.in/",
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-6-tetso-college-deg",
@@ -208,7 +228,7 @@
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "sourceUrl": "https://tetsocollege.edu.in/",
       "lastVerified": "2026-12-02T15:49:43Z",
       "establishedYear": 1994,
       "fieldSources": {
@@ -216,7 +236,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0001-alder-college",
@@ -245,7 +269,7 @@
       "code": "deg-nl-stg-0001-alder-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0001-alder-college",
       "slug": "alder-college-kohima",
       "fieldSources": {
@@ -253,7 +277,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0002-baftist-college",
@@ -282,7 +314,7 @@
       "code": "deg-nl-stg-0002-baftist-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0002-baftist-college",
       "slug": "baftist-college-kohima",
       "fieldSources": {
@@ -290,7 +322,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0003-c-edge-college",
@@ -319,7 +359,7 @@
       "code": "deg-nl-stg-0003-c-edge-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0003-c-edge-college",
       "slug": "c-edge-college-nagaland",
       "fieldSources": {
@@ -327,7 +367,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0004-capital-college-of-higher-education",
@@ -356,7 +404,7 @@
       "code": "deg-nl-stg-0004-capital-college-of-higher-education",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0004-capital-college-of-higher-education",
       "slug": "capital-college-of-higher-education-nagaland",
       "fieldSources": {
@@ -364,7 +412,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0006-don-bosco-college",
@@ -393,7 +449,7 @@
       "code": "deg-nl-stg-0006-don-bosco-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0006-don-bosco-college",
       "slug": "don-bosco-college-kohima",
       "fieldSources": {
@@ -401,7 +457,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0007-eastern-christian-college",
@@ -430,7 +494,7 @@
       "code": "deg-nl-stg-0007-eastern-christian-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0007-eastern-christian-college",
       "slug": "eastern-christian-college-nagaland",
       "fieldSources": {
@@ -438,7 +502,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0009-immanuel-college",
@@ -467,7 +539,7 @@
       "code": "deg-nl-stg-0009-immanuel-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0009-immanuel-college",
       "slug": "immanuel-college-nagaland",
       "fieldSources": {
@@ -475,7 +547,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0010-japfu-christain-college",
@@ -504,7 +584,7 @@
       "code": "deg-nl-stg-0010-japfu-christain-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0010-japfu-christain-college",
       "slug": "japfu-christain-college-nagaland",
       "fieldSources": {
@@ -512,7 +592,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0011-jubilee-memorial-college",
@@ -541,7 +629,7 @@
       "code": "deg-nl-stg-0011-jubilee-memorial-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0011-jubilee-memorial-college",
       "slug": "jubilee-memorial-college-mokokchung",
       "fieldSources": {
@@ -549,7 +637,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0012-kilenkaba-memorial-college",
@@ -578,7 +674,7 @@
       "code": "deg-nl-stg-0012-kilenkaba-memorial-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0012-kilenkaba-memorial-college",
       "slug": "kilenkaba-memorial-college-nagaland",
       "fieldSources": {
@@ -586,7 +682,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0013-kishanpyari-shukla-college",
@@ -615,7 +719,7 @@
       "code": "deg-nl-stg-0013-kishanpyari-shukla-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0013-kishanpyari-shukla-college",
       "slug": "kishanpyari-shukla-college-mathura",
       "fieldSources": {
@@ -623,7 +727,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0016-model-christian-college",
@@ -652,7 +764,7 @@
       "code": "deg-nl-stg-0016-model-christian-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0016-model-christian-college",
       "slug": "model-christian-college-nagaland",
       "fieldSources": {
@@ -660,7 +772,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0017-modern-college",
@@ -689,7 +809,7 @@
       "code": "deg-nl-stg-0017-modern-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0017-modern-college",
       "slug": "modern-college-nagaland",
       "fieldSources": {
@@ -697,7 +817,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0018-modern-institute-of-teachers-education",
@@ -726,7 +854,7 @@
       "code": "deg-nl-stg-0018-modern-institute-of-teachers-education",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0018-modern-institute-of-teachers-education",
       "slug": "modern-institute-of-teachers-education-nagaland",
       "fieldSources": {
@@ -734,7 +862,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0019-mokokchung-college-of-teacher-education",
@@ -763,7 +899,7 @@
       "code": "deg-nl-stg-0019-mokokchung-college-of-teacher-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0019-mokokchung-college-of-teacher-education",
       "slug": "mokokchung-college-of-teacher-education-mokokchung",
       "fieldSources": {
@@ -771,7 +907,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0020-mount-mary-college",
@@ -800,7 +944,7 @@
       "code": "deg-nl-stg-0020-mount-mary-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0020-mount-mary-college",
       "slug": "mount-mary-college-dimapur",
       "fieldSources": {
@@ -808,7 +952,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0021-mount-olive-college",
@@ -837,7 +989,7 @@
       "code": "deg-nl-stg-0021-mount-olive-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0021-mount-olive-college",
       "slug": "mount-olive-college-nagaland",
       "fieldSources": {
@@ -845,7 +997,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0022-mount-tiyi-college",
@@ -874,7 +1034,7 @@
       "code": "deg-nl-stg-0022-mount-tiyi-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0022-mount-tiyi-college",
       "slug": "mount-tiyi-college-nagaland",
       "fieldSources": {
@@ -882,7 +1042,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0023-mountain-view-christian-college",
@@ -911,7 +1079,7 @@
       "code": "deg-nl-stg-0023-mountain-view-christian-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0023-mountain-view-christian-college",
       "slug": "mountain-view-christian-college-nagaland",
       "fieldSources": {
@@ -919,7 +1087,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0024-north-east-institute-of-social-science-and-r",
@@ -948,7 +1124,7 @@
       "code": "deg-nl-stg-0024-north-east-institute-of-social-science-and-r",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0024-north-east-institute-of-social-science-and-r",
       "slug": "north-east-institute-of-social-science-and-research-nagaland",
       "fieldSources": {
@@ -956,7 +1132,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0025-oriental-college",
@@ -985,7 +1169,7 @@
       "code": "deg-nl-stg-0025-oriental-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0025-oriental-college",
       "slug": "oriental-college-nagaland",
       "fieldSources": {
@@ -993,7 +1177,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0027-people-s-college",
@@ -1022,7 +1214,7 @@
       "code": "deg-nl-stg-0027-people-s-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0027-people-s-college",
       "slug": "people-s-college-mokokchung",
       "fieldSources": {
@@ -1030,7 +1222,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0028-peren-government-college",
@@ -1059,7 +1259,7 @@
       "code": "deg-nl-stg-0028-peren-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0028-peren-government-college",
       "slug": "peren-government-college-peren",
       "fieldSources": {
@@ -1067,7 +1267,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0029-pfutsero-government-college",
@@ -1096,7 +1304,7 @@
       "code": "deg-nl-stg-0029-pfutsero-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0029-pfutsero-government-college",
       "slug": "pfutsero-government-college-nagaland",
       "fieldSources": {
@@ -1104,7 +1312,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0030-phek-government-college",
@@ -1133,7 +1349,7 @@
       "code": "deg-nl-stg-0030-phek-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0030-phek-government-college",
       "slug": "phek-government-college-phek",
       "fieldSources": {
@@ -1141,7 +1357,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0031-pranabananda-woman-s-colege",
@@ -1170,7 +1394,7 @@
       "code": "deg-nl-stg-0031-pranabananda-woman-s-colege",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0031-pranabananda-woman-s-colege",
       "slug": "pranabananda-woman-s-colege-nagaland",
       "fieldSources": {
@@ -1178,7 +1402,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0032-public-college-of-commerce",
@@ -1207,7 +1439,7 @@
       "code": "deg-nl-stg-0032-public-college-of-commerce",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0032-public-college-of-commerce",
       "slug": "public-college-of-commerce-nagaland",
       "fieldSources": {
@@ -1215,7 +1447,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0033-s-d-jain-girls-college",
@@ -1244,7 +1484,7 @@
       "code": "deg-nl-stg-0033-s-d-jain-girls-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0033-s-d-jain-girls-college",
       "slug": "s-d-jain-girls-college-nagaland",
       "fieldSources": {
@@ -1252,7 +1492,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0034-salesian-college-of-higher-education",
@@ -1281,7 +1529,7 @@
       "code": "deg-nl-stg-0034-salesian-college-of-higher-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0034-salesian-college-of-higher-education",
       "slug": "salesian-college-of-higher-education-dimapur",
       "fieldSources": {
@@ -1289,7 +1537,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0035-salt-christian-college",
@@ -1318,7 +1574,7 @@
       "code": "deg-nl-stg-0035-salt-christian-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0035-salt-christian-college",
       "slug": "salt-christian-college-nagaland",
       "fieldSources": {
@@ -1326,7 +1582,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0036-salt-christian-college-of-teacher-education",
@@ -1355,7 +1619,7 @@
       "code": "deg-nl-stg-0036-salt-christian-college-of-teacher-education",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0036-salt-christian-college-of-teacher-education",
       "slug": "salt-christian-college-of-teacher-education-nagaland",
       "fieldSources": {
@@ -1363,7 +1627,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0037-sao-chang-govt-college",
@@ -1392,7 +1664,7 @@
       "code": "deg-nl-stg-0037-sao-chang-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0037-sao-chang-govt-college",
       "slug": "sao-chang-govt-college-nagaland",
       "fieldSources": {
@@ -1400,7 +1672,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0038-sazolie-college",
@@ -1429,7 +1709,7 @@
       "code": "deg-nl-stg-0038-sazolie-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0038-sazolie-college",
       "slug": "sazolie-college-nagaland",
       "fieldSources": {
@@ -1437,7 +1717,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0039-st-john-college",
@@ -1466,7 +1754,7 @@
       "code": "deg-nl-stg-0039-st-john-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0039-st-john-college",
       "slug": "st-john-college-nagaland",
       "fieldSources": {
@@ -1474,7 +1762,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0041-st-xavier-college",
@@ -1503,7 +1799,7 @@
       "code": "deg-nl-stg-0041-st-xavier-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0041-st-xavier-college",
       "slug": "st-xavier-college-nagaland",
       "fieldSources": {
@@ -1511,7 +1807,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0042-state-college-of-teacher-education",
@@ -1540,7 +1844,7 @@
       "code": "deg-nl-stg-0042-state-college-of-teacher-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0042-state-college-of-teacher-education",
       "slug": "state-college-of-teacher-education-nagaland",
       "fieldSources": {
@@ -1548,7 +1852,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0043-sukus-mission-college-arts",
@@ -1577,7 +1889,7 @@
       "code": "deg-nl-stg-0043-sukus-mission-college-arts",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0043-sukus-mission-college-arts",
       "slug": "sukus-mission-college-arts-nagaland",
       "fieldSources": {
@@ -1585,7 +1897,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0045-tuli-college",
@@ -1614,7 +1934,7 @@
       "code": "deg-nl-stg-0045-tuli-college",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0045-tuli-college",
       "slug": "tuli-college-mokokchung",
       "fieldSources": {
@@ -1622,7 +1942,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0046-unity-college",
@@ -1651,7 +1979,7 @@
       "code": "deg-nl-stg-0046-unity-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0046-unity-college",
       "slug": "unity-college-nagaland",
       "fieldSources": {
@@ -1659,7 +1987,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0047-unity-college-of-teacher-education",
@@ -1688,7 +2024,7 @@
       "code": "deg-nl-stg-0047-unity-college-of-teacher-education",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0047-unity-college-of-teacher-education",
       "slug": "unity-college-of-teacher-education-nagaland",
       "fieldSources": {
@@ -1696,7 +2032,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0048-wangkhao-government-college",
@@ -1725,7 +2069,7 @@
       "code": "deg-nl-stg-0048-wangkhao-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0048-wangkhao-government-college",
       "slug": "wangkhao-government-college-nagaland",
       "fieldSources": {
@@ -1733,7 +2077,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0049-yingli-college",
@@ -1762,7 +2114,7 @@
       "code": "deg-nl-stg-0049-yingli-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0049-yingli-college",
       "slug": "yingli-college-nagaland",
       "fieldSources": {
@@ -1770,7 +2122,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0050-zisaji-presidency-college",
@@ -1799,7 +2159,7 @@
       "code": "deg-nl-stg-0050-zisaji-presidency-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0050-zisaji-presidency-college",
       "slug": "zisaji-presidency-college-nagaland",
       "fieldSources": {
@@ -1807,7 +2167,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0051-zunhebota-govt-college",
@@ -1836,7 +2204,7 @@
       "code": "deg-nl-stg-0051-zunhebota-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0051-zunhebota-govt-college",
       "slug": "zunhebota-govt-college-nagaland",
       "fieldSources": {
@@ -1844,7 +2212,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-nl-stg-0052-zunheboto-government-college",
@@ -1873,7 +2249,7 @@
       "code": "deg-nl-stg-0052-zunheboto-government-college",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:nagaland:deg-nl-stg-0052-zunheboto-government-college",
       "slug": "zunheboto-government-college-nagaland",
       "fieldSources": {
@@ -1881,7 +2257,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

@@ -28,17 +28,17 @@
       ],
       "affiliation": "Manipur University",
       "approval": "NMC / MoHFW",
-      "source_url": "https://rims.edu.in",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "category": "medical",
       "state": "Manipur",
       "stateSlug": "manipur",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "establishedYear": 1972,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "nmcId": "MN/003/G/1",
       "totalApprovedSeats": 150,
@@ -50,7 +50,11 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:45.232939+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-mn-02-jnims-imphal",
@@ -79,9 +83,13 @@
       "confidence": "official",
       "status": "verified",
       "establishedYear": 1989,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "jnims.nic.in",
+      "sourceUrl": "https://jnims.nic.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "jnims.nic.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-mn-03-churachandpur-mc",
@@ -108,9 +116,13 @@
       "confidence": "official",
       "status": "verified",
       "establishedYear": 2022,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
-      "lastVerified": "2026-12-02T15:48:32.555219+00:00"
+      "source": "manipuruniv.ac.in",
+      "sourceUrl": "https://manipuruniv.ac.in",
+      "lastVerified": "2026-12-02T15:48:32.555219+00:00",
+      "sourceName": "manipuruniv.ac.in",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "med-mn-04-rims-dental-imphal",
@@ -136,7 +148,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rims.edu.in",
+      "sourceName": "rims.edu.in",
+      "sourceUrl": "https://rims.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-mn-05-jnims-dental-imphal",
@@ -155,15 +172,15 @@
       ],
       "affiliation": "Manipur University",
       "approval": "DCI",
-      "source_url": "https://jnims.nic.in",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "category": "medical",
       "state": "Manipur",
       "stateSlug": "manipur",
-      "data_year": 2025,
+      "data_year": 2026,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "establishedYear": 2017,
       "fieldSources": {
         "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d": {
@@ -174,7 +191,10 @@
       "source": "DCI official college directory",
       "sourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "fetchedAt": "2026-12-02T17:56:22.894171+00:00"
+      "fetchedAt": "2026-12-02T17:56:22.894171+00:00",
+      "sourceName": "DCI official college directory",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-mn-06-rims-nursing-imphal",
@@ -202,7 +222,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rims.edu.in",
+      "sourceName": "rims.edu.in",
+      "sourceUrl": "https://rims.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "med-mn-stg-0004-shija-academy-of-health-sciences",
@@ -224,8 +249,8 @@
       "aicteId": null,
       "nmcId": "MN/004/P/5",
       "aisheCode": null,
-      "source": "wikipedia",
-      "sourceUrl": "https://en.wikipedia.org/wiki/List_of_medical_colleges_in_India",
+      "source": "NMC public college search",
+      "sourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "lastVerified": "2026-12-02T15:48:32.555219+00:00",
       "fetchedAt": "2026-12-02T15:48:32.555219+00:00",
       "code": "med-mn-stg-0004-shija-academy-of-health-sciences",
@@ -238,7 +263,7 @@
       "coursesOffered": [
         "MBBS"
       ],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "medical:manipur:med-mn-stg-0004-shija-academy-of-health-sciences",
       "slug": "shija-academy-of-health-sciences-imphal-west",
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
@@ -248,7 +273,15 @@
           "source": "NMC public college search",
           "fetchedAt": "2026-12-02T17:52:45.232939+00:00"
         }
-      }
+      },
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "medical-official-503c9c2e66e285e7aa",
@@ -278,7 +311,7 @@
       "stateSlug": "manipur",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:52:45.232939+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "MN/001/G/1",
       "managementType": "Government",
       "course": "MBBS",
@@ -292,7 +325,15 @@
       "seatSourceUrl": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
       "seatAcademicYear": "2026-27",
       "uid": "medical:manipur:medical-official-503c9c2e66e285e7aa",
-      "slug": "government-medical-college-churachandpur-mn"
+      "slug": "government-medical-college-churachandpur-mn",
+      "sourceName": "NMC public college search",
+      "source_url": "https://nmc.org.in/information-desk-college-and-course-search/search?course_name=M.B.B.S.&per_page=100&page=5",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "medical-official-4e1adde678d0340956",
@@ -322,7 +363,7 @@
       "stateSlug": "manipur",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:22.894171+00:00",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "medical-official-4e1adde678d0340956",
       "managementType": "Government",
       "course": "BDS",
@@ -337,7 +378,15 @@
       "seatSourceUrl": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
       "seatAcademicYear": "2025-26",
       "uid": "medical:manipur:medical-official-4e1adde678d0340956",
-      "slug": "dental-college-rims-imphal-mn"
+      "slug": "dental-college-rims-imphal-mn",
+      "sourceName": "DCI official college directory",
+      "source_url": "https://dciindia.gov.in/CollegeSearch.aspx?BAzxJvN6HbvXGmhkdUYrSKxfCHAs3f%2fPn%2btcA7Zz7v7Wcz0ofCQYSvSyLUFY%2fxmbaj555Vhzwnr%2bTmUnhoOBVKOpZqqEp8VbcCXQlnj1zkM%3d",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

@@ -37,7 +37,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cvsccauaizawl.edu.in",
+      "sourceName": "cvsccauaizawl.edu.in",
+      "sourceUrl": "https://cvsccauaizawl.edu.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-mz-2-coh-thenzawl",
@@ -66,7 +71,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "cau.ac.in",
+      "sourceName": "cau.ac.in",
+      "sourceUrl": "https://cau.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-85110c322c2dc23e5a",
@@ -96,7 +106,7 @@
       "stateSlug": "mizoram",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-85110c322c2dc23e5a",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -110,7 +120,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:mizoram:agriculture-veterinary-official-85110c322c2dc23e5a",
-      "slug": "college-of-veterinary-science-and-animal-husbandry-aizawl-mizoram-mz"
+      "slug": "college-of-veterinary-science-and-animal-husbandry-aizawl-mizoram-mz",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-4512401c5315ea8d61",
@@ -140,7 +158,7 @@
       "stateSlug": "mizoram",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-4512401c5315ea8d61",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -154,7 +172,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:mizoram:agriculture-veterinary-official-4512401c5315ea8d61",
-      "slug": "college-of-veterinary-science-and-animal-husbandry-jalukie-peren-nagaland-mz"
+      "slug": "college-of-veterinary-science-and-animal-husbandry-jalukie-peren-nagaland-mz",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

@@ -36,7 +36,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcsanjauli.edu.in",
+      "sourceName": "gcsanjauli.edu.in",
+      "sourceUrl": "https://www.gcsanjauli.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-02-gc-dharamshala",
@@ -63,7 +68,7 @@
       "category": "arts-science-commerce",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "source_url": "https://gcdharamshala.in",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
@@ -71,7 +76,11 @@
       "district": "Mandi",
       "source": "UGC 2(f)/12(B)",
       "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-03-vgc-mandi",
@@ -97,14 +106,18 @@
       "category": "arts-science-commerce",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "source_url": "https://www.vgcmandi.co.in",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
       "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-04-gc-solan",
@@ -134,7 +147,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gcsolan.ac.in",
+      "sourceName": "gcsolan.ac.in",
+      "sourceUrl": "https://www.gcsolan.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-05-nscbm-hamirpur",
@@ -161,7 +179,7 @@
       "category": "arts-science-commerce",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "source_url": "https://www.gchamirpur.org",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
@@ -175,7 +193,11 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-06-gc-una",
@@ -204,9 +226,11 @@
       "source_url": "https://www.govtpgcollegeuna.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "govtpgcollegeuna.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "deg-hp-07-gc-bilaspur",
@@ -233,9 +257,11 @@
       "source_url": "https://gcbilaspur.in",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
-      "confidence": "official",
+      "confidence": "secondary",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "sourceName": "gcbilaspur.in",
+      "verificationStatus": "verified"
     },
     {
       "id": "deg-hp-08-stbedes-shimla",
@@ -261,14 +287,18 @@
       "category": "arts-science-commerce",
       "state": "Himachal Pradesh",
       "stateSlug": "himachal-pradesh",
-      "source_url": "https://www.stbedescollege.in",
+      "source_url": "https://www.ugc.gov.in/colleges",
       "data_year": 2025,
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
       "source": "UGC 2(f)/12(B)",
       "sourceUrl": "https://www.ugc.gov.in/colleges",
-      "lastVerified": "2026-12-02T15:49:43Z"
+      "lastVerified": "2026-12-02T15:49:43Z",
+      "sourceName": "UGC 2(f)/12(B)",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0002-atal-bihari-vajpayee-government-degree-colle",
@@ -297,7 +327,7 @@
       "code": "deg-hp-stg-0002-atal-bihari-vajpayee-government-degree-colle",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0002-atal-bihari-vajpayee-government-degree-colle",
       "slug": "atal-bihari-vajpayee-government-degree-college-una",
       "fieldSources": {
@@ -305,7 +335,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0003-b-b-n-college",
@@ -334,7 +372,7 @@
       "code": "deg-hp-stg-0003-b-b-n-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0003-b-b-n-college",
       "slug": "b-b-n-college-himachal-pradesh",
       "fieldSources": {
@@ -342,7 +380,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0004-central-research-institute",
@@ -371,7 +417,7 @@
       "code": "deg-hp-stg-0004-central-research-institute",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0004-central-research-institute",
       "slug": "central-research-institute-himachal-pradesh",
       "fieldSources": {
@@ -379,7 +425,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0005-college-of-basic-sciences",
@@ -408,7 +462,7 @@
       "code": "deg-hp-stg-0005-college-of-basic-sciences",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0005-college-of-basic-sciences",
       "slug": "college-of-basic-sciences-himachal-pradesh",
       "fieldSources": {
@@ -416,7 +470,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0006-college-of-home-science",
@@ -445,7 +507,7 @@
       "code": "deg-hp-stg-0006-college-of-home-science",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0006-college-of-home-science",
       "slug": "college-of-home-science-himachal-pradesh",
       "fieldSources": {
@@ -453,7 +515,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0007-d-a-v-centnary-college",
@@ -482,7 +552,7 @@
       "code": "deg-hp-stg-0007-d-a-v-centnary-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0007-d-a-v-centnary-college",
       "slug": "d-a-v-centnary-college-himachal-pradesh",
       "fieldSources": {
@@ -490,7 +560,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0008-d-a-v-college",
@@ -519,7 +597,7 @@
       "code": "deg-hp-stg-0008-d-a-v-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0008-d-a-v-college",
       "slug": "d-a-v-college-himachal-pradesh",
       "fieldSources": {
@@ -527,7 +605,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0009-dronacharya-college-of-education",
@@ -556,7 +642,7 @@
       "code": "deg-hp-stg-0009-dronacharya-college-of-education",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0009-dronacharya-college-of-education",
       "slug": "dronacharya-college-of-education-himachal-pradesh",
       "fieldSources": {
@@ -564,7 +650,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0010-g-b-pant-memorial-govt-college",
@@ -593,7 +687,7 @@
       "code": "deg-hp-stg-0010-g-b-pant-memorial-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0010-g-b-pant-memorial-govt-college",
       "slug": "g-b-pant-memorial-govt-college-himachal-pradesh",
       "fieldSources": {
@@ -601,7 +695,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0011-g-g-d-s-d-college",
@@ -630,7 +732,7 @@
       "code": "deg-hp-stg-0011-g-g-d-s-d-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0011-g-g-d-s-d-college",
       "slug": "g-g-d-s-d-college-himachal-pradesh",
       "fieldSources": {
@@ -638,7 +740,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0012-gautam-girls-college",
@@ -667,7 +777,7 @@
       "code": "deg-hp-stg-0012-gautam-girls-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0012-gautam-girls-college",
       "slug": "gautam-girls-college-himachal-pradesh",
       "fieldSources": {
@@ -675,7 +785,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0013-governemnt-college-jawalaji",
@@ -704,7 +822,7 @@
       "code": "deg-hp-stg-0013-governemnt-college-jawalaji",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0013-governemnt-college-jawalaji",
       "slug": "governemnt-college-jawalaji-kangra",
       "fieldSources": {
@@ -712,7 +830,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0014-government-arya-degree-college",
@@ -741,7 +867,7 @@
       "code": "deg-hp-stg-0014-government-arya-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0014-government-arya-degree-college",
       "slug": "government-arya-degree-college-kangra",
       "fieldSources": {
@@ -749,7 +875,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0021-government-degree-colllege",
@@ -778,7 +912,7 @@
       "code": "deg-hp-stg-0021-government-degree-colllege",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0021-government-degree-colllege",
       "slug": "government-degree-colllege-mandi",
       "fieldSources": {
@@ -786,7 +920,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0025-govt-college-of-teacher-education",
@@ -815,7 +957,7 @@
       "code": "deg-hp-stg-0025-govt-college-of-teacher-education",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0025-govt-college-of-teacher-education",
       "slug": "govt-college-of-teacher-education-himachal-pradesh",
       "fieldSources": {
@@ -823,7 +965,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0027-govt-nehru-sanskrit-college",
@@ -852,7 +1002,7 @@
       "code": "deg-hp-stg-0027-govt-nehru-sanskrit-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0027-govt-nehru-sanskrit-college",
       "slug": "govt-nehru-sanskrit-college-himachal-pradesh",
       "fieldSources": {
@@ -860,7 +1010,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0029-himachal-pradesh-university-evening-college",
@@ -889,7 +1047,7 @@
       "code": "deg-hp-stg-0029-himachal-pradesh-university-evening-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0029-himachal-pradesh-university-evening-college",
       "slug": "himachal-pradesh-university-evening-college-himachal-pradesh",
       "fieldSources": {
@@ -897,7 +1055,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0030-himalayan-institute-of-engineering-and-techn",
@@ -926,7 +1092,7 @@
       "code": "deg-hp-stg-0030-himalayan-institute-of-engineering-and-techn",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0030-himalayan-institute-of-engineering-and-techn",
       "slug": "himalayan-institute-of-engineering-and-technology-sirmaur",
       "fieldSources": {
@@ -934,7 +1100,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0031-himalayan-institute-of-management",
@@ -963,7 +1137,7 @@
       "code": "deg-hp-stg-0031-himalayan-institute-of-management",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0031-himalayan-institute-of-management",
       "slug": "arts-science-commerce-hp-himalayan-institute-of-management-sirmaur",
       "fieldSources": {
@@ -971,7 +1145,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0032-himalayan-institute-of-pharmacy",
@@ -1000,7 +1182,7 @@
       "code": "deg-hp-stg-0032-himalayan-institute-of-pharmacy",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0032-himalayan-institute-of-pharmacy",
       "slug": "himalayan-institute-of-pharmacy-sirmaur",
       "fieldSources": {
@@ -1008,7 +1190,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0033-indira-gandhi-medical-college",
@@ -1037,7 +1227,7 @@
       "code": "deg-hp-stg-0033-indira-gandhi-medical-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0033-indira-gandhi-medical-college",
       "slug": "indira-gandhi-medical-college-himachal-pradesh",
       "fieldSources": {
@@ -1045,7 +1235,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0034-j-n-government-engineering-college",
@@ -1074,7 +1272,7 @@
       "code": "deg-hp-stg-0034-j-n-government-engineering-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0034-j-n-government-engineering-college",
       "slug": "j-n-government-engineering-college-mandi",
       "fieldSources": {
@@ -1082,7 +1280,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0035-jawahar-lal-nehru-government-college",
@@ -1111,7 +1317,7 @@
       "code": "deg-hp-stg-0035-jawahar-lal-nehru-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0035-jawahar-lal-nehru-government-college",
       "slug": "jawahar-lal-nehru-government-college-kullu",
       "fieldSources": {
@@ -1119,7 +1325,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0036-k-l-b-d-a-v-college-for-girls",
@@ -1148,7 +1362,7 @@
       "code": "deg-hp-stg-0036-k-l-b-d-a-v-college-for-girls",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0036-k-l-b-d-a-v-college-for-girls",
       "slug": "k-l-b-d-a-v-college-for-girls-himachal-pradesh",
       "fieldSources": {
@@ -1156,7 +1370,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0037-kc-institute-of-pharmaceutical-sciences",
@@ -1185,7 +1407,7 @@
       "code": "deg-hp-stg-0037-kc-institute-of-pharmaceutical-sciences",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0037-kc-institute-of-pharmaceutical-sciences",
       "slug": "kc-institute-of-pharmaceutical-sciences-una",
       "fieldSources": {
@@ -1193,7 +1415,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0038-kr-durga-chand-government-degree-college",
@@ -1222,7 +1452,7 @@
       "code": "deg-hp-stg-0038-kr-durga-chand-government-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0038-kr-durga-chand-government-degree-college",
       "slug": "kr-durga-chand-government-degree-college-kangra",
       "fieldSources": {
@@ -1230,7 +1460,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0039-lal-bahadur-shastri-govt-degree-college",
@@ -1259,7 +1497,7 @@
       "code": "deg-hp-stg-0039-lal-bahadur-shastri-govt-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0039-lal-bahadur-shastri-govt-degree-college",
       "slug": "lal-bahadur-shastri-govt-degree-college-himachal-pradesh",
       "fieldSources": {
@@ -1267,7 +1505,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0040-laureate-institute-of-education-and-training",
@@ -1296,7 +1542,7 @@
       "code": "deg-hp-stg-0040-laureate-institute-of-education-and-training",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0040-laureate-institute-of-education-and-training",
       "slug": "laureate-institute-of-education-and-training-shimla",
       "fieldSources": {
@@ -1304,7 +1550,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0041-laureate-institute-of-pharmacy",
@@ -1333,7 +1587,7 @@
       "code": "deg-hp-stg-0041-laureate-institute-of-pharmacy",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0041-laureate-institute-of-pharmacy",
       "slug": "laureate-institute-of-pharmacy-kangra",
       "fieldSources": {
@@ -1341,7 +1595,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0042-m-s-c-m-college",
@@ -1370,7 +1632,7 @@
       "code": "deg-hp-stg-0042-m-s-c-m-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0042-m-s-c-m-college",
       "slug": "m-s-c-m-college-himachal-pradesh",
       "fieldSources": {
@@ -1378,7 +1640,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0043-maharaja-laxman-sen-memorial-college",
@@ -1407,7 +1677,7 @@
       "code": "deg-hp-stg-0043-maharaja-laxman-sen-memorial-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0043-maharaja-laxman-sen-memorial-college",
       "slug": "maharaja-laxman-sen-memorial-college-himachal-pradesh",
       "fieldSources": {
@@ -1415,7 +1685,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0044-maharana-pratap-govt-degree-college",
@@ -1444,7 +1722,7 @@
       "code": "deg-hp-stg-0044-maharana-pratap-govt-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0044-maharana-pratap-govt-degree-college",
       "slug": "maharana-pratap-govt-degree-college-himachal-pradesh",
       "fieldSources": {
@@ -1452,7 +1730,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0046-pandit-sant-ram-government-degree-college",
@@ -1481,7 +1767,7 @@
       "code": "deg-hp-stg-0046-pandit-sant-ram-government-degree-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0046-pandit-sant-ram-government-degree-college",
       "slug": "pandit-sant-ram-government-degree-college-kangra",
       "fieldSources": {
@@ -1489,7 +1775,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0047-rajiv-gandhi-memorial-govt-college",
@@ -1518,7 +1812,7 @@
       "code": "deg-hp-stg-0047-rajiv-gandhi-memorial-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0047-rajiv-gandhi-memorial-govt-college",
       "slug": "rajiv-gandhi-memorial-govt-college-himachal-pradesh",
       "fieldSources": {
@@ -1526,7 +1820,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0048-rajkiya-kanya-mahavidyalaya",
@@ -1555,7 +1857,7 @@
       "code": "deg-hp-stg-0048-rajkiya-kanya-mahavidyalaya",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0048-rajkiya-kanya-mahavidyalaya",
       "slug": "rajkiya-kanya-mahavidyalaya-shimla",
       "fieldSources": {
@@ -1563,7 +1865,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0049-regional-engineering-college",
@@ -1592,7 +1902,7 @@
       "code": "deg-hp-stg-0049-regional-engineering-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0049-regional-engineering-college",
       "slug": "regional-engineering-college-himachal-pradesh",
       "fieldSources": {
@@ -1600,7 +1910,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0050-s-v-s-d-college",
@@ -1629,7 +1947,7 @@
       "code": "deg-hp-stg-0050-s-v-s-d-college",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0050-s-v-s-d-college",
       "slug": "s-v-s-d-college-himachal-pradesh",
       "fieldSources": {
@@ -1637,7 +1955,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0051-sant-dhangu-wale-gujjar-govt-college",
@@ -1666,7 +1992,7 @@
       "code": "deg-hp-stg-0051-sant-dhangu-wale-gujjar-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0051-sant-dhangu-wale-gujjar-govt-college",
       "slug": "sant-dhangu-wale-gujjar-govt-college-una",
       "fieldSources": {
@@ -1674,7 +2000,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0052-shaheed-captain-vikram-batra-govt-college",
@@ -1703,7 +2037,7 @@
       "code": "deg-hp-stg-0052-shaheed-captain-vikram-batra-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0052-shaheed-captain-vikram-batra-govt-college",
       "slug": "shaheed-captain-vikram-batra-govt-college-himachal-pradesh",
       "fieldSources": {
@@ -1711,7 +2045,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0053-shree-guru-gobind-singh-ji-government-colleg",
@@ -1740,7 +2082,7 @@
       "code": "deg-hp-stg-0053-shree-guru-gobind-singh-ji-government-colleg",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0053-shree-guru-gobind-singh-ji-government-colleg",
       "slug": "shree-guru-gobind-singh-ji-government-college-sirmaur",
       "fieldSources": {
@@ -1748,7 +2090,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0055-sirda-institute-of-engineering-technology",
@@ -1777,7 +2127,7 @@
       "code": "deg-hp-stg-0055-sirda-institute-of-engineering-technology",
       "managementType": "Private",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0055-sirda-institute-of-engineering-technology",
       "slug": "sirda-institute-of-engineering-technology-mandi",
       "fieldSources": {
@@ -1785,7 +2135,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0057-swami-vivekanand-govt-college",
@@ -1814,7 +2172,7 @@
       "code": "deg-hp-stg-0057-swami-vivekanand-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0057-swami-vivekanand-govt-college",
       "slug": "swami-vivekanand-govt-college-himachal-pradesh",
       "fieldSources": {
@@ -1822,7 +2180,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0058-thakur-jagdev-chand-memorial-govt-degree-col",
@@ -1851,7 +2217,7 @@
       "code": "deg-hp-stg-0058-thakur-jagdev-chand-memorial-govt-degree-col",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0058-thakur-jagdev-chand-memorial-govt-degree-col",
       "slug": "thakur-jagdev-chand-memorial-govt-degree-college-hamirpur",
       "fieldSources": {
@@ -1859,7 +2225,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0059-thakur-sen-negi-govt-college",
@@ -1888,7 +2262,7 @@
       "code": "deg-hp-stg-0059-thakur-sen-negi-govt-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0059-thakur-sen-negi-govt-college",
       "slug": "thakur-sen-negi-govt-college-himachal-pradesh",
       "fieldSources": {
@@ -1896,7 +2270,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "deg-hp-stg-0061-wazir-ram-singh-government-college",
@@ -1925,7 +2307,7 @@
       "code": "deg-hp-stg-0061-wazir-ram-singh-government-college",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "arts-science-commerce:himachal-pradesh:deg-hp-stg-0061-wazir-ram-singh-government-college",
       "slug": "wazir-ram-singh-government-college-himachal-pradesh",
       "fieldSources": {
@@ -1933,7 +2315,15 @@
           "source": "UGC Colleges Directory",
           "fetchedAt": "2026-12-02T15:50:12.219613+00:00"
         }
-      }
+      },
+      "sourceName": "UGC 2(f)/12(B)",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

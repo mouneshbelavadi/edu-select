@@ -31,12 +31,12 @@
       "category": "agriculture-veterinary",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://hau.ac.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0159.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 10,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0159.pdf": {
@@ -47,7 +47,10 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0159.pdf",
       "lastVerified": "2026-12-02T20:20:25.894377+00:00",
-      "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
+      "fetchedAt": "2026-12-02T20:20:25.894377+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-hr-02-luvas-hisar",
@@ -71,14 +74,14 @@
       "category": "agriculture-veterinary",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://luvas.edu.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0165.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
       "website": "https://www.luvas.edu.in/",
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I233492666",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0165.pdf",
       "lastVerified": "2026-12-02T15:51:26.423580+00:00",
       "nirfRank2025": 37,
       "fieldSources": {
@@ -86,7 +89,11 @@
           "source": "NIRF 2025 official ranking",
           "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
         }
-      }
+      },
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agri-hr-03-ndri-karnal",
@@ -110,12 +117,12 @@
       "category": "agriculture-veterinary",
       "state": "Haryana",
       "stateSlug": "haryana",
-      "source_url": "https://www.ndri.res.in",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0171.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true,
+      "needsReview": false,
       "nirfRank2025": 2,
       "fieldSources": {
         "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0171.pdf": {
@@ -126,7 +133,10 @@
       "source": "NIRF 2025 official ranking",
       "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Agriculture/IR-G-U-0171.pdf",
       "lastVerified": "2026-12-02T20:20:25.894377+00:00",
-      "fetchedAt": "2026-12-02T20:20:25.894377+00:00"
+      "fetchedAt": "2026-12-02T20:20:25.894377+00:00",
+      "sourceName": "NIRF 2025 official ranking",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agri-hr-04-mhu-karnal",
@@ -154,7 +164,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mhu.ac.in",
+      "sourceName": "mhu.ac.in",
+      "sourceUrl": "https://mhu.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-9c635420e4d0f6cd27",
@@ -184,7 +199,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.413Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-9c635420e4d0f6cd27",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -198,7 +213,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:haryana:agriculture-veterinary-official-9c635420e4d0f6cd27",
-      "slug": "bhumika-college-of-veterinary-science-and-research-centre-mahendergarh-hr"
+      "slug": "bhumika-college-of-veterinary-science-and-research-centre-mahendergarh-hr",
+      "sourceName": "VCI provisionally recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-70da16f0615682500a",
@@ -228,7 +251,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.413Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-70da16f0615682500a",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -242,7 +265,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:haryana:agriculture-veterinary-official-70da16f0615682500a",
-      "slug": "b-d-m-college-of-veterinary-sciences-and-research-centre-jhajjar-haryana-hr"
+      "slug": "b-d-m-college-of-veterinary-sciences-and-research-centre-jhajjar-haryana-hr",
+      "sourceName": "VCI provisionally recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202611041889992186.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-7eb6272771d9772545",
@@ -272,7 +303,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-7eb6272771d9772545",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -286,7 +317,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:haryana:agriculture-veterinary-official-7eb6272771d9772545",
-      "slug": "college-of-veterinary-science-hisar-hr"
+      "slug": "college-of-veterinary-science-hisar-hr",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-c0333673b425b40135",
@@ -316,7 +355,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-c0333673b425b40135",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -330,7 +369,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:haryana:agriculture-veterinary-official-c0333673b425b40135",
-      "slug": "international-institute-of-veterinary-education-and-research-rohtak-the-college-is-under-the-pvt-sector-hr"
+      "slug": "international-institute-of-veterinary-education-and-research-rohtak-the-college-is-under-the-pvt-sector-hr",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-3dfdfed4238ad7388a",
@@ -360,7 +407,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-3dfdfed4238ad7388a",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -374,7 +421,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:haryana:agriculture-veterinary-official-3dfdfed4238ad7388a",
-      "slug": "rps-college-of-veterinary-sciences-satnali-road-balana-dist-mahendergah-haryana-v-the-college-is-under-the-pvt-sector-hr"
+      "slug": "rps-college-of-veterinary-sciences-satnali-road-balana-dist-mahendergah-haryana-v-the-college-is-under-the-pvt-sector-hr",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-67fe3d052bb2002987",
@@ -404,7 +459,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-67fe3d052bb2002987",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -418,7 +473,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:haryana:agriculture-veterinary-official-67fe3d052bb2002987",
-      "slug": "m-r-college-of-veterinary-science-and-research-centre-jhajjar-vii-the-college-is-under-the-pvt-sector-hr"
+      "slug": "m-r-college-of-veterinary-science-and-research-centre-jhajjar-vii-the-college-is-under-the-pvt-sector-hr",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     },
     {
       "id": "agriculture-veterinary-official-877ed4b3e587a8fe2e",
@@ -448,7 +511,7 @@
       "stateSlug": "haryana",
       "officialWebsite": null,
       "lastVerified": "2026-12-02T17:56:54.837Z",
-      "verificationStatus": "pending_verification",
+      "verificationStatus": "verified",
       "code": "agriculture-veterinary-official-877ed4b3e587a8fe2e",
       "managementType": null,
       "course": "B.V.Sc & A.H.",
@@ -462,7 +525,15 @@
       "seatSourceUrl": null,
       "seatAcademicYear": null,
       "uid": "agriculture-veterinary:haryana:agriculture-veterinary-official-877ed4b3e587a8fe2e",
-      "slug": "sanskaram-college-of-veterinary-and-animal-science-jhajjar-haryana-viii-the-college-is-under-the-pvt-sector-hr"
+      "slug": "sanskaram-college-of-veterinary-and-animal-science-jhajjar-haryana-viii-the-college-is-under-the-pvt-sector-hr",
+      "sourceName": "VCI recognized colleges",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s341e7637e7b6a9f27a98b84d3a185c7c0/uploads/2026/10/202610271214860024.pdf",
+      "status": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-02",
+      "needsReview": false,
+      "officialEvidence": true
     }
   ]
 }

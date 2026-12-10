@@ -25,7 +25,17 @@
       "stateSlug": "maharashtra",
       "uid": "bba:maharashtra:bba-mh-001-scms",
       "slug": "symbiosis-centre-for-management-studies-scms-pune-pune",
-      "needsReview": true
+      "needsReview": false,
+      "source": "scmspune.ac.in",
+      "sourceName": "scmspune.ac.in",
+      "sourceUrl": "https://www.scmspune.ac.in",
+      "source_url": "https://www.scmspune.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-002-nmims",
@@ -46,7 +56,14 @@
       "stateSlug": "maharashtra",
       "uid": "bba:maharashtra:bba-mh-002-nmims",
       "slug": "nmims-anil-surendra-modi-school-of-commerce-asmsoc-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.nmims.edu",
+      "sourceName": "nmims.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-mh-003-hr",
@@ -67,7 +84,14 @@
       "stateSlug": "maharashtra",
       "uid": "bba:maharashtra:bba-mh-003-hr",
       "slug": "h-r-college-of-commerce-and-economics-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.hrcollege.edu",
+      "sourceName": "hrcollege.edu",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-mh-004-jaihind",
@@ -88,7 +112,14 @@
       "stateSlug": "maharashtra",
       "uid": "bba:maharashtra:bba-mh-004-jaihind",
       "slug": "jai-hind-college-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source_url": "https://www.jaihindcollege.com",
+      "sourceName": "jaihindcollege.com",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09"
     },
     {
       "id": "bba-mh-005-mithibai",
@@ -109,7 +140,17 @@
       "stateSlug": "maharashtra",
       "uid": "bba:maharashtra:bba-mh-005-mithibai",
       "slug": "mithibai-college-of-arts-science-and-commerce-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source": "mithibai.ac.in",
+      "sourceName": "mithibai.ac.in",
+      "sourceUrl": "https://www.mithibai.ac.in",
+      "source_url": "https://www.mithibai.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-006-xaviers",
@@ -129,7 +170,17 @@
       "stateSlug": "maharashtra",
       "uid": "bba:maharashtra:bba-mh-006-xaviers",
       "slug": "st-xavier-s-college-mumbai-mumbai",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-33555.pdf",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/College/IR-C-C-33555.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0013-aditya-institute-of-management-studies-and-r",
@@ -158,9 +209,17 @@
       "code": "bba-mh-stg-0013-aditya-institute-of-management-studies-and-r",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0013-aditya-institute-of-management-studies-and-r",
-      "slug": "aditya-institute-of-management-studies-and-research-mumbai"
+      "slug": "aditya-institute-of-management-studies-and-research-mumbai",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0022-amrutvahini-sheti-and-shikshan-vikas-sanstha",
@@ -189,9 +248,17 @@
       "code": "bba-mh-stg-0022-amrutvahini-sheti-and-shikshan-vikas-sanstha",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0022-amrutvahini-sheti-and-shikshan-vikas-sanstha",
-      "slug": "amrutvahini-sheti-and-shikshan-vikas-sanstha-s-amrutvahini-institute-of-management-and-business-maharashtra"
+      "slug": "amrutvahini-sheti-and-shikshan-vikas-sanstha-s-amrutvahini-institute-of-management-and-business-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0045-audyogik-shikshan-mandal-s-institute-of-busi",
@@ -220,9 +287,17 @@
       "code": "bba-mh-stg-0045-audyogik-shikshan-mandal-s-institute-of-busi",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0045-audyogik-shikshan-mandal-s-institute-of-busi",
-      "slug": "audyogik-shikshan-mandal-s-institute-of-business-management-and-research-ibmr-pune"
+      "slug": "audyogik-shikshan-mandal-s-institute-of-business-management-and-research-ibmr-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0047-audyogik-shikshan-mandal-s-institute-of-mana",
@@ -251,9 +326,17 @@
       "code": "bba-mh-stg-0047-audyogik-shikshan-mandal-s-institute-of-mana",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0047-audyogik-shikshan-mandal-s-institute-of-mana",
-      "slug": "audyogik-shikshan-mandal-s-institute-of-management-and-computer-studies-mumbai"
+      "slug": "audyogik-shikshan-mandal-s-institute-of-management-and-computer-studies-mumbai",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0054-b-p-h-e-society-s-institute-of-management-st",
@@ -282,9 +365,17 @@
       "code": "bba-mh-stg-0054-b-p-h-e-society-s-institute-of-management-st",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0054-b-p-h-e-society-s-institute-of-management-st",
-      "slug": "b-p-h-e-society-s-institute-of-management-studies-career-development-and-research-ahmadnagar"
+      "slug": "b-p-h-e-society-s-institute-of-management-studies-career-development-and-research-ahmadnagar",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0061-bansilal-ramnath-agarwal-charitable-trust-s-",
@@ -313,9 +404,17 @@
       "code": "bba-mh-stg-0061-bansilal-ramnath-agarwal-charitable-trust-s-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0061-bansilal-ramnath-agarwal-charitable-trust-s-",
-      "slug": "bansilal-ramnath-agarwal-charitable-trust-s-vishwakarma-institute-of-management-pune"
+      "slug": "bansilal-ramnath-agarwal-charitable-trust-s-vishwakarma-institute-of-management-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0072-bharati-vidyapeeth-s-institute-of-management",
@@ -344,9 +443,17 @@
       "code": "bba-mh-stg-0072-bharati-vidyapeeth-s-institute-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0072-bharati-vidyapeeth-s-institute-of-management",
-      "slug": "bharati-vidyapeeth-s-institute-of-management-studies-and-research-maharashtra"
+      "slug": "bharati-vidyapeeth-s-institute-of-management-studies-and-research-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0074-bharatiya-vidya-bhavan-s-hazarimal-somani-co",
@@ -375,9 +482,17 @@
       "code": "bba-mh-stg-0074-bharatiya-vidya-bhavan-s-hazarimal-somani-co",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0074-bharatiya-vidya-bhavan-s-hazarimal-somani-co",
-      "slug": "bharatiya-vidya-bhavan-s-hazarimal-somani-college-of-arts-and-science-and-jayaramdas-patel-college-of-commerce-and-management-studies-maharashtra"
+      "slug": "bharatiya-vidya-bhavan-s-hazarimal-somani-college-of-arts-and-science-and-jayaramdas-patel-college-of-commerce-and-management-studies-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0078-bunts-sangh-s-s-m-shetty-college-of-science-",
@@ -406,9 +521,17 @@
       "code": "bba-mh-stg-0078-bunts-sangh-s-s-m-shetty-college-of-science-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0078-bunts-sangh-s-s-m-shetty-college-of-science-",
-      "slug": "bunts-sangh-s-s-m-shetty-college-of-science-commerce-and-management-studies-mumbai"
+      "slug": "bunts-sangh-s-s-m-shetty-college-of-science-commerce-and-management-studies-mumbai",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0079-bunts-sangha-mumbai-anna-leela-college-of-co",
@@ -437,9 +560,17 @@
       "code": "bba-mh-stg-0079-bunts-sangha-mumbai-anna-leela-college-of-co",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0079-bunts-sangha-mumbai-anna-leela-college-of-co",
-      "slug": "bunts-sangha-mumbai-anna-leela-college-of-commerce-and-economics-and-shobha-jayaram-shetty-college-for-bms-shashi-manmohan-shetty-higher-education-complex-mumbai"
+      "slug": "bunts-sangha-mumbai-anna-leela-college-of-commerce-and-economics-and-shobha-jayaram-shetty-college-for-bms-shashi-manmohan-shetty-higher-education-complex-mumbai",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0087-central-institute-of-business-management-res",
@@ -468,9 +599,17 @@
       "code": "bba-mh-stg-0087-central-institute-of-business-management-res",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0087-central-institute-of-business-management-res",
-      "slug": "central-institute-of-business-management-research-and-development-nagpur"
+      "slug": "central-institute-of-business-management-research-and-development-nagpur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0088-chaitanya-bahuuddeshiya-sanstha-s-institute-",
@@ -499,9 +638,17 @@
       "code": "bba-mh-stg-0088-chaitanya-bahuuddeshiya-sanstha-s-institute-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0088-chaitanya-bahuuddeshiya-sanstha-s-institute-",
-      "slug": "chaitanya-bahuuddeshiya-sanstha-s-institute-of-management-studies-maharashtra"
+      "slug": "chaitanya-bahuuddeshiya-sanstha-s-institute-of-management-studies-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0112-datta-meghe-institute-of-management-studies",
@@ -530,9 +677,17 @@
       "code": "bba-mh-stg-0112-datta-meghe-institute-of-management-studies",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0112-datta-meghe-institute-of-management-studies",
-      "slug": "datta-meghe-institute-of-management-studies-maharashtra"
+      "slug": "datta-meghe-institute-of-management-studies-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0134-dr-ambedkar-institute-of-management-studies-",
@@ -561,9 +716,17 @@
       "code": "bba-mh-stg-0134-dr-ambedkar-institute-of-management-studies-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0134-dr-ambedkar-institute-of-management-studies-",
-      "slug": "dr-ambedkar-institute-of-management-studies-and-research-nagpur"
+      "slug": "dr-ambedkar-institute-of-management-studies-and-research-nagpur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0142-dr-d-y-patilpratishthan-s-dr-d-y-patil-insti",
@@ -592,9 +755,17 @@
       "code": "bba-mh-stg-0142-dr-d-y-patilpratishthan-s-dr-d-y-patil-insti",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0142-dr-d-y-patilpratishthan-s-dr-d-y-patil-insti",
-      "slug": "dr-d-y-patilpratishthan-s-dr-d-y-patil-institute-of-management-studies-pune"
+      "slug": "dr-d-y-patilpratishthan-s-dr-d-y-patil-institute-of-management-studies-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0143-dr-d-y-patil-educational-federation-dr-d-y-p",
@@ -623,9 +794,17 @@
       "code": "bba-mh-stg-0143-dr-d-y-patil-educational-federation-dr-d-y-p",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0143-dr-d-y-patil-educational-federation-dr-d-y-p",
-      "slug": "dr-d-y-patil-educational-federation-dr-d-y-patil-institute-of-management-and-entrepreneur-development-pune"
+      "slug": "dr-d-y-patil-educational-federation-dr-d-y-patil-institute-of-management-and-entrepreneur-development-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0149-dr-p-d-patil-college-of-computer-science-and",
@@ -654,9 +833,17 @@
       "code": "bba-mh-stg-0149-dr-p-d-patil-college-of-computer-science-and",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0149-dr-p-d-patil-college-of-computer-science-and",
-      "slug": "dr-p-d-patil-college-of-computer-science-and-management-studies-maharashtra"
+      "slug": "dr-p-d-patil-college-of-computer-science-and-management-studies-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0151-durgadevi-saraf-institute-of-management-stud",
@@ -685,9 +872,17 @@
       "code": "bba-mh-stg-0151-durgadevi-saraf-institute-of-management-stud",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0151-durgadevi-saraf-institute-of-management-stud",
-      "slug": "durgadevi-saraf-institute-of-management-studies-maharashtra"
+      "slug": "durgadevi-saraf-institute-of-management-studies-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0152-excelsior-education-society-s-k-c-college-of",
@@ -716,9 +911,17 @@
       "code": "bba-mh-stg-0152-excelsior-education-society-s-k-c-college-of",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0152-excelsior-education-society-s-k-c-college-of",
-      "slug": "excelsior-education-society-s-k-c-college-of-engineering-and-management-studies-and-research-maharashtra"
+      "slug": "excelsior-education-society-s-k-c-college-of-engineering-and-management-studies-and-research-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0159-g-h-raisoni-institute-of-enginering-and-busi",
@@ -747,9 +950,17 @@
       "code": "bba-mh-stg-0159-g-h-raisoni-institute-of-enginering-and-busi",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0159-g-h-raisoni-institute-of-enginering-and-busi",
-      "slug": "g-h-raisoni-institute-of-enginering-and-business-management-maharashtra"
+      "slug": "g-h-raisoni-institute-of-enginering-and-business-management-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0160-g-h-raisoni-institute-of-management-and-rese",
@@ -778,9 +989,17 @@
       "code": "bba-mh-stg-0160-g-h-raisoni-institute-of-management-and-rese",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0160-g-h-raisoni-institute-of-management-and-rese",
-      "slug": "g-h-raisoni-institute-of-management-and-research-pune"
+      "slug": "g-h-raisoni-institute-of-management-and-research-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0161-g-h-raisoni-school-of-business-management",
@@ -809,9 +1028,17 @@
       "code": "bba-mh-stg-0161-g-h-raisoni-school-of-business-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0161-g-h-raisoni-school-of-business-management",
-      "slug": "g-h-raisoni-school-of-business-management-maharashtra"
+      "slug": "g-h-raisoni-school-of-business-management-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0162-g-h-raisoni-school-of-management",
@@ -840,9 +1067,17 @@
       "code": "bba-mh-stg-0162-g-h-raisoni-school-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0162-g-h-raisoni-school-of-management",
-      "slug": "g-h-raisoni-school-of-management-maharashtra"
+      "slug": "g-h-raisoni-school-of-management-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0183-green-heaven-institute-of-management-and-res",
@@ -871,9 +1106,17 @@
       "code": "bba-mh-stg-0183-green-heaven-institute-of-management-and-res",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0183-green-heaven-institute-of-management-and-res",
-      "slug": "green-heaven-institute-of-management-and-research-nagpur"
+      "slug": "green-heaven-institute-of-management-and-research-nagpur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0197-indira-institute-of-management",
@@ -902,9 +1145,17 @@
       "code": "bba-mh-stg-0197-indira-institute-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0197-indira-institute-of-management",
-      "slug": "indira-institute-of-management-pune"
+      "slug": "indira-institute-of-management-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0198-indira-institute-of-management-sciences",
@@ -933,9 +1184,17 @@
       "code": "bba-mh-stg-0198-indira-institute-of-management-sciences",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0198-indira-institute-of-management-sciences",
-      "slug": "indira-institute-of-management-sciences-maharashtra"
+      "slug": "indira-institute-of-management-sciences-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0200-indsearch-institute-of-management-studies-an",
@@ -964,9 +1223,17 @@
       "code": "bba-mh-stg-0200-indsearch-institute-of-management-studies-an",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0200-indsearch-institute-of-management-studies-an",
-      "slug": "indsearch-institute-of-management-studies-and-research-pune"
+      "slug": "indsearch-institute-of-management-studies-and-research-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0201-institute-of-management-training-and-researc",
@@ -995,9 +1262,17 @@
       "code": "bba-mh-stg-0201-institute-of-management-training-and-researc",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0201-institute-of-management-training-and-researc",
-      "slug": "institute-of-management-training-and-research-maharashtra"
+      "slug": "institute-of-management-training-and-research-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0209-j-d-c-bytco-institute-of-management-studies-",
@@ -1026,9 +1301,17 @@
       "code": "bba-mh-stg-0209-j-d-c-bytco-institute-of-management-studies-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0209-j-d-c-bytco-institute-of-management-studies-",
-      "slug": "j-d-c-bytco-institute-of-management-studies-and-research-nashik"
+      "slug": "j-d-c-bytco-institute-of-management-studies-and-research-nashik",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0225-jeevan-jyot-educational-charitable-trust-ree",
@@ -1057,9 +1340,17 @@
       "code": "bba-mh-stg-0225-jeevan-jyot-educational-charitable-trust-ree",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0225-jeevan-jyot-educational-charitable-trust-ree",
-      "slug": "jeevan-jyot-educational-charitable-trust-reena-mehta-college-of-arts-science-commerce-and-management-studies-thane"
+      "slug": "jeevan-jyot-educational-charitable-trust-reena-mehta-college-of-arts-science-commerce-and-management-studies-thane",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0231-k-c-education-society-s-institute-of-managem",
@@ -1088,9 +1379,17 @@
       "code": "bba-mh-stg-0231-k-c-education-society-s-institute-of-managem",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0231-k-c-education-society-s-institute-of-managem",
-      "slug": "k-c-education-society-s-institute-of-management-and-research-maharashtra"
+      "slug": "k-c-education-society-s-institute-of-management-and-research-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0235-k-j-somaiya-institute-of-management-studies-",
@@ -1119,9 +1418,17 @@
       "code": "bba-mh-stg-0235-k-j-somaiya-institute-of-management-studies-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0235-k-j-somaiya-institute-of-management-studies-",
-      "slug": "k-j-somaiya-institute-of-management-studies-and-research-maharashtra"
+      "slug": "k-j-somaiya-institute-of-management-studies-and-research-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0246-kalyani-charitable-trust-s-k-r-sapkal-colleg",
@@ -1150,9 +1457,17 @@
       "code": "bba-mh-stg-0246-kalyani-charitable-trust-s-k-r-sapkal-colleg",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0246-kalyani-charitable-trust-s-k-r-sapkal-colleg",
-      "slug": "kalyani-charitable-trust-s-k-r-sapkal-college-of-management-studies-maharashtra"
+      "slug": "kalyani-charitable-trust-s-k-r-sapkal-college-of-management-studies-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0254-karmaveer-bhaurao-patil-institute-of-managem",
@@ -1181,9 +1496,17 @@
       "code": "bba-mh-stg-0254-karmaveer-bhaurao-patil-institute-of-managem",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0254-karmaveer-bhaurao-patil-institute-of-managem",
-      "slug": "karmaveer-bhaurao-patil-institute-of-management-studies-and-research-satara"
+      "slug": "karmaveer-bhaurao-patil-institute-of-management-studies-and-research-satara",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0265-kolhapur-institute-of-technology-s-institute",
@@ -1212,9 +1535,17 @@
       "code": "bba-mh-stg-0265-kolhapur-institute-of-technology-s-institute",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0265-kolhapur-institute-of-technology-s-institute",
-      "slug": "kolhapur-institute-of-technology-s-institute-of-management-education-and-research-kolhapur"
+      "slug": "kolhapur-institute-of-technology-s-institute-of-management-education-and-research-kolhapur",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0301-maharashtra-education-society-s-institute-of",
@@ -1243,9 +1574,17 @@
       "code": "bba-mh-stg-0301-maharashtra-education-society-s-institute-of",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0301-maharashtra-education-society-s-institute-of",
-      "slug": "maharashtra-education-society-s-institute-of-management-and-career-courses-imcc-pune"
+      "slug": "maharashtra-education-society-s-institute-of-management-and-career-courses-imcc-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0303-maharshi-karve-stree-shikshan-samstha-s-smt-",
@@ -1274,9 +1613,17 @@
       "code": "bba-mh-stg-0303-maharshi-karve-stree-shikshan-samstha-s-smt-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0303-maharshi-karve-stree-shikshan-samstha-s-smt-",
-      "slug": "maharshi-karve-stree-shikshan-samstha-s-smt-hiraben-nanavati-institute-of-management-and-research-for-women-pune"
+      "slug": "maharshi-karve-stree-shikshan-samstha-s-smt-hiraben-nanavati-institute-of-management-and-research-for-women-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0308-mahatma-education-society-s-pillai-institute",
@@ -1305,9 +1652,17 @@
       "code": "bba-mh-stg-0308-mahatma-education-society-s-pillai-institute",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0308-mahatma-education-society-s-pillai-institute",
-      "slug": "mahatma-education-society-s-pillai-institute-of-management-studies-and-research-new-panvel"
+      "slug": "mahatma-education-society-s-pillai-institute-of-management-studies-and-research-new-panvel",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0318-mahatma-gandhi-vidyamandir-s-institute-of-ma",
@@ -1336,9 +1691,17 @@
       "code": "bba-mh-stg-0318-mahatma-gandhi-vidyamandir-s-institute-of-ma",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0318-mahatma-gandhi-vidyamandir-s-institute-of-ma",
-      "slug": "mahatma-gandhi-vidyamandir-s-institute-of-management-and-research-maharashtra"
+      "slug": "mahatma-gandhi-vidyamandir-s-institute-of-management-and-research-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0338-marathwada-shikshan-prasarak-mandal-s-deogir",
@@ -1367,9 +1730,17 @@
       "code": "bba-mh-stg-0338-marathwada-shikshan-prasarak-mandal-s-deogir",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0338-marathwada-shikshan-prasarak-mandal-s-deogir",
-      "slug": "marathwada-shikshan-prasarak-mandal-s-deogiri-institute-of-engineering-and-management-studies-aurangabad"
+      "slug": "marathwada-shikshan-prasarak-mandal-s-deogiri-institute-of-engineering-and-management-studies-aurangabad",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0342-matoshri-pratishthan-s-group-of-institutions",
@@ -1398,9 +1769,17 @@
       "code": "bba-mh-stg-0342-matoshri-pratishthan-s-group-of-institutions",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0342-matoshri-pratishthan-s-group-of-institutions",
-      "slug": "matoshri-pratishthan-s-group-of-institutions-integrated-campus-school-of-management-nanded"
+      "slug": "matoshri-pratishthan-s-group-of-institutions-integrated-campus-school-of-management-nanded",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0347-met-s-institute-of-management",
@@ -1429,9 +1808,17 @@
       "code": "bba-mh-stg-0347-met-s-institute-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0347-met-s-institute-of-management",
-      "slug": "met-s-institute-of-management-nashik"
+      "slug": "met-s-institute-of-management-nashik",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0350-modern-education-society-s-neville-wadia-ins",
@@ -1460,9 +1847,17 @@
       "code": "bba-mh-stg-0350-modern-education-society-s-neville-wadia-ins",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0350-modern-education-society-s-neville-wadia-ins",
-      "slug": "modern-education-society-s-neville-wadia-institute-of-management-studies-and-research-pune"
+      "slug": "modern-education-society-s-neville-wadia-institute-of-management-studies-and-research-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0359-nagindas-khandwala-college-of-commerce-arts-",
@@ -1491,9 +1886,17 @@
       "code": "bba-mh-stg-0359-nagindas-khandwala-college-of-commerce-arts-",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0359-nagindas-khandwala-college-of-commerce-arts-",
-      "slug": "nagindas-khandwala-college-of-commerce-arts-and-management-studies-and-shantaben-nagindas-khandwala-college-of-science-maharashtra"
+      "slug": "nagindas-khandwala-college-of-commerce-arts-and-management-studies-and-shantaben-nagindas-khandwala-college-of-science-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0374-ndmvp-samaj-institute-of-management-research",
@@ -1522,9 +1925,17 @@
       "code": "bba-mh-stg-0374-ndmvp-samaj-institute-of-management-research",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0374-ndmvp-samaj-institute-of-management-research",
-      "slug": "ndmvp-samaj-institute-of-management-research-technology-maharashtra"
+      "slug": "ndmvp-samaj-institute-of-management-research-technology-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0394-padmashri-dr-vithalrao-vikhe-patil-foundatio",
@@ -1553,9 +1964,17 @@
       "code": "bba-mh-stg-0394-padmashri-dr-vithalrao-vikhe-patil-foundatio",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0394-padmashri-dr-vithalrao-vikhe-patil-foundatio",
-      "slug": "padmashri-dr-vithalrao-vikhe-patil-foundation-s-institute-of-business-management-and-rural-development-maharashtra"
+      "slug": "padmashri-dr-vithalrao-vikhe-patil-foundation-s-institute-of-business-management-and-rural-development-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0401-pimpri-chinchwad-education-trust-s-s-b-patil",
@@ -1584,9 +2003,17 @@
       "code": "bba-mh-stg-0401-pimpri-chinchwad-education-trust-s-s-b-patil",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0401-pimpri-chinchwad-education-trust-s-s-b-patil",
-      "slug": "pimpri-chinchwad-education-trust-s-s-b-patil-institute-of-management-pune"
+      "slug": "pimpri-chinchwad-education-trust-s-s-b-patil-institute-of-management-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0402-pirens-institute-of-business-management-and-",
@@ -1615,9 +2042,17 @@
       "code": "bba-mh-stg-0402-pirens-institute-of-business-management-and-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0402-pirens-institute-of-business-management-and-",
-      "slug": "pirens-institute-of-business-management-and-administration-ibma-ahmadnagar"
+      "slug": "pirens-institute-of-business-management-and-administration-ibma-ahmadnagar",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0409-prin-l-n-welingkar-institute-of-management-d",
@@ -1639,16 +2074,25 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "UGC Colleges Directory",
-      "sourceUrl": "https://www.ugc.gov.in/colleges",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-19472.pdf",
       "lastVerified": "2026-12-02T15:50:02.027178+00:00",
       "fetchedAt": "2026-12-02T15:50:02.027178+00:00",
       "code": "bba-mh-stg-0409-prin-l-n-welingkar-institute-of-management-d",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0409-prin-l-n-welingkar-institute-of-management-d",
-      "slug": "prin-l-n-welingkar-institute-of-management-development-and-research-mumbai"
+      "slug": "prin-l-n-welingkar-institute-of-management-development-and-research-mumbai",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-19472.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 75
     },
     {
       "id": "bba-mh-stg-0412-progressive-education-society-s-modern-insti",
@@ -1677,9 +2121,17 @@
       "code": "bba-mh-stg-0412-progressive-education-society-s-modern-insti",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0412-progressive-education-society-s-modern-insti",
-      "slug": "progressive-education-society-s-modern-institute-of-business-management-pune"
+      "slug": "progressive-education-society-s-modern-institute-of-business-management-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0413-ptva-s-institute-of-management",
@@ -1708,9 +2160,17 @@
       "code": "bba-mh-stg-0413-ptva-s-institute-of-management",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0413-ptva-s-institute-of-management",
-      "slug": "ptva-s-institute-of-management-mumbai"
+      "slug": "ptva-s-institute-of-management-mumbai",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0415-pune-vidyarthi-griha-s-college-of-engineerin",
@@ -1739,9 +2199,17 @@
       "code": "bba-mh-stg-0415-pune-vidyarthi-griha-s-college-of-engineerin",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0415-pune-vidyarthi-griha-s-college-of-engineerin",
-      "slug": "pune-vidyarthi-griha-s-college-of-engineering-and-shrikrushna-s-dhamankar-institute-of-management-nashik"
+      "slug": "pune-vidyarthi-griha-s-college-of-engineering-and-shrikrushna-s-dhamankar-institute-of-management-nashik",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0431-rajeev-gandhi-college-of-management-studies",
@@ -1770,9 +2238,17 @@
       "code": "bba-mh-stg-0431-rajeev-gandhi-college-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0431-rajeev-gandhi-college-of-management-studies",
-      "slug": "rajeev-gandhi-college-of-management-studies-maharashtra"
+      "slug": "rajeev-gandhi-college-of-management-studies-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0449-s-a-v-acharya-institute-of-management-studie",
@@ -1801,9 +2277,17 @@
       "code": "bba-mh-stg-0449-s-a-v-acharya-institute-of-management-studie",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0449-s-a-v-acharya-institute-of-management-studie",
-      "slug": "s-a-v-acharya-institute-of-management-studies-raigarh"
+      "slug": "s-a-v-acharya-institute-of-management-studies-raigarh",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0455-s-i-e-s-college-of-management-studies",
@@ -1832,9 +2316,17 @@
       "code": "bba-mh-stg-0455-s-i-e-s-college-of-management-studies",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0455-s-i-e-s-college-of-management-studies",
-      "slug": "s-i-e-s-college-of-management-studies-maharashtra"
+      "slug": "s-i-e-s-college-of-management-studies-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0468-sadhu-vaswani-institute-of-management-studie",
@@ -1863,9 +2355,17 @@
       "code": "bba-mh-stg-0468-sadhu-vaswani-institute-of-management-studie",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0468-sadhu-vaswani-institute-of-management-studie",
-      "slug": "sadhu-vaswani-institute-of-management-studies-for-girls-pune"
+      "slug": "sadhu-vaswani-institute-of-management-studies-for-girls-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0471-sahyog-pratishthan-s-sahyog-college-of-manag",
@@ -1894,9 +2394,17 @@
       "code": "bba-mh-stg-0471-sahyog-pratishthan-s-sahyog-college-of-manag",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0471-sahyog-pratishthan-s-sahyog-college-of-manag",
-      "slug": "sahyog-pratishthan-s-sahyog-college-of-management-studies-thane"
+      "slug": "sahyog-pratishthan-s-sahyog-college-of-management-studies-thane",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0473-saibalaji-education-society-s-saibalaji-inte",
@@ -1925,9 +2433,17 @@
       "code": "bba-mh-stg-0473-saibalaji-education-society-s-saibalaji-inte",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0473-saibalaji-education-society-s-saibalaji-inte",
-      "slug": "saibalaji-education-society-s-saibalaji-international-institute-of-management-sciences-pune"
+      "slug": "saibalaji-education-society-s-saibalaji-international-institute-of-management-sciences-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0474-saibalaji-educational-society-international-",
@@ -1956,9 +2472,17 @@
       "code": "bba-mh-stg-0474-saibalaji-educational-society-international-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0474-saibalaji-educational-society-international-",
-      "slug": "saibalaji-educational-society-international-institute-of-management-and-human-resource-development-for-women-maharashtra"
+      "slug": "saibalaji-educational-society-international-institute-of-management-and-human-resource-development-for-women-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0503-shankarlal-agrawal-college-of-management-stu",
@@ -1987,9 +2511,17 @@
       "code": "bba-mh-stg-0503-shankarlal-agrawal-college-of-management-stu",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0503-shankarlal-agrawal-college-of-management-stu",
-      "slug": "shankarlal-agrawal-college-of-management-studies-maharashtra"
+      "slug": "shankarlal-agrawal-college-of-management-studies-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0521-shivnagar-vidya-prasarak-mandal-s-institute-",
@@ -2018,9 +2550,17 @@
       "code": "bba-mh-stg-0521-shivnagar-vidya-prasarak-mandal-s-institute-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0521-shivnagar-vidya-prasarak-mandal-s-institute-",
-      "slug": "shivnagar-vidya-prasarak-mandal-s-institute-of-management-pune"
+      "slug": "shivnagar-vidya-prasarak-mandal-s-institute-of-management-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0594-smt-sitabai-mangilal-agarwal-institute-of-ma",
@@ -2049,9 +2589,17 @@
       "code": "bba-mh-stg-0594-smt-sitabai-mangilal-agarwal-institute-of-ma",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0594-smt-sitabai-mangilal-agarwal-institute-of-ma",
-      "slug": "smt-sitabai-mangilal-agarwal-institute-of-management-maharashtra"
+      "slug": "smt-sitabai-mangilal-agarwal-institute-of-management-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0604-st-francis-institute-of-management-and-resea",
@@ -2080,9 +2628,17 @@
       "code": "bba-mh-stg-0604-st-francis-institute-of-management-and-resea",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0604-st-francis-institute-of-management-and-resea",
-      "slug": "st-francis-institute-of-management-and-research-maharashtra"
+      "slug": "st-francis-institute-of-management-and-research-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0610-suryadatta-education-foundation-s-suryadatta",
@@ -2111,9 +2667,17 @@
       "code": "bba-mh-stg-0610-suryadatta-education-foundation-s-suryadatta",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0610-suryadatta-education-foundation-s-suryadatta",
-      "slug": "suryadatta-education-foundation-s-suryadatta-institute-of-business-management-and-technology-pune"
+      "slug": "suryadatta-education-foundation-s-suryadatta-institute-of-business-management-and-technology-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0611-suryadatta-education-foundation-s-suryadatta",
@@ -2142,9 +2706,17 @@
       "code": "bba-mh-stg-0611-suryadatta-education-foundation-s-suryadatta",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0611-suryadatta-education-foundation-s-suryadatta",
-      "slug": "suryadatta-education-foundation-s-suryadatta-institute-of-management-and-mass-communicatioin-pune"
+      "slug": "suryadatta-education-foundation-s-suryadatta-institute-of-management-and-mass-communicatioin-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0621-thakur-educational-trust-s-thakur-institute-",
@@ -2173,9 +2745,17 @@
       "code": "bba-mh-stg-0621-thakur-educational-trust-s-thakur-institute-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0621-thakur-educational-trust-s-thakur-institute-",
-      "slug": "thakur-educational-trust-s-thakur-institute-of-management-studies-maharashtra"
+      "slug": "thakur-educational-trust-s-thakur-institute-of-management-studies-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0626-the-matrix-educational-foundation-s-matrix-s",
@@ -2204,9 +2784,17 @@
       "code": "bba-mh-stg-0626-the-matrix-educational-foundation-s-matrix-s",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0626-the-matrix-educational-foundation-s-matrix-s",
-      "slug": "the-matrix-educational-foundation-s-matrix-school-of-management-studies-pune"
+      "slug": "the-matrix-educational-foundation-s-matrix-school-of-management-studies-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0633-tirpude-institute-of-management-education",
@@ -2235,9 +2823,17 @@
       "code": "bba-mh-stg-0633-tirpude-institute-of-management-education",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0633-tirpude-institute-of-management-education",
-      "slug": "tirpude-institute-of-management-education-maharashtra"
+      "slug": "tirpude-institute-of-management-education-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0646-vasantraodada-patil-institute-of-management-",
@@ -2266,9 +2862,17 @@
       "code": "bba-mh-stg-0646-vasantraodada-patil-institute-of-management-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0646-vasantraodada-patil-institute-of-management-",
-      "slug": "vasantraodada-patil-institute-of-management-studies-and-research-sangli"
+      "slug": "vasantraodada-patil-institute-of-management-studies-and-research-sangli",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0650-vidya-prasarak-mandal-s-dr-v-n-bedekar-insti",
@@ -2297,9 +2901,17 @@
       "code": "bba-mh-stg-0650-vidya-prasarak-mandal-s-dr-v-n-bedekar-insti",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0650-vidya-prasarak-mandal-s-dr-v-n-bedekar-insti",
-      "slug": "vidya-prasarak-mandal-s-dr-v-n-bedekar-institute-of-management-studies-thane"
+      "slug": "vidya-prasarak-mandal-s-dr-v-n-bedekar-institute-of-management-studies-thane",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0657-vishnu-waman-thakur-charitable-trust-s-viva-",
@@ -2328,9 +2940,17 @@
       "code": "bba-mh-stg-0657-vishnu-waman-thakur-charitable-trust-s-viva-",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0657-vishnu-waman-thakur-charitable-trust-s-viva-",
-      "slug": "vishnu-waman-thakur-charitable-trust-s-viva-institute-of-management-and-research-palghar"
+      "slug": "vishnu-waman-thakur-charitable-trust-s-viva-institute-of-management-and-research-palghar",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0659-vishweshwar-education-society-s-western-coll",
@@ -2359,9 +2979,17 @@
       "code": "bba-mh-stg-0659-vishweshwar-education-society-s-western-coll",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0659-vishweshwar-education-society-s-western-coll",
-      "slug": "vishweshwar-education-society-s-western-college-of-commerce-and-business-management-maharashtra"
+      "slug": "vishweshwar-education-society-s-western-college-of-commerce-and-business-management-maharashtra",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0663-vivekanand-education-society-institute-of-ma",
@@ -2390,9 +3018,17 @@
       "code": "bba-mh-stg-0663-vivekanand-education-society-institute-of-ma",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0663-vivekanand-education-society-institute-of-ma",
-      "slug": "vivekanand-education-society-institute-of-management-studies-and-research-495-497-mumbai"
+      "slug": "vivekanand-education-society-institute-of-management-studies-and-research-495-497-mumbai",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0674-yashaswi-education-society-s-international-i",
@@ -2421,9 +3057,17 @@
       "code": "bba-mh-stg-0674-yashaswi-education-society-s-international-i",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0674-yashaswi-education-society-s-international-i",
-      "slug": "yashaswi-education-society-s-international-institute-of-management-science-pune"
+      "slug": "yashaswi-education-society-s-international-institute-of-management-science-pune",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0682-zagdu-singh-charitable-trust-s-thakur-instit",
@@ -2452,9 +3096,17 @@
       "code": "bba-mh-stg-0682-zagdu-singh-charitable-trust-s-thakur-instit",
       "managementType": "Aided",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0682-zagdu-singh-charitable-trust-s-thakur-instit",
-      "slug": "zagdu-singh-charitable-trust-s-thakur-institute-of-management-studies-and-research-mumbai"
+      "slug": "zagdu-singh-charitable-trust-s-thakur-institute-of-management-studies-and-research-mumbai",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0683-narsee-monjee-institute-of-management-studie",
@@ -2476,16 +3128,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I226983648",
+      "source": "UGC Recognized Universities Directory",
+      "sourceUrl": "https://www.ugc.gov.in/universitydetails/university",
       "lastVerified": "2026-12-02T15:50:02.027178+00:00",
       "fetchedAt": "2026-12-02T15:50:02.027178+00:00",
       "code": "bba-mh-stg-0683-narsee-monjee-institute-of-management-studie",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0683-narsee-monjee-institute-of-management-studie",
-      "slug": "narsee-monjee-institute-of-management-studies-mumbai"
+      "slug": "narsee-monjee-institute-of-management-studies-mumbai",
+      "sourceName": "UGC Recognized Universities Directory",
+      "source_url": "https://www.ugc.gov.in/universitydetails/university",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2026,
+      "last_verified_at": "2026-12-09",
+      "officialEvidence": true
     },
     {
       "id": "bba-mh-stg-0684-indian-institute-of-management-mumbai",
@@ -2507,16 +3167,25 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "OpenAlex",
-      "sourceUrl": "https://openalex.org/I864998749",
+      "source": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8931.pdf",
       "lastVerified": "2026-12-02T15:50:02.027178+00:00",
       "fetchedAt": "2026-12-02T15:50:02.027178+00:00",
       "code": "bba-mh-stg-0684-indian-institute-of-management-mumbai",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:maharashtra:bba-mh-stg-0684-indian-institute-of-management-mumbai",
-      "slug": "indian-institute-of-management-mumbai-mumbai"
+      "slug": "indian-institute-of-management-mumbai-mumbai",
+      "sourceName": "NIRF 2025 official ranking",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8931.pdf",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-03",
+      "officialEvidence": true,
+      "nirfRank2025": 6
     }
   ]
 }

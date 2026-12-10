@@ -26,6 +26,7 @@ import {
   STAGE_LABELS,
   STREAM_LABELS,
   getCareersUrlForProfile,
+  getInstitutionsUrlForState,
   getPredictorUrlForState,
   getCalendarUrlForProfile,
   getStateGuideUrl,
@@ -238,7 +239,8 @@ export default function SavedDashboardPage() {
   const activeStageKey = onboardingProfile?.level || profile.level;
   const activeStreamKey = onboardingProfile?.stream || profile.stream || '';
 
-  const collegesUrl = activeState ? `/colleges?state=${encodeURIComponent(activeState)}` : '/colleges';
+  const collegesUrl = getInstitutionsUrlForState(activeState);
+  const engineeringCollegesUrl = getInstitutionsUrlForState(activeState, 'engineering');
   const careersUrl = hasSavedProfile
     ? getCareersUrlForProfile(profile, onboardingProfile)
     : '/careers';
@@ -289,7 +291,7 @@ export default function SavedDashboardPage() {
         <div className="rounded-2xl border border-blue-200 bg-blue-50/70 px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="text-xs sm:text-sm text-slate-700 leading-relaxed">
             <strong className="text-slate-900">No login required:</strong> Your profile, Compare tray, and offline device shortlist stay in this browser. Sign in only if you want to sync saved lists across devices.{' '}
-            <Link href="/privacy" className="font-semibold text-blue-700 underline hover:text-blue-900">
+            <Link href="/about-data#privacy" className="font-semibold text-blue-700 underline hover:text-blue-900">
               Privacy &amp; device data
             </Link>
             .
@@ -485,7 +487,7 @@ export default function SavedDashboardPage() {
           </Link>
 
           <Link
-            href="/documents"
+            href="/scholarships"
             className="p-4 rounded-2xl border border-slate-200 bg-white hover:border-blue-400 hover:shadow-sm transition-all flex flex-col justify-between gap-3 group"
           >
             <div className="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center group-hover:bg-blue-600 group-hover:text-white transition-colors">
@@ -493,11 +495,11 @@ export default function SavedDashboardPage() {
             </div>
             <div>
               <h3 className="font-extrabold text-sm text-slate-900 group-hover:text-blue-600">
-                Document Checklist
+                Scholarships
               </h3>
-              <p className="text-xs text-slate-500 mt-1">Prepare certificates and issuing offices early.</p>
+              <p className="text-xs text-slate-500 mt-1">Explore central &amp; state scholarship schemes.</p>
             </div>
-            <span className="text-xs font-bold text-blue-600">Prepare Documents →</span>
+            <span className="text-xs font-bold text-blue-600">Explore Scholarships →</span>
           </Link>
 
           <Link
@@ -561,7 +563,7 @@ export default function SavedDashboardPage() {
               </p>
             </div>
             <div className="flex items-center gap-2.5 flex-wrap justify-center pt-1">
-              <Link href={collegesUrl}>
+              <Link href={engineeringCollegesUrl}>
                 <Button variant="primary" size="sm" className="font-bold text-xs cursor-pointer">
                   Explore Engineering Colleges
                 </Button>

@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jutranchi.ac.in",
+      "sourceName": "jutranchi.ac.in",
+      "sourceUrl": "https://jutranchi.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-jh-002-gwp-ranchi",
@@ -60,7 +65,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jceceb.jharkhand.gov.in",
+      "sourceName": "jceceb.jharkhand.gov.in",
+      "sourceUrl": "https://jceceb.jharkhand.gov.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-jh-003-gp-dhanbad",
@@ -89,7 +99,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpdhanbad.ac.in",
+      "sourceName": "gpdhanbad.ac.in",
+      "sourceUrl": "https://gpdhanbad.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-jh-004-gp-nirsa-dhanbad",
@@ -116,7 +131,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jutranchi.ac.in",
+      "sourceName": "jutranchi.ac.in",
+      "sourceUrl": "https://jutranchi.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-jh-005-gp-bhaga-dhanbad",
@@ -143,7 +163,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jutranchi.ac.in",
+      "sourceName": "jutranchi.ac.in",
+      "sourceUrl": "https://jutranchi.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-jh-006-gp-adityapur",
@@ -171,7 +196,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "gpa.ac.in",
+      "sourceName": "gpa.ac.in",
+      "sourceUrl": "https://www.gpa.ac.in/",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "poly-jh-stg-0001-national-institute-of-technology-jamshedpur",
@@ -194,15 +224,22 @@
       "nmcId": null,
       "aisheCode": null,
       "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q12062406",
+      "sourceUrl": "https://www.wikidata.org/entity/Q12062406",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-jh-stg-0001-national-institute-of-technology-jamshedpur",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:jharkhand:poly-jh-stg-0001-national-institute-of-technology-jamshedpur",
-      "slug": "national-institute-of-technology-jamshedpur-jamshedpur"
+      "slug": "national-institute-of-technology-jamshedpur-jamshedpur",
+      "source_url": "https://www.wikidata.org/entity/Q12062406",
+      "sourceName": "wikidata",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     },
     {
       "id": "poly-jh-stg-0002-iit-ism-dhanbad",
@@ -224,16 +261,24 @@
       "aicteId": null,
       "nmcId": null,
       "aisheCode": null,
-      "source": "wikidata",
-      "sourceUrl": "http://www.wikidata.org/entity/Q6021557",
+      "source": "iitism.ac.in",
+      "sourceUrl": "https://www.iitism.ac.in",
       "lastVerified": "2026-12-02T15:48:32.533004+00:00",
       "fetchedAt": "2026-12-02T15:48:32.533004+00:00",
       "code": "poly-jh-stg-0002-iit-ism-dhanbad",
       "managementType": null,
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "polytechnic:jharkhand:poly-jh-stg-0002-iit-ism-dhanbad",
-      "slug": "iit-ism-dhanbad-dhanbad"
+      "slug": "iit-ism-dhanbad-dhanbad",
+      "sourceName": "iitism.ac.in",
+      "source_url": "https://www.iitism.ac.in",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

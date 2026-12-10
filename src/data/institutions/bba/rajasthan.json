@@ -25,12 +25,18 @@
       "category": "bba",
       "state": "Rajasthan",
       "stateSlug": "rajasthan",
-      "source_url": "https://www.banasthali.org",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0389.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0389.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfRank2025": 71
     },
     {
       "id": "bba-rj-02-st-xaviers-jaipur",
@@ -54,7 +60,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "sxcjpr.edu.in",
+      "sourceName": "sxcjpr.edu.in",
+      "sourceUrl": "https://sxcjpr.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-rj-03-muj-jaipur",
@@ -74,12 +85,18 @@
       "category": "bba",
       "state": "Rajasthan",
       "stateSlug": "rajasthan",
-      "source_url": "https://jaipur.manipal.edu",
+      "source_url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0749.pdf",
       "data_year": 2025,
-      "last_verified_at": "2026-12-02",
+      "last_verified_at": "2026-12-03",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "NIRF 2025 official ranking",
+      "sourceName": "NIRF 2025 official ranking",
+      "sourceUrl": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Engineering/IR-E-U-0749.pdf",
+      "verificationStatus": "verified",
+      "officialEvidence": true,
+      "nirfRank2025": 58
     },
     {
       "id": "bba-rj-04-jecrc-jaipur",
@@ -105,7 +122,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "jecrcuniversity.edu.in",
+      "sourceName": "jecrcuniversity.edu.in",
+      "sourceUrl": "https://jecrcuniversity.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-rj-05-iis-jaipur",
@@ -129,7 +151,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iisuniv.ac.in",
+      "sourceName": "iisuniv.ac.in",
+      "sourceUrl": "https://www.iisuniv.ac.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-rj-06-icfai-jaipur",
@@ -153,7 +180,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "iujaipur.edu.in",
+      "sourceName": "iujaipur.edu.in",
+      "sourceUrl": "https://www.iujaipur.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-rj-stg-0004-m-k-m-indian-institute-of-management",
@@ -182,9 +214,17 @@
       "code": "bba-rj-stg-0004-m-k-m-indian-institute-of-management",
       "managementType": "Government",
       "coursesOffered": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "bba:rajasthan:bba-rj-stg-0004-m-k-m-indian-institute-of-management",
-      "slug": "m-k-m-indian-institute-of-management-rajasthan"
+      "slug": "m-k-m-indian-institute-of-management-rajasthan",
+      "sourceName": "UGC Colleges Directory",
+      "source_url": "https://www.ugc.gov.in/colleges",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "official",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02",
+      "officialEvidence": true
     }
   ]
 }

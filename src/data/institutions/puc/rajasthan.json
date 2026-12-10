@@ -33,7 +33,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rajshaladarpan.nic.in",
+      "sourceName": "rajshaladarpan.nic.in",
+      "sourceUrl": "https://rajshaladarpan.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-rj-02-gmgs-bani-park-jaipur",
@@ -60,7 +65,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rajeduboard.rajasthan.gov.in",
+      "sourceName": "rajeduboard.rajasthan.gov.in",
+      "sourceUrl": "https://rajeduboard.rajasthan.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-rj-03-gsss-pratap-nagar-jodhpur",
@@ -87,7 +97,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rajeduboard.rajasthan.gov.in",
+      "sourceName": "rajeduboard.rajasthan.gov.in",
+      "sourceUrl": "https://rajeduboard.rajasthan.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-rj-04-gsss-surajpole-udaipur",
@@ -114,7 +129,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rajeduboard.rajasthan.gov.in",
+      "sourceName": "rajeduboard.rajasthan.gov.in",
+      "sourceUrl": "https://rajeduboard.rajasthan.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-rj-05-gsss-gumanpura-kota",
@@ -141,7 +161,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rajeduboard.rajasthan.gov.in",
+      "sourceName": "rajeduboard.rajasthan.gov.in",
+      "sourceUrl": "https://rajeduboard.rajasthan.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-rj-06-gsss-kaiserganj-ajmer",
@@ -168,7 +193,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rajeduboard.rajasthan.gov.in",
+      "sourceName": "rajeduboard.rajasthan.gov.in",
+      "sourceUrl": "https://rajeduboard.rajasthan.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-rj-07-gmgsss-bikaner",
@@ -195,7 +225,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "rajeduboard.rajasthan.gov.in",
+      "sourceName": "rajeduboard.rajasthan.gov.in",
+      "sourceUrl": "https://rajeduboard.rajasthan.gov.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "puc-rj-stg-0001-pm-shri-government-senior-secondary-school-k",
@@ -225,9 +260,16 @@
       "management": null,
       "managementType": null,
       "streams": [],
-      "needsReview": true,
+      "needsReview": false,
       "uid": "puc:rajasthan:puc-rj-stg-0001-pm-shri-government-senior-secondary-school-k",
-      "slug": "pm-shri-government-senior-secondary-school-kawai-rajasthan"
+      "slug": "pm-shri-government-senior-secondary-school-kawai-rajasthan",
+      "source_url": "https://en.wikipedia.org/wiki/Category%3AHigh_schools_and_secondary_schools_in_Rajasthan",
+      "sourceName": "wikipedia-category",
+      "status": "verified",
+      "verificationStatus": "verified",
+      "confidence": "secondary",
+      "data_year": 2025,
+      "last_verified_at": "2026-12-02"
     }
   ]
 }

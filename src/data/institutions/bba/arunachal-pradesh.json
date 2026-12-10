@@ -30,7 +30,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apexuniversity.edu.in",
+      "sourceName": "apexuniversity.edu.in",
+      "sourceUrl": "https://apexuniversity.edu.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-ar-02-himalayan-univ-itanagar",
@@ -54,7 +59,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apdhte.nic.in",
+      "sourceName": "apdhte.nic.in",
+      "sourceUrl": "https://apdhte.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     },
     {
       "id": "bba-ar-03-arunachal-univ-studies-namsai",
@@ -78,7 +88,12 @@
       "last_verified_at": "2026-12-02",
       "confidence": "official",
       "status": "verified",
-      "needsReview": true
+      "needsReview": false,
+      "source": "apdhte.nic.in",
+      "sourceName": "apdhte.nic.in",
+      "sourceUrl": "https://apdhte.nic.in",
+      "verificationStatus": "verified",
+      "officialEvidence": true
     }
   ]
 }

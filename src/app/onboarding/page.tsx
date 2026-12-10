@@ -23,6 +23,7 @@ import {
   useStudentProfile,
   mapOnboardingToStudentProfile,
   getCareersUrlForProfile,
+  getInstitutionsUrlForState,
   getPredictorUrlForState,
   type OnboardingProfile,
 } from '@/lib/store/useStudentProfile';
@@ -266,7 +267,7 @@ export default function OnboardingPage() {
       if (primaryGoal === 'careers') {
         router.push(getCareersUrlForProfile(mapped, nextOnboarding));
       } else if (primaryGoal === 'colleges') {
-        router.push(state ? `/colleges?state=${encodeURIComponent(state)}` : '/colleges');
+        router.push(getInstitutionsUrlForState(state));
       } else if (primaryGoal === 'cutoffs') {
         router.push(getPredictorUrlForState(state));
       } else if (primaryGoal === 'ai') {
@@ -517,7 +518,7 @@ export default function OnboardingPage() {
                             {state} Admissions Guide →
                           </Link>
                           <Link
-                            href={`/colleges?state=${encodeURIComponent(state)}`}
+                            href={getInstitutionsUrlForState(state)}
                             className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-slate-200 bg-white text-[#1E2A78] hover:border-blue-300 hover:bg-blue-50 transition-colors"
                           >
                             Colleges in {state} →
@@ -567,7 +568,7 @@ export default function OnboardingPage() {
                     {/* Local privacy note */}
                     <p className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-xs text-slate-600 leading-relaxed">
                       Your preferences stay in this browser only and are never uploaded unless you create an account. You can clear them anytime on this page or in{' '}
-                      <Link href="/privacy" className="font-semibold text-blue-700 underline hover:text-blue-900">
+                      <Link href="/about-data#privacy" className="font-semibold text-blue-700 underline hover:text-blue-900">
                         Privacy &amp; Data Controls
                       </Link>
                       .
